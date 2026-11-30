@@ -1,0 +1,646 @@
+{
+  "module_id": "M13",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M13! Ở học phần này, mình sẽ cùng bạn mở khóa hai năng lực cấp độ Grade 6–7: làm chủ đa tiết tấu 3:2 và 4:3 bằng toán học nhịp điệu, và tách rõ 3 đường giai điệu độc lập (Soprano – Alto – Bass) trong J.S. Bach Three-Part Sinfonias cùng Cramer-Bülow 60 Studies.",
+  "estimated_minutes": 180,
+  "lessons": [
+    {
+      "lesson_id": "M13_L01",
+      "week": 1,
+      "title": "Giải mã Đa tiết tấu 3:2 (LCM = 6) — Không Khó Đâu Mà",
+      "goal": "Nắm vững lưới Bội chung nhỏ nhất (LCM = 6) cho tỷ lệ 3:2 và chơi đều đặn cả hai chiều tay trên mặt phím.",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M13_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ giúp bạn chinh phục Polyrhythm (Đa tiết tấu — hai tay đánh hai nhịp chia khác nhau trong cùng một khung thời gian), bắt đầu từ tỷ lệ 3:2 (ba nốt đối hai nốt). Đừng bao giờ 'nhắm mắt nhét đại' — mình có công thức toán học cực dễ nhớ!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M13_L01_S02",
+          "type": "posture_check",
+          "text": "Trước khi tập phối hợp hai bán cầu não với 3:2, kiểm tra nhanh 30 giây tư thế:",
+          "checks": [
+            "Hai vai giữ ngang bằng và thả rơi hoàn toàn tự nhiên.",
+            "Cổ tay mềm dẻo, không gồng cứng khi hai tay phải chạy hai xung nhịp khác nhau.",
+            "Thả hơi thở đều đặn trong lúc đếm nhịp."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M13_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Công thức 3:2 dùng Bội chung nhỏ nhất 3 x 2 = 6 (chia 1 phách thành 6 tích tắc 1-2-3-4-5-6): Hai tay CÙNG đánh ở số 1; Tay 3 đánh ở 1 - 3 - 5; Tay 2 đánh ở 1 - 4. Ghép lại ta có câu khẩu quyết: 'KHÔNG - (2) - KHÓ - ĐÂU - MÀ' (hay 'PASS - the - BUT - TER'): Cả hai (1) -> Tay 3 (3) -> Tay 2 (4) -> Tay 3 (5)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M13_L01_S04",
+          "type": "rhythm_tap",
+          "text": "Bước 1 trên mặt bàn ở 56 BPM: Vỗ theo lưới nhịp tổ hợp 3:2 ('1 - 3 - 4 - 5' trên 6 nấc: 2 nhịp 1/3, 1/6, 1/6, 1/3) — đọc to 'PASS - the - BUT - TER' nhé!",
+          "pattern": [1, 0.5, 0.5, 1],
+          "bpm": 56,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M13_L01_S05",
+          "type": "listen_demo",
+          "text": "Nghe mẫu giai điệu 3 nốt đều của tay phải (C4-D4-E4) đan xen với nền 2 nốt của tay trái để tai làm quen độ lượn tự nhiên của 3:2.",
+          "sequence": [
+            { "pitch": "C3", "beats": 0.67, "finger": 5, "hand": "L" },
+            { "pitch": "C4", "beats": 0.67, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.33, "finger": 2, "hand": "R" },
+            { "pitch": "G3", "beats": 0.33, "finger": 1, "hand": "L" },
+            { "pitch": "E4", "beats": 0.67, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M13_L01_S06",
+          "type": "play_notes",
+          "text": "Tập tự động hóa riêng tay phải đánh chùm 3 đều (C4-D4-E4 lặp lại 2 lần) ở 60 BPM để nghe 3 nốt thật tròn đều trước khi ghép.",
+          "expected": ["C4", "D4", "E4", "C4", "D4", "E4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Đánh đều 3 nốt C4-D4-E4 như 'ba-bốn-năm' trên mỗi tiếng metronome.",
+          "praise": "Ba nốt đều tăm tắp!"
+        },
+        {
+          "id": "M13_L01_S07",
+          "type": "play_notes",
+          "text": "Giờ tập riêng tay trái đánh chùm 2 đều (C3-G3 lặp lại 2 lần) trên cùng tiếng metronome 60 BPM để tay trái chạy tự động.",
+          "expected": ["C3", "G3", "C3", "G3"],
+          "hand": "L",
+          "fingers": [5, 1, 5, 1],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Đánh 2 nốt đều C3-G3 trong 1 phách ('1 - và').",
+          "praise": "Rất vững! Khi đạt > 72 BPM bạn hãy 'che một tai' lắng nghe xem hai dòng chảy gặp nhau đúng phách 1 chưa."
+        },
+        {
+          "id": "M13_L01_S08",
+          "type": "quiz",
+          "question": "Trên thước chia 6 nấc (1 - 2 - 3 - 4 - 5 - 6) của đa tiết tấu 3:2, hai tay đánh vào những vị trí nào?",
+          "options": [
+            "Tay 3 đánh tại 1, 2, 4; Tay 2 đánh tại 1, 5.",
+            "Tay 3 đánh tại 1, 3, 5; Tay 2 đánh tại 1, 4 (tạo nhịp 'Cả-hai / Tay 3 / Tay 2 / Tay 3').",
+            "Tay 3 đánh tại 1, 4, 6; Tay 2 đánh tại 1, 3.",
+            "Cả hai tay đánh vào 1, 3, 5."
+          ],
+          "correctIndex": 1,
+          "explanation": "6 chia 3 được bước nhảy 2 (1, 3, 5); 6 chia 2 được bước nhảy 3 (1, 4). Nhầm sang 1-2-4 sẽ biến liên ba thành nhịp kép méo mó."
+        },
+        {
+          "id": "M13_L01_S09",
+          "type": "timer_practice",
+          "text": "Thực hành quy trình 4 bước cho 3:2 trên phím đàn (5 ngón Đô trưởng): Bước 1 lưới 6 chậm -> Bước 2 vỗ đùi -> Bước 3 ghép 2 tay thoát lưới -> Bước 4 ĐẢO VAI (tay trái 3 nốt, tay phải 2 nốt).",
+          "minutes": 12,
+          "bpmStart": 56,
+          "bpmTarget": 88,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Ghi âm lại và 'che một tai' nghe xem từng dãy 3 và dãy 2 có đều hoàn toàn không."
+        },
+        {
+          "id": "M13_L01_S10",
+          "type": "reflect",
+          "prompt": "Khi đảo ngược vai trò (tay trái đánh 3, tay phải đánh 2), tay nào của bạn dễ bị 'kéo lệch' theo tay kia hơn và bạn giữ nó đều bằng cách nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M13_L02",
+      "week": 3,
+      "title": "Đa tiết tấu 4:3 (LCM = 12) & Chia đôi Một Bàn tay",
+      "goal": "Giải mã đa tiết tấu 4:3 trên lưới 12 và tập kỹ thuật giữ 1 bè ngân dài trong khi các ngón còn lại của CÙNG BÀN TAY chạy bè thứ hai.",
+      "illustration": "finger-hands",
+      "steps": [
+        {
+          "id": "M13_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay chúng ta nâng cấp lên thử thách 4:3 (bốn chọi ba) và làm quen với kỹ năng sống còn cho Bach Three-Part Sinfonias: chia đôi 1 bàn tay để cùng lúc giữ 2 bè độc lập!",
+          "illustration": "finger-hands"
+        },
+        {
+          "id": "M13_L02_S02",
+          "type": "posture_check",
+          "text": "Khi một bàn tay phải giữ một nốt dài và chạy các nốt kia, kiểm tra ngay tư thế chống căng gân:",
+          "checks": [
+            "Tuyệt đối KHÔNG ấn đè ngón trụ xuống đáy phím như đóng đinh; chỉ giữ bằng lực tối thiểu vừa thắng lò xo phím.",
+            "Dùng một góc xoay cẳng tay (Forearm Rotation) cực nhỏ nghiêng sang phía các ngón đang chạy.",
+            "Cứ 10 phút tập chia ngón/đa tiết tấu, nghỉ giải lao bắt buộc 2 phút."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M13_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Công thức 4:3 dùng Bội chung nhỏ nhất 4 x 3 = 12 (đếm 1..12): Tay 4 đánh ở 1 - 4 - 7 - 10; Tay 3 đánh ở 1 - 5 - 9. Khẩu quyết nhịp vàng: 'PASS - the - GOLD - en - BUT - TER' (1 cả hai | 4 tay 4 | 5 tay 3 | 7 tay 4 | 9 tay 3 | 10 tay 4). Chú ý hai cặp sát nhau là (4-5) và (9-10)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M13_L02_S04",
+          "type": "rhythm_tap",
+          "text": "Tập gõ lưới 4:3 thật chậm trên mặt bàn ở 48 BPM: đọc to 'PASS - the - GOLD - en - BUT - TER' với bước 1-4-5-7-9-10 thật đều nhé.",
+          "pattern": [0.75, 0.25, 0.5, 0.5, 0.25, 0.75],
+          "bpm": 48,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M13_L02_S05",
+          "type": "listen_demo",
+          "text": "Nghe mẫu bài tập chia đôi một bàn tay (Dual-role hand): ngón 1 giữ nốt C4 ngân dài trong khi ngón 3-4-5 đánh mượt E4-F4-G4-F4-E4 phía trên nhé.",
+          "sequence": [
+            { "pitch": "C4", "beats": 1.0, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 1.0, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M13_L02_S06",
+          "type": "play_notes",
+          "text": "Thử chơi tách hai bè trên tay phải: bấm C4 (ngón 1) trước, rồi giữ nhẹ C4 không đè cứng trong lúc ngón 3-4-5 chạy nhẹ E4-F4-G4-F4-E4 phía trên!",
+          "expected": ["C4", "E4", "F4", "G4", "F4", "E4"],
+          "hand": "R",
+          "fingers": [1, 3, 4, 5, 4, 3],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1 tại C4 thả lỏng hoàn toàn, chỉ dùng các ngón 3-4-5 đi lên xuống nhẹ nhàng trên E4-F4-G4.",
+          "praise": "Rất thoải mái! Các ngón 3-4-5 di chuyển tự do mà ngón cái vẫn giữ mềm."
+        },
+        {
+          "id": "M13_L02_S07",
+          "type": "play_notes",
+          "text": "Đảo ngược vai trò trong cùng bàn tay phải: giữ nhẹ ngón 5 ở G4, trong khi ngón 1-2-3 đánh đều C4-D4-E4-D4-C4 phía dưới!",
+          "expected": ["G4", "C4", "D4", "E4", "D4", "C4"],
+          "hand": "R",
+          "fingers": [5, 1, 2, 3, 2, 1],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Giữ G4 nhẹ bằng ngón 5 và nghiêng xoay nhẹ cổ tay về phía ngón cái cho C4-D4-E4-D4-C4.",
+          "praise": "Tuyệt vời! Đây chính là kỹ thuật giúp bạn làm chủ bè Soprano và Alto trong Bach Sinfonias."
+        },
+        {
+          "id": "M13_L02_S08",
+          "type": "quiz",
+          "question": "Trong khẩu quyết 'PASS - the - GOLD - en - BUT - TER' của đa tiết tấu 4:3 (lưới 12), chữ 'GOLD' (nấc 5) và 'BUT' (nấc 9) thuộc về tay nào?",
+          "options": [
+            "Thuộc về Tay 4 (đánh 4 nốt).",
+            "Thuộc về Tay 3 (đánh 3 nốt tại 1, 5, 9).",
+            "Cả hai tay cùng đánh ở nấc 5 và 9.",
+            "Không tay nào đánh."
+          ],
+          "correctIndex": 1,
+          "explanation": "Tay 3 đánh tại 1 (PASS), 5 (GOLD), 9 (BUT); còn Tay 4 đánh tại 1 (PASS), 4 (the), 7 (en), 10 (ter)."
+        },
+        {
+          "id": "M13_L02_S09",
+          "type": "timer_practice",
+          "text": "Tập 4:3 trên phím đàn (5 ngón tay phải C4-D4-E4-F4 đối tay trái C3-E3-G3 và đảo tay) kết hợp 2 bài nền tảng đầu của Cramer-Bülow 60 Selected Studies.",
+          "minutes": 10,
+          "bpmStart": 50,
+          "bpmTarget": 80,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Sau mỗi 10 phút tập giữ ngón trụ và 4:3, nghỉ bắt buộc 2 phút thả lỏng mu bàn tay."
+        },
+        {
+          "id": "M13_L02_S10",
+          "type": "reflect",
+          "prompt": "Khi giữ ngón 5 làm trụ ở G4 và đánh C4-D4-E4 ở ngón 1-2-3, bạn thấy lực tối thiểu thắng lò xo phím nhẹ hơn cách ấn đè trước đây thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M13_L03",
+      "week": 5,
+      "title": "Tách Cặp Bè & Nổi Bè Giữa (Alto) — Bach Sinfonia No. 1 (BWV 787)",
+      "goal": "Áp dụng kỷ luật 'Tập Cặp Bè' (S+B, S+A, A+B) và giữ đường dây bè Giữa (Alto) liền mạch trong BWV 787.",
+      "illustration": "baroque-counterpoint",
+      "steps": [
+        {
+          "id": "M13_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay chúng ta bước vào J.S. Bach – Three-Part Sinfonia No. 1 giọng Đô trưởng (BWV 787, 21 ô nhịp, 4/4). Nếu Invention có 2 ca sĩ, thì Sinfonia có tới 3 ca sĩ: Soprano (Cao), Alto (Giữa) và Bass (Trầm)!",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M13_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế và tầm nhìn 3 bè trước khi mở tổng phổ BWV 787:",
+          "checks": [
+            "Mắt phân biệt hướng đuôi nốt: đuôi quay lên là Soprano/Tenor, đuôi quay xuống trên khóa Sol là bè Alto.",
+            "Hai vai thả lỏng tự nhiên, không gồng khi tay phải hay tay trái phải cùng lúc cầm 2 bè.",
+            "Không dùng pedal vang để rèn độ trong suốt tuyệt đối của cả 3 đường giai điệu."
+          ],
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M13_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao bè Giữa (Alto) rất hay bị 'biến mất' hoặc đứt đoạn? Vì nó nằm kẹp ở giữa hai bè ngoài và thường xuyên phải chuyền qua lại giữa ngón cái tay phải và ngón cái tay trái! Bí quyết bất bại: Tập riêng CẶP BÈ (Soprano+Bass, Soprano+Alto, Alto+Bass) bằng đúng số ngón sẽ dùng khi ghép 3 bè, và tô màu riêng đường đi của bè Alto.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M13_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe câu Chủ đề ngắn 7 nốt đặc trưng đi lên rồi lượn về của Sinfonia No. 1 (C5-D5-E5-F5-D5-E5-C5) xuất hiện mở đầu ở bè Soprano nhé.",
+          "sequence": [
+            { "pitch": "C5", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "D5", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "F5", "beats": 0.25, "finger": 4, "hand": "R" },
+            { "pitch": "D5", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M13_L03_S05",
+          "type": "play_notes",
+          "text": "Chơi nét Chủ đề ở bè Soprano (C5-D5-E5-F5-D5-E5-C5) bằng các ngón trên của tay phải (3-4-5 hoặc 2-3-4-5-3-4-2 để chừa ngón cái cho bè Alto bên dưới) — thử chơi bằng thế ngón gọn 2-3-4-5-3-4-2 nhé!",
+          "expected": ["C5", "D5", "E5", "F5", "D5", "E5", "C5"],
+          "hand": "R",
+          "fingers": [2, 3, 4, 5, 3, 4, 2],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Chừa ngón cái (1) tự do bằng cách đánh C5 bằng ngón 2, D5 ngón 3, E5 ngón 4, F5 ngón 5.",
+          "praise": "Rất khéo! Khi chừa ngón 1 ra, bè Alto bước vào ở phách 3 sẽ có chỗ ngay lập tức."
+        },
+        {
+          "id": "M13_L03_S06",
+          "type": "play_notes",
+          "text": "Bây giờ chơi riêng Chủ đề khi nó bước vào ở bè Giữa (Alto, thấp hơn quãng 5 ở giọng Sol: G4-A4-B4-C5-A4-B4-G4) bằng tay trái hoặc ngón cái-trỏ tay phải để tai khắc sâu giai điệu Alto!",
+          "expected": ["G4", "A4", "B4", "C5", "A4", "B4", "G4"],
+          "hand": "L",
+          "fingers": [3, 2, 1, 1, 2, 1, 3],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Nghe rõ đường đi G4-A4-B4-C5-A4-B4-G4 của bè Alto để khi ghép 3 bè nó không bị chìm mất.",
+          "praise": "Rất rõ nét! Tai bạn đã khóa được giai điệu của bè Giữa rồi."
+        },
+        {
+          "id": "M13_L03_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra khung hợp âm nền khi cả 3 bè cùng hòa vào nhau ở Đô trưởng (C - E - G).",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm 3 nốt C, E và G.",
+          "praise": "Chuẩn xác!"
+        },
+        {
+          "id": "M13_L03_S08",
+          "type": "quiz",
+          "question": "Trong BWV 787 ô nhịp 1 phách 3, khi bè Alto bắt đầu bước vào Chủ đề nằm kẹp giữa Soprano và Bass, bạn nên làm gì để bè Alto không bị chìm nghỉm?",
+          "options": [
+            "Đánh cả Soprano và Bass thật to (ff) để che đi.",
+            "Giảm ~30% âm lượng của Soprano và Bass ngay khoảnh khắc phách 3 để nhường sân khấu cho bè Alto nổi lên rõ nét.",
+            "Bỏ hẳn không đánh bè Bass.",
+            "Đạp pedal vang suốt ô nhịp."
+          ],
+          "correctIndex": 1,
+          "explanation": "Nguyên tắc 'nhường đường cho Chủ đề' áp dụng cho cả 3 bè: bất cứ bè nào (kể cả bè Alto ở giữa) đang vào Chủ đề thì hai bè kia tự động hạ nhẹ âm lượng."
+        },
+        {
+          "id": "M13_L03_S09",
+          "type": "timer_practice",
+          "text": "Tập Reverse Chunking BWV 787 (ô 15–21 -> 8–14 -> 1–7) theo đúng kỷ luật Tập Cặp Bè (S+B -> S+A -> A+B -> đánh 2 bè và HÁT bè Alto -> ghép 3 bè).",
+          "minutes": 14,
+          "bpmStart": 48,
+          "bpmTarget": 68,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Lưu ý tô màu bè Alto và nghỉ 2 phút sau 10 phút tập trung."
+        },
+        {
+          "id": "M13_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi bạn đánh 2 bè ngoài (Soprano + Bass) và thử hát thành tiếng bè Alto ở giữa, bạn có thấy bản nhạc 3 bè bỗng trở nên trong suốt hẳn ra không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M13_L04",
+      "week": 8,
+      "title": "Đổi Ngón Âm Thầm & Cramer-Bülow 60 Selected Studies",
+      "goal": "Thực hành kỹ thuật đổi ngón âm thầm trên cùng một phím (silent finger substitution) để nối legato 3 bè không vặn cổ tay, kết hợp Cramer-Bülow.",
+      "illustration": "finger-hands",
+      "steps": [
+        {
+          "id": "M13_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Khi chơi Bach Sinfonias và 15 bài nền tảng Cramer-Bülow 60 Selected Studies, làm sao để nối liền tiếng (legato) một bè mà ngón tay không phải xoạc giãn quá tầm? Câu trả lời là kỹ thuật Đổi ngón âm thầm (Silent Finger Substitution)!",
+          "illustration": "finger-hands"
+        },
+        {
+          "id": "M13_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra an toàn cơ học trước khi tập Cramer-Bülow và đổi ngón:",
+          "checks": [
+            "Tuyệt đối KHÔNG ép ngón nối legato khi khoảng cách vượt quá tầm tay thoải mái.",
+            "Cổ tay mềm dẻo, không vặn xoắn sang hai bên để cố giữ phím.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập Cramer-Bülow."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M13_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Đổi ngón âm thầm (Silent Finger Substitution) nghĩa là: bạn bấm nốt G4 bằng ngón 5, vẫn giữ phím G4 chìm xuống nhẹ nhàng, rồi trượt ngón 3 hoặc ngón 4 tới đặt đè thay thế lên phím G4 đó mà KHÔNG nhả phím kêu lại — nhờ vậy ngón 5 được giải phóng để vươn tiếp lên A4 hoặc B4 êm ru!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M13_L04_S04",
+          "type": "show_keys",
+          "text": "Thử hình dung chuỗi đi lên legato trên đầu ngón trong lúc ngón cái giữ phím trầm: G4 (ngón 4 đổi âm thầm sang ngón 3) -> A4 (ngón 4 đổi sang 3) -> B4 (ngón 4) -> C5 (ngón 5).",
+          "keys": ["G4", "A4", "B4", "C5"],
+          "fingers": [4, 4, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M13_L04_S05",
+          "type": "play_notes",
+          "text": "Thực hành nối legato cực mượt G4 -> A4 -> B4 -> C5 bằng tay phải trong khi giả định ngón 1 đang giữ C4: dùng đổi ngón âm thầm ở G4 và A4 để tiếng nối không bị đứt quãng nhé!",
+          "expected": ["G4", "A4", "B4", "C5"],
+          "hand": "R",
+          "fingers": [4, 4, 4, 5],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Bấm G4 bằng ngón 4, lặng lẽ thay bằng ngón 3 ngay trên phím đang giữ, rồi bước lên A4 bằng ngón 4...",
+          "praise": "Liền lạc tuyệt đối mà bàn tay lại hoàn toàn thư giãn!"
+        },
+        {
+          "id": "M13_L04_S06",
+          "type": "listen_demo",
+          "text": "Nghe một mẫu kết hợp giữ bè trầm Cramer-Bülow ở tay trái (C3 giữ dài, E3-F3-G3-F3 chuyển động đều trên phím) với âm lượng thật êm mượt.",
+          "sequence": [
+            { "pitch": "C3", "beats": 2.0, "finger": 5, "hand": "L" },
+            { "pitch": "E3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "F3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "F3", "beats": 0.5, "finger": 2, "hand": "L" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M13_L04_S07",
+          "type": "play_notes",
+          "text": "Thực hành giữ ngón 5 thả lỏng tại C3 trong khi ngón 3-2-1 tay trái bước nhẹ E3-F3-G3-F3-E3 phía trên nhé.",
+          "expected": ["C3", "E3", "F3", "G3", "F3", "E3"],
+          "hand": "L",
+          "fingers": [5, 3, 2, 1, 2, 3],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Giữ nhẹ C3 bằng ngón 5, đừng ấn đè cứng khớp; xoay nhẹ cẳng tay sang phải cho E3-F3-G3.",
+          "praise": "Tay trái giữ bè trầm cực kỳ ổn định và nhẹ nhàng!"
+        },
+        {
+          "id": "M13_L04_S08",
+          "type": "quiz",
+          "question": "Khi tập 15 bài nền tảng của Cramer-Bülow có các thế giữ một ngón làm trụ, cách xử lý đúng nhất để tránh căng cơ mu bàn tay là gì?",
+          "options": [
+            "Ấn thật mạnh ngón trụ xuống đáy phím và giữ thẳng đơ các ngón khác.",
+            "Chỉ dùng lực tối thiểu thắng lò xo để giữ ngón trụ, kết hợp xoay nhẹ cẳng tay (Forearm Rotation) và nghỉ 2 phút sau mỗi 10 phút tập.",
+            "Bỏ qua hoàn toàn các nốt cần giữ trụ.",
+            "Chơi thật nhanh ngay từ lần đầu để khỏi kịp mỏi."
+          ],
+          "correctIndex": 1,
+          "explanation": "Lực giữ tối thiểu kết hợp Forearm Rotation và nghỉ 2 phút mỗi 10 phút giúp bảo vệ gân duỗi mu bàn tay tối đa."
+        },
+        {
+          "id": "M13_L04_S09",
+          "type": "timer_practice",
+          "text": "Luyện tập 4–5 bài trọng tâm trong 15 bài nền tảng Cramer-Bülow (HS trước HT) và rà soát các điểm đổi ngón âm thầm trong Bach Sinfonia No. 1 BWV 787.",
+          "minutes": 10,
+          "bpmStart": 60,
+          "bpmTarget": 92,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Sau 10 phút tập Cramer-Bülow có giữ ngón trụ, BẮT BUỘC nghỉ 2 phút."
+        },
+        {
+          "id": "M13_L04_S10",
+          "type": "reflect",
+          "prompt": "Kỹ thuật đổi ngón âm thầm (Silent Finger Substitution) đã giúp bạn giải quyết được đoạn nối legato khó nào trong Sinfonia No. 1?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M13_L05",
+      "week": 10,
+      "title": "Nhịp 3/8 Trữ tình & Dấu Nối Tie — Sinfonia No. 11 (BWV 797)",
+      "goal": "Chơi mượt Bach Sinfonia No. 11 giọng Sol thứ (2 dấu giáng Sib, Mib), giữ đủ trường độ các nốt nối tie và giữ hơi thở câu dài 4 ô nhịp.",
+      "illustration": "baroque-counterpoint",
+      "steps": [
+        {
+          "id": "M13_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình bước sang một kiệt tác đầy chất thơ sâu lắng: J.S. Bach – Three-Part Sinfonia No. 11 giọng Sol thứ (BWV 797, 72 ô nhịp, nhịp 3/8). Khác với BWV 787 vui tươi, bài này mang hơi thở trữ tình cực đẹp!",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M13_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế để chơi các câu hát dài 4–8 ô nhịp thật mượt:",
+          "checks": [
+            "Vai hạ thấp và hơi thở đều theo từng cụm 4 ô nhịp để không gõ nặng từng phách 1.",
+            "Cổ tay mềm dẻo khi chạm các phím đen Bb và Eb của giọng Sol thứ.",
+            "Giữ đủ độ ngân cho các nốt nối dây cung (tie) qua vạch nhịp."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M13_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Giọng Sol thứ (G Minor) có 2 dấu giáng Bb và Eb (và hay mượn thêm F# bậc 7). Trong BWV 797 có rất nhiều nốt ngân dài nối qua vạch nhịp (tie) để tạo độ ngân hòa âm 3 bè — đừng bao giờ nhấc ngón giữ nốt tie quá sớm nhé!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M13_L05_S04",
+          "type": "play_notes",
+          "text": "Khởi động đôi tai và ngón tay với gam Sol thứ hòa thanh 1 quãng tám tay phải (G4-A4-Bb4-C5-D5-Eb5-F#5-G5) thật đều và hát liền tiếng nhé!",
+          "expected": ["G4", "A4", "Bb4", "C5", "D5", "Eb5", "F#5", "G5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ 2 dấu giáng Bb4, Eb5 và phím đen F#5 ở ngón 4 trước khi lên G5.",
+          "praise": "Rất chính xác! Bàn tay bạn đã quen thuộc ngay với địa hình Sol thứ."
+        },
+        {
+          "id": "M13_L05_S05",
+          "type": "play_chord",
+          "text": "Bấm hợp âm chủ Sol thứ (Gm: G - Bb - D) với Arm Weight ấm áp.",
+          "expectedPitchClasses": ["G", "Bb", "D"],
+          "hintOnFail": "Gồm G, phím đen Bb và D.",
+          "praise": "Âm thanh trầm ấm rất hợp chất trữ tình của BWV 797!"
+        },
+        {
+          "id": "M13_L05_S06",
+          "type": "listen_demo",
+          "text": "Nghe mẫu câu hát mượt 4 ô nhịp 3/8 có nốt dài giữ qua phách trong giọng Sol thứ để cảm nhận dòng chảy liên tục không đứt quãng ở vạch nhịp.",
+          "sequence": [
+            { "pitch": "D5", "beats": 1.0, "finger": 4, "hand": "R" },
+            { "pitch": "Bb4", "beats": 1.0, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 1, "hand": "R" },
+            { "pitch": "Eb5", "beats": 2.0, "finger": 5, "hand": "R" },
+            { "pitch": "D5", "beats": 1.0, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 1.5, "finger": 3, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "A4", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 88
+        },
+        {
+          "id": "M13_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Vỗ nhịp 3/8 theo nhóm 2 ô nhịp (1-2-3 | 1-2-3) ở 92 BPM móc đơn — cảm nhận nhịp đập nhẹ lướt qua vạch nhịp như thuyền trôi.",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 92,
+          "timeSignature": "3/8"
+        },
+        {
+          "id": "M13_L05_S08",
+          "type": "quiz",
+          "question": "Ở đoạn kết BWV 797 (ô 53–72), làm sao để không vô tình buông sớm các nốt ngân dài có dấu nối tie qua nhiều ô nhịp?",
+          "options": [
+            "Dùng pedal vang giữ chặt suốt đoạn kết.",
+            "Đếm rõ tổng số ô nhịp của nốt tie, dùng đổi ngón âm thầm để giải phóng bàn tay đánh bè kia, và tập cặp bè kiểm tra độ ngân.",
+            "Đánh lại nốt đó mỗi đầu ô nhịp cho chắc.",
+            "Chơi thật nhanh qua các ô có dấu tie."
+          ],
+          "correctIndex": 1,
+          "explanation": "Đếm đủ số ô nhịp kết hợp đổi ngón âm thầm giúp giữ nguyên sợi dây hòa âm tinh tế mà không làm nhòe 3 bè bằng pedal."
+        },
+        {
+          "id": "M13_L05_S09",
+          "type": "timer_practice",
+          "text": "Mổ xẻ BWV 797 theo Reverse Chunking (ô 53–72 -> 25–52 -> 1–24) theo quy trình Tập Cặp Bè (S+B, S+A, A+B) trước khi ghép 3 bè.",
+          "minutes": 14,
+          "bpmStart": 72,
+          "bpmTarget": 104,
+          "reminder": "Tốc độ tính theo nốt móc đơn. Áp dụng Luật 3x (+5/-5 BPM) và hát liền hơi cụm 4 ô nhịp để câu 3/8 trôi mượt."
+        },
+        {
+          "id": "M13_L05_S10",
+          "type": "reflect",
+          "prompt": "Khi thu âm thử 16 ô của BWV 797, bạn nghe thấy bè Bass nâng đỡ cho hai bè trên rõ nét chưa và các nốt tie có giữ đủ độ ngân không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M13_L06",
+      "week": 14,
+      "title": "Nhịp 9/8 Mi trưởng (BWV 792) & Tổng duyệt Baroque GATE_3",
+      "goal": "Làm chủ nhịp 9/8 trên hóa biểu 4 dấu thăng (Mi trưởng) trong Sinfonia No. 6 BWV 792 và tổng duyệt 1 bản Sinfonia chuẩn GATE_3.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M13_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Chặng cuối M13 đã đến! Hôm nay mình sẽ làm quen với địa hình 4 phím đen của Mi trưởng (E Major) và nhịp 9/8 trong Sinfonia No. 6 (BWV 792), đồng thời tổng duyệt bản Bach Three-Part Sinfonia cho chương trình GATE_3!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M13_L06_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế cho địa hình nhiều phím đen (F#, C#, G#, D#) và tổng duyệt 3 bè:",
+          "checks": [
+            "Đẩy bàn tay tiến sâu vào phím ~1.5 cm để ngón tay chạm các phím đen F#, C#, G#, D# hoàn toàn tự nhiên không xoạc cổ tay.",
+            "Vai thả lỏng và hít thở đều trong suốt lượt chạy tổng duyệt.",
+            "Cổ tay mềm dẻo giữ rõ sự phân tầng 3 bè."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M13_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Giọng Mi trưởng (E Major) có 4 dấu thăng: F#, C#, G#, D#. Thật ra đây lại là một trong những giọng vừa vặn bàn tay nhất trên đàn piano! Nhịp 9/8 gồm 3 phách lớn mỗi ô, mỗi phách lớn chia thành 3 nốt móc đơn (3 x 3 = 9).",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M13_L06_S04",
+          "type": "play_notes",
+          "text": "Khởi động với gam Mi trưởng 1 quãng tám tay phải (E4-F#4-G#4-A4-B4-C#5-D#5-E5): đặt tay tiến sâu vào phím và chạy mượt bằng thế ngón 1-2-3-1-2-3-4-5 nhé!",
+          "expected": ["E4", "F#4", "G#4", "A4", "B4", "C#5", "D#5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ 4 phím đen F#4, G#4 (ngón 2-3) và C#5, D#5 (ngón 3-4), còn E4, A4, B4, E5 là phím trắng.",
+          "praise": "Quá mượt! Bốn phím đen nằm ngay dưới các ngón dài 2-3-4 cực kỳ tự nhiên phải không?"
+        },
+        {
+          "id": "M13_L06_S05",
+          "type": "play_chord",
+          "text": "Bấm hợp âm chủ Mi trưởng (E: E - G# - B) kiểm tra độ cân bằng 3 ngón trên cả phím trắng và phím đen.",
+          "expectedPitchClasses": ["E", "G#", "B"],
+          "hintOnFail": "Gồm E, phím đen G# và B.",
+          "praise": "Vang sáng rất đẹp!"
+        },
+        {
+          "id": "M13_L06_S06",
+          "type": "rhythm_tap",
+          "text": "Vỗ nhịp 9/8 ở tốc độ 64 BPM (mỗi phách lớn gồm 3 móc đơn: '1-2-3 | 2-2-3 | 3-2-3') để cảm nhận sóng nhịp ba dịu dàng của BWV 792.",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5],
+          "bpm": 64,
+          "timeSignature": "9/8"
+        },
+        {
+          "id": "M13_L06_S07",
+          "type": "listen_demo",
+          "text": "Nghe mẫu đảo nét arpeggio trong nhịp 9/8 giọng Mi trưởng (E4-G#4-B4-E5-B4-G#4-E4) với độ trôi nhẹ nhàng không nặng nề.",
+          "sequence": [
+            { "pitch": "E4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G#4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "E5", "beats": 1.0, "finger": 5, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G#4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M13_L06_S08",
+          "type": "quiz",
+          "question": "Để đạt chuẩn Baroque của M13 cho kỳ thi GATE_3, người học cần chứng minh năng lực nào sau đây?",
+          "options": [
+            "Chỉ chơi được 2 bè ngoài và bỏ bớt bè Alto.",
+            "Chơi trọn vẹn ít nhất 1 bản Bach Three-Part Sinfonia đúng tốc độ (<= 2 lỗi) tách rõ 3 bè (đặc biệt bè Alto giữa), cộng với thực hành mượt đa tiết tấu 3:2 và 4:3 đổi được cả hai tay.",
+            "Chơi đa tiết tấu 3:2 bằng 1 tay duy nhất.",
+            "Đạp pedal vang suốt toàn bộ tác phẩm Bach."
+          ],
+          "correctIndex": 1,
+          "explanation": "Chuẩn M13 đòi hỏi cả 2 trụ cột: trình diễn sạch sẽ, tách rõ 3 bè trong 1 bản Bach Sinfonia và làm chủ cả 3:2 lẫn 4:3 theo hai chiều."
+        },
+        {
+          "id": "M13_L06_S09",
+          "type": "timer_practice",
+          "text": "Tổng duyệt tác phẩm Bach Three-Part Sinfonia chọn thi GATE_3 (BWV 787 ở 64–72 BPM, BWV 797 ở 96–108 BPM móc đơn, hoặc BWV 792 nhịp 9/8), kết hợp ôn lại 3:2 và 4:3 hai chiều.",
+          "minutes": 15,
+          "bpmStart": 56,
+          "bpmTarget": 72,
+          "reminder": "Áp dụng Luật 3x cho đoạn khó và chạy thử 1 lượt từ đầu đến cuối không dừng để thu âm tự kiểm tra bè Alto."
+        },
+        {
+          "id": "M13_L06_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu tổng duyệt bản Sinfonia của mình, bạn có nghe rõ cả 3 đường bè Soprano – Alto – Bass đối thoại mạch lạc từ đầu tới cuối chưa?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "module_id": "M19",
+  "lesson_version": 1,
+  "tutor_intro": "Chào bạn đến với M19 — Tâm lý Sân khấu & Kỹ năng Tự thẩm định Thu âm! Đây là bước chuẩn bị cuối cùng trước GATE_4: biến đôi tay và đôi tai từ phòng tập thành nghệ sĩ làm chủ hoàn toàn sân khấu one-take 30–40 phút dưới áp lực adrenaline.",
+  "estimated_minutes": 105,
+  "lessons": [
+    {
+      "lesson_id": "M19_L01",
+      "week": 1,
+      "title": "Chế ngự Adrenaline — Cold-Start & Nghi thức 15 Giây Vàng",
+      "goal": "Kiểm soát run tay, lạnh ngón và lỗi đánh vọt tốc độ khi hồi hộp bằng Box Breathing, Internal Audiation và bài tập Cold-Start.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M19_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 1–4 của M19 mình sẽ học khoa học tâm lý sân khấu qua Quy trình Mô phỏng Biểu diễn (Mock Recital Protocol). Bí quyết của nghệ sĩ chuyên nghiệp không phải là 'cố không run', mà là biết cách thuần hóa cơn adrenaline để nhịp tim và tốc độ đàn không bị vọt mất kiểm soát!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M19_L01_S02",
+          "type": "posture_check",
+          "text": "Thực hiện ngay Nghi thức 15 Giây Vàng trước khi chạm nốt đầu tiên:",
+          "checks": [
+            "Hai chân đặt vững trên sàn/pedal; lưng thẳng mở ngực để lấy đủ oxy suốt 30–40 phút.",
+            "Thả hai tay trên đùi, thực hiện 2 chu kỳ thở hạ nhịp tim: hít vào 4 giây -> thở ra chậm 6 giây.",
+            "Khi tay bị lạnh do hồi hộp, tuyệt đối không bấm mạnh để 'làm ấm' mà thả Arm Weight sâu êm ở 4 ô đầu."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M19_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khi lên sân khấu hoặc bấm nút quay one-take (quay một mạch không cắt ghép), adrenaline làm hai lỗi lớn xuất hiện ngay ở trang 1: (1) đánh nhanh vọt lên 10–15% so với tốc độ tập (rushing tempo), và (2) nhún vai, gồng cứng cổ tay. Để khóa chặt tốc độ chuẩn, hãy dùng Internal Audiation — nghe thầm 2–4 ô nhịp đầu tiên trong đầu trước khi hạ tay xuống phím!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M19_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu 1 ô nhịp tốc độ mở đầu ổn định 60 BPM — ghi khắc xung nhịp bình tĩnh này vào tai trước khi tự đàn:",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 1, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M19_L01_S05",
+          "type": "rhythm_tap",
+          "text": "Bài tập chống tăng tốc do hồi hộp: giữ nhịp gõ đều tuyệt đối 60 BPM (không để nhanh dần dù chỉ 1 chút):",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 60,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M19_L01_S06",
+          "type": "play_notes",
+          "text": "Thực hành 'Đánh Lạnh' (Cold-Start): hít vào 4 giây, thở ra 6 giây, nghe thầm 4 nốt trong đầu rồi đặt tay thả Arm Weight thật êm lên C4–E4–G4–C5:",
+          "expected": ["C4", "E4", "G4", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt tay nhẹ nhàng từ sát mặt phím lên C4, E4, G4, C5 — đừng vội vàng nhé.",
+          "praise": "Rất bình tĩnh và đĩnh đạc! Âm thanh mở đầu đầy tự tin mà vai hoàn toàn thả lỏng."
+        },
+        {
+          "id": "M19_L01_S07",
+          "type": "play_chord",
+          "text": "Kết thúc cụm khởi động bằng một hợp âm Đô trưởng (C–E–G) thật ấm và thả vai ngay khi âm vang lên:",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm đồng thời C, E, G và cảm nhận sức nặng cánh tay rơi tự nhiên xuống đáy phím.",
+          "praise": "Tuyệt vời! Bạn đã kiểm soát được điểm chạm đầu tiên mà không hề gồng cứng."
+        },
+        {
+          "id": "M19_L01_S08",
+          "type": "quiz",
+          "question": "Tỷ lệ hít–thở nào trong Nghi thức 15 giây Vàng giúp kích hoạt hệ thần kinh thư giãn và hạ nhịp tim nhanh nhất trước khi vào bài?",
+          "options": [
+            "Hít vào 6 giây và thở ra thật nhanh 2 giây",
+            "Hít vào 4 giây – thở ra chậm rãi 6 giây (thở ra dài hơn hít vào) kết hợp thả nặng vai và nghe thầm 2–4 ô nhịp đầu",
+            "Nín thở hoàn toàn trong 15 giây"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Kéo dài nhịp thở ra 6 giây gửi tín hiệu an toàn trực tiếp tới hệ thần kinh đối giao cảm để làm dịu nhịp tim ngay lập tức."
+        },
+        {
+          "id": "M19_L01_S09",
+          "type": "timer_practice",
+          "text": "Thực hành bài tập Mô phỏng Nhịp tim Cao: đi bộ nhanh/leo cầu thang 45 giây cho tim đập nhanh, lập tức ngồi vào đàn, thở 4–6 trong 15 giây rồi bấm thu âm chạy one-take 8 ô đầu của cả 3 tác phẩm GATE_4 (Bach WTC, Beethoven Sonata, Chopin/Debussy). Sau đó bật metronome kiểm tra xem độ lệch có nằm trong +/- 4 BPM không!",
+          "minutes": 15,
+          "bpmStart": 60,
+          "bpmTarget": 120,
+          "reminder": "Nếu bị lệch >= +8 BPM do hồi hộp, kéo dài bước Internal Audiation lên 4 ô nhịp trước khi hạ tay. Chỗ nào vấp sửa lại bằng Reverse Chunking HS/HT với Luật 3x!"
+        },
+        {
+          "id": "M19_L01_S10",
+          "type": "reflect",
+          "prompt": "Khi so sánh bản thu lúc tim đập nhanh với tốc độ chuẩn trên metronome, chênh lệch BPM của bạn là bao nhiêu và tay bạn có giữ được độ ấm không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M19_L02",
+      "week": 5,
+      "title": "Phòng thu tại Nhà & Tự Thẩm định 5 Lớp (Audio-Only Audit)",
+      "goal": "Làm chủ kỹ năng đặt micro thu âm và chấm điểm bản thu khách quan theo 5 lớp chuyên nghiệp (đạt >= 85/100).",
+      "illustration": "recording-review",
+      "steps": [
+        {
+          "id": "M19_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 5–8 mình bước vào kỹ năng biến bạn thành 'Nhà sản xuất âm nhạc' cho chính tiếng đàn của mình: Tự Thẩm định Thu âm (Self-Recording Audit). Khi đang đánh, não bận điều khiển tay nên tai rất dễ tự lừa mình — chỉ bản thu âm mới nói sự thật 100%!",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M19_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra thiết lập góc quay và cơ học trước khi bấm thu âm:",
+          "checks": [
+            "Đặt micro/điện thoại cách đàn 1.5–2 mét phía chính diện/bên phải để không bị dải trầm lấn át.",
+            "Đặt thêm góc quay ngang toàn thân để kiểm tra xem vai có nhún hay cổ tay có gãy ở phút thứ 20 không.",
+            "Chủ động mở rộng biên độ sắc thái pp–ff hơn 20% vì micro thường làm phẳng bớt độ tương phản."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M19_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Quy trình 3 lượt thẩm định: Đợi ít nhất vài tiếng (hoặc 24h) sau khi thu. Lượt 1: nhắm mắt CHỈ NGHE file âm thanh (Audio-only — cấm nhìn video tay!) để chấm 5 lớp (Cân bằng bè, Độ sạch Pedal, Nhịp & Rubato, Mạch cảm xúc, Độ chính xác). Lượt 2: cầm bút chì đỏ soi bản nhạc đối chiếu từng ô nhịp. Lượt 3: tắt tiếng xem video góc ngang để soi vai–cổ tay!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M19_L02_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu so sánh độ tách rõ giai điệu chính (Voicing) trên nền hợp âm — qua micro, phần giai điệu phải nổi hơn nền ít nhất 30%:",
+          "sequence": [
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "D5", "beats": 2, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 66
+        },
+        {
+          "id": "M19_L02_S05",
+          "type": "play_notes",
+          "text": "Thử chơi câu giai điệu đi lên G4–A4–B4–C5–D5 với trọng lượng đủ vang ấm để qua micro thu âm không bị mờ nhạt:",
+          "expected": ["G4", "A4", "B4", "C5", "D5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5],
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý dịch chuyển nhẹ cánh tay theo hướng đi lên tới D5 để câu nhạc có độ mở rộng tự nhiên nhé.",
+          "praise": "Rất rõ nét và có đường dây hướng tới đỉnh D5!"
+        },
+        {
+          "id": "M19_L02_S06",
+          "type": "play_chord",
+          "text": "Kiểm tra độ cân bằng 4 ngón trên hợp âm Fmaj7 (F–A–C–E) — lắng nghe nốt trên cùng E sáng hơn 3 nốt dưới:",
+          "expectedPitchClasses": ["F", "A", "C", "E"],
+          "hintOnFail": "Bấm đồng thời F, A, C, E và hơi nghiêng trọng lượng cẳng tay về phía nốt E trên cùng nhé.",
+          "praise": "Cân bằng rất đẹp! Tiếng hợp âm vừa đầy vừa sáng rõ tầng trên."
+        },
+        {
+          "id": "M19_L02_S07",
+          "type": "quiz",
+          "question": "Tại sao khi tự thẩm định bản thu âm, ta phải nghe CHỈ RIÊNG file âm thanh (Audio-only) trước khi xem video bàn tay?",
+          "options": [
+            "Vì xem video làm tốn pin điện thoại",
+            "Vì hình ảnh bàn tay đang đánh khiến não tự động 'lấp đầy' những chỗ bị mờ và làm ta tưởng mình đánh hay hơn thực tế",
+            "Vì giám khảo không xem hình ảnh khi thi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Audio-only ép đôi tai đánh giá lạnh lùng và khách quan y như tai khán giả khi nhắm mắt thưởng thức."
+        },
+        {
+          "id": "M19_L02_S08",
+          "type": "quiz",
+          "question": "Nếu nghe lại bản thu âm thấy đoạn pp và đoạn f nghe na ná bằng nhau qua micro, nguyên nhân và cách chỉnh sửa là gì?",
+          "options": [
+            "Do đàn bị hỏng dây",
+            "Do micro làm phẳng sắc thái; cần mở rộng biên độ Arm Weight (đẩy pp thật êm và thả trọng lượng vai–tay ở ff không đập cổ tay) rõ hơn 20%",
+            "Chỉ cần vặn to loa lúc nghe lại"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đúng rồi! Người nghệ sĩ thu âm luôn phải phóng đại độ tương phản p–f tinh tế hơn một bậc để qua micro vẫn giữ được chiều sâu."
+        },
+        {
+          "id": "M19_L02_S09",
+          "type": "timer_practice",
+          "text": "Chạy Mock Recital nửa chương trình 20 phút one-take (ví dụ Bach WTC + Beethoven Chương 1–2), đặt máy thu cách đàn 1.5–2m. Sau đó chấm điểm 5 lớp (mỗi lớp 20đ, đạt >= 85/100) và dùng Reverse Chunking sửa dứt điểm 3 lỗi lớn nhất theo mốc giây (mm:ss).",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 100,
+          "reminder": "Sửa từng điểm lỗi phát hiện bằng bút chì đỏ trên bản nhạc theo HS trước HT và Luật 3x (+5/-5 BPM)!"
+        },
+        {
+          "id": "M19_L02_S10",
+          "type": "reflect",
+          "prompt": "Trong bản tự chấm 5 lớp vừa rồi, bạn ghi nhận được 3 mốc giây lỗi cụ thể nào (ví dụ dính pedal hay đệm lấn giai điệu) và phương án sửa ra sao?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M19_L03",
+      "week": 9,
+      "title": "Kịch bản Sân khấu 6 Bước & Phản xạ Phục hồi (Poker Face)",
+      "goal": "Thực thi Mock Recital 30–40 phút one-take trọn vẹn với kỷ luật One-Take No-Stop và phản xạ nhảy Điểm neo khi gặp sự cố.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M19_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 9–12 mình nâng cấp lên Diễn thử Giả lập Toàn phần 30–40 phút (Mock Recital #1 & #2) trước camera hoặc 1–3 người thân. Mục tiêu tối thượng hôm nay là làm chủ Kịch bản 6 Bước và kỷ luật bất khả xâm phạm: 'One-Take No-Stop'!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M19_L03_S02",
+          "type": "posture_check",
+          "text": "Thực hành Bước 2 & 3 của Kịch bản Sân khấu 6 Bước:",
+          "checks": [
+            "Mặc trang phục biểu diễn thật và đi giày đế mỏng cảm nhận pedal tốt.",
+            "Bước ra chào máy quay/khán giả, ngồi chỉnh ghế cẳng tay song song mặt phím.",
+            "Đặt tay lên đùi thực hiện 2 chu kỳ thở 4–2–4/4–6 và giữ 'Poker Face' suốt 30–40 phút."
+          ],
+          "illustration": "bench-height"
+        },
+        {
+          "id": "M19_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao gọi là 'Poker Face' và 'Recovery Drill'? Khi diễn thật hoặc quay one-take, nếu lỡ trượt 1 hợp âm ở phút thứ 18, khán giả phần lớn sẽ không nhận ra NẾU bạn giữ nét mặt điềm tĩnh, không dừng lại sửa nốt, và nhảy mượt sang Điểm neo phục hồi (Memory Anchor) gần nhất. Ngược lại, nhăn mặt hay đánh lại sẽ biến một lỗi nhỏ thành thảm họa!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M19_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu nhảy trực tiếp vào một Điểm neo phục hồi (Memory Anchor) giọng La giáng trưởng — tai nghe trước hòa âm đích rồi hạ tay chính xác:",
+          "sequence": [
+            { "pitch": "Ab4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "C5", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "Eb5", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "Ab5", "beats": 1, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M19_L03_S05",
+          "type": "play_notes",
+          "text": "Thử phản xạ 'Bắt ngay Điểm neo' không cần lấy đà từ đầu bài: đặt tay tức thì lên Ab4–C5–Eb5–Ab5 thật vững vàng:",
+          "expected": ["Ab4", "C5", "Eb5", "Ab5"],
+          "hand": "R",
+          "fingers": [2, 3, 4, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Định vị Ab4, C5, Eb5 và Ab5 bằng mắt trước 1 giây rồi bấm đều tay nhé.",
+          "praise": "Phản xạ cực kỳ chắc chắn! Đó chính là mạng lưới an toàn của trí nhớ 4 Kênh."
+        },
+        {
+          "id": "M19_L03_S06",
+          "type": "play_chord",
+          "text": "Khóa chặt Điểm neo bằng hợp âm Ab Major (Ab–C–Eb) — giữ khung hòa âm bình tĩnh khi nhảy tiếp:",
+          "expectedPitchClasses": ["Ab", "C", "Eb"],
+          "hintOnFail": "Bấm đồng thời 3 nốt Ab, C, Eb thật gọn và thoải mái nhé.",
+          "praise": "Rất vững vàng! Cho dù có nhiễu loạn bên ngoài, tay bạn vẫn tìm được đúng ngôi nhà hòa âm."
+        },
+        {
+          "id": "M19_L03_S07",
+          "type": "rhythm_tap",
+          "text": "Bài tập Giữ Mạch Khi Bị Nhiễu: gõ đều 6 phách liên tiếp ở 76 BPM dù có tiếng động bên ngoài — rèn tinh thần 'chỉ sống ở ô nhịp sắp tới':",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 76,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M19_L03_S08",
+          "type": "quiz",
+          "question": "Khi đang quay one-take 30–40 phút cho GATE_4 mà lỡ đánh nhầm 1 hợp âm ở phút thứ 18, hành động nào bị CẤM TUYỆT ĐỐI?",
+          "options": [
+            "Dùng Điểm neo Phục hồi gần nhất để đi tiếp mượt mà",
+            "Dừng lại đánh sửa cho đúng chỗ sai hoặc nhăn mặt lắc đầu tỏ vẻ bực bội",
+            "Giữ bình tĩnh và tập trung 100% vào ô nhịp sắp tới"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Dừng lại sửa chỗ sai sẽ hủy toàn bộ tính liền mạch one-take của buổi diễn. Luôn tiến về phía trước!"
+        },
+        {
+          "id": "M19_L03_S09",
+          "type": "timer_practice",
+          "text": "Thực hiện Mock Recital #1 (hoặc #2) dài 30–40 phút one-take không nhìn bản nhạc theo đúng Kịch bản 6 Bước (bao gồm 5–10 giây thả tay nghỉ giữa các tác phẩm). Sau đó đợi 24h mới nghe Audio-only để phát hiện chỗ nào bị khựng và bổ sung Điểm neo mới ở 50% tốc độ.",
+          "minutes": 25,
+          "bpmStart": 60,
+          "bpmTarget": 120,
+          "reminder": "Trong buổi Mock tuyệt đối KHÔNG dừng lại sửa; sau buổi Mock mới quay lại dùng Reverse Chunking HS/HT và Luật 3x sửa các điểm vấp!"
+        },
+        {
+          "id": "M19_L03_S10",
+          "type": "reflect",
+          "prompt": "Trong buổi chạy one-take vừa rồi, có giây phút nào bạn muốn dừng lại sửa lỗi nhưng đã bình tĩnh vượt qua thành công bằng Poker Face không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M19_L04",
+      "week": 13,
+      "title": "Kiểm tra Sai lệch Trí nhớ (60% Slow-Motion) & Nhịp thở",
+      "goal": "Xóa bỏ hiện tượng 'memory drift' (nhớ sai tích tụ) bằng luyện siêu chậm 60% và đặt nhãn nhịp thở (In-flight Breathing) giữa các cao trào.",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M19_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Khi đánh thuộc lòng một chương trình dài 30–40 phút nhiều lần, một hiện tượng nguy hiểm âm thầm xảy ra gọi là 'Memory Drift' (trí nhớ cơ bắp tự biến tấu sai vài nốt nhỏ hoặc lướt mất sắc thái mà bạn không hay biết). Hôm nay mình sẽ dùng bài tập Siêu chậm 60% để dọn sạch lỗi này!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M19_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhịp thở và cột sống khi chạy chậm 60%:",
+          "checks": [
+            "Dán dấu nhắc thở nhẹ ở 3 chỗ chuyển câu mỗi tác phẩm và chủ động thở ra chậm khi đánh qua.",
+            "Không dựa vào quán tính tốc độ nhanh: phải ý thức từng nốt và từng dấu hóa bằng trí nhớ hòa âm.",
+            "Thả lỏng hoàn toàn vai và bắp tay sau mỗi hợp âm lớn."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M19_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao tập Siêu chậm 60% tốc độ (Slow-Motion Memory Check) lại quan trọng ngay trước ngày thi? Vì khi tốc độ giảm xuống, trí nhớ phản xạ cơ bắp bị vô hiệu hóa — chỉ có trí nhớ Thính giác, Thị giác và Phân tích Hòa âm (4 Kênh M15) mới dẫn tay bạn đi tiếp được. Chỗ nào bạn lúng túng ở 60% chính là chỗ sắp hỏng trên sân khấu!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M19_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi cột mốc hòa âm chuyển đoạn chậm rãi ở 64 BPM — cảm nhận độ bình tĩnh khi não đọc trước từng bước chuyển:",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "Ab4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "F4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 2, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 64
+        },
+        {
+          "id": "M19_L04_S05",
+          "type": "play_notes",
+          "text": "Bạn chơi chuỗi cột mốc hòa âm C4–G4–Ab4–F4–G4–C4 thật chậm có ý thức (vừa đánh vừa gọi thầm tên bậc hòa âm I – V – VI – IV – V – I):",
+          "expected": ["C4", "G4", "Ab4", "F4", "G4", "C4"],
+          "hand": "R",
+          "fingers": [1, 3, 4, 2, 3, 1],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý nốt Ab4 ở bậc VI (mượn từ Đô thứ) rồi đi xuống F4, G4 về C4 nhé.",
+          "praise": "Rất rõ ràng và có ý thức! Trí nhớ hòa âm của bạn đã điều khiển hoàn toàn ngón tay."
+        },
+        {
+          "id": "M19_L04_S06",
+          "type": "play_chord",
+          "text": "Kiểm tra hợp âm át G7 (G–B–D–F) — điểm tựa luôn cần thở nhẹ trước khi giải tỏa về C:",
+          "expectedPitchClasses": ["G", "B", "D", "F"],
+          "hintOnFail": "Bấm đồng thời G, B, D và F — kết hợp thở ra nhẹ nhàng để xả lực vai nhé.",
+          "praise": "Rất tròn tiếng và thư thái!"
+        },
+        {
+          "id": "M19_L04_S07",
+          "type": "rhythm_tap",
+          "text": "Thực hành In-flight Breathing: gõ 3 phách vững chắc rồi thở ra nhẹ trên phách nghỉ thứ 4 để xả căng thẳng:",
+          "pattern": [1, 1, 1, 1],
+          "bpm": 64,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M19_L04_S08",
+          "type": "quiz",
+          "question": "Tại sao ngay cả khi đã thuộc lòng cả bài ở tốc độ nhanh, ta vẫn phải thực hành kiểm tra Siêu chậm 60% tốc độ trước buổi diễn?",
+          "options": [
+            "Để làm bài nghe buồn chán hơn",
+            "Để ngắt quán tính cơ bắp tự động, ép trí nhớ Thính giác – Hòa âm kiểm tra từng nốt và xóa sạch lỗi sai tích tụ (memory drift)",
+            "Để kéo dài thời gian buổi diễn lên gấp đôi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Tốc độ 60% là máy quét X-quang vạch trần mọi chỗ trí nhớ đang bị phụ thuộc mù quáng vào phản xạ tay."
+        },
+        {
+          "id": "M19_L04_S09",
+          "type": "timer_practice",
+          "text": "Mở bản nhạc gốc của toàn bộ chương trình 30–40 phút, đối chiếu từng dấu sắc thái/pedal/nốt nhạc rồi chơi kiểm tra Slow-Motion 60% tốc độ cho các đoạn cao trào nặng nhất của M16–M18 (không nhìn phím, không dựa vào đà tay nhanh).",
+          "minutes": 20,
+          "bpmStart": 68,
+          "bpmTarget": 108,
+          "reminder": "Áp dụng Reverse Chunking HS/HT và Luật 3x (+5/-5 BPM) ngay tại mọi điểm phát hiện memory drift!"
+        },
+        {
+          "id": "M19_L04_S10",
+          "type": "reflect",
+          "prompt": "Bài kiểm tra Siêu chậm 60% hôm nay có giúp bạn phát hiện ra chi tiết nốt hay dấu sắc thái nào bị nhớ nhầm âm thầm bấy lâu nay không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M19_L05",
+      "week": 16,
+      "title": "Tổng duyệt Cuối & Sẵn sàng Cổng Kiểm duyệt GATE_4",
+      "goal": "Hoàn thành Mock Recital #3 (30–40 phút one-take đạt >= 85/100) với chiến lược giữ tay tươi mới 48 giờ trước khi ghi hình GATE_4.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M19_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn đến với bài học tổng kết M19! Tuần 13–16 mình sẽ hoàn thiện lời giới thiệu chương trình (Program Notes) và thực hiện Mock Recital #3 — bản ghi hình chính thức one-take 30–40 phút không nhìn bản nhạc cho Cổng kiểm duyệt GATE_4!",
+          "illustration": "stage-4"
+        },
+        {
+          "id": "M19_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nguyên tắc vàng 48 giờ trước khi quay chính thức GATE_4:",
+          "checks": [
+            "TUYỆT ĐỐI không tập nhồi nhét vắt sức 3–4 tiếng sát ngày thi gây mỏi gân cơ.",
+            "48 giờ cuối chỉ ôn chậm có ý thức, tập thầm Mental Practice và giữ đôi tay tươi mới sung sức.",
+            "Chuẩn bị nước ấm, phòng đủ sáng và kiểm tra pin/dung lượng máy quay cho phiên one-take 40 phút."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M19_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Để vượt qua GATE_4 xuất sắc: bản ghi hình one-take 30–40 phút hoàn toàn từ trí nhớ (gồm Bach WTC + Beethoven Sonata + Chopin/Debussy) phải không vấp vỡ cấu trúc và đạt điểm tự thẩm định 5 lớp tối thiểu >= 85/100. Giữa các tác phẩm, hãy dành đúng 5–10 giây hạ tay xuống đùi xả lực và chuyển đổi tư duy phong cách!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M19_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe bước chuyển đổi không gian âm nhạc giữa 3 thời kỳ (từ Đô thứ Baroque sang Rê giáng trưởng Ấn tượng — nghe thầm giọng mới trong đầu trước khi chạm phím):",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "Eb4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 2, "finger": 3, "hand": "R" },
+            { "pitch": "Db4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "F4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "Ab4", "beats": 2, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M19_L05_S05",
+          "type": "play_chord",
+          "text": "Chạm êm hợp âm Dbmaj7 (Db–F–Ab–C) — mở màn không gian Ấn tượng sau khi vừa kết thúc tác phẩm Cổ điển kịch tính:",
+          "expectedPitchClasses": ["Db", "F", "Ab", "C"],
+          "hintOnFail": "Bấm nhẹ nhàng 4 nốt Db, F, Ab và C bằng phần thịt ngón tay thật dịu nhé.",
+          "praise": "Chuyển đổi tâm lý và màu âm cực kỳ mượt mà! Không khí âm nhạc đổi hẳn ngay từ hợp âm đầu."
+        },
+        {
+          "id": "M19_L05_S06",
+          "type": "play_notes",
+          "text": "Bài khởi động tay ấm nhẹ nhàng không mất sức trước giờ bấm máy (thả Arm Weight êm qua từng nốt C4–E4–G4–C5–E5–G5):",
+          "expected": ["C4", "E4", "G4", "C5", "E5", "G5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 5],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Lướt chậm rãi C4–E4–G4 rồi luồn ngón cái lên C5–E5–G5, giữ vai rơi tự do hoàn toàn.",
+          "praise": "Đôi tay cực kỳ ấm áp, dẻo dai và sẵn sàng tỏa sáng!"
+        },
+        {
+          "id": "M19_L05_S07",
+          "type": "quiz",
+          "question": "Theo đặc tả lõi, yêu cầu bắt buộc của Cổng kiểm duyệt GATE_4 là gì?",
+          "options": [
+            "Chơi 10 phút trích đoạn có mở bản nhạc",
+            "Độc tấu trọn vẹn một chương trình dài 30–40 phút hoàn toàn không nhìn bản nhạc, ghi hình một mạch (one-take) đạt chuẩn biểu diễn không vấp vỡ cấu trúc",
+            "Chỉ cần quay riêng từng tay"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Đó là cột mốc khẳng định bạn đã sẵn sàng bước lên Giai đoạn 5 (Chuyên nghiệp)."
+        },
+        {
+          "id": "M19_L05_S08",
+          "type": "quiz",
+          "question": "Tại sao trong 48 giờ cuối trước buổi thu hình chính thức GATE_4, người học KHÔNG nên tập chạy tốc độ cao nhiều giờ liên tục?",
+          "options": [
+            "Để tiết kiệm điện",
+            "Để tránh quá tải gân cơ và giữ đôi tay ở trạng thái tươi mới, sung sức nhất khi bước vào 40 phút one-take",
+            "Vì tập chậm sẽ tự động làm ngón chạy nhanh hơn gấp đôi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đúng rồi! Giữ tay tươi mới và tâm trí tỉnh táo quan trọng hơn việc nhồi nhét quá sức vào phút chót."
+        },
+        {
+          "id": "M19_L05_S09",
+          "type": "timer_practice",
+          "text": "Thực hiện Mock Recital #3 — phiên chạy tổng duyệt chuẩn bị cho GATE_4: trình bày ngắn Program Notes, bước ra chào, hít thở 4–6, giữ nhịp nghỉ 5–10 giây giữa các tác phẩm và quay một mạch chương trình từ trí nhớ.",
+          "minutes": 25,
+          "bpmStart": 60,
+          "bpmTarget": 120,
+          "reminder": "Chấm điểm 5 lớp sau 24 giờ (mục tiêu >= 85–90/100). Chỉ vá lại các Điểm neo cụ thể bằng Reverse Chunking HS/HT với Luật 3x, không tập vắt sức!"
+        },
+        {
+          "id": "M19_L05_S10",
+          "type": "reflect",
+          "prompt": "Chúc mừng bạn khép lại Giai đoạn 4! Bạn cảm thấy bản lĩnh sân khấu và điểm tự thẩm định thu âm của mình trước GATE_4 lúc này như thế nào?"
+        }
+      ]
+    }
+  ]
+}

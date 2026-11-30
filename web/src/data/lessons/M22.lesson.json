@@ -1,0 +1,530 @@
+{
+  "module_id": "M22",
+  "lesson_version": 1,
+  "tutor_intro": "Chào bạn đến với M22 — Triết lý Âm thanh & Định hình Bản sắc Nghệ thuật cùng kiệt tác sư phạm Heinrich Neuhaus (The Art of Piano Playing)! Ở học phần này, mình sẽ học cách nghe thấy màu âm trong đầu trước khi chạm phím, thích nghi trong 15 phút với mọi cây đàn lạ và xây dựng dấu ấn diễn giải độc đáo của riêng bạn.",
+  "estimated_minutes": 100,
+  "lessons": [
+    {
+      "lesson_id": "M22_L01",
+      "week": 1,
+      "title": "Hình tượng Nghệ thuật & Hát Liền tiếng (Neuhaus Ch. I & III)",
+      "goal": "Thực hành 'Thính giác Nội tâm Tiên phong', thí nghiệm Bồi âm Đồng cảm và kỹ thuật canh đường tàn âm (Decay Curve) để đàn piano hát liền tiếng cantabile.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M22_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 1–5 mình bước vào cuốn sách gối đầu giường của giới piano chuyên nghiệp: Heinrich Neuhaus – The Art of Piano Playing (Chương I & III). Neuhaus nói: 'Âm nhạc là nghệ thuật của âm thanh; bàn tay phải phục tùng trí tuệ và đôi tai!' Trước khi tìm cách đánh, tai bạn phải nghe thấy Hình tượng Nghệ thuật (Artistic Image) trong đầu trước!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M22_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra 'Sự tự do vật lý' theo tinh thần Neuhaus:",
+          "checks": [
+            "Vai hạ thấp hoàn toàn, cổ tay thở mềm — mọi sự căng cứng đều làm nghẹt âm sắc và chặn mất bồi âm.",
+            "Thử nghiệm nhiều góc chạm ngón khác nhau: đầu ngón cong đứng (sáng rõ) vs thịt ngón nằm ngang (ấm sâu).",
+            "Lắng nghe toàn bộ đường cong tàn âm (Decay Curve) của mỗi nốt chứ không bỏ mặc nốt sau khi bấm."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M22_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Làm sao biến cây đàn piano (vốn là nhạc cụ gõ dây tắt âm dần) thành tiếng hát nối hơi (cantabile) như vĩ cầm? Bí quyết của Neuhaus: khi bấm nốt tiếp theo, bạn lắng nghe âm lượng còn sót lại ở đuôi của nốt trước (Decay Curve) và điều chỉnh lực bấm nốt mới khớp đúng mức đó rồi mới dâng nhẹ lên! Ngoài ra, hãy thử thí nghiệm Bồi âm Đồng cảm (Sympathetic Resonance): giữ im lặng một hợp âm rồi đánh gõ nốt trầm bên dưới để nghe dây đàn tự ngân vang!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M22_L01_S04",
+          "type": "show_staff",
+          "text": "Nhìn câu giai điệu chậm (E4 trắng -> G4 trắng -> F#4 đen -> E4 đen) — nghe thật kỹ phần đuôi tàn âm cuối mỗi nốt trắng trước khi nối sang nốt kế tiếp:",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "E4", "duration": "h", "finger": 2 },
+            { "pitch": "G4", "duration": "h", "finger": 4 },
+            { "pitch": "F#4", "duration": "q", "finger": 3 },
+            { "pitch": "E4", "duration": "q", "finger": 2 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M22_L01_S05",
+          "type": "listen_demo",
+          "text": "Nghe câu cantabile chậm rãi nối theo đường cong tàn âm (không có tiếng búa gõ sắc ở đầu các nốt sau):",
+          "sequence": [
+            { "pitch": "E4", "beats": 2, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 2, "finger": 4, "hand": "R" },
+            { "pitch": "F#4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "E4", "beats": 2, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 52
+        },
+        {
+          "id": "M22_L01_S06",
+          "type": "play_notes",
+          "text": "Bạn đàn câu cantabile chậm E4–G4–F#4–E4: canh thời điểm chạm G4 khớp đúng âm lượng tàn của E4 rồi truyền Arm Weight êm sâu xuống phím:",
+          "expected": ["E4", "G4", "F#4", "E4"],
+          "hand": "R",
+          "fingers": [2, 4, 3, 2],
+          "bpm": 52,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón sẵn trên mặt phím và ấn xuống thật chậm êm để không lộ tiếng gõ búa sắc cạnh nhé.",
+          "praise": "Âm thanh nối liền mượt mà như tiếng đàn dây kéo! Tai bạn đang dẫn đường cho ngón tay rất tốt."
+        },
+        {
+          "id": "M22_L01_S07",
+          "type": "play_chord",
+          "text": "Thực hành thí nghiệm Bồi âm (Sympathetic Resonance): trên đàn cơ thật hãy nhấn giữ im C4–E4–G4 rồi đánh gọn nốt C2 bên dưới; trên bàn phím học tập hãy bấm nhẹ hợp âm C–E–G ở 3 sắc thái khác nhau:",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm đồng thời C, E và G với vai thả rơi hoàn toàn tự do nhé.",
+          "praise": "Cộng hưởng rất ấm và giàu màu sắc!"
+        },
+        {
+          "id": "M22_L01_S08",
+          "type": "quiz",
+          "question": "Theo Heinrich Neuhaus (The Art of Piano Playing), điều gì bắt buộc phải xuất hiện trong đầu người nghệ sĩ TRƯỚC KHI ngón tay chọn kỹ thuật chạm phím?",
+          "options": [
+            "Số thứ tự ngón tay in trên sách",
+            "Hình tượng Nghệ thuật & Âm thanh lý tưởng (Artistic / Sound Image) mà đôi tai tưởng tượng ra trước",
+            "Tốc độ tối đa có thể đánh được"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Khi đôi tai đã nghe rõ âm sắc mong muốn trong đầu, cơ thể sẽ tự động điều chỉnh góc chạm và trọng lượng để tạo ra âm thanh đó."
+        },
+        {
+          "id": "M22_L01_S09",
+          "type": "timer_practice",
+          "text": "Chọn 1 tác phẩm trữ tình trong kho của bạn (ví dụ Beethoven Chương 2 hoặc Chopin/Debussy): áp dụng Reverse Chunking từ câu hát dài nhất, thử nghiệm 3 cách hạ phím khác nhau (từ sát mặt phím, thả rơi thấp, nhấn Arm Weight sâu) để tạo ra ít nhất 5 sắc thái âm sắc khác nhau trên cùng 1 câu 4 ô nhịp.",
+          "minutes": 15,
+          "bpmStart": 52,
+          "bpmTarget": 76,
+          "reminder": "Tập HS trước HT và thu âm nghe lại theo Luật 3x (+5/-5 BPM) xem các nốt nối có bám đúng đường tàn âm không!"
+        },
+        {
+          "id": "M22_L01_S10",
+          "type": "reflect",
+          "prompt": "Trong 3 cách chạm phím vừa thử nghiệm (đầu ngón thẳng vs thịt ngón nằm ngang vs Arm Weight sâu), cách nào tạo ra màu âm đúng với Hình tượng Nghệ thuật bạn tưởng tượng nhất?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M22_L02",
+      "week": 6,
+      "title": "Nhịp điệu Hữu cơ & Số ngón Nghệ thuật (Neuhaus Ch. II & IV)",
+      "goal": "Phân biệt nhịp máy vô hồn với Nhịp điệu Hữu cơ (Organic Rhythm), thiết kế Số ngón Cá nhân hóa (Artistic Fingering) và kiểm soát tốc độ nhả phím.",
+      "illustration": "finger-hands",
+      "steps": [
+        {
+          "id": "M22_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 6–10 mình học Chương II (Nhịp điệu) và Chương IV (Kỹ thuật & Tự do) của Heinrich Neuhaus. Ở cấp độ chuyên nghiệp, bạn không còn lệ thuộc mù quáng vào số ngón biên tập viên in sẵn trên sách — bạn được quyền thiết kế Số ngón Nghệ thuật phục vụ riêng cho bàn tay và hơi thở câu nhạc của chính mình!",
+          "illustration": "finger-hands"
+        },
+        {
+          "id": "M22_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra sự tự do của toàn bộ cánh tay trước khi thử số ngón cá nhân hóa:",
+          "checks": [
+            "Từ khớp vai, khuỷu tay, cổ tay tới đốt ngón cuối đều không bị khóa cứng tại bất kỳ điểm chuyển nào; cẳng tay xoay linh hoạt theo Luật Xoay Cẳng tay (Forearm Rotation).",
+            "Chọn số ngón giúp cổ tay đi theo đường cong tự nhiên nhất, không ép vặn cổ tay chỉ vì sách in thế ngón đó.",
+            "Luyện kiểm soát cả tốc độ nhả phím (Key-Release Speed) bằng cổ tay mềm."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M22_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Nhịp điệu Hữu cơ (Organic Rhythm) theo Neuhaus giống như nhịp đập trái tim khỏe mạnh: luôn ổn định về tổng thể nhưng biết co giãn vi mô theo hơi thở câu dài, khác hẳn với 'nhịp máy' đều tăm tắp vô hồn. Tương tự, số ngón tốt nhất là số ngón cho âm thanh đẹp và tự do nhất trên giải phẫu bàn tay riêng của bạn (Artistic Fingering)!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M22_L02_S04",
+          "type": "show_keys",
+          "text": "Thử so sánh thế ngón tiện dụng tự nhiên trên một đoạn lướt Đô trưởng (1–2–3–1–2–3–2–1) để giữ cổ tay hoàn toàn thẳng trục khi quay đầu:",
+          "keys": ["C4", "D4", "E4", "F4", "G4", "A4", "G4", "F4"],
+          "fingers": [1, 2, 3, 1, 2, 3, 2, 1],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M22_L02_S05",
+          "type": "listen_demo",
+          "text": "Nghe câu nhạc nhỏ có hơi thở tự nhiên ở cuối câu (nhẹ nhàng nới lỏng không khí ở nốt cuối trước khi nhả phím chậm êm):",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "A4", "beats": 1.5, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M22_L02_S06",
+          "type": "play_notes",
+          "text": "Bạn chơi mẫu C4–D4–E4–F4–G4–A4–G4–F4 với thế ngón thoải mái 1–2–3–1–2–3–2–1 và kiểm soát tốc độ nhả phím êm ở cuối cụm:",
+          "expected": ["C4", "D4", "E4", "F4", "G4", "A4", "G4", "F4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 2, 1],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý luồn ngón 1 nhẹ nhàng sang F4 rồi đi lên A4 bằng ngón 3, quay về G4–F4 bằng 2–1 nhé.",
+          "praise": "Rất thoải mái và tự nhiên! Cách phân bổ ngón 1–2–3 cực kỳ vừa vặn cho bàn tay."
+        },
+        {
+          "id": "M22_L02_S07",
+          "type": "play_chord",
+          "text": "Bấm hợp âm La thứ chín (Am9: A–C–E–G–B) và thử nhả phím thật chậm êm để nghe lớp bồi âm tan dần vào không khí:",
+          "expectedPitchClasses": ["A", "C", "E", "G", "B"],
+          "hintOnFail": "Bấm đồng thời 5 nốt A, C, E, G, B bằng hai tay rồi nhấc cổ tay lên thật từ tốn nhé.",
+          "praise": "Màu âm rất ấm và cách bạn nhả phím cuối câu cực kỳ có kiểm soát!"
+        },
+        {
+          "id": "M22_L02_S08",
+          "type": "rhythm_tap",
+          "text": "Thực hành Nhịp điệu Hữu cơ: giữ vững 2 phách đầu rồi mở nhẹ hơi thở ở phách 3 trước khi khép câu ở phách 4:",
+          "pattern": [1, 1, 1.5, 0.5],
+          "bpm": 68,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M22_L02_S09",
+          "type": "quiz",
+          "question": "Theo triết lý Chương IV của Heinrich Neuhaus, khi gặp một số ngón in sẵn trên bản nhạc khiến bàn tay bạn bị căng hoặc làm gãy câu hát, bạn nên làm gì?",
+          "options": [
+            "Ép mình tập theo đúng số ngón in sẵn đó bằng mọi giá",
+            "Tự thiết kế lại Số ngón Nghệ thuật (Artistic Fingering) phù hợp với giải phẫu bàn tay và đường hơi thở câu nhạc của chính mình",
+            "Bỏ qua đoạn nhạc đó"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Sách in số ngón chỉ là gợi ý tham khảo; số ngón phục vụ âm sắc đẹp nhất và cơ học tự do nhất trên tay bạn mới là chuẩn."
+        },
+        {
+          "id": "M22_L02_S10",
+          "type": "timer_practice",
+          "text": "Rà soát lại bản nhạc 2 tác phẩm lớn của bạn: khoanh bút chì và thiết kế lại số ngón cá nhân ở 3–4 chỗ khó nhất, sau đó thu âm 2 phiên bản (Nhịp máy hoàn toàn vs Nhịp điệu Hữu cơ có hơi thở) theo Reverse Chunking để tìm điểm cân bằng vàng.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 92,
+          "reminder": "Tập HS trước HT với số ngón mới theo Luật 3x (+5/-5 BPM) để xóa thói quen ngón cũ!"
+        },
+        {
+          "id": "M22_L02_S11",
+          "type": "reflect",
+          "prompt": "Sau khi đổi sang số ngón cá nhân hóa và lắng nghe 2 bản thu (nhịp máy vs nhịp hữu cơ), sự tự do của cổ tay và sức sống câu nhạc đã thay đổi thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M22_L03",
+      "week": 11,
+      "title": "Giao thức Thích nghi Đàn Lạ 15 Phút (Soundcheck Hòa nhạc)",
+      "goal": "Làm chủ 4 bước hiệu chỉnh tức thời trong 15 phút trên cây đàn Concert Grand xa lạ: Action Weight/Escapement, Pedal Bite Point, High/Low Balance và 3 Điểm neo.",
+      "illustration": "keyboard-landmarks",
+      "steps": [
+        {
+          "id": "M22_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 11–15 mình giải quyết nỗi sợ lớn nhất của mọi nghệ sĩ đi diễn: 'Cây đàn ở hội trường khác hẳn cây đàn ở nhà!' Hôm nay mình học Giao thức Thử đàn 15 Phút (15-Min Concert Grand Calibration) để làm chủ bất kỳ cây đàn cơ xa lạ nào ngay trước giờ diễn!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M22_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra an toàn khi bước lên một cây đàn có độ nặng phím (Action Weight) khác biệt:",
+          "checks": [
+            "Chỉnh lại chiều cao ghế ngay từ giây đầu tiên (cẳng tay song song mặt phím) và thử độ trơn của sàn dưới chân pedal.",
+            "Nếu phím đàn lạ nặng hơn 20% so với ở nhà, TUYỆT ĐỐI không gồng ngón ép phím mà huy động thêm Arm Weight từ vai–lưng.",
+            "Bấm đồng hồ nghiêm ngặt tối đa 15 phút thử đàn để không vắt kiệt sức tay trước giờ G; khi luyện tập hàng ngày luôn nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao."
+          ],
+          "illustration": "bench-height"
+        },
+        {
+          "id": "M22_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Giao thức 4 Bước trong đúng 15 Phút Soundcheck: Phút 1–3: Tìm ngưỡng nhẹ nhất mà búa vẫn gõ dây (Escapement Point — tránh đánh pp bị 'câm nốt' trên phím nặng!). Phút 4–7: Tìm Điểm bắt Pedal (Pedal Bite Point) và đếm số giây dội âm phòng. Phút 8–11: Kiểm tra cân bằng dải trầm–cao. Phút 12–15: Chỉ chạy đúng 3 Điểm neo khó nhất, tuyệt đối không đánh lại cả bài!",
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M22_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe bài test tìm 'Ngưỡng câm pp' (tăng dần từ mức chạm siêu nhẹ lên mp -> mf -> f trên cùng nốt G4):",
+          "sequence": [
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 2, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 56
+        },
+        {
+          "id": "M22_L03_S05",
+          "type": "play_notes",
+          "text": "Thực hành bài test Cân bằng Cao–Trầm (C3 -> G3 -> E4 -> C5) để nghe xem dải trầm của cây đàn hiện tại có quá ầm hay dải cao có bị chói gắt không:",
+          "expected": ["C3", "G3", "E4", "C5"],
+          "hand": "both",
+          "fingers": [5, 1, 2, 5],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Đánh lần lượt từ trầm lên cao C3, G3, E4, C5 — lắng nghe độ cân bằng âm sắc giữa hai tay nhé.",
+          "praise": "Rất cân đối! Bạn đã nắm được bản đồ âm sắc của cây đàn trong chưa đầy 10 giây."
+        },
+        {
+          "id": "M22_L03_S06",
+          "type": "play_chord",
+          "text": "Bài test tìm Điểm bắt Pedal (Half-pedal Catch Point): bấm hợp âm Gmaj7 (G–B–D–F#), đạp hết pedal rồi nhấc chân lên thật chậm từng milimet cho tới khi âm lượng giảm đi một nửa:",
+          "expectedPitchClasses": ["G", "B", "D", "F#"],
+          "hintOnFail": "Bấm đồng thời G, B, D và F# thật vang ấm để nghe rõ điểm nỉ bắt đầu chạm dây khi nhấc pedal nhé.",
+          "praise": "Chuẩn xác! Ghi nhớ độ cao bàn chân ở điểm half-pedal này cho suốt buổi diễn."
+        },
+        {
+          "id": "M22_L03_S07",
+          "type": "quiz",
+          "question": "Tại sao trên một cây đàn cơ có bộ máy phím nặng hơn đàn ở nhà, việc cố đánh pp ở tốc độ ngón quá chậm lại dễ bị 'câm nốt' (không phát tiếng)?",
+          "options": [
+            "Vì dây đàn bị đứt",
+            "Vì tốc độ ấn phím chậm hơn ngưỡng thoát búa (escapement), khiến búa bị khựng lại trước khi kịp chạm dây — cần test ngưỡng pp trong 3 phút đầu Soundcheck",
+            "Vì chân đang đạp nhầm bàn đạp trái"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Bài test 3 phút tìm ngưỡng pp giúp bạn chỉnh ngay tốc độ ngón tối thiểu cho toàn bộ buổi diễn."
+        },
+        {
+          "id": "M22_L03_S08",
+          "type": "quiz",
+          "question": "Trong 15 phút thử đàn trước buổi biểu diễn, tại sao chỉ nên đánh thử 3 Điểm neo khó nhất (tối đa 4 phút cuối) thay vì chạy lại toàn bộ các tác phẩm?",
+          "options": [
+            "Để giữ đôi tay tươi mới, không bị mỏi rã rời trước khi bước lên sân khấu thật",
+            "Vì không đủ thời gian nhớ bài",
+            "Vì sợ làm hỏng đàn của ban tổ chức"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đúng rồi! Bấm đồng hồ nghiêm ngặt 15 phút giữ cho tay vừa làm quen mặt phím lạ vừa bảo toàn 100% năng lượng."
+        },
+        {
+          "id": "M22_L03_S09",
+          "type": "timer_practice",
+          "text": "Thực hành giả lập Giao thức 15 Phút trên đàn tại nhà (hoặc trên cây đàn khác ở phòng tập/showroom, hoặc đổi chế độ độ nặng/âm sắc trên đàn điện): thực hiện đúng 4 chặng đồng hồ (3p Action Weight -> 4p Pedal Bite & Reverb -> 4p Cao–Trầm -> 4p 3 Điểm neo).",
+          "minutes": 15,
+          "bpmStart": 50,
+          "bpmTarget": 80,
+          "reminder": "Nếu phím nặng hơn bình thường, tuyệt đối không gồng cổ tay — huy động thêm Arm Weight từ lưng và vai!"
+        },
+        {
+          "id": "M22_L03_S10",
+          "type": "reflect",
+          "prompt": "Sau 15 phút hiệu chỉnh theo 4 bước, bạn có phát hiện ra ngưỡng pp thấp nhất và điểm bắt Half-pedal chính xác của cây đàn bạn đang ngồi không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M22_L04",
+      "week": 16,
+      "title": "Âm học Khán phòng (Phòng Vang vs Phòng Khô) & Đàn Sáng/Tối",
+      "goal": "Điều chỉnh tức thời độ sâu pedal, độ tách nốt (articulation) và chạm phím theo độ dội âm thực tế của phòng hòa nhạc và màu âm của đàn.",
+      "illustration": "pedal-foot",
+      "steps": [
+        {
+          "id": "M22_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tiếp nối bài Soundcheck, hôm nay mình học cách đọc 'Âm học Khán phòng' (Room Acoustics). Cùng một bài Chopin hay Debussy, nhưng chơi ở một phòng khách trải thảm dày (phòng khô) sẽ đòi hỏi cách đánh và đạp pedal HOÀN TOÀN KHÁC với một đại sảnh đường kính đá vang dội!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M22_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế và sự linh hoạt của bàn chân theo không gian phòng:",
+          "checks": [
+            "Tai luôn lắng nghe âm thanh dội lại từ bức tường đối diện thay vì chỉ nghe sát mặt đàn.",
+            "Ở phòng vang dội (> 1.5 giây), gót chân chuẩn bị tư thế nhấc pedal nông (Quarter/Half-pedaling) thường xuyên hơn.",
+            "Ở phòng khô ít vang, giữ cổ tay thả Arm Weight sâu và nối hơi ngón tay kỹ hơn."
+          ],
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M22_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Quy luật vàng Âm học Phòng Hòa nhạc: (1) Phòng Vang Lớn (Live Hall — reverb > 1.5–3 giây): cắt giảm 30% độ sâu pedal và tách nốt (articulation) sắc nét hơn để tránh bùn âm thanh. (2) Phòng Khô (Dead Room — nhiều thảm rèm): dùng Arm Weight sâu và hỗ trợ pedal đầy đặn để nối hơi. (3) Đàn quá sáng chói: giảm tốc độ gõ ở tầng cao + dùng Una Corda; Đàn quá trầm tối: tăng độ sắc nét đầu ngón ở giai điệu chính để tiếng thoát vang xa!",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M22_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe cách tách nốt rõ nét (crisp articulation) dùng để giữ câu chạy không bị nhòe trong đại sảnh đường vang dội:",
+          "sequence": [
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F#4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 1, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 84
+        },
+        {
+          "id": "M22_L04_S05",
+          "type": "play_notes",
+          "text": "Bạn thử đánh câu chạy D4–E4–F#4–G4–A4 thật sáng rõ, đầu ngón chạm gọn gàng như đang biểu diễn trong một hội trường có độ vang lớn:",
+          "expected": ["D4", "E4", "F#4", "G4", "A4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ phím đen F#4 và giữ đầu ngón cong gọn nhả sạch từng nốt nhé.",
+          "praise": "Âm thanh cực kỳ minh bạch và sắc nét! Không bị nhòe kể cả trong phòng có độ vang lớn."
+        },
+        {
+          "id": "M22_L04_S06",
+          "type": "play_chord",
+          "text": "Đo độ vang phòng: bấm một hợp âm Rê trưởng (D–F#–A) ở mức f gọn dứt khoát rồi nhấc tay (không pedal) để đếm nhẩm xem phòng của bạn vang bao nhiêu giây:",
+          "expectedPitchClasses": ["D", "F#", "A"],
+          "hintOnFail": "Bấm đồng thời D, F# và A thật dứt khoát rồi thả tay nghe dư âm trong phòng nhé.",
+          "praise": "Rất gọn gàng! Đó là cách nhanh nhất để đo thời gian dội âm của bất kỳ căn phòng nào."
+        },
+        {
+          "id": "M22_L04_S07",
+          "type": "rhythm_tap",
+          "text": "Luyện kiểm soát nhịp tách gọn rõ ràng (0.5 – 0.5 – 1) cho những đoạn nhạc cần độ minh bạch cao trong phòng vang:",
+          "pattern": [0.5, 0.5, 1, 0.5, 0.5, 1],
+          "bpm": 80,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M22_L04_S08",
+          "type": "quiz",
+          "question": "Khi biểu diễn trên một cây đàn quá sáng chói (bright piano) trong một hội trường rất vang dội, bạn cần điều chỉnh ngay hai điều gì?",
+          "options": [
+            "Đạp pedal thật sâu và đánh staccato thật mạnh ở tay phải",
+            "Cắt giảm độ sâu pedal (dùng Half-pedaling thường xuyên), giảm tốc độ va đập ở dải cao và dùng Una Corda tinh tế hơn",
+            "Chỉ đánh bằng tay trái"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Giảm pedal và làm dịu tốc độ gõ dải cao sẽ biến cây đàn quá sáng thành âm thanh trong trẻo êm tai."
+        },
+        {
+          "id": "M22_L04_S09",
+          "type": "timer_practice",
+          "text": "Lập bảng 3 kịch bản (Phòng khô – Phòng vang lớn – Đàn sáng/tối) rồi chơi cùng 16 ô nhịp của Chopin/Debussy theo 2 cách đối lập: 1 lượt cho phòng cực khô (pedal sâu nối đầy) và 1 lượt cho đại sảnh vang lớn (Quarter/Half-pedal, nốt đệm tách nhẹ).",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 90,
+          "reminder": "Thu âm và nghe lại theo Luật 3x (+5/-5 BPM) để kiểm chứng sự khác biệt rõ rệt về độ trong suốt!"
+        },
+        {
+          "id": "M22_L04_S10",
+          "type": "reflect",
+          "prompt": "Phòng tập hiện tại của bạn thuộc nhóm 'Phòng khô' hay 'Phòng vang'? Bạn vừa điều chỉnh độ sâu pedal của mình bao nhiêu phần trăm cho phù hợp?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M22_L05",
+      "week": 19,
+      "title": "Xây dựng Chữ ký Diễn giải Cá nhân & Thẩm định Mù",
+      "goal": "Phân biệt 'bản sắc nghệ thuật' với 'sao chép thần tượng' hay 'tùy tiện sai văn bản', và hoàn thiện Tuyên ngôn Diễn giải Cá nhân trên 2 tác phẩm chủ lực.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M22_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn đến với bài học cuối của M22! Tuần 16–20 mình tổng kết toàn bộ hành trình tư duy âm thanh bằng việc xây dựng 'Chữ ký Diễn giải Cá nhân' (Personal Interpretive Signature) — biến việc 'đánh đúng bản nhạc' thành 'kể câu chuyện âm nhạc mang dấu ấn riêng của chính bạn'!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M22_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra sự tự do vật lý trọn vẹn trước khi thu âm bản Chữ ký Diễn giải Cá nhân:",
+          "checks": [
+            "Toàn bộ kỹ thuật từ Stage 0–5 đã vận hành tự nhiên, không còn gồng cứng khi tập trung vào biểu cảm.",
+            "Luôn tôn trọng tuyệt đối văn bản gốc Urtext của tác giả làm khung xương.",
+            "Sẵn sàng thực hiện thẩm định mù (blind listening) bản thu sau 48 giờ."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M22_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Quy trình 3 Bước xây dựng Chữ ký Diễn giải theo Neuhaus: (1) Đọc bản gốc Urtext không nghe bất kỳ bản thu nào để tự viết ra Hình tượng Nghệ thuật và phân bổ nhạc cụ giao hưởng tưởng tượng (kèn French horn, đàn hạc, cello); (2) Nghe đối chiếu 3 nghệ sĩ bậc thầy để mở rộng góc nhìn; (3) Tự quyết định tỷ lệ Rubato, Voicing bè ẩn và điểm đỉnh cao trào — mọi sáng tạo phải giải thích được bằng cấu trúc hòa âm chứ không tùy tiện phá vỡ văn bản!",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M22_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe một nét giai điệu đi xuống giàu biểu cảm (C5–B4–A4–G4–E4) — thử tưởng tượng nó được chơi bằng màu âm 'tiếng kèn đồng trầm ấm' thay vì 'tiếng sáo mỏng nhẹ':",
+          "sequence": [
+            { "pitch": "C5", "beats": 1.5, "finger": 5, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "A4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 2, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 64
+        },
+        {
+          "id": "M22_L05_S05",
+          "type": "play_notes",
+          "text": "Thử chơi câu C5–B4–A4–G4–E4 theo 2 bản sắc khác nhau: lần 1 trầm tĩnh nội tâm sâu lắng, lần 2 rực rỡ khẩn thiết đẩy về phía trước:",
+          "expected": ["C5", "B4", "A4", "G4", "E4"],
+          "hand": "R",
+          "fingers": [5, 4, 3, 2, 1],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Chơi lần lượt 5–4–3–2–1 trên C5, B4, A4, G4, E4 và lắng nghe màu âm thay đổi theo ý đồ của bạn nhé.",
+          "praise": "Rất giàu cá tính nghệ thuật! Cùng một chuỗi nốt nhưng bạn đã thổi vào đó hai câu chuyện hoàn toàn khác biệt."
+        },
+        {
+          "id": "M22_L05_S06",
+          "type": "play_chord",
+          "text": "Đặt dấu ấn màu âm lên hợp âm Fmaj9 (F–A–C–E–G) — tưởng tượng cả dàn dây giao hưởng đang kéo ngân êm ái:",
+          "expectedPitchClasses": ["F", "A", "C", "E", "G"],
+          "hintOnFail": "Bấm đồng thời F, A, C, E, G bằng hai tay thả Arm Weight sâu đều xuống đáy phím nhé.",
+          "praise": "Âm thanh cộng hưởng cực kỳ ấm áp và mang đậm dấu ấn cá nhân!"
+        },
+        {
+          "id": "M22_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Thực hành câu dẫn hơi thở dài 4 phách theo đúng đường cong cao trào (mạnh dần vào phách 3, lắng nhẹ ở phách 4):",
+          "pattern": [1, 1, 1.5, 0.5],
+          "bpm": 64,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M22_L05_S08",
+          "type": "quiz",
+          "question": "Điểm khác nhau cốt lõi giữa một người chơi piano 'sao chép y nguyên bản thu thần tượng' và một nghệ sĩ có 'Bản sắc Diễn giải Cá nhân' là gì?",
+          "options": [
+            "Nghệ sĩ có bản sắc đánh sai nốt so với bản nhạc gốc",
+            "Người sao chép chỉ bắt chước bề mặt tốc độ/ngắt nghỉ; nghệ sĩ có bản sắc hiểu sâu cấu trúc hòa âm Urtext và đưa ra lựa chọn diễn giải nhất quán từ đầu đến cuối",
+            "Nghệ sĩ có bản sắc không bao giờ nghe bản thu của người khác"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Hiểu cấu trúc bên dưới và trung thành với văn bản gốc mới là bệ phóng cho tự do sáng tạo đích thực."
+        },
+        {
+          "id": "M22_L05_S09",
+          "type": "timer_practice",
+          "text": "Thu âm 2 phương án xử lý hoàn toàn khác nhau cho cùng 16 ô nhịp của Tác phẩm chủ lực theo Reverse Chunking (HS rồi HT), sau đó đánh dấu 4 dẫn chứng âm thanh cụ thể khi so sánh với 2 nghệ sĩ bậc thầy và viết 3 câu Tuyên ngôn Diễn giải Cá nhân của bạn.",
+          "minutes": 25,
+          "bpmStart": 60,
+          "bpmTarget": 100,
+          "reminder": "Thực hiện thẩm định mù (blind listening) bản thu của chính bạn sau 48 giờ để chọn phương án chân thật và thuyết phục nhất!"
+        },
+        {
+          "id": "M22_L05_S10",
+          "type": "reflect",
+          "prompt": "Chúc mừng bạn hoàn thành M22! Nếu tóm gọn 'Chữ ký Âm thanh' (Sound Identity) của riêng bạn bằng 3 từ khóa sau hành trình cùng Neuhaus, đó sẽ là 3 từ nào?"
+        }
+      ]
+    }
+  ]
+}

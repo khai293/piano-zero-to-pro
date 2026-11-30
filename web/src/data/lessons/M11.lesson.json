@@ -1,0 +1,647 @@
+{
+  "module_id": "M11",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M11 — cây cầu đưa bạn từ việc đọc từng nốt nhạc Cổ điển sang tự do đệm hát Pop/Ballad từ Lead sheet! Mình sẽ cùng bạn giải mã hòa âm công năng I–IV–V–vi, đảo hợp âm không nhảy tay và ít nhất 2–3 mẫu tiết tấu tay trái thực chiến để sẵn sàng thi GATE_2.",
+  "estimated_minutes": 180,
+  "lessons": [
+    {
+      "lesson_id": "M11_L01",
+      "week": 1,
+      "title": "Cầu nối Cổ điển sang Lead Sheet & Công năng I–IV–V–vi",
+      "goal": "Đọc hiểu cấu trúc Lead sheet (1 dòng giai điệu + ký hiệu hợp âm) và nghe phân biệt 4 công năng cốt lõi I, IV, V7, vi.",
+      "illustration": "sight-reading",
+      "steps": [
+        {
+          "id": "M11_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Từ M01 đến M10 bạn luôn đọc bản nhạc 2 khuông viết sẵn từng nốt. Hôm nay ở M11 (tham khảo Mark Harrison – The Pop Piano Book, Phần cơ bản Chapters 1–4 & ABRSM Music Theory Grade 3–5), mình sẽ giúp bạn mở khóa kỹ năng đọc Lead sheet: chỉ cần nhìn 1 dòng giai điệu và tên hợp âm phía trên là đệm được ngay!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M11_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế ngồi trước khi làm quen với các hợp âm đệm:",
+          "checks": [
+            "Hai vai thả thấp thoải mái, giữ hai tay chủ yếu ở vùng trung tâm bàn phím (C3–C5) để tiếng đệm ấm gọn.",
+            "Cổ tay mềm dẻo khi bấm đồng thời 3–4 nốt hợp âm bằng Trọng lượng cánh tay.",
+            "Gót chân phải đặt vững trên sàn sẵn sàng cho chân đạp pedal trễ."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M11_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hãy nhớ 4 'vai trò' công năng hòa âm bằng số La Mã (chữ IN HOA là hợp âm Trưởng, chữ thường là Thứ): Bậc I (Chủ âm, ví dụ C) là 'ngôi nhà bình yên'; Bậc IV (Hạ át, F) tạo cảm giác ấm mở; Bậc V hoặc V7 (Át, G hoặc G7) tạo lực kéo đòi về nhà; và Bậc vi (Thứ song song, Am) mang màu lắng sâu cảm xúc.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M11_L01_S04",
+          "type": "play_chord",
+          "text": "Thử bấm hợp âm bậc I của giọng Đô trưởng (C Major: C - E - G) bằng tay phải với Arm Weight nhẹ nhàng.",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm cùng lúc 3 phím trắng C, E và G.",
+          "praise": "Rất gọn! Đó là 'ngôi nhà' bậc I."
+        },
+        {
+          "id": "M11_L01_S05",
+          "type": "play_chord",
+          "text": "Bây giờ chuyển sang bậc IV của Đô trưởng: hợp âm Fa trưởng (F - A - C).",
+          "expectedPitchClasses": ["F", "A", "C"],
+          "hintOnFail": "Bấm cùng lúc F, A và C.",
+          "praise": "Âm thanh ấm và mở rộng hơn hẳn đúng không?"
+        },
+        {
+          "id": "M11_L01_S06",
+          "type": "play_chord",
+          "text": "Tiếp tục tạo lực căng bằng hợp âm bậc V7: Sol 7 (G7: G - B - D - F) — chú ý cặp nốt B và F khao khát được giải tỏa về C!",
+          "expectedPitchClasses": ["G", "B", "D", "F"],
+          "hintOnFail": "Bấm 4 phím trắng G, B, D và F.",
+          "praise": "Tuyệt vời! Bạn đã cảm nhận rõ sức hút của G7 đòi quay về C."
+        },
+        {
+          "id": "M11_L01_S07",
+          "type": "play_chord",
+          "text": "Cuối cùng, thử màu sắc trữ tình của bậc vi trong Đô trưởng: hợp âm La thứ (Am: A - C - E).",
+          "expectedPitchClasses": ["A", "C", "E"],
+          "hintOnFail": "Bấm 3 phím trắng A, C và E.",
+          "praise": "Rất giàu cảm xúc! Vòng I - V - vi - IV (C - G - Am - F) nằm gọn trong 4 hợp âm này đấy."
+        },
+        {
+          "id": "M11_L01_S08",
+          "type": "listen_demo",
+          "text": "Nghe đường bass đi theo vòng Pop kinh điển I - V - vi - IV ở Đô trưởng (C3 - G2 - A2 - F2) làm trụ cột vững vàng cho tay phải nhé.",
+          "sequence": [
+            { "pitch": "C3", "beats": 2.0, "finger": 1, "hand": "L" },
+            { "pitch": "G2", "beats": 2.0, "finger": 4, "hand": "L" },
+            { "pitch": "A2", "beats": 2.0, "finger": 3, "hand": "L" },
+            { "pitch": "F2", "beats": 2.0, "finger": 5, "hand": "L" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M11_L01_S09",
+          "type": "quiz",
+          "question": "Trong giọng Sol trưởng (G Major — 1 dấu thăng F#), vòng hòa âm Pop kinh điển I - V - vi - IV gồm 4 hợp âm nào?",
+          "options": [
+            "G - C - D - Em",
+            "G - D - Em - C",
+            "C - G - Am - F",
+            "G - Dm - Em - C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Trong giọng G Major: bậc I = G, bậc V = D, bậc vi = Em, và bậc IV = C -> G - D - Em - C."
+        },
+        {
+          "id": "M11_L01_S10",
+          "type": "timer_practice",
+          "text": "Tập chuyển đổi vòng I - V - vi - IV và I - vi - IV - V bằng 2 tay đơn giản (tay trái giữ nốt gốc đơn, tay phải bấm hợp âm 3 nốt phách 1-2-3-4) ở 3 giọng C, G, F trưởng theo Mark Harrison Ch. 1–4.",
+          "minutes": 12,
+          "bpmStart": 60,
+          "bpmTarget": 80,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM): Đổi hợp âm sạch pedal và đúng nhịp 3 lần liên tiếp mới tăng tốc."
+        },
+        {
+          "id": "M11_L01_S11",
+          "type": "reflect",
+          "prompt": "Khi nghe 4 bậc hòa âm I, IV, V7, vi, tai bạn nhận ra sắc thái cảm xúc của bậc vi (Am) và bậc V7 (G7) khác nhau rõ nhất ở điểm nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M11_L02",
+      "week": 3,
+      "title": "Đảo Hợp âm & Dẫn bè Mượt (Voice Leading) Không Nhảy Tay",
+      "goal": "Thực hành 3 thế bấm của hợp âm (Thế gốc, Đảo 1, Đảo 2) và nối vòng I–IV–V–vi sao cho bàn tay di chuyển tối thiểu 1–2 phím.",
+      "illustration": "arm-weight",
+      "steps": [
+        {
+          "id": "M11_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Nếu cứ nhảy cả bàn tay từ thế gốc C-E-G lên F-A-C rồi G-B-D, tiếng đàn sẽ nghe rời rạc và tay rất dễ bấm trượt. Hôm nay mình sẽ dạy bạn bí mật của dân đệm hát chuyên nghiệp: Đảo hợp âm (Inversions) và Dẫn bè mượt (Voice Leading)!",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M11_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế bàn tay trước khi chuyển thế đảo hợp âm:",
+          "checks": [
+            "Giữ cổ tay mềm dẻo, thả nhẹ Trọng lượng cánh tay xuống cùng lúc cả 3 nốt hợp âm.",
+            "Không gồng cứng các ngón khi giữ một nốt chung (anchor finger) làm trục xoay chuyển hợp âm.",
+            "Vai hạ thấp tự nhiên, không nhún vai khi chuyển sang thế đảo có phím đen."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M11_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Mỗi hợp âm 3 nốt có 3 thế bấm: Thế gốc (C4-E4-G4), Đảo 1 (E4-G4-C5 — đưa nốt C lên đỉnh) và Đảo 2 (G3-C4-E4 — đưa tiếp E lên). Nguyên tắc vàng Voice Leading (Mark Harrison Ch. 3–5): giữ nguyên nốt chung giữa hai hợp âm, chỉ nhích các ngón còn lại 1–2 phím gần nhất!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M11_L02_S04",
+          "type": "show_keys",
+          "text": "Quan sát 3 thế của hợp âm Đô trưởng lần lượt đi lên: Thế gốc (1-3-5), Đảo 1 (1-2-5), Đảo 2 (1-3-5).",
+          "keys": ["C4", "E4", "G4", "E4", "G4", "C5", "G4", "C5", "E5"],
+          "fingers": [1, 3, 5, 1, 2, 5, 1, 3, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M11_L02_S05",
+          "type": "play_notes",
+          "text": "Thử chơi rải chậm 3 thế của Đô trưởng từ thấp lên cao (C4-E4-G4 | E4-G4-C5 | G4-C5-E5) bằng tay phải cho quen khoảng cách phím nhé.",
+          "expected": ["C4", "E4", "G4", "E4", "G4", "C5", "G4", "C5", "E5"],
+          "hand": "R",
+          "fingers": [1, 3, 5, 1, 2, 5, 1, 3, 5],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Thế gốc C4-E4-G4 (1-3-5), Đảo 1 E4-G4-C5 (1-2-5), Đảo 2 G4-C5-E5 (1-3-5).",
+          "praise": "Rất gọn! Bây giờ mình áp dụng ngay để nối vòng I - IV - V - I không nhảy tay nhé."
+        },
+        {
+          "id": "M11_L02_S06",
+          "type": "listen_demo",
+          "text": "Nghe bước dẫn bè siêu mượt của tay phải trên vòng C -> F/C -> G/B -> C: nốt C4 được giữ làm trục từ C sang F, chỉ nhích 1-2 phím!",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 5, "hand": "R" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "A4", "beats": 1.0, "finger": 5, "hand": "R" },
+            { "pitch": "B3", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M11_L02_S07",
+          "type": "play_notes",
+          "text": "Hãy chơi chuỗi rải Voice Leading đó bằng tay phải: C4-E4-G4 -> giữ C4 chuyển thành C4-F4-A4 -> hạ nhẹ ngón 1 xuống B3 thành B3-D4-G4!",
+          "expected": ["C4", "E4", "G4", "C4", "F4", "A4", "B3", "D4", "G4"],
+          "hand": "R",
+          "fingers": [1, 3, 5, 1, 3, 5, 1, 2, 5],
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "Ở C giữ ngón 1 tại C4, nâng ngón 3-5 từ E-G lên F-A; sang G chỉ hạ C4 xuống B3 và dùng 1-2-5 cho B3-D4-G4.",
+          "praise": "Mượt mà kinh ngạc! Bàn tay bạn gần như không phải di chuyển xa chút nào."
+        },
+        {
+          "id": "M11_L02_S08",
+          "type": "quiz",
+          "question": "Tay phải đang bấm Đô trưởng thế gốc (C4 - E4 - G4). Để chuyển sang hợp âm La thứ (Am) theo nguyên tắc Voice Leading ít dịch chuyển nhất, bạn chỉ cần nhích nốt nào?",
+          "options": [
+            "Nhảy cả bàn tay lên A4 - C5 - E5.",
+            "Giữ nguyên C4 và E4, chỉ nhích ngón 5 từ G4 lên A4 thành C4 - E4 - A4 (Am đảo 1).",
+            "Dịch cả 3 ngón xuống 1 phím trắng.",
+            "Giữ G4 và dịch C4 lên D4."
+          ],
+          "correctIndex": 1,
+          "explanation": "Giữa C (C-E-G) và Am (A-C-E) có tới 2 nốt chung là C và E, nên chỉ cần giữ nguyên C4-E4 và nhích ngón 5 lên A4."
+        },
+        {
+          "id": "M11_L02_S09",
+          "type": "timer_practice",
+          "text": "Luyện nối mượt vòng I - V - vi - IV ở 3 giọng Đô, Sol, Fa trưởng bằng thế đảo gần nhất (khởi đầu lần lượt từ Thế gốc, Đảo 1 và Đảo 2) kết hợp tay trái giữ nốt gốc đơn.",
+          "minutes": 12,
+          "bpmStart": 60,
+          "bpmTarget": 84,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM): Kiểm tra mắt không cần nhìn xuống phím quá nhiều vì ngón tay chỉ nhích 1–2 phím."
+        },
+        {
+          "id": "M11_L02_S10",
+          "type": "reflect",
+          "prompt": "Khi nối hợp âm bằng thế đảo (giữ nốt chung) thay vì nhảy thế gốc, âm thanh và cảm giác thoải mái ở cổ tay bạn thay đổi ra sao?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M11_L03",
+      "week": 5,
+      "title": "Mẫu đệm Ballad #1 (Rải 1–5–8–5) & Slash Chords (G/B, C/E)",
+      "goal": "Chơi mượt Mẫu tiết tấu tay trái #1 (Rải Arpeggio 8th-note) bằng Forearm Rotation và giải mã Hợp âm gạch chéo (Slash chords).",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M11_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ trang bị cho tay trái của bạn Mẫu tiết tấu đệm Ballad #1 êm dịu chuyên dùng cho đoạn Phiên khúc (Verse), cùng bí quyết tạo đường bass đi xuống mượt mà bằng Slash Chords (như G/B, C/E)!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M11_L03_S02",
+          "type": "posture_check",
+          "text": "Cảnh báo an toàn quan trọng trước khi tập mẫu rải tay trái rộng 1–5–8 (hoặc 1–5–8–9–10):",
+          "checks": [
+            "Tuyệt đối KHÔNG cố banh căng ngón 5 và ngón 1 để giữ cùng lúc quãng 9 hoặc quãng 10.",
+            "Đánh nốt gốc bằng ngón 5 rồi lập tức buông nhẹ ngón 5 để cẳng tay xoay hình vòng cung (Forearm Rotation) đưa ngón 2 và 1 tới các nốt trên.",
+            "Nghỉ 2 phút sau mỗi 10 phút tập mẫu rải tay trái quãng rộng."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M11_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Ký hiệu Slash Chord dạng X/Y (như G/B hoặc F/A) rất đơn giản: chữ bên trái (G) là hợp âm tay phải bấm, chữ bên phải (B) là 1 nốt bass duy nhất tay trái bấm ở quãng trầm! Nhờ đó ta có đường bass đi xuống liền bậc cực hay: C (C3) -> G/B (B2) -> Am (A2) -> Am/G (G2) -> F (F2).",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M11_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe Mẫu #1 tay trái rải 8 nốt móc đơn đều đặn (1-5-8-5-8-5-8-5: C3-G3-C4-G3-C4-G3-C4-G3) với Forearm Rotation thật êm nhé.",
+          "sequence": [
+            { "pitch": "C3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 2, "hand": "L" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M11_L03_S05",
+          "type": "play_notes",
+          "text": "Thực hành Mẫu #1 rải Ballad trên hợp âm C bằng tay trái (C3-G3-C4-G3-C4-G3-C4-G3, ngón 5-2-1-2-1-2-1-2). Nhớ xoay cẳng tay mềm mại và buông ngón 5 khi lên C4 nhé!",
+          "expected": ["C3", "G3", "C4", "G3", "C4", "G3", "C4", "G3"],
+          "hand": "L",
+          "fingers": [5, 2, 1, 2, 1, 2, 1, 2],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Bắt đầu ngón 5 ở C3, ngón 2 ở G3, ngón 1 ở C4 rồi lắc nhẹ 2-1-2-1-2.",
+          "praise": "Rất du dương và mềm mại! Tay trái chạy mẫu rải nghe mượt như sóng nước."
+        },
+        {
+          "id": "M11_L03_S06",
+          "type": "play_notes",
+          "text": "Giờ thử đường bass đi xuống liền bậc của chuỗi Slash chords C -> G/B -> Am -> Am/G -> F bằng tay trái đơn giản (C3-B2-A2-G2-F2) để nghe độ mượt của bassline!",
+          "expected": ["C3", "B2", "A2", "G2", "F2"],
+          "hand": "L",
+          "fingers": [1, 2, 3, 4, 5],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Đi xuống từng phím trắng một từ C3 xuống B2, A2, G2, F2.",
+          "praise": "Nghe sang trọng hơn hẳn kiểu nhảy rời rạc rồi phải không nào?"
+        },
+        {
+          "id": "M11_L03_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh hợp âm phía trên của ký hiệu G/B (tức tay phải bấm hợp âm G trưởng): hãy bấm G - B - D nhé!",
+          "expectedPitchClasses": ["G", "B", "D"],
+          "hintOnFail": "Chữ bên trái dấu gạch chéo là G -> tay phải bấm hợp âm G trưởng (G-B-D).",
+          "praise": "Chính xác!"
+        },
+        {
+          "id": "M11_L03_S08",
+          "type": "quiz",
+          "question": "Khi gặp ký hiệu hợp âm F/A trên bản Lead sheet Pop Ballad, hai tay cần bấm gì?",
+          "options": [
+            "Tay phải bấm hợp âm La thứ (Am), tay trái bấm nốt Fa (F).",
+            "Tay phải bấm hợp âm Fa trưởng (F-A-C), tay trái bấm nốt trầm La (A).",
+            "Cả hai tay bấm xen kẽ hợp âm F và hợp âm A.",
+            "Tay phải bấm 2 nốt F-A, tay trái bấm nốt C."
+          ],
+          "correctIndex": 1,
+          "explanation": "Quy tắc Slash Chord X/Y: chữ bên trái (F) là hợp âm tay phải bấm, chữ bên phải (A) là nốt bass ở tay trái."
+        },
+        {
+          "id": "M11_L03_S09",
+          "type": "timer_practice",
+          "text": "Tập ghép 2 tay (HS rồi HT) Mẫu Ballad #1 (rải 1-5-8-5 tay trái + hợp âm đảo mượt tay phải) trên vòng C -> G/B -> Am -> F theo Mark Harrison Ch. 5–7 & 11.",
+          "minutes": 14,
+          "bpmStart": 60,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Buông ngón 5 tay trái ngay khi xoay sang nốt 1 và nghỉ 2 phút sau mỗi 10 phút tập rải rộng."
+        },
+        {
+          "id": "M11_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi buông ngón 5 để lướt xoay cẳng tay trong mẫu rải 1-5-8-5 và đổi pedal theo từng hợp âm, tay trái của bạn còn bị căng giãn hay đã thoải mái?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M11_L04",
+      "week": 8,
+      "title": "Mẫu đệm Ballad #2 (Chorus Groove) & Pedal Trễ Sạch Đổi Nhanh",
+      "goal": "Làm chủ Mẫu tiết tấu tay trái #2 cho Điệp khúc (Chorus) tạo tương phản với Mẫu #1 và đổi pedal trễ sạch ở ô có 2 hợp âm.",
+      "illustration": "pedal-foot",
+      "steps": [
+        {
+          "id": "M11_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Một lỗi hay gặp khi đệm Pop Ballad là chơi đoạn Phiên khúc (Verse) và Điệp khúc (Chorus) bằng đúng một kiểu tay trái khiến bài hát phẳng lì. Hôm nay mình học Mẫu #2 giàu lực đẩy cho Chorus và kỹ thuật đổi pedal sạch!",
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M11_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế tay và chân phải trước khi kết hợp groove và pedal trễ:",
+          "checks": [
+            "Gót chân phải tì cố định trên sàn, chỉ dùng ức bàn chân nhấp nhả pedal mượt mà.",
+            "Khi đánh hợp âm dậm phách 4/4, thả Arm Weight dứt khoát rồi nhả cổ tay đàn hồi.",
+            "Vai hạ thấp thoải mái theo nhịp nhún tự nhiên."
+          ],
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M11_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Mẫu #2 (Pop Ballad Chorus Groove): Tay phải dập hợp âm đảo đều 4 phách (1-2-3-4) hoặc nhấn nhẹ phách 2-4, còn tay trái đánh nốt trầm chắc ở phách 1, đánh nghịch phách ở '2-và' rồi dậm phách 3! Khi một ô nhịp có 2 hợp âm đổi ở phách 1 và phách 3, nhớ đạp pedal trễ (Syncopated pedaling — nhấc chân đổi sạch ngay khi tay chạm hợp âm mới) để không bị ù đục.",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M11_L04_S04",
+          "type": "rhythm_tap",
+          "text": "Gõ trước nhịp của Mẫu #2 tay trái trên bàn ở 76 BPM: Phách 1 (1.5 phách) - Phách 2-và (0.5 phách) - Phách 3 (2 phách) — đếm 'Bùm... bùm-BÙM...' nhé!",
+          "pattern": [1.5, 0.5, 2],
+          "bpm": 76,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M11_L04_S05",
+          "type": "listen_demo",
+          "text": "Nghe mẫu chuyển tiếp tay trái tạo lực đẩy cho Điệp khúc (C2 - G2 - C3 - G2 - A2 - E3 - A2) với nốt nghịch phách 2-và rất bắt tai.",
+          "sequence": [
+            { "pitch": "C2", "beats": 1.5, "finger": 5, "hand": "L" },
+            { "pitch": "G2", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "C3", "beats": 2.0, "finger": 1, "hand": "L" },
+            { "pitch": "A2", "beats": 1.5, "finger": 5, "hand": "L" },
+            { "pitch": "E3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "A2", "beats": 2.0, "finger": 5, "hand": "L" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M11_L04_S06",
+          "type": "play_notes",
+          "text": "Thử đánh chuỗi bass có nghịch phách 2-và của Mẫu #2 này trên tay trái (C2-G2-C3 rồi A2-E3-A2) thật chắc nhịp nhé!",
+          "expected": ["C2", "G2", "C3", "A2", "E3", "A2"],
+          "hand": "L",
+          "fingers": [5, 2, 1, 5, 2, 5],
+          "bpm": 74,
+          "tolerance": "strict",
+          "hintOnFail": "Nhấn chắc phách 1 (C2), bật nhẹ G2 ở 2-và rồi đáp C3 ở phách 3; tương tự cho A2-E3-A2.",
+          "praise": "Rất có lực đẩy! Đoạn Chorus chắc chắn sẽ bùng nổ hơn hẳn đoạn Verse."
+        },
+        {
+          "id": "M11_L04_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh hợp âm dẫn cuối Pre-Chorus trước khi bùng vào Điệp khúc: bấm hợp âm G7 (G - B - D - F) rõ ràng.",
+          "expectedPitchClasses": ["G", "B", "D", "F"],
+          "hintOnFail": "Hợp âm G7 gồm 4 phím trắng G, B, D, F.",
+          "praise": "Chuẩn xác!"
+        },
+        {
+          "id": "M11_L04_S08",
+          "type": "quiz",
+          "question": "Khi đang đệm 1 ô nhịp có 2 hợp âm (ví dụ ô 4/4 gồm Am ở phách 1–2 và F ở phách 3–4), bạn phải điều khiển pedal vang như thế nào để âm thanh sạch sẽ?",
+          "options": [
+            "Giữ nguyên pedal từ đầu đến cuối ô nhịp vì hai hợp âm có 2 nốt chung.",
+            "Không dùng pedal cho cả bài Ballad.",
+            "Thực hiện đạp pedal trễ (syncopated pedaling) hai lần trong ô nhịp: đổi sạch ngay sau phách 1 và đổi sạch lại ngay sau phách 3.",
+            "Chỉ đạp pedal ở phách 4."
+          ],
+          "correctIndex": 2,
+          "explanation": "Mỗi hợp âm mới (kể cả khi đổi ở phách 3 trong cùng một ô nhịp) đều cần nhả và đạp lại pedal trễ thật sạch để âm E của Am không va đục vào F."
+        },
+        {
+          "id": "M11_L04_S09",
+          "type": "timer_practice",
+          "text": "Tập Reverse Chunking bài Pop Ballad thực chiến (Mark Harrison Ch. 11): tập đoạn Chorus với Mẫu #2 trước -> 2 ô chuyển tiếp Pre-Chorus -> đoạn Verse với Mẫu #1. Chuyển đổi mượt không dừng metronome giữa Mẫu #1 và Mẫu #2!",
+          "minutes": 15,
+          "bpmStart": 60,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM): Kiểm tra khoảnh khắc chuyển từ Verse sang Chorus không bị khựng nhịp và pedal đổi sạch mỗi hợp âm."
+        },
+        {
+          "id": "M11_L04_S10",
+          "type": "reflect",
+          "prompt": "Khi chuyển trực tiếp từ Mẫu #1 (rải êm Verse) sang Mẫu #2 (nhịp dậm Chorus) không dừng metronome, bước chuyển ở ô 16 sang ô 17 của bạn đã trôi chảy chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M11_L05",
+      "week": 10,
+      "title": "Hợp âm Màu sắc (sus4, add9) & Mẫu Pop-Rock #3",
+      "goal": "Bấm và giải quyết mượt mà hợp âm treo sus4, thêm màu long lanh add9 và chơi Mẫu Pop-Rock #3 (8th-note driving pulse).",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M11_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ làm phần đệm của bạn 'lên đời' nghe hiện đại hẳn nhờ hợp âm màu sus4, add9 và Mẫu tiết tấu #3 (Pop-Rock 8th-note) trong Mark Harrison Chapters 8–9 & 12!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M11_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế trước khi tập hợp âm màu và móc đơn dồn dập của Pop-Rock:",
+          "checks": [
+            "Cổ tay mềm dẻo khi hạ ngón từ bậc 4 xuống bậc 3 (trong sus4 -> trưởng).",
+            "Khi đánh mẫu Pop-Rock 8 nốt móc đơn đều ở tay trái, dùng Xoay cẳng tay nhẹ và hạn chế giữ pedal dài.",
+            "Vai hạ thấp thả lỏng."
+          ],
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M11_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hai gia vị cực đẹp trong nhạc Pop: (1) Hợp âm sus4 (như Csus4 = C-F-G hoặc Dsus4 = D-G-A) bỏ bậc 3 và thay bằng bậc 4 tạo cảm giác lơ lửng rồi giải tỏa êm về bậc 3; (2) Hợp âm add9 (như Cadd9 = C-E-G-D hoặc C-D-E-G) giữ nguyên 1-3-5 và thêm bậc 2/9 tạo độ long lanh!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M11_L05_S04",
+          "type": "play_chord",
+          "text": "Thử bấm hợp âm treo Dsus4 (D - G - A) — cảm nhận bậc 4 (G) đang muốn rơi xuống bậc 3 (F#).",
+          "expectedPitchClasses": ["D", "G", "A"],
+          "hintOnFail": "Bấm 3 phím trắng D, G và A (thay F# bằng G).",
+          "praise": "Đúng rồi! Bạn nghe rõ độ căng treo lơ lửng của G chưa?"
+        },
+        {
+          "id": "M11_L05_S05",
+          "type": "play_chord",
+          "text": "Bây giờ giải tỏa Dsus4 về Rê trưởng (D: D - F# - A) chỉ bằng cách hạ 1 ngón từ G xuống F# nhé!",
+          "expectedPitchClasses": ["D", "F#", "A"],
+          "hintOnFail": "Giữ D và A, hạ G xuống phím đen F#.",
+          "praise": "Nghe cực kỳ thỏa mãn! Cặp Dsus4 -> D này dùng rất nhiều ở cuối câu Pop."
+        },
+        {
+          "id": "M11_L05_S06",
+          "type": "play_chord",
+          "text": "Giờ thử màu sắc long lanh của Cadd9 (C - D - E - G) — chỉ cần xếp ngón gọn bấm thêm nốt D vào hợp âm Đô trưởng!",
+          "expectedPitchClasses": ["C", "D", "E", "G"],
+          "hintOnFail": "Bấm 4 phím trắng C, D, E và G cùng lúc.",
+          "praise": "Âm thanh sáng trong và hiện đại hơn hẳn hợp âm C ba nốt thường!"
+        },
+        {
+          "id": "M11_L05_S07",
+          "type": "listen_demo",
+          "text": "Nghe Mẫu #3 Pop-Rock Driving 8th-note ở tay trái (8 nốt móc đơn đều chắc trên nốt gốc/quãng 5: G2-D3-G2-D3-G2-D3-G2-D3) kết hợp nhấn đảo phách nhẹ phách '4-và'.",
+          "sequence": [
+            { "pitch": "G2", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "D3", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "G2", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "D3", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "G2", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "D3", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "G2", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "D3", "beats": 0.5, "finger": 1, "hand": "L" }
+          ],
+          "bpm": 88
+        },
+        {
+          "id": "M11_L05_S08",
+          "type": "rhythm_tap",
+          "text": "Luyện gõ nhịp đảo phách chuẩn Pop (anticipation ở phách '4-và' trước vạch nhịp): đếm '1 - 2 - 3 - 4 - VÀ' và nhấn rõ vào chữ 'VÀ' cuối cùng ở 84 BPM nhé!",
+          "pattern": [1, 1, 1, 0.5, 0.5],
+          "bpm": 84,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M11_L05_S09",
+          "type": "quiz",
+          "question": "Khi chơi Mẫu #3 Pop-Rock chạy 8 nốt móc đơn liên tục ở tay trái (G2-D3-G2-D3...), ta nên xử lý Pedal vang như thế nào để giữ groove sắc nét?",
+          "options": [
+            "Đạp chặt pedal vang suốt 2 ô nhịp giống nhạc Ballad chậm.",
+            "Bỏ hẳn pedal (hoặc chỉ chấm siêu ngắn ngay phách 1) để tiếng bass tách nhịp như trống bass.",
+            "Chỉ giữ pedal ở phách 4-và.",
+            "Đạp cả pedal trái (una corda) và pedal phải cùng lúc."
+          ],
+          "correctIndex": 1,
+          "explanation": "Nhạc Pop-Rock chạy 8th-note bass cần độ gãy gọn (groove); giữ pedal dài sẽ làm chuỗi nốt bass bị đục nhòe mất lực nhịp."
+        },
+        {
+          "id": "M11_L05_S10",
+          "type": "timer_practice",
+          "text": "Tập Reverse Chunking đoạn Bridge & Điệp khúc Pop-Rock ở giọng Sol trưởng (Cadd9 - G - Dsus4 - D) với Mẫu #3 tay trái và đảo phách 4-và ở tay phải.",
+          "minutes": 14,
+          "bpmStart": 72,
+          "bpmTarget": 92,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Lưu ý nhấc chân khỏi pedal khi chạy bass 8th-note để tiếng trống nền rõ nét."
+        },
+        {
+          "id": "M11_L05_S11",
+          "type": "reflect",
+          "prompt": "So với hợp âm trưởng thuần túy, khi thêm màu Cadd9 và giải quyết Dsus4 -> D vào vòng đệm, bạn cảm nhận màu sắc hiện đại thay đổi như thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M11_L06",
+      "week": 14,
+      "title": "Thị tấu Lead Sheet (Sight-Comping) & Tổng duyệt GATE_2",
+      "goal": "Đọc nhanh Lead sheet mới trong 30 giây, chuyển đổi giữa chế độ Đệm hát & Độc tấu và tổng duyệt trọn vẹn bài Pop thi GATE_2.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M11_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi tới bài cuối cùng của M11! Hôm nay mình sẽ cùng bạn kiểm tra năng lực Thị tấu Lead sheet trực tiếp (Sight-Comping), tổng ôn kiến thức ABRSM Grade 3–5 và chạy tổng duyệt bài Pop cho kỳ thi GATE_2.",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M11_L06_S02",
+          "type": "posture_check",
+          "text": "Trước lượt đệm hoàn chỉnh từ Intro đến Outro, rà soát tư thế 30 giây:",
+          "checks": [
+            "Vai thả lỏng, hơi thở đều để giữ vững khung nhịp (groove) suốt cả bài hát.",
+            "Cổ tay mềm mại khi chuyển đổi qua lại giữa Mẫu #1 (rải Verse) và Mẫu #2/#3 (Chorus).",
+            "Chân phải kiểm soát pedal sạch 100% ở mọi điểm đổi hợp âm."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M11_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Quy trình 30 giây Thị tấu Lead sheet (Sight-Comping): (1) Xem hóa biểu để biết giọng chính và xác định 4 bậc I–IV–V–vi; (2) Quét tìm các hợp âm lạ như Slash chords (G/B), sus4, hay ô có 2 hợp âm; (3) Chọn thế đảo khởi đầu cho tay phải rồi giữ nhịp đều không dừng tay trái dù có sai nhỏ!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M11_L06_S04",
+          "type": "play_chord",
+          "text": "Kiểm tra phản xạ hợp âm 7 thứ (ABRSM Grade 3–5): bấm ngay hợp âm Dm7 (D - F - A - C) trong 2 giây!",
+          "expectedPitchClasses": ["D", "F", "A", "C"],
+          "hintOnFail": "Hợp âm Rê thứ 7 gồm 4 phím trắng D, F, A và C.",
+          "praise": "Phản xạ cực nhanh!"
+        },
+        {
+          "id": "M11_L06_S05",
+          "type": "play_chord",
+          "text": "Tiếp theo, bấm ngay hợp âm Fmaj7 (F - A - C - E) — hợp âm màu ấm áp rất hay gặp ở đoạn Bridge của nhạc Pop.",
+          "expectedPitchClasses": ["F", "A", "C", "E"],
+          "hintOnFail": "Hợp âm Fa trưởng 7 gồm F, A, C và E.",
+          "praise": "Tuyệt vời! Bạn đọc ký hiệu hợp âm rất nhạy."
+        },
+        {
+          "id": "M11_L06_S06",
+          "type": "listen_demo",
+          "text": "Nghe đoạn câu lót kết thúc mượt mà (fill-in) trên giọng Sol trưởng trước khi vào vòng kết (G4-A4-B4-D5-G5) để thêm gia vị khi đệm hát nhé.",
+          "sequence": [
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "G5", "beats": 2.0, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M11_L06_S07",
+          "type": "play_notes",
+          "text": "Thử đánh câu lót ngũ cung Sol trưởng (G4-A4-B4-D5-G5) bằng tay phải thật uyển chuyển để kết nối cuối đoạn điệp khúc nhé!",
+          "expected": ["G4", "A4", "B4", "D5", "G5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1-2-3-4-5 lần lượt lên G4, A4, B4, D5 và G5.",
+          "praise": "Nghe rất chuyên nghiệp như một nghệ sĩ đệm hát thực thụ!"
+        },
+        {
+          "id": "M11_L06_S08",
+          "type": "quiz",
+          "question": "Tại Cổng kiểm duyệt GATE_2, bài kiểm tra thực hành Lead sheet của M11 yêu cầu điều kiện nào sau đây?",
+          "options": [
+            "Chỉ đánh bằng 1 tay và đọc từ bản nhạc Cổ điển có sẵn nốt.",
+            "Nhìn Lead sheet tự đệm trôi chảy 1 bài hát Pop hoàn chỉnh với ít nhất 2 mẫu tiết tấu tay trái khác nhau, nối hợp âm bằng thế đảo mượt và sạch pedal.",
+            "Chơi 12 hợp âm rời rạc không cần giữ nhịp metronome.",
+            "Chỉ cần thuộc lòng bài lý thuyết mà không cần đàn."
+          ],
+          "correctIndex": 1,
+          "explanation": "Chuẩn GATE_2 đòi hỏi tự đệm trôi chảy 1 bài Pop hoàn chỉnh trực tiếp từ Lead sheet với >= 2 mẫu tiết tấu tay trái đối lập (như Mẫu #1 Verse + Mẫu #2/#3 Chorus), nối đảo mượt và pedal sạch."
+        },
+        {
+          "id": "M11_L06_S09",
+          "type": "timer_practice",
+          "text": "Chạy tổng duyệt 1 mạch bài hát Pop từ Lead sheet (Intro -> Verse Mẫu #1 -> Chorus Mẫu #2/#3 -> Outro) cùng metronome, và thu âm kiểm tra lại groove + sạch pedal.",
+          "minutes": 15,
+          "bpmStart": 68,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3x cho đoạn chuyển tiếp còn hơi vấp trước khi chạy 1 mạch. Giữ khung nhịp ổn định tuyệt đối không dừng giữa chừng."
+        },
+        {
+          "id": "M11_L06_S10",
+          "type": "reflect",
+          "prompt": "Nghe lại bản thu âm tổng duyệt Lead sheet của bạn: sự đối lập giữa đoạn Verse êm ái và đoạn Chorus sôi nổi đã rõ nét chưa, và pedal có bị đục ở chỗ nào không?"
+        }
+      ]
+    }
+  ]
+}

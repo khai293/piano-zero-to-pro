@@ -1,0 +1,536 @@
+{
+  "module_id": "M21",
+  "stage_id": "STAGE_5",
+  "title": "Tác phẩm Quy mô lớn & Tương tác Hòa tấu",
+  "abrsm_equivalent": "Concert / Pro Level",
+  "estimated_weeks": 24,
+  "canonical_sources": [
+    {
+      "book_title": "Tài liệu Hòa tấu Nhạc thính phòng & Piano Concerto (Tổng phổ rút gọn 2 Piano)",
+      "section": "Chơi hòa tấu ăn ý với dàn nhạc/nhạc cụ khác (Piano Concerto, nhạc thính phòng)"
+    },
+    {
+      "book_title": "Tài liệu Chuyển soạn Chuyên nghiệp Đa phong cách (Nhánh Hiện đại)",
+      "section": "Kỹ năng chuyển soạn chuyên nghiệp đa phong cách (Classical-Jazz-Film/Pop hybrid arrangement)"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 15,
+    "read": 5,
+    "theory": 10,
+    "ear": 10,
+    "rep": 60
+  },
+  "learning_outcomes": {
+    "tech": "Làm chủ kỹ thuật phóng chiếu âm thanh xuyên thấu qua dàn nhạc hoặc nhóm nhạc cụ dây (sound projection — tạo âm thanh tròn vang giàu bồi âm chứ không đập chói để tiếng piano đi xa mà không tốn sức); giữ nhịp điệu linh hoạt hòa quyện theo hơi thở của người chơi cùng (nhạc trưởng hoặc nghệ sĩ violin/cello/ban nhạc).",
+    "read": "Đọc thông thạo Tổng phổ rút gọn dàn nhạc (Orchestral Reduction — đọc phần piano solo đồng thời mắt liếc theo các dòng nhắc của bè dây/bộ gỗ trên khuông trên cùng để vào nhịp chính xác tuyệt đối); hoặc đọc và viết hoàn chỉnh bản chuyển soạn chuyên nghiệp đa phong cách.",
+    "theory": "Hiểu nguyên lý phối khí hòa âm giữa piano và các nhạc cụ khác (tránh dẫm tần số với cello ở quãng trầm hay làm át violin ở quãng trung; biết khi nào piano đóng vai trò nghệ sĩ độc tấu nổi bật và khi nào lùi xuống làm nền đệm thính phòng); nắm kỹ thuật hòa âm lại (reharmonization) đa phong cách cho nhánh Hiện đại.",
+    "ear": "Phát triển 'Đôi tai Hòa tấu Đa hướng' (Ensemble Listening): nghe đồng thời cả tiếng đàn của bản thân lẫn tín hiệu vào nhịp (cueing) từ bè kèn/dây/bộ gõ, tự điều chỉnh tức thời âm lượng và nhịp thở rubato khớp với tập thể.",
+    "rep": "Hoàn thành và biểu diễn thử/thu âm trọn vẹn tối thiểu 1 chương Piano Concerto (cùng piano 2 đóng vai dàn nhạc hoặc bản thu dàn nhạc đệm) hoặc 1 tác phẩm Nhạc thính phòng (Sonata song tấu/Tam tấu) HOẶC 1 bộ chuyển soạn chuyên nghiệp đa phong cách hoàn chỉnh (nhánh Hiện đại)."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–6",
+      "theme": "Đọc Tổng phổ Rút gọn & Nghệ thuật Bắt nhịp Hòa tấu (Ensemble Cueing)",
+      "focus_by_pillar": {
+        "TECH": "Luyện kỹ thuật 'Sound Projection' (phóng âm thanh vang xa bằng thả Arm Weight sâu vào đáy phím với cổ tay dẻo, tạo độ cộng hưởng đầy đặn thay vì tiếng gõ gắt bề mặt) để tiếng đàn không bị dàn nhạc hay nhóm dây lấn át.",
+        "READ": "Học cách đọc Tổng phổ 3–4 khuông (phần Solo Piano kết hợp khuông rút gọn Orchestral Reduction hoặc dòng nhạc cụ đối tác Violin/Cello ở phía trên) để luôn biết nhạc cụ kia đang chơi nốt gì.",
+        "THEORY": "Phân tích phân vai trò hòa tấu trong Piano Concerto / Nhạc thính phòng (khi nào Solo dẫn dắt, khi nào đối đáp hỏi–đáp, khi nào làm nền arpeggio đệm cho sáo/violin hát).",
+        "EAR": "Tập nghe phát hiện các tín hiệu vào nhịp (aural cues — câu dẫn của bộ dây/kèn trước lúc piano vào sau đoạn nghỉ Tutti) từ các bản thu giao hưởng chuẩn.",
+        "REP": "Khởi công phân tích và mổ xẻ phần Solo của 1 chương Piano Concerto (hoặc tác phẩm Thính phòng / bộ chuyển soạn đa phong cách đầu tiên) theo Reverse Chunking."
+      },
+      "week_milestone": "Đọc mượt tổng phổ có dòng nhạc cụ đối tác/dàn nhạc rút gọn và vào nhịp chuẩn xác sau các đoạn nghỉ dài."
+    },
+    {
+      "week_range": "Tuần 7–12",
+      "theme": "Giao tiếp Cơ thể (Visual Cueing) & Tương tác Trực tiếp với Đối tác / Bản Đệm",
+      "focus_by_pillar": {
+        "TECH": "Luyện tập giao tiếp phi ngôn ngữ khi hòa tấu: tập đánh dấu nhịp bắt đầu bằng một cái gật đầu/hít thở nhẹ đồng bộ (breathing cue) ở đầu câu nhạc để đối tác cùng rơi xuống phách 1 chính xác; luyện giữ đều nhịp nội tâm trong các đoạn Cadenza tự do trước khi trả lại nhịp cho nhạc trưởng/đối tác bằng dấu trill kết câu.",
+        "READ": "Đọc mượt các điểm giao thoa giữa hai nhạc cụ (giao tiếp chuyển chủ đề, chuyển đổi nhịp bất ngờ và điểm rubato chung).",
+        "THEORY": "Với nhánh Hiện đại: thực hành kỹ thuật Chuyển soạn Đa phong cách (biến đổi một giai điệu gốc qua 3 phong cách đối lập: Cổ điển đối âm, Jazz Swing/Bossa Nova hòa âm mở rộng, và Nhạc phim giao hưởng Epic).",
+        "EAR": "Tập chơi cùng đối tác thật (nghệ sĩ/bạn tập cùng hoặc nhạc công 2 đánh phần dàn nhạc rút gọn) hoặc cùng phần đệm âm thanh chuẩn, lắng nghe cân bằng âm thanh phòng.",
+        "REP": "Hoàn thiện phần ghép tương tác nửa sau tác phẩm hòa tấu (hoặc hoàn thiện 2/3 phong cách của bản chuyển soạn chuyên nghiệp)."
+      },
+      "week_milestone": "Phối hợp ăn ý không lệch nhịp với đối tác (hoặc bản đệm dàn nhạc) thông qua hơi thở và tín hiệu ánh mắt."
+    },
+    {
+      "week_range": "Tuần 13–18",
+      "theme": "Tinh chỉnh Cân bằng Âm sắc Thính phòng & Đa phong cách Hiện đại",
+      "focus_by_pillar": {
+        "TECH": "Kiểm soát tuyệt đối độ nhẹ êm khi đóng vai người đệm thính phòng (Chamber accompaniment — không để pedal hoặc tay trái át mất dải âm trầm của Cello hoặc âm trung của Violin) và độ uy lực khi chuyển sang đoạn độc tấu Solo bùng nổ.",
+        "READ": "Kiểm tra khả năng đọc thị tấu phần đệm thính phòng hoặc đọc nhanh bản chuyển soạn nhiều lớp.",
+        "THEORY": "Hoàn thiện phân tích cấu trúc toàn diện của chương Concerto (Double Exposition — Trình bày kép của dàn nhạc và piano) hoặc cấu trúc bản chuyển soạn đa phong cách.",
+        "EAR": "Thu âm buổi tập hòa tấu từ vị trí khán giả (cách 3–4 mét) để kiểm tra xem piano và nhạc cụ bạn diễn (hoặc các lớp nhạc cụ phối khí) có hòa quyện cân bằng không.",
+        "REP": "Hoàn thiện toàn bộ chương Piano Concerto / tác phẩm Thính phòng (hoặc trọn bộ bản chuyển soạn chuyên nghiệp đa phong cách)."
+      },
+      "week_milestone": "Đạt được sự cân bằng âm lượng tự nhiên giữa Solo và Hòa tấu theo đánh giá của bản thu từ vị trí khán giả."
+    },
+    {
+      "week_range": "Tuần 19–24",
+      "theme": "Tổng duyệt Biểu diễn Hòa tấu / Chuyển soạn Hoàn chỉnh",
+      "focus_by_pillar": {
+        "TECH": "Chạy tổng duyệt liên hoàn trọn vẹn tác phẩm hòa tấu (hoặc bản chuyển soạn biểu diễn) với phong thái làm chủ sân khấu và phản ứng tức thời trước mọi biến động nhỏ của bạn diễn.",
+        "READ": "Kiểm tra lại bản nhạc (nếu đánh thính phòng có mở bản nhạc cần tập kỹ năng lật trang gọn hoặc làm việc với người lật trang) hoặc thuộc lòng 100% (cho Piano Concerto).",
+        "THEORY": "Hoàn thiện ghi chú biểu diễn (cues, hơi thở, điểm chuyển màu âm sắc) trên tổng phổ.",
+        "EAR": "Nghe đánh giá cuối cùng bản thu hòa tấu/chuyển soạn theo chuẩn chuyên nghiệp.",
+        "REP": "Biểu diễn nghiệm thu trọn vẹn chương Piano Concerto / tác phẩm Thính phòng HOẶC tác phẩm Chuyển soạn Đa phong cách hoàn chỉnh."
+      },
+      "week_milestone": "Hoàn thành xuất sắc năng lực tương tác hòa tấu/chuyển soạn chuyên nghiệp của M21."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Phóng chiếu Âm thanh Hòa nhạc (Sound Projection vs. Banging): Khi chơi cùng dàn nhạc (Piano Concerto) hay nhóm thính phòng, sai lầm lớn nhất là cố 'gõ thật mạnh' bằng cổ tay cứng để tiếng đàn to lên — làm vậy chỉ tạo ra tiếng chát ngắn ở hàng ghế đầu nhưng bị tắt ngấm ngay ở giữa khán phòng. Để âm thanh đi xa và xuyên qua dàn nhạc, hãy mở rộng lồng ngực, thả toàn bộ Trọng lượng cánh tay (Arm Weight) và lưng trên đi sâu vào tận đáy phím với tốc độ ngón tay chắc gọn nhưng cổ tay vẫn đàn hồi mềm dẻo; điều này giúp dây đàn rung tối đa biên độ tạo ra sóng âm giàu bồi âm vang xa tự nhiên. 2) Cơ học Hơi thở Bắt nhịp (Ensemble Breathing Cue): Khi chuẩn bị vào một đoạn đồng thanh cùng người chơi Violin/Cello hoặc Piano 2, hít một hơi nhẹ nhàng đồng thời nhấc nhẹ cổ tay và đầu theo đúng tốc độ sắp đánh (1 phách lấy đà — upbeat breath), sau đó cùng thả rơi Arm Weight xuống phách 1. Cử động tự nhiên này giúp bạn diễn đọc được chính xác tốc độ của bạn mà không cần đếm miệng.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Khi tập luyện với bản thu dàn nhạc hoặc bạn diễn ở âm lượng lớn, tai thường bị đánh lừa khiến bạn vô thức dùng lực mạnh quá mức gây căng cứng vai và cổ tay. Luôn kiểm tra độ mềm của bả vai trong lúc đánh các đoạn cao trào Tutti/Solo, tuân thủ nghỉ 2 phút sau mỗi 10 phút tập cường độ cao và dừng ngay nếu đau mỏi.",
+    "posture_checklist": [
+      "Định vị ghế ngồi mở nhẹ góc quan sát sao cho mắt vừa nhìn phím vừa thấy được tín hiệu của bạn diễn/nhạc trưởng mà không phải vặn cổ.",
+      "Dùng Arm Weight sâu và êm để phóng âm thanh đi xa thay vì đập cứng cổ tay.",
+      "Thực hiện động tác hít thở và nhấc nhẹ cổ tay làm tín hiệu upbeat rõ ràng trước mỗi đoạn vào cùng nhau.",
+      "Chỉnh độ mở pedal vang vừa phải (thường nhẹ hơn khi đánh độc tấu một mình) để tránh hòa âm bị đục khi cộng hưởng cùng các nhạc cụ dây/kèn."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập, trước mỗi lần thử một cây đàn hòa nhạc lạ, và trước khi chạy chương trình 60 phút.",
+      "items": [
+        {
+          "body_part": "Vai & Lưng trên (Shoulders & Upper Back)",
+          "check": "Thả rơi vai tự do; lực đánh các hợp âm lớn của Rachmaninoff/Liszt truyền từ lưng trên và thân người qua cánh tay xuống phím, tuyệt đối không gồng cứng cơ cầu vai."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) trong mọi chuỗi rải rộng, hợp âm vỡ và quãng nhảy kép; khuỷu tay dẫn hướng linh hoạt sát mặt phím."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi linh hoạt như bộ giảm xóc tự nhiên, hạ nhẹ để hấp thụ lực khi chạm hợp âm dày và lập tức trở về trạng thái trung tính thư giãn."
+        },
+        {
+          "body_part": "Ngón tay & Vòm bàn tay (Fingers & Arch)",
+          "check": "Khớp gốc bàn tay vững vàng chịu được trọng lượng lớn mà không sụp vòm; thả lỏng nhanh các ngón giữa mỗi bước nhảy rộng để tránh căng cơ liên cốt."
+        },
+        {
+          "body_part": "Quy tắc Bảo toàn Gân khớp Hòa nhạc (Pro Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao Liszt/Rachmaninoff; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Đọc Tổng phổ Hòa tấu & Lắng nghe Tín hiệu Dàn nhạc (*Concerto / Chamber Score Reading & Ensemble Cueing*)**: Khi chơi độc tấu (*Solo*), bạn tự làm chủ 100% nhịp điệu. Nhưng khi chơi **Piano Concerto** (với dàn nhạc hoặc bản rút gọn 2 đàn piano) hay **Nhạc Thính phòng (*Chamber Music* — song tấu Violin/Cello hoặc Tam tấu Piano)**, bạn trở thành một thành viên trong một cơ thể sống:\n   - **Đọc Tổng phổ Rút gọn 3–4 Khuông (*Orchestral Reduction Reading*):** Mắt bạn phải quen liếc nhanh lên khuông nhạc phía trên (ghi bè Violin, Cello hoặc Kèn Gỗ đang chơi trong phần *Tutti*) để biết chính xác câu nhạc dàn nhạc sắp khép lại ở đâu và mình phải cất tiếng đàn vào đúng nhịp thở đó.\n   - **Lắng nghe & Hít thở Tập thể (*Ensemble Cueing & Shared Rubato*):** Thay vì đếm nhịp máy móc bằng mắt nhìn đầu ngón tay mình, tai bạn phải 'mở rộng ra không gian' nghe tiếng vĩ kéo của Violin hoặc hơi thở của người đánh Cello/Nhạc trưởng để cùng giảm tốc (*ritardando*) và cùng đặt nốt đầu tiên khớp khít tuyệt đối.\n2) **Tái Hòa âm & Chuyển soạn Chuyên nghiệp Đa phong cách (*Multi-Style Reharmonization & Arrangement* — dành cho Nhánh Hiện đại chuyên sâu):** Khi chuyển soạn một ca khúc hoặc bản nhạc cho piano solo/ban nhạc ở đẳng cấp chuyên nghiệp, bạn không chỉ dùng hợp âm nguyên thủy mà làm giàu hòa âm bằng 3 công cụ:\n   - **Thay thế Tam cung (*Tritone Substitution*):** Thay hợp âm át `V7` (ví dụ `G7` chứa cặp tam cung `B - F`) bằng hợp âm át `bII7` (`Db7` cũng chứa đúng cặp `F - Cb/B`!) để tạo đường Bass đi xuống nửa cung siêu mượt (`Dm9 -> Db9#11 -> Cmaj9`).\n   - **Vay mượn Điệu thức (*Modal Interchange*):** Mượn hợp âm từ giọng thứ cùng tên đưa vào giọng trưởng (ví dụ trong giọng Đô trưởng mượn `Fm7`, `Abmaj7`, `Bbmaj7` để tạo chiều sâu điện ảnh).\n   - **Chuyển đổi Thể loại (*Style Adaptation*):** Đưa cùng một giai điệu qua nhiều phong cách tiết tấu tay trái khác nhau (ví dụ *Ballad rubato -> Bossa Nova clave `3-2` -> Jazz Waltz `3/4` -> Gospel/Neo-Soul*).",
+    "why_it_matters": "Một nghệ sĩ piano giỏi nhưng không nghe được đồng đội sẽ chơi lệch nhịp ngay trong buổi hòa tấu đầu tiên; còn một người chuyển soạn giỏi phải biết làm mới một giai điệu cũ bằng tư duy hòa âm tinh tế và chuyển đổi nhịp điệu đa phong cách mượt mà. `M21` trang bị đôi tai 'tương tác không gian' và khả năng điều phối hòa âm ở đẳng cấp nghệ sĩ chuyên nghiệp.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Đọc bắt tín hiệu Hòa tấu + Thực hành Tái hòa âm đa phong cách):\n- Phút 1 (Đọc tổng phổ thính phòng 3 khuông — *Cello/Violin + Piano*): Mở một trang *Piano Trio* hoặc *Concerto* (bản có dòng solo nhạc cụ ở trên). Tay trái và tay phải chơi phần piano trong khi mắt liếc đọc theo dòng giai điệu phía trên, và **gật nhẹ một nhịp thở cùng bản thu âm ngay trước điểm piano vào solo**.\n- Phút 2 (Mô phỏng *Orchestral Timbre* trên phím đàn): Đánh cùng một hợp âm `C Major` nhưng tập thay đổi cách chạm phím để mô phỏng 3 nhạc cụ dàn nhạc: (a) tiếng **Kèn gỗ (*Woodwind*)** tròn gọn nhẹ; (b) tiếng **Đàn dây (*Strings*)** nhấn *Arm Weight* êm sâu nối liền; (c) tiếng **Kèn đồng (*Brass*)** dứt khoát vang sáng.\n- Phút 3 (Thực hành *Tritone Substitution* trên vòng `II–V–I`): Đánh vòng chuẩn `Dm9 -> G13 -> Cmaj9`, sau đó lập tức đánh bản tái hòa âm `Dm9 -> Db9(#11)` (`Db2` ở bass + `F-Ab-B-Eb` ở tay phải) -> `Cmaj9`, lắng nghe đường Bass trượt nửa cung `D -> Db -> C` cực kỳ quyến rũ.\n- Phút 4 (Thực hành *Modal Interchange*): Trên câu kết `Fmaj7 -> G7 -> Cmaj7`, thay bằng `Fmaj7 -> Fm6 (mượn từ C minor!) -> Cmaj9`, nghe sự chuyển màu ngọt ngào sâu lắng.\n- Phút 5 (Biến tấu 1 giai điệu qua 2 phong cách nhịp): Chơi 4 ô nhịp một giai điệu quen thuộc ở phong cách **Ballad** (lắng đọng), sau đó chuyển ngay sang **Bossa Nova** (tay trái giữ nhịp bass `1 - (2) - và - 3 - (4) - và` đều đặn, tay phải đánh hợp âm *syncopated* theo *clave*).",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tương tác Nhịp Hòa tấu & Tiết tấu Đa phong cách): Bắt tín hiệu Ritardando & Giữ Groove Chuyển soạn",
+        "instructions": "Thực hiện bài tập tùy theo định hướng (hoặc thực hiện cả hai để hoàn thiện toàn diện):\n- **Phần A (Cổ điển — Bắt *Cue* sau đoạn *Orchestral Tutti Ritardando*):** Mở một bản thu âm *Piano Concerto* (ví dụ phần *Tutti* của *Mozart, Beethoven, Grieg,* hoặc *Rachmaninoff* có đoạn dàn nhạc giảm tốc chuẩn bị nhường cho piano vào) hoặc bản song tấu *Chamber*. Tắt tiếng piano ở đoạn dạo, lắng nghe thật kỹ hơi thở chậm dần của dàn nhạc trong 2 ô nhịp cuối trước lúc piano vào, hít nhẹ một hơi và **đánh chính xác nốt đầu tiên của piano trùng khít khoảnh khắc bắt vào trên bản thu** (sai lệch <= 0.1 giây).\n- **Phần B (Hiện đại — Giữ mạch *Bossa Nova Clave* & Chuyển phong cách không gãy nhịp):** Bật metronome 76 BPM. Chơi 4 ô nhịp theo nhịp **Bossa Nova** (tay trái chơi mẫu bass *root-5th* chấm dôi `1 - (2) - VÀ - 3 - (4) - VÀ`, tay phải gõ hợp âm màu theo *clave* `1 - 2 - VÀ - (3) - 4`) rồi chuyển thẳng sang 4 ô nhịp **Swing/Neo-Soul** mà không bị mất khung phách.",
+        "self_check_answer": "Cách tự chấm: Thu âm cả hai phần cùng nguồn phát chuẩn/metronome. Ở Phần A, kiểm tra xem nốt đầu tiên của bạn có vang lên đồng nhất một tiếng với bản thu (chứng tỏ tai đã đọc đúng độ dốc giảm tốc của dàn nhạc) hay bị vào sớm/trễ do tự đếm nhẩm trong đầu. Ở Phần B, kiểm tra độ lơi tự nhiên của *Bossa Nova* (lưu ý *Bossa Nova* dùng móc đơn thẳng *straight 8ths*, KHÔNG đánh lượn swing như Jazz Mỹ!)."
+      },
+      {
+        "drill_name": "Bài tập 2 (Tai nghe Hòa tấu & Tái hòa âm): Phân biệt Vai trò Bè Đệm/Đối thoại & Nhận diện Thủ pháp Reharmonization",
+        "instructions": "Thực hiện 6 câu kiểm tra nghe chuyên sâu:\n1. Nghe một trích đoạn *Piano Trio (Violin + Cello + Piano)* hoặc *Concerto*: nhận biết bằng tai xem trong 8 ô nhịp đó, Piano đang đóng vai trò **(a) Dẫn giai điệu chính**, **(b) Đối thoại hỏi–đáp**, hay **(c) Đệm nền nâng đỡ** cho Cello/Violin.\n2. Nghe đoạn tái hòa âm vòng `Dm7 -> [?] -> Cmaj7`: phân biệt khi hợp âm giữa là **`G13`** (V7 chuẩn) so với **`Db9#11`** (*Tritone substitution*).\n3. Nghe đoạn kết **`IV -> iv -> I`** (`Fmaj7 -> Fm6 -> Cmaj7`) so với **`IV -> V -> I`**: mô tả đặc điểm nhận diện của thủ pháp *Modal Interchange*.\n4. Nghe đoạn thay thế **`I -> bVII -> IV -> I`** (`C -> Bb -> F -> C`): nhận diện hợp âm `bVII` mượn từ điệu thức *Mixolydian*.\n5. Trong một bản thu âm hòa tấu của chính bạn với một nhạc cụ khác (hoặc bản backing track), lắng nghe riêng xem tiếng piano có bị **lấn tần số trung trầm** của Cello/Guitar/Ca sĩ hay không.\n6. Nghe phân biệt sự khác nhau về *Voicing* giữa hợp âm đệm **Pop Ballad** (quãng rộng sáng, ít nốt căng) và hợp âm **Neo-Soul / Modern Jazz** (nhiều *cluster* quãng 2 giữa bậc 7–9–11).",
+        "self_check_answer": "Đáp án chuẩn:\n1. Vai trò (a) nổi bật nhất; vai trò (b) lấp vào khoảng nghỉ của nhạc cụ kia; vai trò (c) giữ âm lượng lùi xuống 30–40% và làm sạch dải tần trung để không đè lên tiếng Cello/Violin.\n2. **`G13`** có bass nhảy quãng 4/5 (`D -> G -> C`); **`Db9#11`** có bass trượt xuống từng nửa cung mượt mà (`D -> Db -> C`) mang màu sắc Jazz hiện đại sang trọng.\n3. Khi sang `Fm6`, nốt bậc 3 trưởng `A` hạ xuống thành `Ab` (bậc 6 giáng của giọng chính) tạo cảm giác hoài niệm, điện ảnh.\n4. Hợp âm **`bVII`** (`Bb` trong giọng `C`) tạo cảm giác phóng khoáng, sử thi kiểu Rock/Pop/Nhạc phim.\n5. Đạt chuẩn khi giữ không gian sạch ở vùng `C3–C4` lúc Cello/Ca sĩ đang hát ở đúng quãng đó.\n6. *Pop Ballad* ưu tiên quãng 5–8–10 mở rộng; *Neo-Soul / Jazz* dùng các nốt sát nhau (`bậc 7 - 1 - 2` hoặc `bậc 3 - 4/11 - 5`) tạo độ ấm ma mị."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M21): Kỹ năng Hòa tấu Concerto/Thính phòng & Chuyển soạn Đa phong cách",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau:\n1. Khi chơi *Piano Concerto* cùng dàn nhạc (hoặc bản rút gọn 2 đàn piano), sự khác biệt lớn nhất về cách giữ nhịp so với chơi độc tấu (*Solo*) là gì?\n2. Tại sao trong một *Piano Trio*, khi Violin và Cello đang hát một đoạn trữ tình ở dải âm trung (`C3–G4`), nghệ sĩ piano cần tránh bấm các hợp âm dày đặc ở đúng vùng phím đó?\n3. Cách đánh dấu trực quan trên bản nhạc piano cho phần *Tutti* của dàn nhạc giúp nghệ sĩ không bao giờ quên điểm vào là gì?\n4. Giải thích công thức **Thay thế Tam cung (*Tritone Substitution*)** cho hợp âm `C7` trong giọng Fa trưởng: hợp âm thay thế là gì, và tại sao hai hợp âm này lại có thể thế chỗ cho nhau?\n5. Viết một chuỗi hợp âm áp dụng **Modal Interchange** từ giọng La thứ đưa vào đoạn kết của giọng La trưởng (hoặc từ Đô thứ đưa vào Đô trưởng).\n6. Khi chuyển soạn một bài hát từ phong cách *Ballad* sang *Bossa Nova*, thay đổi quan trọng nhất ở hai bàn tay về tiết tấu móc đơn là gì?\n7. Trong nhạc thính phòng, thuật ngữ **'Tín hiệu hơi thở' (*Breathing Cue*)** thực hiện bằng cơ thể như thế nào để vừa rõ ràng với bạn diễn vừa không gồng cứng vai?\n8. Nếu khi hòa tấu, bạn diễn vô tình bỏ qua 1 ô nhịp và đi thẳng sang đoạn sau, người chơi piano chuyên nghiệp xử lý ra sao?\n9. Thực hành chuyển soạn nhanh: Với vòng `Am7 -> D7 -> Gmaj7`, áp dụng *Tritone Substitution* thay `D7` bằng hợp âm gì để bass đi xuống nửa cung?\n10. Kiểm chứng thực hành: Thực hiện **1 lượt thu âm hoàn chỉnh** (chơi 1 đoạn hòa tấu *Concerto/Chamber* khớp khít với bản thu bạn diễn/dàn nhạc HOẶC chơi 1 bản chuyển soạn tự viết chuyển mượt qua tối thiểu 2 phong cách với thủ pháp tái hòa âm rõ rệt), tự kiểm tra độ ăn khớp nhịp và cân bằng âm thanh.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 4, 7, 10 là năng lực cốt lõi của `M21`):\n1. Phải lắng nghe và thích nghi tức thời theo độ trễ/độ cộng hưởng của dàn nhạc và chỉ huy của nhạc trưởng (*shared tempo & rubato*), không áp đặt nhịp riêng một chiều.\n2. Để tránh **xung đột dải tần (*frequency masking*)**, giúp tiếng gỗ của Cello và Violin bay lên trong trẻo mà không bị tiếng búa piano che mờ.\n3. Chép rút gọn nét giai điệu chính của dàn nhạc (kèm tên nhạc cụ vào như *Ob.*, *Vln.*, *Hrn.*) lên khuông nhỏ (*cue notes*) ngay phía trên khuông piano trước chỗ mình vào.\n4. Thay `C7` (`C-E-G-Bb`, chứa tam cung `E - Bb`) bằng **`Gb7`** (`Gb-Bb-Db-Fb`, trong đó `Fb` đồng âm với `E`, nên chứa đúng cặp tam cung `Bb - E`!).\n5. Ví dụ trong Đô trưởng: **`C -> Fmaj7 -> Fm6 -> Abmaj7 -> Bb9 -> Cmaj9`** (mượn `iv`, `bVI`, `bVII` từ Đô thứ).\n6. Chuyển từ nhịp tự do rải đều sang **móc đơn thẳng (*straight 8ths*)** với mẫu bass chấm dôi cố định ở tay trái và nhịp *clave* đảo phách gọn gàng ở tay phải.\n7. Hít nhẹ một hơi tự nhiên kết hợp cử động nâng nhẹ cổ tay/ánh mắt nhìn bạn diễn đúng 1 phách trước khi vào, giữ hai vai thả rơi mềm mại không nhún cứng.\n8. Lập tức **nghe hòa âm và nhảy theo vị trí hiện tại của bạn diễn** ngay tại điểm neo gần nhất (tuyệt đối không cố đánh tiếp chỗ cũ để bắt người kia quay lại).\n9. Thay `D7` bằng **`Ab7` (hoặc `Ab9#11`)**, tạo đường bass `A -> Ab -> G`.\n10. Đạt câu 10 khi bản thu cho thấy sự hòa quyện hoàn hảo (hoặc chuyển đổi phong cách mượt mà) không bị chọi nhịp hay đè âm lượng."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Quy trình Hòa tấu Piano Concerto & Đọc Tổng phổ Rút gọn (Orchestral Reduction & Cadenza Cueing)",
+      "total_measures": 32,
+      "time_signature": "Áp dụng cho 1 chương Piano Concerto chuẩn (cấu trúc Trình bày kép – Phát triển – Tái hiện – Cadenza – Coda)",
+      "key_or_position": "Thực hành tương tác giữa phần Solo Piano và bản rút gọn Dàn nhạc (Piano 2 / Bản thu đệm chuyên dụng)",
+      "hs_before_ht_protocol": "Tập thuần thục phần Solo theo Reverse Chunking và Hệ thống 4 Kênh (M15) trước khi ghép với Piano 2/nhạc đệm; khi tập ghép hòa tấu, tập riêng các điểm giao thoa (Tutti -> Solo và Solo Cadenza -> Trill trả nhịp cho dàn nhạc) theo từng cụm 4–8 ô nhịp.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Cụm kết: Cadenza Solo -> Trill Tín hiệu -> Coda Hòa tấu cùng Dàn nhạc",
+          "practice_order": 1,
+          "bpm_start": 72,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập ngược từ đoạn kết: luyện phần Cadenza độc tấu tự do rồi thực hiện chuỗi Trill tín hiệu chuẩn xác (thường kết thúc bằng một hợp âm nhấn/bước chuyển rõ ràng nhìn thẳng vào nhạc trưởng/Piano 2) để dàn nhạc vào Coda đồng thanh.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh xong Cadenza không báo hiệu rõ làm dàn nhạc vào trễ hoặc chỏi nhịp ở Coda): Cách sửa: Tập giữ tốc độ Coda chuẩn ngay trong 2 ô nhịp cuối của Trill tín hiệu, đồng thời gật nhẹ đầu lấy đà 1 phách trước khi dàn nhạc thả xuống hợp âm Coda."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Cụm giữa: Đối đáp Hỏi–Đáp & Phần Đệm Nền cho Bộ Gỗ/Dây",
+          "practice_order": 2,
+          "bpm_start": 72,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập ghép tương tác khi Piano lùi xuống chạy sóng arpeggio/thang âm nhẹ nhường giai điệu chính cho dàn nhạc (Piano 2). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Đánh quá to phần chạy nốt đệm khiến giai điệu chính của đối tác bị chìm nghỉm): Cách sửa: Chơi phần chạy đệm với độ nhẹ pp–p sát mặt phím và luôn tai lắng nghe giai điệu của đối tác."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Cụm đầu: Đoạn Nghỉ Tutti Dàn nhạc -> Cú Vào Đầu tiên của Solo Piano",
+          "practice_order": 3,
+          "bpm_start": 72,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập đếm nhẩm tổng phổ dàn nhạc (Orchestral Exposition) trong lúc tay nghỉ hoàn toàn trên đùi, giữ đúng nhịp đập nội tâm để bước vào câu Solo đầu tiên chính xác đến từng phần mười giây. Nối toàn bộ C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Mất tập trung trong lúc chờ dàn nhạc đánh 40–60 ô mở đầu dẫn đến vào trễ hoặc sai nhịp khi tới lượt Solo): Cách sửa: Theo dõi trực tiếp bằng mắt dòng nhạc cụ dẫn trên tổng phổ rút gọn và nghe 4 ô cuối trước khi Piano vào (aural cue)."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Vào trượt nhịp sau đoạn nghỉ Tutti dàn nhạc: khắc phục bằng đọc dòng Orchestral Reduction và thuộc aural cues 4 ô cuối.",
+        "Cố gõ cứng để át tiếng dàn nhạc gây đau tay và âm chát: khắc phục bằng kỹ thuật Sound Projection từ Arm Weight sâu.",
+        "Không báo hiệu rõ điểm kết thúc Cadenza cho dàn nhạc vào Coda: khắc phục bằng Trill giữ nhịp Coda và cái gật đầu lấy đà 1 phách."
+      ]
+    },
+    {
+      "piece_name": "Hòa tấu Nhạc Thính phòng & Chuyển soạn Chuyên nghiệp Đa phong cách (Chamber Balance / Multi-Style Arrangement)",
+      "total_measures": 32,
+      "time_signature": "Áp dụng cho 1 chương Song tấu/Tam tấu Thính phòng HOẶC 1 Tổ khúc Chuyển soạn 3 Phong cách (Nhánh Hiện đại)",
+      "key_or_position": "Phối hợp cân bằng tần số âm thanh với nhạc cụ dây/kèn/ca sĩ hoặc chuyển soạn 3 phong cách trên cùng 1 chủ đề",
+      "hs_before_ht_protocol": "Đối với Thính phòng: tập riêng phần Piano (HS/HT) để thuộc vị trí giai điệu của nhạc cụ bạn diễn trên tổng phổ 3 khuông; Đối với Chuyển soạn Hiện đại: phác thảo khung hòa âm & reharmonization trên giấy trước khi tập ngược từng phân đoạn phong cách.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Phân đoạn 3: Phong cách Giao hưởng / Phức điệu Đỉnh cao (hoặc Chương kết Thính phòng)",
+          "practice_order": 1,
+          "bpm_start": 68,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập ngược từ phần cao trào kết thúc: ở Thính phòng, tập phối hợp độ ngân đồng bộ cuối bài; ở Chuyển soạn Hiện đại, đẩy chủ đề lên cao trào phức hợp (hòa âm mở rộng + rải rộng hai tay uy lực).",
+          "common_traps_and_fixes": "Bẫy 1 (Đạp pedal vang quá dày làm ù mất tiếng cộng hưởng tự nhiên của đàn dây hoặc phá vỡ độ sạch của bản phối hiện đại): Cách sửa: Giảm 50% độ sâu pedal vang (Half-pedaling) và lắng nghe độ cộng hưởng thực tế của cả phòng."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Phân đoạn 2: Chuyển đổi Phong cách Jazz/Bossa (hoặc Đối đáp Thính phòng Rubato)",
+          "practice_order": 2,
+          "bpm_start": 68,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập HS -> HT đoạn chuyển đổi phong cách (Reharmonization dùng hợp âm 9, 11, 13, Tritone Substitution và nhịp Bossa/Swing) hoặc luyện bắt chung Rubato với nghệ sĩ bạn diễn. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị sượng nhịp khi chuyển từ phong cách Cổ điển thẳng sang phong cách Jazz Swing/Bossa Nova trong bản chuyển soạn): Cách sửa: Tạo một ô nhịp cầu nối (transition fill/turnaround) rõ ràng để thiết lập tốc độ và cảm giác lắc nhịp mới trước khi vào đoạn 2."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Phân đoạn 1: Trình bày Chủ đề & Đệm Nền Tinh tế",
+          "practice_order": 3,
+          "bpm_start": 68,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập phần trình bày mở đầu với âm sắc trong sáng, không lấn át nhạc cụ đối tác; ghép trọn vẹn C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Tay trái Piano đánh quá nặng ở dải trầm C2–C3 đụng tần số trực tiếp với đàn Cello hoặc Guitar bass): Cách sửa: Giữ dải trầm gọn sạch hoặc nâng thế đệm tay trái lên dải trung C3–G4 để nhường không gian cho bạn diễn."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Dẫm tần số dải trầm hoặc át tiếng nhạc cụ dây/hơi: khắc phục bằng điều chỉnh âm lượng đệm và giảm độ sâu pedal.",
+        "Chuyển tiếp đột ngột gượng gạo giữa các phong cách trong bản chuyển soạn: khắc phục bằng cầu nối Turnaround/Transition rõ ràng.",
+        "Thiếu tương tác ánh mắt và hơi thở khi hòa tấu: khắc phục bằng đặt ký hiệu Breath Cue trên bản nhạc."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tổng phổ Thính phòng 3 khuông nhạc (Piano + Violin/Cello/Flute) & Bản rút gọn Piano Concerto (Orchestral Reduction)",
+    "level_note": "Mức chuyên nghiệp: rèn khả năng vừa đọc phần đệm của chính mình vừa theo dõi dòng giai điệu của nhạc cụ đối tác ở khuông trên cùng.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 16 ô nhịp từ một bản Song tấu hoặc bản rút gọn Concerto: 30 giây quét đường giai điệu nhạc cụ đối tác và các điểm vào cùng nhau. Đánh liền mạch phần piano ở 68–76 BPM trong khi hát thầm/theo dõi dòng nhạc cụ bạn diễn.",
+    "target_metrics": {
+      "bpm": "68-76 BPM",
+      "max_errors": "<= 2 lỗi/16 ô nhịp; 0 lần lạc mất vị trí của bạn diễn",
+      "reading_speed_limit": "Theo dõi song song tổng phổ 3 khuông không dừng"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện kỹ thuật âm lượng hòa tấu ('Cắt xuyên qua dàn nhạc' mà không đập phím): dùng Trọng lượng Cánh tay thả sâu tốc độ nhanh (high key-speed release) cho các câu chạy Solo Concerto (hoặc câu lead chuyển soạn đa phong cách) để tiếng đàn vang sáng sắc nét nổi lên trên nền dàn nhạc/ban nhạc ở 72-112 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc tổng phổ rút gọn Dàn nhạc / Thính phòng (Orchestral Reduction / Chamber Score) ở 64 BPM: rèn mắt nhìn đồng thời phần piano chính ở dưới và đường giai điệu/tín hiệu vào bè của Violin, Cello hoặc Dàn nhạc (Cue lines) ở dòng trên cùng."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Chương 1 tác phẩm quy mô lớn (Piano Concerto hoặc Tác phẩm thính phòng — hoặc bản Chuyển soạn đa phong cách lớn cho nhánh Hiện đại). Áp dụng Reverse Chunking từ phần Cadenza / Đoạn Tái hiện cuối chương lùi về Phát triển và Trình bày: tập HS phần Piano solo ở 72-104 BPM (3x đúng), sau đó tập ghép HT với bản thu dàn nhạc hoặc metronome giữ chặt khung nhịp (vì trong hòa tấu không được tự ý rubato làm rớt đối tác)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện kỹ năng Nghe tín hiệu Hòa tấu (Ensemble Cue Listening): bật bản thu dàn nhạc/nhạc thính phòng ở những ô nhịp nghỉ (Tutti / Rest bars), tập đếm nhẩm chính xác số ô nghỉ và nghe tiếng kèn/đàn dây báo hiệu trước khi đến lượt Piano vào đàn."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho tác phẩm Liszt & Rachmaninoff (M20) trong Repertoire Vault ở tốc độ hòa nhạc."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-108",
+            "task": "Tập kỹ thuật Đệm Thính phòng tinh tế (Chamber Accompaniment Touch — giảm 50% Trọng lượng Cánh tay để làm nền nâng đỡ tiếng Violin/Cello/Ca sĩ mà không bị đục hay quá to) kết hợp chuyển nhanh sang vai trò Độc tấu nổi bật ở 68-108 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thực hành đọc trực tiếp phần Orchestral Reduction (đánh phần đệm của dàn nhạc bằng 2 tay để hiểu toàn bộ hòa âm nền hỗ trợ mình) hoặc đọc bản chuyển soạn đa phong cách (Jazz/Latin/Pop-Orchestral) ở 68 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập trung vào các đoạn đối đáp qua lại giữa Piano và Đối tác (Dialogue Passages trong Concerto / Thính phòng / Chuyển soạn đa phong cách). Áp dụng Reverse Chunking: tập HS những câu Piano chuyền bóng giai điệu cho Cello/Violin hoặc dàn nhạc ở 72-104 BPM (3x đúng), rồi ghép HT cùng bản thu nền (hoặc tập nhịp thở/ánh mắt cueing trước gương) ở 72-100 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành Giao tiếp Hình thể Hòa tấu (Ensemble Cueing): ngồi vào đàn tập cách hít vào nhẹ và gật đầu rất tinh tế đúng 1 phách trước khi vào nhịp chung ở các điểm chuyển tốc độ (Tempo transitions / Fermata) hoặc đổi phong cách (ví dụ chuyển từ Classical sang Swing/Bossa Nova nếu chọn nhánh Hiện đại)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập phần Cadenza / Đoạn kết Chương 1 tác phẩm quy mô lớn từ Ngày 1 ở tốc độ chuẩn."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-96",
+            "task": "Luyện tập điều chỉnh độ ngân và màu sắc âm thanh hòa quyện với nhạc cụ dây/hơi (hoặc giọng hát/dàn trống trong chuyển soạn hiện đại): tập các hợp âm rải mượt và đối âm giữ bè với Nửa Pedal sạch ở 60-96 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản nhạc Chương 2 (chương chậm đối thoại trữ tình) của Piano Concerto / Tác phẩm thính phòng hoặc phần chuyển giọng phức tạp trong bản Chuyển soạn đa phong cách ở 56 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Chương 2 tác phẩm quy mô lớn (hoặc phần Ballad/Reharmonization của dự án chuyển soạn). Áp dụng Reverse Chunking từ phần cuối chương lùi về đầu: tập HS độ cân bằng âm sắc nhẹ dịu khi nhường giai điệu cho nhạc cụ khác ở 56-72 BPM (3x đúng), rồi ghép HT cùng track hòa tấu/nhạc nền ở 56-68 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích Hòa âm Tương tác (hoặc Kỹ thuật Hòa âm lại — Reharmonization đa phong cách với tritone substitution, modal interchange nếu đi nhánh Hiện đại). Nghe bản thu chuyên nghiệp của tác phẩm đang tập và ghi chú 3 điểm đàn Piano cần nhường không gian tần số cho nhạc cụ khác."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Chương 1 tác phẩm hòa tấu / bản chuyển soạn từ Ngày 1-2."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-124",
+            "task": "Luyện tập tốc độ cao và sự chính xác nhịp phách tuyệt đối cho Chương 3 (Finale rộn ràng của Concerto/Thính phòng hoặc đoạn Groove phức tạp của Chuyển soạn đa phong cách) bằng Xoay Cẳng tay và chia cụm xung lực ở 84-124 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh 16 ô nhịp tổng phổ thính phòng 3-4 dòng hoặc phần đệm rút gọn dàn nhạc ở 72 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Chương 3 (Finale) tác phẩm quy mô lớn. Áp dụng Reverse Chunking từ đoạn Coda chạy đua tốc độ lùi về các câu đối đáp với dàn nhạc/ban nhạc: tập HS sạch từng cụm 4 ô ở 84-120 BPM (3x đúng), rồi ghép HT đồng bộ nhịp với metronome hoặc bản thu hòa tấu ở 88-116 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành bài tập 'Nhảy vào bất kỳ số ký hiệu tập luyện nào' (Rehearsal Letter Recovery — trong hòa tấu, nhạc trưởng thường yêu cầu đánh lại từ Chữ A, B, C hoặc ô 145): tự gọi ngẫu nhiên 1 điểm neo giữa bản tổng phổ và đánh ngay cùng bản thu không cần lấy đà."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Chương 2 tác phẩm hòa tấu / bản chuyển soạn từ Ngày 3, kiểm tra độ tinh tế khi chuyển vai trò đệm <-> solo."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-116",
+            "task": "Luyện chuyển đổi nhanh giữa 3 phong cách chạm phím (hòa nhạc vang rực ff -> thính phòng mềm mỏng pp -> nhịp điệu hiện đại chắc gọn) ở 80-116 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc rà soát lại tất cả các điểm vào bè (Entrance Cues) và thay đổi tốc độ trên toàn bộ 3 chương tác phẩm hòa tấu / dự án chuyển soạn."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập ghép nối liền mạch các chương của tác phẩm quy mô lớn (hoặc toàn bộ liên khúc chuyển soạn đa phong cách) cùng bản thu hòa tấu/dàn nhạc (hoặc đối tác thực tế nếu có). Dùng Reverse Chunking sửa ngay những điểm bị lệch nhịp so với dàn nhạc bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thu âm phần Piano chơi cùng bản thu dàn nhạc/nhạc nền, sau đó nghe lại đánh giá độ ăn khớp về nhịp độ (timing lock), độ cân bằng âm lượng (mix balance) và tính thống nhất về màu âm giữa Piano và tập thể."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho Liszt & Rachmaninoff (M20) và Mốc Ngày 3 cho Chương 3 của M21."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-112",
+            "task": "Khởi động kỹ thuật tổng hợp (tốc độ solo cắt xuyên dàn nhạc + chạm phím đệm thính phòng êm dịu + cueing nhịp thở) ở 76-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Ôn tập đọc tổng phổ rút gọn dàn nhạc hoặc sơ đồ chuyển soạn (Form & Cue Chart) cho toàn bộ tác phẩm M21."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy tổng duyệt tác phẩm quy mô lớn / hòa tấu / chuyển soạn đa phong cách từ đầu đến cuối với đầy đủ tín hiệu giao tiếp (Ensemble Cueing) và độ chính xác nhịp. Dùng Reverse Chunking củng cố lại 1-2 Rehearsal Letters hay bị khớp nhịp nhất bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Kiểm tra lại kỹ năng thích nghi tốc độ khi đối tác thay đổi nhẹ nhịp độ (Elastic Ensemble Listening): thử giảm hoặc tăng +/- 4 BPM phần đệm và điều chỉnh tay Piano khớp ngay trong 2 phách."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập toàn bộ các điểm chuyển chương và Cadenza trong M21 chuẩn bị chạy kiểm tra Ngày 7."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-112",
+            "task": "Khởi động làm ấm tay hòa tấu (3 phút vai/cổ tay + 7 phút chuyển trạng thái chạm phím Solo vs Đệm) ở 76-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử đọc trực tiếp 16 ô nhịp tổng phổ rút gọn dàn nhạc / thính phòng ở 68 BPM, đánh đúng cả phần Piano và phần bè nhạc cụ chính khi cần."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra hoàn chỉnh (ghi hình One-take) tác phẩm Piano Concerto / Nhạc thính phòng (chơi cùng track dàn nhạc hoặc đối tác) HOẶC bản Chuyển soạn đa phong cách chuyên nghiệp với độ ăn khớp nhịp chặt chẽ và <= 2 lỗi nhỏ. Nếu có đoạn lệch cue, áp dụng Reverse Chunking sửa HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự đánh giá bản ghi hình hòa tấu theo 3 tiêu chí: (1) Bắt tín hiệu vào bè chuẩn xác, (2) Cân bằng âm lượng đệm vs độc tấu hợp lý, (3) Xử lý thành thạo tại mọi Rehearsal Letters đạt >= 85%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Cập nhật tác phẩm Concerto / Thính phòng / Chuyển soạn đa phong cách của M21 vào Repertoire Vault với chu kỳ Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập chuyển đổi chạm phím Solo cắt xuyên dàn nhạc <-> Đệm thính phòng nhẹ nhàng (72-112 BPM).",
+        "READ": "5 phút: Đọc tổng phổ rút gọn dàn nhạc / thính phòng theo dòng Cue của nhạc cụ khác.",
+        "REP": "15 phút: Tập trung 1 đoạn đối đáp hoặc Cadenza theo Reverse Chunking (8 phút HS + 7 phút HT khớp bản thu dàn nhạc).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 thực hành đếm ô nghỉ & Cueing bằng nhịp thở; Ngày 2, 4, 6 kiểm tra nhảy vào Rehearsal Letters ngẫu nhiên."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động chuyển màu chạm phím hòa tấu.",
+        "READ": "5 phút: Thị tấu 12 ô tổng phổ rút gọn.",
+        "REP": "10 phút: Chạy 1 chương Concerto/Thính phòng hoặc trọn vẹn bản Chuyển soạn đa phong cách.",
+        "THEORY_EAR": "5 phút: Nghe thu âm đánh giá timing lock & mix balance.",
+        "REVIEW": "5 phút: Ôn Liszt/Rachmaninoff (M20) trong Repertoire Vault."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Luyện âm thanh độc tấu cắt xuyên dàn nhạc (6 phút) + chạm phím đệm thính phòng tinh tế & nhảy Rehearsal Letters (7 phút) + 2 phút nghỉ thả lỏng.",
+        "READ": "10 phút: Đọc thị tấu tổng phổ rút gọn dàn nhạc (Orchestral Reduction) và phân tích đường vào của các nhạc cụ.",
+        "REP": "40 phút: Tập sâu toàn bộ các chương tác phẩm Concerto / Thính phòng / Chuyển soạn đa phong cách bằng Reverse Chunking (20 phút HS/HT chuẩn nốt + 20 phút chạy cùng track dàn nhạc hoặc đối tác), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Tập phản xạ Ensemble Cueing qua gương + thu âm phân tích cân bằng tần số giữa Piano và tập thể.",
+        "REVIEW": "10 phút: Ôn kho bài M20 (5 phút) và các điểm chuyển chương của M21 (5 phút) theo Spaced Repetition."
+      }
+    }
+  },
+  "stage_5_execution_notes": {
+    "pro_biomechanics_and_sustainability": [
+      "Ở Giai đoạn 5 (M20-M24), cường độ cơ học của Liszt Transcendental Etudes và Rachmaninoff Etudes-Tableaux/Preludes rất lớn. Tuyệt đối không dùng lực cổ tay khóa cứng để đánh hợp âm dày; phải huy động Trọng lượng Cánh tay kết hợp lực đẩy vững từ cơ lưng trên (latissimus/core) và giải phóng cơ tức thì ngay sau khi phím chạm đáy.",
+      "Với M20, bắt buộc giữ quy tắc nghỉ 2 phút sau mỗi 10 phút tập đoạn kỹ thuật cường độ cao; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì ở cẳng tay.",
+      "Với M21 (Hòa tấu / Chuyển soạn), rèn kỹ năng vừa chơi vừa ngẩng mắt nhìn điểm vào bè của đối tác (hoặc nghe track nền khi thu âm/chuyển soạn) mà không bị khựng tay.",
+      "Với M22 (Heinrich Neuhaus – The Art of Piano Playing), tập trung điều chỉnh tốc độ hạ phím (key-descent speed) và độ sâu pedal để tạo ra tiếng đàn 'hát' (singing tone) trên mọi loại đàn lạ.",
+      "Với M23-M24, phân bổ thời gian luyện tập như một nghệ sĩ/chuyên gia thực thụ: cân bằng giữa chuẩn bị chương trình 60 phút (hoặc dự án album) với bảo trì sức khỏe cơ xương khớp dài hạn."
+    ],
+    "spaced_repetition_vault_flow": "Toàn bộ kho tác phẩm trọng điểm từ GATE_0 đến GATE_4 được quản lý tập trung trong Repertoire Vault với chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30, đồng thời nạp toàn bộ danh mục 60 phút của M20-M24 để duy trì trạng thái sẵn sàng biểu diễn bất kỳ lúc nào."
+  },
+  "glossary_first_use_vietnamese": {
+    "Concert Virtuosity (Kỹ thuật Hòa nhạc Đỉnh cao)": "Năng lực xử lý các bài toán cơ học khắc nghiệt nhất của Liszt và Rachmaninoff (hợp âm dày nhiều tầng, quãng nhảy cực rộng, chuỗi liên ba/liên sáu tốc độ cao) gắn liền với biểu đạt cảm xúc mãnh liệt mà vẫn an toàn tuyệt đối cho gân khớp.",
+    "Orchestral Reduction (Tổng phổ rút gọn Dàn nhạc)": "Bản chuyển soạn phần đệm của cả dàn nhạc giao hưởng lên 2 khuông đàn piano để nghệ sĩ đọc hiểu đường dây nhạc cụ và tập hòa tấu Concerto.",
+    "Ensemble Cueing (Bắt tín hiệu Hòa tấu)": "Kỹ năng giao tiếp bằng hơi thở, chuyển động vai/đầu nhẹ và lắng nghe chéo để khớp nhịp chính xác với dàn nhạc dây, nhạc cụ độc tấu khác hoặc nhạc trưởng.",
+    "Acoustic Calibration (Hiệu chỉnh Âm học Tại chỗ)": "Quy trình thử đàn 10–15 phút trên một cây đàn cơ/hòa nhạc hoàn toàn lạ để đánh giá độ nặng búa (action weight), độ nảy phím, độ sâu của pedal và độ vang dội âm học (reverberation) của khán phòng.",
+    "Overtones / Acoustic Resonance (Hòa âm bội / Cộng hưởng Âm học)": "Những tầng âm sắc tinh tế ngân vang tự nhiên của dây đàn theo nguyên lý Heinrich Neuhaus – The Art of Piano Playing giúp tiếng đàn có chiều sâu và độ ngân như giọng hát.",
+    "Interpretive Signature (Bản sắc Nghệ thuật Cá nhân)": "Cách xử lý nhịp thở, phân tầng âm thanh và màu sắc riêng biệt nhưng vẫn tôn trọng tuyệt đối văn bản của tác giả.",
+    "Diagnostic Pedagogy (Sư phạm Chẩn đoán Cơ học)": "Kỹ năng quan sát nhanh tư thế vai, cổ tay, góc khuỷu tay và lắng nghe âm sắc của học viên để chỉ ra gốc rễ lỗi kỹ thuật thay vì sửa lỗi ngọn.",
+    "Capstone Project (Đồ án Tốt nghiệp Chuyên nghiệp)": "Dự án nghệ thuật quy mô lớn cuối khóa (một buổi độc tấu công khai 60 phút hoặc một album/dự án âm nhạc phát hành đạt chuẩn thương mại) do hội đồng nghệ sĩ hoặc thị trường nghiệm thu."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn Hòa tấu / Chuyển soạn Chuyên nghiệp",
+      "threshold": "Trình diễn hoàn chỉnh 1 chương Piano Concerto (cùng Piano 2/đệm) hoặc 1 chương Nhạc thính phòng (cùng bạn diễn) HOẶC 1 tổ khúc Chuyển soạn Đa phong cách hoàn chỉnh với <= 2 lỗi và phối hợp nhịp ăn ý."
+    },
+    {
+      "metric": "Đọc Tổng phổ 3 Khuông & Cueing",
+      "threshold": "Thực hiện chính xác 100% các tín hiệu bắt nhịp (breathing cue, visual cue, aural cue) và cân bằng âm lượng không lấn át đối tác."
+    },
+    {
+      "metric": "Bản thu Phân tích Âm lượng Hòa tấu",
+      "threshold": "Bản thu từ vị trí khán giả đạt cân bằng hài hòa giữa Piano và đối tác/các lớp hòa âm."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 6 (Liszt/Rachmaninoff an toàn cơ học M20; Concerto/Chamber & chuyển soạn đa phong cách M21; triết lý âm thanh Neuhaus & hiệu chuẩn đại dương cầm M22; 3 nhánh nghề nghiệp M23; Capstone 60 phút / Album M24)."
+  }
+}

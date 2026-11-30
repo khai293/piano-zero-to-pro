@@ -1,0 +1,581 @@
+{
+  "module_id": "M08",
+  "stage_id": "STAGE_2",
+  "title": "Chinh phục 12 Giọng & Hợp âm rải (Arpeggios)",
+  "abrsm_equivalent": "Grade 3-5",
+  "estimated_weeks": 12,
+  "canonical_sources": [
+    {
+      "book_title": "Czerny Op. 849",
+      "section": "Bài 1-15"
+    },
+    {
+      "book_title": "Hanon – The Virtuoso Pianist",
+      "section": "Bài 1-10 (BẮT BUỘC tập chậm, áp dụng xoay cẳng tay và biến tấu tiết tấu)"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 25,
+    "read": 15,
+    "theory": 15,
+    "ear": 10,
+    "rep": 35
+  },
+  "learning_outcomes": {
+    "tech": "Chạy thông thạo toàn bộ 12 gam trưởng (Major scales) và 12 gam thứ (Minor scales) song song 2 tay, độ dài 2 quãng tám (octaves) ở 96 BPM; thực hiện mượt mà hợp âm rải (arpeggios — đánh lần lượt từng nốt của hợp âm từ dưới lên rồi đi xuống qua 2 quãng tám) của cả 12 giọng ở 80 BPM bằng Luật Xoay Cẳng tay (Taubman Forearm Rotation) và dịch chuyển cánh tay ngang không giật cổ tay.",
+    "read": "Nhận diện ngay lập tức mọi hóa biểu (key signatures) từ 0 đến 6 dấu thăng/giáng trong Vòng bậc 5 (Circle of Fifths); đọc trực tiếp các chuỗi chạy gam và hợp âm rải dài trong Czerny Op. 849 Bài 1–15 theo mẫu hình khối thay vì đọc rời từng nốt.",
+    "theory": "Thuộc lòng quy luật Vòng bậc 5 (Circle of Fifths — sơ đồ sắp xếp 12 giọng theo chiều kim đồng hồ cách nhau quãng 5 đúng để nhớ thứ tự dấu thăng F-C-G-D-A-E-B và dấu giáng B-E-A-D-G-C-F), công thức số ngón nhóm phím trắng vs phím đen (nhóm B/F#/Db), và cấu tạo hợp âm rải 3 nốt qua 2 quãng tám.",
+    "ear": "Nghe và nhận biết chính xác các âm nền của hợp âm rải trưởng/thứ (gốc – bậc 3 – bậc 5 – quãng 8), tự phát hiện lỗi sai nửa cung ở các giọng nhiều dấu hóa (như Si trưởng 5# hay Rê giáng trưởng 5b).",
+    "rep": "Hoàn thành tối thiểu 4 bài luyện kỹ thuật chọn lọc từ Czerny Op. 849 (trọng tâm Bài 1 và Bài 8/14) cùng trọn bộ Hanon Bài 1–10 ở tốc độ kiểm soát an toàn (60–84 BPM với biến tấu tiết tấu và xoay cẳng tay), cổ tay hoàn toàn mềm dẻo."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–3",
+      "theme": "Vòng bậc 5 (Nhánh Dấu thăng: C, G, D, A, E, B) & Nền tảng Hanon An toàn",
+      "focus_by_pillar": {
+        "TECH": "Tập Hanon Bài 1–3 ở tốc độ chậm 60–68 BPM áp dụng triệt để Taubman Forearm Rotation (xoay cẳng tay từng nốt) và biến tấu tiết tấu (dài–ngắn, ngắn–dài); chạy gam & hợp âm rải 2 quãng tám các giọng C, G, D, A, E, B trưởng ở 72–84 BPM (lưu ý giọng Si trưởng B Major cực êm tay do 3 ngón dài nằm trên cụm 3 phím đen).",
+        "READ": "Luyện đọc nhanh hóa biểu 1# đến 5#; tập đọc Czerny Op. 849 Bài 1–5 theo nhóm 4 nốt móc kép.",
+        "THEORY": "Xây dựng nửa bên phải của Vòng bậc 5 (thuận chiều kim đồng hồ: C -> G -> D -> A -> E -> B -> F#, mỗi bước cộng thêm 1 dấu thăng theo thứ tự Fa-Do-Sol-Re-La-Mi-Si).",
+        "EAR": "Nghe kiểm tra hợp âm rải 2 quãng tám (1-3-5-8-3-5-8) ở các giọng thăng, hát nhẩm nốt gốc và bậc 5 khi chuyển quãng tám.",
+        "REP": "Mổ xẻ Czerny Op. 849 Bài 1 (chạy thang âm kết hợp bước chuyển quãng tám) bằng Reverse Chunking và HS trước HT ở 64 -> 84 BPM."
+      },
+      "week_milestone": "Thuộc lòng 6 giọng thăng đầu Vòng bậc 5; chạy 6 gam trưởng (C, G, D, A, E, B) 2 tay 2 quãng tám ở 84 BPM và Hanon 1–3 không mỏi cổ tay."
+    },
+    {
+      "week_range": "Tuần 4–6",
+      "theme": "Vòng bậc 5 (Nhánh Dấu giáng: F, Bb, Eb, Ab, Db, Gb) & Hợp âm Rải 2 Quãng tám",
+      "focus_by_pillar": {
+        "TECH": "Tập Hanon Bài 4–6 ở 64–72 BPM với biến tấu nhịp chấm dôi và nhóm xung lực; chạy gam & hợp âm rải 2 quãng tám các giọng giáng (F, Bb, Eb, Ab, Db, Gb) áp dụng quy luật ngón cái chỉ bấm phím trắng để tay chuyển vị trí cực mượt.",
+        "READ": "Đọc mượt hóa biểu 1b đến 6b; đọc Czerny Op. 849 Bài 6–10 nhận diện các chuỗi hợp âm rải đảo thế.",
+        "THEORY": "Hoàn thiện nửa bên trái của Vòng bậc 5 (ngược chiều kim đồng hồ: C -> F -> Bb -> Eb -> Ab -> Db -> Gb, thứ tự dấu giáng ngược lại Si-Mi-La-Re-Sol-Do-Fa) và nhận diện trùng âm (enharmonic: F# = Gb).",
+        "EAR": "Nghe phân biệt màu sắc trầm ấm của các giọng giáng nhiều phím đen và kiểm tra độ đều từng nốt trong hợp âm rải.",
+        "REP": "Tập hoàn chỉnh Czerny Op. 849 Bài 6 và khởi công Bài 8 (mẫu hợp âm rải nối tiếp hai tay) theo Reverse Chunking ở 60 -> 80 BPM."
+      },
+      "week_milestone": "Thuộc toàn bộ Vòng bậc 5 (12 giọng trưởng); chạy được đủ 12 gam trưởng 2 quãng tám ở 88 BPM và hợp âm rải cơ bản ở 72 BPM."
+    },
+    {
+      "week_range": "Tuần 7–9",
+      "theme": "12 Gam Thứ (Song song & Hòa thanh) & Hanon Bài 7–10",
+      "focus_by_pillar": {
+        "TECH": "Mở rộng sang 12 gam thứ hòa thanh/giai điệu 2 quãng tám (bắt đầu từ cặp dễ Am, Em, Dm, Bm, F#m, C#m rồi đến Gm, Cm, Fm, Bbm, Ebm, Abm) ở 76–88 BPM; tập Hanon Bài 7–10 chậm 68–76 BPM có xoay cẳng tay rõ nét cho ngón 3-4-5.",
+        "READ": "Đọc Czerny Op. 849 Bài 11–13, nhận biết nhanh dấu hóa bất thường bậc 6–7 trong giọng thứ.",
+        "THEORY": "Ghép nối 12 giọng thứ song song vào vòng tròn bên trong của Vòng bậc 5 (cách giọng trưởng tương ứng 3 nửa cung đi xuống) và phân tích công thức số ngón hợp âm rải thứ.",
+        "EAR": "Nghe 10 hợp âm rải 2 quãng tám ngẫu nhiên (trưởng hoặc thứ) và nhận diện chính xác tính chất trưởng/thứ ngay từ 3 nốt đầu tiên.",
+        "REP": "Hoàn thiện Czerny Op. 849 Bài 8 và bắt đầu mổ xẻ Bài 14 (kết hợp chạy gam nhanh và hợp âm rải đối đáp) ở 64 -> 84 BPM."
+      },
+      "week_milestone": "Hoàn thành Hanon Bài 1–10 ở tốc độ kiểm soát an toàn; chạy trôi chảy 12 gam thứ và hợp âm rải 2 quãng tám."
+    },
+    {
+      "week_range": "Tuần 10–12",
+      "theme": "Bứt phá Tốc độ Chuẩn GATE_2 (96 BPM Gam / 80 BPM Arpeggio)",
+      "focus_by_pillar": {
+        "TECH": "Đưa toàn bộ 12 gam trưởng (2 tay, 2 quãng tám) lên chuẩn 96 BPM và 12 hợp âm rải tương ứng lên chuẩn 80 BPM (đánh 4 nốt/phách hoặc 2 nốt/phách ổn định theo Luật 3x, không gồng cẳng tay khi qua ngón cái).",
+        "READ": "Đọc thị tấu Grade 2–3 (trích đoạn 8–12 ô nhịp có tối đa 3 dấu thăng/giáng) giữ đều nhịp ở 76 BPM.",
+        "THEORY": "Tổng ôn Vòng bậc 5: vẽ lại hoàn chỉnh sơ đồ 12 giọng trưởng + 12 giọng thứ song song từ trí nhớ trong dưới 2 phút.",
+        "EAR": "Tự thu âm chuỗi chạy 12 gam trưởng và 12 hợp âm rải để kiểm tra độ tròn đều giữa ngón cái, ngón 3–4 và không có tiếng 'bụp' khi luồn ngón.",
+        "REP": "Hoàn thiện Czerny Op. 849 Bài 14–15 đạt tốc độ 88–96 BPM với <= 2 lỗi theo Luật 3 lần đúng liên tiếp."
+      },
+      "week_milestone": "Đạt trọn vẹn chuẩn kỹ thuật GATE_2: 12 gam trưởng 2 tay 2 quãng tám ở 96 BPM và hợp âm rải ở 80 BPM."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Luật Chống Viêm Gân cho Hanon Bài 1–10 (Cực kỳ quan trọng): Trong quá khứ, nhiều người tự tập Hanon theo kiểu 'nhấc cao ngón hết cỡ rồi nện mạnh xuống phím với cổ tay giữ bất động' — đây là nguyên nhân số 1 gây viêm gân cẳng tay. Khi tập Hanon Bài 1–10 ở M08, BẮT BUỘC giữ tốc độ chậm vừa phải (60–80 BPM), áp dụng 100% Taubman Forearm Rotation (mỗi nốt đi kèm một độ xoay cẳng tay cực nhỏ qua lại quanh trục khuỷu tay như vặn nhẹ nắm đấm cửa, ngón tay cong tự nhiên không nhấc cao quá mặt phím) và luôn tập kèm 3 biến tấu tiết tấu (Dài-Ngắn, Ngắn-Dài, và nhóm 4 nốt nghỉ 1 phách ở đầu nhóm để xả cơ). 2) Cơ học Hợp âm Rải 2 Quãng tám (Arpeggios): Tuyệt đối không giữ ngón 1 hoặc ngón 2 ghì trên phím cũ để cố banh căng bàn tay với tới quãng 8 tiếp theo! Ngay khi bấm xong một nốt, buông thả lỏng ngón cũ để cả bàn tay và cánh tay tịnh tiến ngang theo hình vòng cung mềm mại (Forearm Rotation + Lateral Shift) đưa ngón mới vào đúng vị trí rơi thẳng xuống phím.",
+    "safety_warning": "CẢNH BÁO CHỐNG VIÊM GÂN BẮT BUỘC (TENDINITIS PREVENTION): Hanon Bài 1–10, Czerny Op. 849 và hợp âm rải 2 quãng tám đòi hỏi sự chuyển động lặp lại liên tục và độ mở bàn tay rộng. BẮT BUỘC đặt đồng hồ hẹn giờ nghỉ ngơi 2 phút sau MỖI 10 phút tập trung tập Hanon/gam/arpeggio; đứng lên thả lỏng hoàn toàn hai tay xuôi theo thân người. Nếu xuất hiện BẤT KỲ dấu hiệu đau nhói, nóng rát ở cổ tay/cẳng tay hoặc tê bì đầu ngón tay, PHẢI DỪNG TẬP NGAY LẬP TỨC trong ngày hôm đó, tuyệt đối không 'cố đánh cho xong'.",
+    "posture_checklist": [
+      "Cẳng tay tịnh tiến ngang linh hoạt qua suốt 2 quãng tám; thân người hơi nghiêng nhẹ theo hướng chạy gam/arpeggio để tay không bị với.",
+      "Khi tập Hanon Bài 1–10, các ngón không đánh giữ sát mặt phím, hoàn toàn không nhấc cao ngón hay khóa cứng cổ tay.",
+      "Khi luồn ngón cái trong hợp âm rải, không vặn khuỷu tay ra ngoài hay gãy góc cổ tay.",
+      "Áp dụng quy tắc nghỉ 2 phút sau mỗi 10 phút tập kỹ thuật cường độ cao."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và lặp lại ngay trước mỗi lượt chạy Hanon, hợp âm rải 2 quãng tám hoặc Czerny Op. 849.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai hoàn toàn tự nhiên; không nhún vai khi kéo cánh tay sang hai đầu bàn phím trong gam 2 quãng tám hoặc hợp âm rải."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay di chuyển tự do theo chiều ngang của đàn để dẫn bàn tay luôn nằm thẳng hàng với phím đang bấm; dùng Xoay Cẳng tay (Forearm Rotation) thay cho lực ngón."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay mềm dẻo, không khóa cứng khi đánh Alberti bass hay Hanon; giữ thẳng trục cẳng tay – mu bàn tay khi luồn ngón cái qua hợp âm rải."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Giữ vòm bàn tay cong tự nhiên, không ép thẳng căng ngón tay hoặc nhấc ngón cao hết cỡ rồi đập xuống phím."
+        },
+        {
+          "body_part": "Cảnh báo Viêm gân & Nghỉ 2 phút (Tendinitis Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập Hanon, Czerny Op. 849 hoặc hợp âm rải; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Vòng bậc 5 (Circle of Fifths — 'Mặt đồng hồ 12 giờ' của Âm nhạc)**: Thay vì học thuộc lòng 12 giọng một cách rời rạc, hãy hình dung 12 giọng xếp thành vòng tròn như mặt đồng hồ:\n   - Tại vị trí **12 giờ** là **Đô trưởng (C Major)** và **La thứ song song (A minor)** — 0 dấu thăng, 0 dấu giáng.\n   - Khi đi **theo chiều kim đồng hồ** mỗi bước nhảy lên một **Quãng 5 đúng (Perfect 5th — 7 nửa cung)**, ta thêm đúng **1 dấu thăng (`#`)**: 1 giờ = **G** (`1#`: `F#`), 2 giờ = **D** (`2#`: `F#, C#`), 3 giờ = **A** (`3#`: `F#, C#, G#`), 4 giờ = **E** (`4#`: `F#, C#, G#, D#`), 5 giờ = **B** (`5#`: `F#, C#, G#, D#, A#`), 6 giờ = **F#** (`6#`: thêm `E#`, chính là phím trắng F!). Thứ tự xuất hiện dấu thăng luôn cố định: **`F - C - G - D - A - E - B`**.\n   - Khi đi **ngược chiều kim đồng hồ** mỗi bước nhảy xuống một **Quãng 5 đúng** (hoặc lên Quãng 4 đúng), ta thêm đúng **1 dấu giáng (`b`)**: 11 giờ = **F** (`1b`: `Bb`), 10 giờ = **Bb** (`2b`: `Bb, Eb`), 9 giờ = **Eb** (`3b`: `Bb, Eb, Ab`), 8 giờ = **Ab** (`4b`: `Bb, Eb, Ab, Db`), 7 giờ = **Db** (`5b`: `Bb, Eb, Ab, Db, Gb`), 6 giờ = **Gb** (`6b`: thêm `Cb`, chính là phím trắng B!). Thứ tự xuất hiện dấu giáng luôn ngược lại: **`B - E - A - D - G - C - F`**. Tại vị trí 6 giờ, `F#` và `Gb` là hai tên gọi khác nhau của cùng một phím đàn (**Giọng đồng âm khác tên / Enharmonic keys**).\n   - Mỗi giọng Trưởng luôn đi kèm một **Giọng Thứ song song (Relative Minor)** dùng chung hóa biểu, nằm thấp hơn chủ âm Trưởng đúng 3 nửa cung (bậc 6 của gam Trưởng): `C/Am`, `G/Em`, `D/Bm`, `A/F#m`, `E/C#m`, `B/G#m`, `F#/D#m`, `F/Dm`, `Bb/Gm`, `Eb/Cm`, `Ab/Fm`, `Db/Bbm`.\n2) **Hợp âm rải 2 quãng tám (2-Octave Arpeggios) & Luật Xoay Cẳng tay (Taubman Forearm Rotation)**: Hợp âm rải là việc đánh lần lượt từng nốt của hợp âm (`Bậc 1 - Bậc 3 - Bậc 5 - Bậc 8`) trải dài qua 2 quãng tám (`C4-E4-G4-C5-E5-G5-C6`). Vì khoảng cách giữa các nốt rộng hơn gam, **tuyệt đối không khóa cứng cổ tay rồi cố banh căng các ngón tay** — làm vậy sẽ gây viêm gân! Thay vào đó, ta dùng chuyển động **Xoay Cẳng tay (Forearm Rotation)** giống như xoay nắm đấm cửa theo hướng từng ngón, đưa cả bàn tay di chuyển theo ngón đang bấm để ngón tay luôn ở trạng thái thoải mái tự nhiên.\n3) **Biến tấu tiết tấu (Rhythmic Variations) cho Hanon 1–10 & Czerny Op. 849**: Tập chậm kết hợp thay đổi nhịp điệu (dài–ngắn, ngắn–dài, chùm 3, chùm 4) giúp não bộ kiểm soát từng điểm chuyển ngón và làm tiếng đàn đều đặn tuyệt đối mà không cần chạy nhanh mù quáng. **Cảnh báo an toàn bắt buộc:** Nghỉ giải lao ít nhất **2 phút sau mỗi 10 phút** tập *Hanon*, gam hoặc hợp âm rải; dừng tập ngay lập tức nếu thấy căng tức, đau nhói hoặc tê bì vùng cẳng tay/cổ tay.",
+    "why_it_matters": "Người chơi dừng lại ở trình độ sơ cấp thường chỉ dám chơi các bài 'ít dấu hóa' (Đô, Sol, Fa trưởng) và luống cuống khi gặp bài có 3–5 dấu thăng/giáng. Thuộc Vòng bậc 5 giúp bạn nhìn hóa biểu là nhận ra ngay giọng chính trong 1 giây, đồng thời hiểu Hợp âm rải qua Luật Xoay Cẳng tay giúp tay vươn qua 2 quãng tám nhẹ nhàng ở tốc độ 80–96 BPM (`GATE_2`) mà không bao giờ bị chấn thương gân.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Xoay Vòng bậc 5 + Xoay Cẳng tay trên Hợp âm rải 2 quãng tám — nghỉ 2 phút nếu thấy mỏi):\n- Phút 1 (Đi bộ theo Vòng bậc 5 — Nhánh Thăng): Dùng tay phải bấm hợp âm 3 nốt thế gốc + đọc to tên giọng và số dấu thăng theo chiều kim đồng hồ: `C (0#)` -> `G (1# F#)` -> `D (2# F# C#)` -> `A (3# F# C# G#)` -> `E (4#)` -> `B (5#)` -> `F# (6#)`. Chú ý thả lỏng vai sau mỗi lần chuyển.\n- Phút 2 (Đi bộ theo Vòng bậc 5 — Nhánh Giáng): Bắt đầu lại từ `C (0b)` đi ngược chiều kim đồng hồ: `F (1b Bb)` -> `Bb (2b Bb Eb)` -> `Eb (3b Bb Eb Ab)` -> `Ab (4b)` -> `Db (5b)` -> `Gb (6b)`.\n- Phút 3 (Hợp âm rải 2 quãng tám với Xoay Cẳng tay — Taubman Rotation): Chọn hợp âm Rê trưởng (`D - F# - A`) hoặc Đô trưởng (`C - E - G`). Bắt đầu từ `D4` (ngón 1) -> `F#4` (ngón 2) -> `A4` (ngón 3) -> xoay nhẹ cẳng tay đưa ngón cái sang `D5` (tuyệt đối không vặn gãy cổ tay) -> `F#5` (ngón 2) -> `A5` (ngón 3) -> `D6` (ngón 5), rồi xoay ngược lại đi xuống ở 60 BPM.\n- Phút 4 (Biến tấu tiết tấu trên *Hanon* Bài 1): Tập riêng tay phải trong 1 quãng tám theo mẫu `Dài - Ngắn` (nốt 1 giữ dài gấp 3 lần nốt 2, giúp ngón tay tiếp theo kịp di chuyển và thư giãn trước khi bấm), rồi đổi sang mẫu `Ngắn - Dài`.\n- Phút 5 (Chuyển nhanh giữa Giọng Trưởng và Giọng Thứ song song): Bấm gam 5 ngón rồi hợp âm rải 1 quãng tám của cặp `A Major` (`A - C# - E`) và `F# minor` (`F# - A - C#`), kế tiếp là `Eb Major` (`Eb - G - Bb`) và `C minor` (`C - Eb - G`), nghe rõ sự gắn kết khi dùng chung hóa biểu.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu): Tập biến tấu tiết tấu (Dài–Ngắn, Ngắn–Dài, Nhấn trọng âm chùm 4) cho Hanon 1–10 & Czerny Op. 849",
+        "instructions": "Bật metronome 68 BPM (mỗi tiếng gõ là 1 phách). Thay vì đánh đều tăm tắp dễ bị trượt nhịp và căng tay, hãy vỗ tay trước rồi áp dụng ngay lên 2 ô nhịp đầu của *Hanon* Bài 1 hoặc *Czerny Op. 849* Bài 1 qua 3 biến tấu:\n- **Biến tấu A (Dài – Ngắn / Dotted rhythm):** Chia mỗi phách làm cặp `3/4 + 1/4`: nốt đầu giữ dài (`1 - e - &`), nốt sau lướt nhanh tới phách kế tiếp (`a`). Miệng đếm: `DAÀI-ngắn | DAÀI-ngắn | DAÀI-ngắn | DAÀI-ngắn`.\n- **Biến tấu B (Ngắn – Dài / Lombardic rhythm):** Đảo ngược lại — nốt đầu lướt thật nhẹ tới nốt thứ hai giữ dài (`ngắn-DAÀI | ngắn-DAÀI`), tạo điểm nghỉ thả lỏng cổ tay ở nốt dài.\n- **Biến tấu C (Chùm 4 đều nhấn nhẹ phách 1 và 3):** Chơi đều 4 nốt trong 1 phách nhưng dùng trọng lượng cánh tay nhấn nhẹ vào nốt đầu mỗi nhóm 4 để tai kiểm soát độ đều tuyệt đối.",
+        "self_check_answer": "Cách tự chấm: Thu âm lượt chơi *Hanon* Bài 1 (tách từng tay HS trước) với Biến tấu A, Biến tấu B rồi quay lại Biến tấu C (4 nốt đều). Khi nghe lại: (1) Ở Biến tấu A và B, các nốt ngắn phải gọn nhẹ tuyệt đối, không bị vướng ngón hay giật âm lượng; (2) Khi quay lại đánh đều 4 nốt/phách ở Biến tấu C, các nốt nghe tròn đều như chuỗi hạt (*evenness*) và không bị nhanh dần. Sau 10 phút tập biến tấu, bắt buộc nghỉ tay 2 phút."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Vòng bậc 5 & Hợp âm rải 2 quãng tám): Nghe phân biệt hướng chuyển giọng và chất giọng Trưởng/Thứ",
+        "instructions": "Phần A — Nghe chuyển động theo Vòng bậc 5 (từ chủ âm Đô trưởng `C - E - G`):\n- Nhắm mắt, chơi hợp âm `C Major` (4 phách) làm gốc, sau đó bấm một trong hai hướng chuyển giọng gần nhất trên Vòng bậc 5:\n  + Đi lên 1 bước kim đồng hồ (sang `G Major` = `G - B - D`): âm thanh sáng bừng lên, mở ra phía trước.\n  + Đi ngược 1 bước kim đồng hồ (sang `F Major` = `F - A - C`): âm thanh ấm áp, lắng rộng ra.\nNghe 4 cặp chuyển từ `C`: (1) `C -> G`; (2) `C -> F`; (3) `C -> Am` (về Thứ song song); (4) `C -> Cm` (về Thứ cùng tên — Parallel minor).\nPhần B — Nhận diện Hợp âm rải 2 quãng tám Trưởng vs Thứ ở các giọng nhiều dấu hóa:\nNhờ bạn bấm hoặc nhắm mắt bấm rải 2 quãng tám đi lên (`1-3-5-8-3-5-8`) cho 4 hợp âm sau và gọi tên chất giọng (Trưởng hay Thứ):\n(5) `Eb - G - Bb - Eb...` | (6) `F# - A - C# - F#...` | (7) `B - D# - F# - B...` | (8) `Bb - Db - F - Bb...`.",
+        "self_check_answer": "Đáp án chuẩn 8 câu:\n1) `C -> G`: Chuyển lên Át âm (thuận chiều Vòng bậc 5 — sáng hơn).\n2) `C -> F`: Chuyển sang Hạ át (ngược chiều Vòng bậc 5 — ấm mở).\n3) `C -> Am`: Chuyển sang **Thứ song song (Relative minor)** — chỉ đổi 1 nốt trên cùng (`G` lên `A`), giữ chung 2 nốt `C, E` nên chuyển rất êm.\n4) `C -> Cm`: Chuyển sang **Thứ cùng tên (Parallel minor)** — hạ nốt giữa `E` xuống `Eb`, tạo cảm giác đổi màu đột ngột trầm xuống.\n5) `Eb - G - Bb`: **Mi giáng trưởng (Eb Major)**.\n6) `F# - A - C#`: **Fa thăng thứ (F# minor)**.\n7) `B - D# - F#`: **Si trưởng (B Major)**.\n8) `Bb - Db - F`: **Si giáng thứ (Bb minor)**.\nNgưỡng đạt: Nhận diện chính xác >= 7/8 câu (>= 87.5%)."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M08): Vòng bậc 5, Hóa biểu 12 giọng & An toàn Hợp âm rải",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra (không mở bảng Vòng bậc 5):\n1. Giọng **La trưởng (A Major)** có mấy dấu thăng, và là những nốt nào?\n2. Giọng **Mi giáng trưởng (Eb Major)** có mấy dấu giáng, và là những nốt nào?\n3. Nếu một bản nhạc có hóa biểu gồm **4 dấu thăng (`F#, C#, G#, D#`)**, đó có thể là hai giọng nào (Trưởng và Thứ song song)?\n4. Nếu một bản nhạc có hóa biểu gồm **2 dấu giáng (`Bb, Eb`)**, đó có thể là hai giọng nào (Trưởng và Thứ song song)?\n5. Liệt kê 3 nốt của hợp âm rải **Si trưởng (B Major)** và 3 nốt của hợp âm rải **Đô thăng thứ (C# minor)**.\n6. Giọng đồng âm khác tên (*Enharmonic*) với **Rê giáng trưởng (Db Major — 5 dấu giáng)** là giọng Trưởng nào bên nhánh thăng?\n7. Theo *Luật Xoay Cẳng tay (Taubman)*, khi chạy hợp âm rải 2 quãng tám, cánh tay và cổ tay phải di chuyển như thế nào tại điểm chuyển ngón cái dưới ngón 3/ngón 4?\n8. Quy định an toàn chống viêm gân khi tập *Hanon* 1–10 hoặc hợp âm rải tốc độ là gì?\n9. Trong *Czerny Op. 849*, mục tiêu tốc độ gam trưởng 2 tay 2 quãng tám để qua `GATE_2` là bao nhiêu BPM, và hợp âm rải là bao nhiêu BPM?\n10. Thực hành kiểm chứng trên đàn: Nhắm mắt tìm và rải đúng 1 lượt 2 quãng tám các hợp âm **D Major**, **F minor**, **Ab Major** ở 60 BPM không khóa cổ tay.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%):\n1. **3 dấu thăng**: `F#, C#, G#`.\n2. **3 dấu giáng**: `Bb, Eb, Ab`.\n3. **Mi trưởng (E Major)** hoặc **Đô thăng thứ (C# minor)**.\n4. **Si giáng trưởng (Bb Major)** hoặc **Sol thứ (G minor)**.\n5. B Major = **`B - D# - F#`**; C# minor = **`C# - E - G#`**.\n6. **Đô thăng trưởng (C# Major — 7 dấu thăng)** (mở rộng: 6 giờ trên vòng tròn chuẩn là `F# Major (6#) / Gb Major (6b)`, còn `Db (5b)` trùng phím với `C# (7#)`).\n7. Dùng **Xoay cẳng tay (Forearm Rotation)** xoay nhẹ trục khuỷu tay như vặn nắm cửa kết hợp dịch chuyển cả cánh tay theo ngón cái, **không vặn gập cổ tay sang ngang và không banh căng ngón tay**.\n8. Bắt buộc **nghỉ 2 phút sau mỗi 10 phút tập** và **dừng ngay lập tức** nếu cảm thấy đau nhói, nóng rát hoặc tê bì ở cẳng tay/cổ tay.\n9. **96 BPM** cho 12 gam trưởng 2 tay 2 quãng tám và **80 BPM** cho hợp âm rải tương ứng.\n10. Đạt câu 10 khi bấm chuẩn xác các phím đen `F#` (D Major), `Ab` (F minor), `Ab-Eb` (Ab Major) ở cả 2 quãng tám với âm thanh đều mượt và vai/cổ tay hoàn toàn thư giãn."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Hanon – The Virtuoso Pianist (Bài 1–10: Quy trình Taubman Forearm Rotation & Biến tấu Tiết tấu)",
+      "total_measures": 28,
+      "time_signature": "2/4 (mỗi bài thường gồm 14 ô đi lên + 14 ô đi xuống)",
+      "key_or_position": "Đô trưởng (C Major) — dịch chuyển dần từng bậc qua 2 quãng tám rồi quay về",
+      "hs_before_ht_protocol": "Mỗi bài Hanon từ số 1 đến số 10 đều BẮT BUỘC tập riêng từng tay (HS) trước ở tốc độ chậm 60 BPM với 3 kiểu chạm/biến tấu (đánh đều xoay cẳng tay; biến tấu Dài–Ngắn; biến tấu Ngắn–Dài). Chỉ ghép hai tay (HT) khi mỗi tay đạt 3 lần đúng liên tiếp và hoàn toàn không mỏi cẳng tay. Nghỉ 2 phút sau mỗi 10 phút.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Ô 15-28 (Chuỗi đi xuống kết thúc về Đô)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập ngược từ chuỗi đi xuống trước (vì chiều đi xuống có bước giãn nhẹ ngón 5–4 rất dễ gây mỏi cổ tay nếu không xoay cẳng tay đúng hướng).",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh ngón 5 và ngón 4 quá yếu hoặc căng cứng khi bắt đầu mỗi ô đi xuống): Cách sửa: Dùng Forearm Rotation nghiêng nhẹ cẳng tay sang phía ngón 5 để thả Arm Weight tự nhiên vào đầu ô, rồi lắc nhẹ về phía ngón cái."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Ô 1-14 (Chuỗi đi lên từ C lên quãng 8 cao)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT chuỗi đi lên ở 60 BPM: chú ý bước nhảy cách 1 phím giữa ngón 1 và ngón 2 (tay phải đi lên) phải thả lỏng hoàn toàn không banh ngón, để cánh tay nhích ngang đưa ngón 2 tới phím đích. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị căng đau kẽ ngón 1–2 do cố giữ tay mở rộng hình quãng giãn liên tục suốt 14 ô): Cách sửa: Ngay sau khi ngón 1 bấm xong, thu nhẹ bàn tay và để cánh tay dịch chuyển sang phải 1 bậc."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Biến tấu tiết tấu chống chai tay (Dài-Ngắn & Ngắn-Dài trên toàn bài)",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Áp dụng biến tấu tiết tấu chấm dôi (Dài-Ngắn rồi Ngắn-Dài) cho Bài 1–10: điểm dừng ở nốt dài là cơ hội kiểm tra xem cổ tay và vai có đang mềm hoàn toàn hay không.",
+          "common_traps_and_fixes": "Bẫy 3 (Cố tăng tốc Hanon lên > 100 BPM theo kiểu máy khâu làm gồng cứng cẳng tay): Cách sửa: Khóa trần tốc độ Hanon Stage 2 ở mức chậm–vừa (60–80 BPM), ưu tiên 100% độ mềm cổ tay và âm thanh tròn đều thay vì chạy đua tốc độ."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhấc cao ngón đập xuống phím theo lối dạy cũ gây viêm gân cẳng tay: khắc phục bằng Taubman Forearm Rotation sát phím.",
+        "Cố giãn cứng khe ngón 1–2 và 4–5 suốt 28 ô nhịp: khắc phục bằng dịch chuyển ngang cánh tay và thả lỏng ngón cũ ngay lập tức.",
+        "Tập quá 10 phút liên tục không nghỉ khi thấy mỏi: khắc phục bằng chuông hẹn giờ nghỉ bắt buộc 2 phút sau mỗi 10 phút."
+      ]
+    },
+    {
+      "piece_name": "Czerny Op. 849 — Bài 1 (Etude in C Major — Tốc độ đều ngón & Dịch chuyển Quãng tám)",
+      "total_measures": 32,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — tay phải chạy câu móc kép 4 nốt liên tiếp qua 2 quãng tám, tay trái đệm hợp âm/bè trầm gọn nhẹ",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) chia cụm 4 ô nhịp theo Reverse Chunking, dùng biến tấu tiết tấu và điểm dừng thư giãn ở mỗi phách 1; tập riêng tay trái (HS) giữ khung nhịp vững chắc không bị hút theo độ nhanh tay phải. Ghép HT từ 64 BPM lên 88–96 BPM theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "25-32 (Đoạn kết chạy vút & hạ cánh hợp âm)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập ngược từ 8 ô kết 25–32: tập riêng tay phải HS chạy mượt xuống kết câu và tay trái HS bấm hợp âm kết gọn gàng trước khi ghép HT.",
+          "common_traps_and_fixes": "Bẫy 1 (Đứt mạch nhịp ở ô 30–31 khi tay phải chạy xuống kết thúc gặp điểm luồn ngón): Cách sửa: Tập tách riêng đúng cụm 4 nốt quanh điểm luồn ngón, xoay cẳng tay cực nhẹ và trượt ngang cánh tay trước 1 nốt."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "17-24 (Phần giữa chuyển giọng & đổi mẫu chạy)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập HS -> HT cụm 17–24; chú ý các dấu hóa bất thường ở phần giữa không làm chậm tốc độ chạy móc kép. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị sững lại nửa giây mỗi khi gặp dấu thăng/giáng bất thường): Cách sửa: Đọc trước toàn bộ cụm 17–24 và khoanh nhẹ vị trí các phím đen cần đặt bàn tay sâu vào trong."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-16 (Phần mở đầu & phát triển chủ đề)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập cụm 9–16 trước rồi 1–8 HS -> HT, nối trọn vẹn C3 -> C2 -> C1 đạt 88–96 BPM theo Luật 3x (nhớ nghỉ 2 phút mỗi 10 phút).",
+          "common_traps_and_fixes": "Bẫy 3 (Tay phải đánh phách mạnh bị giật cục do gõ cổ tay xuống mỗi nhóm 4 nốt): Cách sửa: Giữ cánh tay trôi ngang liền mạch như lướt trên mặt nước, chỉ xoay cẳng tay nhẹ làm sáng âm sắc nốt đầu nhóm."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đập cổ tay xuống mỗi đầu nhóm 4 nốt làm câu chạy bị khựng: khắc phục bằng để cánh tay lướt ngang đều đặn.",
+        "Tay trái đệm nặng nề làm mất độ bay của chuỗi chạy tay phải: khắc phục bằng giữ tay trái gọn nhẹ bằng 40% lực tay phải.",
+        "Mỏi cẳng tay phải khi chạy liên tục 32 ô nhịp: khắc phục bằng tập biến tấu có điểm dừng xả cơ và nghỉ 2 phút mỗi 10 phút."
+      ]
+    },
+    {
+      "piece_name": "Czerny Op. 849 — Bài 8 (Etude — Hợp âm rải qua 2 Quãng tám)",
+      "total_measures": 32,
+      "time_signature": "4/4 hoặc 3/4 (theo ấn bản Op. 849 chuẩn: tập trung chạy hợp âm rải chuyển động rộng)",
+      "key_or_position": "Chủ yếu trên nền các hợp âm rải 2 quãng tám chuyển bậc hòa âm liên tục",
+      "hs_before_ht_protocol": "Tập riêng tay chạy hợp âm rải (HS) theo kỹ thuật 'chập khối hợp âm trước rồi mới rải' (Blocking Chords: bấm 3 nốt hợp âm một lúc để tay ghi nhớ hình dáng, sau đó mới đánh rải) trước khi ghép hai tay.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "25-32",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập ngược từ cụm kết 25–32 theo kỹ thuật Blocking Chords -> đánh rải HS -> ghép HT.",
+          "common_traps_and_fixes": "Bẫy 1 (Đứng ngón cái tại chỗ cố với ngón 5 lên quãng 8 tiếp theo làm rách cơ tay): Cách sửa: Buông hoàn toàn ngón cũ ngay khi phím mới vang lên và lướt cả bàn tay sang vị trí mới."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "13-24",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT cụm 13–24, chú ý điểm chuyển đổi giữa các hợp âm trưởng – thứ – hợp âm 7 át. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị khựng nhịp ngay chỗ chuyển từ cuối quãng tám 1 lên đầu quãng tám 2): Cách sửa: Tập nối riêng 2 nốt ranh giới (ngón 3/4 sang ngón 1) bằng chuyển động xoay vòng cung cẳng tay."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-12",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT cụm 1–12 rồi nối toàn bài C3 -> C2 -> C1 đạt 80–84 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Âm lượng nốt ngón cái quá to tạo tiếng 'bụp' giữa chuỗi rải mượt): Cách sửa: Xoay cẳng tay thật êm về phía ngón cái sao cho nốt nối quãng tám có âm lượng ngang bằng mọi nốt khác."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Cố giãn bàn tay giữ phím cũ gây đau cổ tay: khắc phục bằng buông phím cũ ngay và lướt ngang cánh tay.",
+        "Tiếng 'bụp' quá to ở ngón cái mỗi lần chuyển quãng tám: khắc phục bằng Forearm Rotation êm và chạm bằng cạnh ngoài ngón cái.",
+        "Khựng tại điểm đổi hòa âm mới: khắc phục bằng tập Blocking Chords (chập hình khối hợp âm) trước khi rải."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Czerny Op. 849 (các đoạn trích đơn giản từ Bài 1–15) & tài liệu đọc mới trình độ Grade 2–3 ở đa dạng giọng (tối đa 3–4 dấu thăng/giáng)",
+    "level_note": "Trình độ Grade 2 (dễ hơn 1–2 cấp so với M08) nhưng mở rộng ra các giọng có 2–4 dấu hóa để luyện phản xạ hóa biểu Vòng bậc 5.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 8–12 ô nhịp có 2–4 dấu hóa: 30 giây đọc tên giọng theo Vòng bậc 5 và rà tay lên các phím đen của giọng đó (không phát tiếng). Bật metronome 72–76 BPM và đánh liền mạch không dừng.",
+    "target_metrics": {
+      "bpm": "72-76 BPM",
+      "max_errors": "<= 2 lỗi/12 ô nhịp",
+      "reading_speed_limit": "Đọc theo khối gam/arpeggio, không dừng dò nốt"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-76",
+            "task": "Thực hiện Checklist tư thế 30 giây. Tập chậm Hanon – The Virtuoso Pianist (Bài 1-2) với quy tắc an toàn bắt buộc: KHÔNG nhấc cao ngón, luôn áp dụng Trọng lượng Cánh tay (Arm Weight) và Xoay Cẳng tay (Forearm Rotation — trường phái Taubman) quanh trục khuỷu tay kết hợp biến tấu tiết tấu Dài-Ngắn / Ngắn-Dài ở 60-72 BPM. Chạy gam và hợp âm rải 2 quãng tám nhóm không dấu hóa & 1 dấu thăng/giáng (C, G, F trưởng và A, E, D thứ) ở 68-76 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM). CẢNH BÁO VIÊM GÂN: nghỉ bắt buộc 2 phút sau 10 phút tập, dừng ngay nếu đau nhói hoặc tê bì cẳng tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh các câu nhạc 8 ô nhịp (mức độ Grade 2-3 dễ hơn bài chính) thuộc nhóm giọng 0-1 dấu hóa trong phần đầu Czerny Op. 849 (Bài 1-3) ở 66 BPM, tập đọc theo cụm 4 nốt liên tiếp và hình khối hợp âm rải."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 849 (Bài 1-3). Áp dụng Reverse Chunking: chia mỗi bài thành các cụm 4 ô nhịp từ cuối bài lùi về đầu, tập riêng từng tay (HS) các chuỗi chạy ngón 16th-note ở 64-80 BPM (đúng 3 lần liên tiếp mới +5 BPM) với chuyển động Xoay Cẳng tay liên tục không khóa cổ tay, sau đó mới ghép hai tay (HT) ở 66-76 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học quy luật Vòng bậc 5 (Circle of Fifths) từ 0 đến 3 dấu thăng (C -> G -> D -> A) và các nốt cấu tạo hợp âm rải 3 nốt (bậc 1-3-5) của từng giọng. Tập nghe một hợp âm rải đi lên 2 quãng tám và phân biệt bằng tai hợp âm rải Trưởng (sáng mở) với Thứ (trầm lắng)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho bài thi GATE_1 (Burgmüller Op. 100 No. 2 Arabesque hoặc Minuet in G Major BWV Anh. 114) trong Repertoire Vault ở 84 BPM: <= 1 lỗi nhỏ -> thăng Mốc Ngày 30; >= 2 chỗ vấp -> quay lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-80",
+            "task": "Tập chậm Hanon (Bài 3-4) áp dụng Xoay Cẳng tay (Forearm Rotation) và biến tấu nhóm 4 nốt dừng nghỉ nhẹ trên phách đầu để thả lỏng toàn bộ bàn tay ở 60-72 BPM. Tiếp tục chạy gam & hợp âm rải 2 quãng tám nhóm 2-3 dấu thăng (D, A trưởng; B, F# thứ) ở 64-80 BPM theo Luật 3x (+5/-5 BPM). CẢNH BÁO VIÊM GÂN: nghỉ ngay 2 phút khi kết thúc block kỹ thuật, dừng lập tức nếu tê bì cổ tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu các mẫu chạy rải 2 quãng tám và bài ngắn thuộc giọng Rê trưởng / La trưởng (2-3 dấu thăng) trích từ Czerny Op. 849 (Bài 4-5) ở 68 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 849 (Bài 4-6). Áp dụng Reverse Chunking: ưu tiên xử lý 4 ô nhịp cuối cùng và các ô có hợp âm rải tay trái trước bằng HS ở 66-82 BPM (Luật 3x), tránh banh căng ngón tay giữa bậc 3 và bậc 5 khi rải (dùng Xoay Cẳng tay dẫn ngón), rồi ghép HT ở 68-78 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Mở rộng Vòng bậc 5 sang nhánh 4-6 dấu thăng (E -> B -> F#) và quy tắc tìm nhanh giọng Thứ song song (lùi xuống 3 nửa cung từ âm chủ Trưởng). Nghe và xác định 4 hợp âm rải ngắn đi lên có phải giọng Trưởng hay Thứ."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại Czerny Op. 849 (Bài 1-2) từ Ngày 1 ở 76-80 BPM, kiểm tra lại sự thả lỏng của ngón cái khi đi qua hợp âm rải 2 quãng tám."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "66-82",
+            "task": "Tập chậm Hanon (Bài 5-6) với biến tấu tiết tấu chùm nốt giật nhẹ (Chấm dôi - Ngắn và Ngắn - Chấm dôi) kết hợp Xoay Cẳng tay quanh trục khuỷu tay để giải phóng ngón 4-5 ở 62-74 BPM. Chạy gam và hợp âm rải 2 quãng tám nhóm 4-5 dấu thăng (E, B trưởng; C#, G# thứ) ở 66-82 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau block này để phòng ngừa viêm gân."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh 8-12 ô nhịp trong các giọng nhiều dấu thăng hoặc dấu giáng (E, Bb, Eb trưởng) từ Czerny Op. 849 (Bài 7-8) ở 68 BPM, tập đọc cụm hợp âm theo hình học phím đen-trắng."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 849 (Bài 7-9). Dùng Reverse Chunking: tập HS tay phải và tay trái riêng lẻ từ cụm 4 ô cuối lên đầu bài ở 68-84 BPM (đúng 3 lần liên tiếp mới +5 BPM), chú ý dùng Trọng lượng Cánh tay thả nhẹ đầu câu và Xoay Cẳng tay cho các quãng rải rộng trước khi ghép HT ở 70-80 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học nhánh dấu giáng của Vòng bậc 5 (F -> Bb -> Eb -> Ab -> Db -> Gb) và quy tắc 'tên dấu giáng áp chót chính là tên giọng Trưởng'. Nghe 3 cặp âm giai và gọi tên xem gam nào vừa nghe là Trưởng, Thứ tự nhiên hay Thứ hòa thanh."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Czerny Op. 849 (Bài 3 và Bài 6) ở 78-82 BPM: <= 1 lỗi -> chuyển Mốc Ngày 7; >= 2 vấp -> đặt lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-86",
+            "task": "Tập chậm Hanon (Bài 7-8) dùng Xoay Cẳng tay và Trọng lượng Cánh tay (tuyệt đối không căng cứng ngón 3-4-5) ở 64-76 BPM. Chạy gam & hợp âm rải 2 quãng tám nhóm 2-4 dấu giáng (Bb, Eb, Ab trưởng và G, C, F thứ) ở 68-86 BPM theo Luật 3x (+5/-5 BPM) — chú ý thế ngón chuẩn khi bắt đầu bằng phím đen (ngón cái luồn về phím trắng). Nghỉ 2 phút sau 10 phút tập để tránh viêm gân."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu các bài có nhiều dấu giáng (Bb, Eb, Ab) trong Czerny Op. 849 (Bài 10-11) ở 70 BPM, rèn khả năng nhìn hóa biểu 3-4 dấu giáng và phản xạ ngay vị trí phím đen."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 849 (Bài 10-12). Áp dụng Reverse Chunking: chia từng cụm 2-4 ô nhịp có tốc độ chạy ngón liên hoàn hoặc bắt chéo tay, tập HS từng tay ở 68-86 BPM (3x đúng), kiểm tra không gồng vai trước khi ghép HT ở 70-82 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành xác định tức thì 12 cặp giọng Trưởng/Thứ song song và đọc to các nốt cấu tạo hợp âm rải bắt đầu bằng phím đen (Bb-D-F, Eb-G-Bb, Ab-C-Eb). Nghe phân biệt nốt quãng 3 trưởng và quãng 3 thứ trong hợp âm rải."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập nhóm gam & hợp âm rải 0-3 dấu thăng (C, G, D, A trưởng) 2 tay 2 quãng tám ở 84 BPM."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-90",
+            "task": "Tập chậm Hanon (Bài 9-10) với biến tấu tiết tấu và Xoay Cẳng tay mềm mại quanh trục khuỷu tay ở 64-78 BPM. Chạy gam và hợp âm rải 2 quãng tám các giọng khó 5-6 dấu hóa (Db/C#, Gb/F#, B trưởng và Bb, Eb thứ) ở 72-90 BPM (riêng hợp âm rải 72-80 BPM) theo Luật 3x (+5/-5 BPM). CẢNH BÁO VIÊM GÂN: nghỉ bắt buộc 2 phút sau block này, dừng ngay nếu thấy tê bì."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh Czerny Op. 849 (Bài 13-14) ở 72 BPM và thực hành bài đọc ngẫu nhiên hóa biểu: bốc thăm 4 giọng trong Vòng bậc 5 và đánh ngay hợp âm rải 1-3-5 tương ứng."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 849 (Bài 13-15). Áp dụng Reverse Chunking: tập HS cụm 4 ô cuối lên đầu từ 70 lên 88 BPM (3x đúng), giữ cổ tay lướt ngang theo đường đi của chuỗi âm thanh, sau đó ghép HT ở 72-84 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu hiện tượng Đồng âm khác tên (Enharmonic — ví dụ F# trưởng trùng phím với Gb trưởng, C# trưởng trùng Db trưởng) trên Vòng bậc 5. Nghe 4 chuỗi hợp âm rải 2 quãng tám và nhận diện ngay hợp âm kết thúc có quay về đúng nốt gốc hay không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 7 cho Czerny Op. 849 (Bài 6) và Mốc Ngày 3 cho Bài 9 ở 82-86 BPM."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-94",
+            "task": "Tổng ôn kỹ thuật Hanon (chọn 3 bài trong 1-10) tập chậm biến tấu 70 BPM (3 phút) + chạy nối tiếp 12 gam trưởng 2 tay 2 quãng tám theo đúng chiều kim đồng hồ của Vòng bậc 5 từ 76 lên 94 BPM và hợp âm rải tương ứng ở 74-80 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút bắt buộc sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu trực tiếp 2 đoạn 12 ô nhịp mức Grade 2-3 có chuyển giọng nhẹ hoặc nhiều dấu hóa bất thường ở 72 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Đánh bóng Czerny Op. 849 (Bài 10, 12, 15) ở tốc độ mục tiêu. Áp dụng Reverse Chunking sửa triệt để những đoạn chuyển vị trí hợp âm rải hoặc câu chạy 16th-note hay bị vấp bằng HS ở 76-92 BPM (3 lần đúng liên tiếp), rồi ghép HT trọn bài ở 78-88 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự kiểm tra vẽ/đọc thuộc lòng toàn bộ Vòng bậc 5 (12 giọng Trưởng và 12 giọng Thứ tương ứng cùng số dấu hóa) trong dưới 90 giây + bài nghe phân biệt 6 hợp âm rải Trưởng/Thứ bất kỳ."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn Mốc Ngày 30 cho Burgmüller Op. 100 No. 2 Arabesque (M06) ở 86 BPM và kiểm tra lại độ đều ngón ở Bài 12 Czerny Op. 849."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Kiểm tra mốc kỹ thuật chuẩn bị cho GATE_2: chạy trọn bộ 12 gam trưởng 2 tay 2 quãng tám ở 96 BPM và 12 hợp âm rải 2 tay 2 quãng tám ở 80 BPM theo Luật 3x (+5/-5 BPM). Luôn giữ Xoay Cẳng tay mượt mà, vai thả lỏng; nghỉ 2 phút nếu thấy căng gân."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 12 ô nhịp ngẫu nhiên trong một giọng có 2-4 dấu hóa (mức Grade 2-3) ở 74 BPM, bảo đảm đúng dấu hóa từ đầu đến cuối không dừng."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra hoàn chỉnh Czerny Op. 849 (Bài 14 và Bài 15) ở 84-92 BPM (<= 2 lỗi). Nếu vấp ở ô nào, dừng đánh lại cả bài và áp dụng Reverse Chunking cắt cụm 2-4 ô đó tập HS chậm (72 BPM, 3x đúng) rồi nối lại HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Bài kiểm tra tổng kết M08: gọi nhanh dấu hóa của 8 giọng bất kỳ trên Vòng bậc 5 + nghe xác định 6 hợp âm rải Trưởng/Thứ và gam Thứ tự nhiên/hòa thanh đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang soi cổ tay khi chạy hợp âm rải 2 quãng tám ở 80 BPM (không khóa cứng, không nhún vai). Nạp Czerny Op. 849 (Bài 15) vào Repertoire Vault với chu kỳ Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập chậm 1 bài Hanon (1-10) bằng Xoay Cẳng tay (2 phút) + chạy 2 gam & 2 hợp âm rải 2 quãng tám theo Vòng bậc 5 ở 72-96 BPM (3 phút), nghỉ 1 phút nếu căng.",
+        "READ": "5 phút: Thị tấu 8 ô nhịp trong giọng đang tập của Czerny Op. 849 (1-15).",
+        "REP": "15 phút: Tập trung 1 cụm 4 ô nhịp theo Reverse Chunking cho Czerny Op. 849 (8 phút HS + 7 phút HT ở 68-88 BPM).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 thuộc Vòng bậc 5 trên phím; Ngày 2, 4, 6 nghe nhận diện hợp âm rải Trưởng/Thứ."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy kiểm tra 12 gam trưởng (96 BPM) hoặc 6 hợp âm rải trọng tâm (80 BPM).",
+        "READ": "5 phút: Thị tấu 12 ô nhịp có 2-3 dấu hóa.",
+        "REP": "10 phút: Chạy kiểm tra Czerny Op. 849 Bài 15 ở 84-90 BPM (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Tự kiểm tra nhanh 6 câu Vòng bậc 5 và nghe hợp âm rải.",
+        "REVIEW": "5 phút: Ôn tác phẩm GATE_1 trong Repertoire Vault và kiểm tra video cổ tay."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Tập 2-3 bài Hanon (1-10) với đủ 2 biến tấu tiết tấu và Xoay Cẳng tay (6 phút) + chạy đủ nhóm gam & hợp âm rải 2 quãng tám trong ngày lên 96 BPM / 80 BPM (7 phút) + bắt buộc 2 phút nghỉ giải lao chống viêm gân sau phút thứ 10.",
+        "READ": "10 phút: Thị tấu 2 bài ngắn thuộc nhiều dấu hóa khác nhau trong Czerny Op. 849 ở 70-74 BPM.",
+        "REP": "40 phút: Mổ xẻ sâu 2-3 bài Czerny Op. 849 (1-15) bằng Reverse Chunking (20 phút HS chỉnh sạch độ tròn ngón + 20 phút HT nâng tốc độ theo Luật 3x), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Thực hành vẽ và chơi chuỗi hợp âm rải qua toàn bộ 12 giọng trên Vòng bậc 5 + nghe phân biệt gam và hợp âm rải.",
+        "REVIEW": "10 phút: Ôn kho bài GATE_1 (5 phút) và các bài Czerny đầu tuần M08 (5 phút) theo Spaced Repetition."
+      }
+    }
+  },
+  "stage_2_execution_notes": {
+    "biomechanics_and_tendinitis_lock": [
+      "Trong Giai đoạn 2, người học tiếp xúc với Hanon (1-10), Czerny Op. 849 (1-30), hợp âm rải 2 quãng tám và các câu chạy tốc độ trung bình-nhanh của Clementi/Kuhlau. Nguy cơ lớn nhất là căng gân (Tendinitis) do cố nhấc cao ngón hoặc banh rộng bàn tay.",
+      "TUYỆT ĐỐI tuân thủ Luật Xoay Cẳng tay (Forearm Rotation — trường phái Taubman) cho mọi bài Hanon, Alberti bass và hợp âm rải 2 quãng tám; không khóa cứng cổ tay rồi rướn ngón.",
+      "Bắt buộc nghỉ giải lao tối thiểu 2 phút sau mỗi 10 phút tập Hanon, Czerny hoặc hợp âm rải tốc độ; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì cẳng tay.",
+      "Với Bach Two-Part Inventions (M09), tập tách riêng từng bè và thường xuyên thực hành bài tập hát 1 bè trong khi đánh bè còn lại để não bộ nghe được hai tuyến độc lập mà không dồn lực cơ học.",
+      "Với M11 (Đệm hát Lead sheet), dùng kỹ thuật đảo hợp âm (Chord Inversions) để tay trái hoặc tay phải giữ vùng phím gọn gàng, tránh nhảy xa đột ngột gây gồng vai."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm đã đạt chuẩn từ Giai đoạn 1 (GATE_1: Minuet in G Major BWV Anh. 114 và Burgmüller Op. 100 No. 2 Arabesque) được duy trì ở Mốc Ngày 14 và Ngày 30 trong Repertoire Vault song song với việc nạp liên tục các tác phẩm đạt chuẩn của M08, M09, M10, M11 theo chuỗi Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30."
+  },
+  "glossary_first_use_vietnamese": {
+    "Circle of Fifths (Vòng bậc 5)": "Sơ đồ sắp xếp 12 giọng âm nhạc theo chiều tăng dần quãng 5 đúng (C -> G -> D -> A -> E -> B -> F#...), giúp ghi nhớ số lượng dấu thăng/giáng của mọi gam.",
+    "Arpeggio (Hợp âm rải)": "Đánh lần lượt từng nốt của một hợp âm đi lên và đi xuống qua 2 quãng tám, bắt buộc dùng Xoay Cẳng tay (Forearm Rotation) và dịch cánh tay ngang thay vì kéo căng banh ngón.",
+    "Rhythmic Variations (Biến tấu tiết tấu)": "Cách chia nhóm các nốt đều nhau trong bài Hanon/Czerny thành nhịp Dài-Ngắn, Ngắn-Dài hoặc nhóm 4 nốt dừng nghỉ ở nốt đầu để não và ngón tay đạt độ đều chính xác mà không gồng cứng.",
+    "Tendinitis (Viêm gân cẳng tay/cổ tay)": "Chấn thương do lặp lại động tác gồng cứng quá lâu hoặc banh ngón quá mức; phòng ngừa bằng cách tập chậm, xoay cẳng tay và nghỉ bắt buộc 2 phút sau mỗi 10 phút.",
+    "Two-Part Counterpoint (Phức điệu 2 bè)": "Phong cách viết nhạc trong đó hai tay chơi hai đường giai điệu độc lập ngang hàng nhau, đối thoại qua lại thay vì một tay giai điệu – một tay đệm.",
+    "Subject / Motif (Chủ đề / Mô-típ)": "Câu nhạc ngắn đặc trưng mở đầu bản Bach Invention, sau đó lặp lại luân phiên ở tay trái, tay phải và các giọng khác nhau.",
+    "Jeu perlé (Tiếng đàn tròn như ngọc trai)": "Kỹ thuật đánh các câu chạy nhanh sao cho từng nốt vang tròn, sáng rõ, tách bạch và đều đặn như những hạt ngọc xếp cạnh nhau nhờ đầu ngón chắc và cổ tay thả lỏng.",
+    "Sonatina Form (Hình thức Sonatina)": "Cấu trúc 3 phần chuẩn của nhạc Cổ điển: Exposition (Trình bày 2 chủ đề), Development (Phát triển biến tấu ngắn), và Recapitulation (Tái hiện đưa chủ đề 2 về giọng chính).",
+    "Alberti Bass (Đệm rải Alberti)": "Mẫu đệm tay trái cổ điển đánh rải hợp âm theo thứ tự Thấp - Cao - Giữa - Cao (ví dụ C - G - E - G), phải thực hiện bằng Xoay Cẳng tay quanh trục khuỷu tay.",
+    "Functional Harmony (Hòa âm Công năng I-IV-V-vi)": "Hệ thống vai trò của các hợp âm trong giọng: I (chủ âm ổn định), IV (hạ át mở rộng), V (át tạo lực hút về I), vi (thứ song song tạo màu trữ tình).",
+    "Chord Inversions (Đảo hợp âm)": "Thay đổi thứ tự nốt dưới cùng của hợp âm (thế gốc C-E-G, đảo 1 E-G-C, đảo 2 G-C-E) để chuyển giữa các hợp âm I-IV-V-vi với quãng di chuyển bàn tay ngắn nhất.",
+    "Lead Sheet (Bản nhạc Ký hiệu hợp âm)": "Bản nhạc hiện đại chỉ ghi 1 dòng giai điệu chính kèm tên hợp âm viết phía trên (như C, Am, F, G7), đòi hỏi người chơi tự sáng tạo mẫu đệm tay trái."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "12 Gam Trưởng & 12 Hợp âm Rải (GATE_2 core)",
+      "threshold": "Chạy song song 2 tay, 2 quãng tám toàn bộ 12 gam trưởng ở 96 BPM và 12 hợp âm rải tương ứng ở 80 BPM với <= 1 lỗi/giọng."
+    },
+    {
+      "metric": "12 Gam Thứ & Vòng bậc 5",
+      "threshold": "Chạy được 12 gam thứ (hòa thanh) 2 quãng tám ở 84–88 BPM và thuộc lòng Vòng bậc 5."
+    },
+    {
+      "metric": "An toàn Cơ học Hanon & Czerny Op. 849",
+      "threshold": "Hoàn thành Hanon 1–10 (60–80 BPM) với biến tấu tiết tấu + xoay cẳng tay và chơi trôi chảy Czerny Op. 849 Bài 1 & Bài 8 ở 84–92 BPM không đau mỏi cổ tay."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 3 (Hanon xoay cẳng tay & chống viêm gân M08; tách bè & hát bè còn lại M09; Jeu perlé & Hình thức Sonatina M10; cầu nối Cổ điển sang Lead sheet M11)."
+  }
+}

@@ -1,0 +1,728 @@
+{
+  "module_id": "M09",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn bước vào thế giới Phức điệu 2 bè của J.S. Bach! Ở học phần M09, mình sẽ đồng hành 1:1 cùng bạn để hai tay trở thành hai ca sĩ ngang hàng nhau qua 3 bản Two-Part Inventions kinh điển (BWV 772, 775, 779) — vừa tách bè rõ nét bằng Trọng lượng cánh tay, vừa hát một bè trong khi đánh bè còn lại.",
+  "estimated_minutes": 180,
+  "lessons": [
+    {
+      "lesson_id": "M09_L01",
+      "week": 1,
+      "title": "Giải mã Chủ đề & Tách bè trong Bach Invention No. 1 (BWV 772)",
+      "goal": "Nhận diện Chủ đề (Subject), Đối đề (Countersubject) và làm nổi bật giai điệu chính ở từng tay bằng Trọng lượng cánh tay.",
+      "illustration": "baroque-counterpoint",
+      "steps": [
+        {
+          "id": "M09_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay chúng ta mở khóa bài đầu tiên của M09: J.S. Bach – Two-Part Invention No. 1 giọng Đô trưởng (BWV 772). Trong nhạc phức điệu (Polyphony — nhiều đường giai điệu độc lập cùng vang lên), tay trái không chỉ đệm nền nữa mà trò chuyện ngang hàng với tay phải đấy!",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M09_L01_S02",
+          "type": "posture_check",
+          "text": "Trước khi chạm phím, mình cùng rà soát 30 giây tư thế chuẩn để hai tay tự do tách bè nhé:",
+          "checks": [
+            "Hai vai thả rơi hoàn toàn tự nhiên, không nhún lên khi mắt phải nhìn cùng lúc cả hai khuông nhạc.",
+            "Cổ tay giữ thẳng trục với cẳng tay, mềm dẻo và không khóa cứng.",
+            "Ngón tay cong tự nhiên như đang ôm nhẹ một quả bóng nhỏ, đầu ngón đứng vững trên phím.",
+            "Chân rời khỏi pedal vang (Damper Pedal) để rèn độ sạch tuyệt đối của từng đường bè."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M09_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hãy làm quen 3 từ khóa vàng trong Bach Invention: (1) Chủ đề (Subject) là câu khẩu hiệu ngắn mở đầu bài; (2) Bắt chước (Imitation) là khi tay kia nhại lại y hệt Chủ đề đó; (3) Đối đề (Countersubject) là đường nét phụ đi cùng để tôn Chủ đề nổi lên.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M09_L01_S04",
+          "type": "listen_demo",
+          "text": "Bạn hãy bấm nghe Chủ đề 7 nốt mở đầu (cộng nốt đáp lên G4) của BWV 772 ở giọng Đô trưởng nhé.",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M09_L01_S05",
+          "type": "show_staff",
+          "text": "Quan sát câu Chủ đề này trên khuông khóa Sol. Hãy để ý hướng đi lên bậc thang C-D-E-F rồi bước lùi nhẹ D-E-C trước khi bật lên G4.",
+          "clef": "treble",
+          "timeSignature": "4/4",
+          "notes": [
+            { "pitch": "C4", "duration": "e", "finger": 1 },
+            { "pitch": "D4", "duration": "e", "finger": 2 },
+            { "pitch": "E4", "duration": "e", "finger": 3 },
+            { "pitch": "F4", "duration": "e", "finger": 4 },
+            { "pitch": "D4", "duration": "e", "finger": 2 },
+            { "pitch": "E4", "duration": "e", "finger": 3 },
+            { "pitch": "C4", "duration": "e", "finger": 1 },
+            { "pitch": "G4", "duration": "q", "finger": 5 }
+          ]
+        },
+        {
+          "id": "M09_L01_S06",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí quyết tách bè bằng Luật Trọng lượng Cánh tay (Arm Weight): Khi tay nào đang giữ Chủ đề, bạn thả sức nặng cánh tay vào đáy phím sâu hơn một chút (âm lượng mf — vừa rõ); khi chuyển sang Đối đề làm nền, bạn nâng nhẹ trọng lượng để tiếng nhỏ xuống (mp).",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M09_L01_S07",
+          "type": "play_notes",
+          "text": "Mình cùng thử chơi câu Chủ đề này bằng tay phải nhé! Hãy giữ thế ngón cố định 1-2-3-4-2-3-1-5 và thả Arm Weight đều, sáng rõ.",
+          "expected": ["C4", "D4", "E4", "F4", "D4", "E4", "C4", "G4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 2, 3, 1, 5],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý câu đi C4-D4-E4-F4 rồi lùi lại D4-E4-C4 trước khi lên G4 nhé. Bạn đặt ngón cái (1) ở C4 để tay không phải dịch chuyển.",
+          "praise": "Tuyệt vời! Tiếng Chủ đề tay phải vang rất sáng và gọn."
+        },
+        {
+          "id": "M09_L01_S08",
+          "type": "show_keys",
+          "text": "Ngay nửa sau ô nhịp 1, tay trái bước vào Bắt chước (Imitation) y hệt câu Chủ đề đó ở quãng thấp hơn 1 quãng tám (từ C3). Hãy xem vị trí ngón tay trái nhé.",
+          "keys": ["C3", "D3", "E3", "F3", "D3", "E3", "C3", "G3"],
+          "fingers": [5, 4, 3, 2, 4, 3, 5, 1],
+          "hand": "L",
+          "playDemo": true
+        },
+        {
+          "id": "M09_L01_S09",
+          "type": "play_notes",
+          "text": "Bây giờ tới lượt tay trái hát Chủ đề từ C3 nhé! Hãy dùng Trọng lượng cánh tay trái để câu bass này vang rõ ngang ngửa tay phải vừa rồi.",
+          "expected": ["C3", "D3", "E3", "F3", "D3", "E3", "C3", "G3"],
+          "hand": "L",
+          "fingers": [5, 4, 3, 2, 4, 3, 5, 1],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón út (5) tay trái vào C3, rồi đi 5-4-3-2-4-3-5-1. Thả vai trái thật mềm nhé!",
+          "praise": "Rất chắc chắn! Hai tay của bạn đã sẵn sàng đối thoại ngang hàng rồi."
+        },
+        {
+          "id": "M09_L01_S10",
+          "type": "quiz",
+          "question": "Ở phách 3 ô nhịp 1 của BWV 772, khi tay trái bắt đầu vào Chủ đề (C3-D3-E3-F3...) còn tay phải chơi chuỗi móc kép Đối đề phía trên, bạn nên điều chỉnh âm lượng hai tay như thế nào?",
+          "options": [
+            "Đánh cả hai tay thật to bằng nhau để nghe đầy đặn.",
+            "Tay trái giữ Chủ đề nổi bật hơn (mf) bằng Arm Weight sâu hơn, tay phải lùi nhẹ xuống nền (mp).",
+            "Tay phải luôn luôn to hơn tay trái vì nằm ở bè trên.",
+            "Đạp chặt pedal vang để hai bè hòa quyện vào nhau."
+          ],
+          "correctIndex": 1,
+          "explanation": "Trong phức điệu Bach, bất kỳ tay nào đang cầm Chủ đề thì tay đó được ưu tiên 'nói to hơn' (Dynamic spotlighting), tay kia lùi nhẹ làm Đối đề và không dùng pedal vang để tránh đục bè."
+        },
+        {
+          "id": "M09_L01_S11",
+          "type": "timer_practice",
+          "text": "Luyện tập tách tay (HS) trước khi ghép hai tay (HT) cho ô nhịp 1–6 của BWV 772 theo phương pháp Reverse Chunking (tập ngược từ đoạn ngắn cuối cụm lên đầu).",
+          "minutes": 10,
+          "bpmStart": 52,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3 lần đúng liên tiếp (Metronome 3x Rule): Chỉ tăng +5 BPM khi đánh đúng nốt, đúng ngón, rõ tách bè 3 lần liền; vấp 2 lần liền thì lùi ngay -5 BPM. Nghỉ 2 phút nếu thấy mỏi cẳng tay."
+        },
+        {
+          "id": "M09_L01_S12",
+          "type": "reflect",
+          "prompt": "Sau 10 phút tập tách bè BWV 772, bạn có phân biệt được bằng tai lúc nào tay trái đang nói Chủ đề rõ hơn tay phải không? Ghi lại cảm giác thả Arm Weight của bạn nhé."
+        }
+      ]
+    },
+    {
+      "lesson_id": "M09_L02",
+      "week": 3,
+      "title": "Hát một bè khi đánh bè kia & Đảo ảnh (Inversion) BWV 772",
+      "goal": "Thực hiện bài tập bắt buộc 'Sing one voice while playing the other' và nhận diện Chủ đề đảo ngược (Inversion).",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M09_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn quay lại! Hôm nay chúng ta làm bài tập 'chụp X-quang não bộ' quan trọng nhất của M09: Vừa đánh một bè trên đàn vừa hát bè còn lại, đồng thời giải mã kỹ thuật Đảo ảnh (Inversion) trong BWV 772!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M09_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế và hơi thở trước khi kết hợp hát và đàn:",
+          "checks": [
+            "Ngồi thẳng lưng thoải mái để hơi thở lưu thông tự nhiên khi hát theo giai điệu.",
+            "Hai vai hạ thấp, không nín thở ở chỗ tay trái và tay phải bước vào đuổi nhau.",
+            "Cổ tay mềm dẻo, không gồng cứng khi não đang phải xử lý hai kênh âm thanh."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M09_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong Bach Invention No. 1 (BWV 772), từ ô nhịp 3–6 Bach dùng phép Đảo ảnh giai điệu (Inversion): tưởng tượng bạn đặt một chiếc gương ngang dưới Chủ đề gốc — chỗ nào gốc đi LÊN thì bản đảo ảnh đi XUỐNG cùng khoảng quãng!",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M09_L02_S04",
+          "type": "listen_demo",
+          "text": "Nghe thử mô-típ Đảo ảnh đi xuống trên nền Sol trưởng (bắt đầu từ G4 đi xuống F#4-E4-D4...) để tai làm quen với hình dáng soi gương nhé.",
+          "sequence": [
+            { "pitch": "G4", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "F#4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F#4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "C4", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M09_L02_S05",
+          "type": "play_notes",
+          "text": "Bạn thử bấm chuỗi Đảo ảnh đối xứng ở giọng Đô trưởng (từ G4 đi xuống F4-E4-D4-F4-E4-G4-C4) bằng tay phải với ngón 5-4-3-2-4-3-5-1 nhé!",
+          "expected": ["G4", "F4", "E4", "D4", "F4", "E4", "G4", "C4"],
+          "hand": "R",
+          "fingers": [5, 4, 3, 2, 4, 3, 5, 1],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý đặt ngón 5 ở G4 rồi đi ngược chiều với Chủ đề gốc: xuống F4-E4-D4, lùi lên F4-E4-G4 và kết về C4.",
+          "praise": "Chuẩn xác! Bạn đã cảm nhận được phép soi gương Inversion của Bach rồi đấy."
+        },
+        {
+          "id": "M09_L02_S06",
+          "type": "rhythm_tap",
+          "text": "Trước khi vừa đánh vừa hát 2 bè, hãy vỗ nhịp khung 4/4 chậm ở 56 BPM để giữ đồng hồ bên trong không bị khựng khi hai bè vào lệch nửa ô nhịp.",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 1, 1],
+          "bpm": 56,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M09_L02_S07",
+          "type": "say",
+          "mood": "demo",
+          "text": "Bây giờ là bài tập cốt lõi: Bạn chơi riêng tay trái Chủ đề C3-D3-E3-F3-D3-E3-C3-G3 trên đàn, ĐỒNG THỜI miệng hát to bằng âm 'La-la-la' đường giai điệu tay phải ô 1–2! Sau đó làm ngược lại: chơi tay phải và hát bè tay trái.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M09_L02_S08",
+          "type": "play_notes",
+          "text": "Hãy chơi bè tay phải (ô 1: C4-D4-E4-F4-D4-E4-C4-G4) thật đều nhịp 56 BPM trong khi miệng bạn nhẩm hoặc hát theo bè tay trái vào ở phách 3 nhé!",
+          "expected": ["C4", "D4", "E4", "F4", "D4", "E4", "C4", "G4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 2, 3, 1, 5],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Nếu miệng hát làm tay bị khựng ở G4, hãy giảm tốc độ nhẩm chậm lại một chút nhưng giữ tay phải chạy đều.",
+          "praise": "Quá giỏi! Vừa đàn vừa giữ được bè kia trong đầu chính là bí quyết không bao giờ quên bài phức điệu."
+        },
+        {
+          "id": "M09_L02_S09",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khi luyện trọn vẹn 22 ô nhịp BWV 772, ta không tập từ đầu đến cuối mà áp dụng Luật Chia nhỏ & Tập ngược (Reverse Chunking): tập cụm kết ô 15–22 trước, rồi nối dần ngược lên ô 11–14, ô 7–10 và ô 1–6.",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M09_L02_S10",
+          "type": "quiz",
+          "question": "Tại sao trong Bach Two-Part Inventions, người học được yêu cầu tập bài 'Hát một bè trong khi đánh bè còn lại' và KHÔNG giữ pedal vang?",
+          "options": [
+            "Để khoe giọng hát khi biểu diễn trên sân khấu.",
+            "Để kiểm chứng tai nghe đa tuyến độc lập ở cả 2 bè và giữ đường nét hai giọng trong trẻo không bị dính nhòe.",
+            "Vì đàn piano thời nay không hợp chơi nhạc Bach.",
+            "Để tay trái không cần phải tập riêng (HS)."
+          ],
+          "correctIndex": 1,
+          "explanation": "Hát một bè khi đánh bè kia giúp não bộ thật sự tách đôi 2 kênh nghe thay vì chỉ đánh theo trí nhớ cơ bắp, còn việc bỏ pedal vang giúp hai đường giai điệu sắc nét không dính chùm."
+        },
+        {
+          "id": "M09_L02_S11",
+          "type": "timer_practice",
+          "text": "Tập ngược cụm cuối ô 15–22 và cụm giữa ô 11–14 của BWV 772: tập HS từng tay -> vừa đánh 1 tay vừa hát tay kia -> ghép HT thật chậm.",
+          "minutes": 12,
+          "bpmStart": 52,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM): Đúng hoàn hảo 3 lần liên tiếp mới tăng +5 BPM. Cứ sau 10 phút tập tập trung cao độ, nghỉ thả lỏng 2 phút để cổ tay và vai không bị căng."
+        },
+        {
+          "id": "M09_L02_S12",
+          "type": "reflect",
+          "prompt": "Khi bạn thử đánh tay phải và hát bè tay trái (hoặc ngược lại) ở cụm 15–22, chỗ nào khiến bạn dễ bị khựng nhất? Bạn đã khắc phục thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M09_L03",
+      "week": 5,
+      "title": "Nhịp 3/8 & Nốt Láy Dài (Trill) — Invention No. 4 (BWV 775)",
+      "goal": "Làm chủ nhịp 3/8 giọng Rê thứ và dùng Xoay cẳng tay (Forearm Rotation) rung nhẹ cho các nốt láy dài không mỏi cổ tay.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M09_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần này mình chuyển sang một bản nhạc đầy kịch tính: Bach Invention No. 4 giọng Rê thứ (BWV 775, 52 ô nhịp). Bài này viết ở nhịp 3/8 và có những đoạn nốt láy (trill) dài cực kỳ thú vị!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M09_L03_S02",
+          "type": "posture_check",
+          "text": "Đoạn nốt láy dài trong BWV 775 dễ làm người chơi nín thở và gồng cổ tay. Kiểm tra ngay tư thế chống căng cứng nhé:",
+          "checks": [
+            "Vai hạ thấp hoàn toàn, hơi thở đều đặn (tuyệt đối không nín thở khi đánh trill).",
+            "Cẳng tay xoay nhẹ nhàng quanh trục khuỷu tay như vặn nhẹ nắm đấm cửa.",
+            "Cổ tay đàn hồi linh hoạt, không khóa cứng để ép 2 ngón gõ liên hồi."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M09_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Nhịp 3/8 nghĩa là mỗi ô nhịp có 3 phách móc đơn (hoặc 6 nốt móc kép). Giọng Rê thứ (D Minor) có 1 dấu giáng Bb trong hóa biểu và thường mượn nốt C# (bậc 7 nâng cao) để tạo lực hút về D.",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M09_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu câu Chủ đề đi lên 6 nốt móc kép mở đầu của BWV 775 (ô 1: D4-E4-F4-G4-A4-Bb4) và câu đáp đi xuống với C#5 nhé.",
+          "sequence": [
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C#5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 90
+        },
+        {
+          "id": "M09_L03_S05",
+          "type": "play_notes",
+          "text": "Thử chơi 6 nốt đi lên của Chủ đề BWV 775 bằng tay phải (D4-E4-F4-G4-A4-Bb4) với ngón 1-2-3-1-2-3 thật tròn đều, luồn ngón cái mềm mại qua G4 nhé!",
+          "expected": ["D4", "E4", "F4", "G4", "A4", "Bb4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ phím đen Bb4 (Si giáng) ở cuối cụm và luồn ngón cái sang G4 không giật cổ tay.",
+          "praise": "Rất mượt! Cú luồn ngón sang G4 nghe liền lạc không hề bị khựng."
+        },
+        {
+          "id": "M09_L03_S06",
+          "type": "rhythm_tap",
+          "text": "Vỗ thử khung nhịp 3/8 ở tốc độ 96 BPM (mỗi tiếng gõ là 1 nốt móc đơn: 1-2-3 | 1-2-3). Hãy giữ phách 1 rõ nhẹ và thả trôi hai phách sau.",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 96,
+          "timeSignature": "3/8"
+        },
+        {
+          "id": "M09_L03_S07",
+          "type": "say",
+          "mood": "caution",
+          "text": "Cảnh báo an toàn & Cơ học Nốt Láy Dài (Long Trill ở ô 19–21 và 29–33): Đừng bao giờ khóa cổ tay rồi cố nhấc 2 ngón gõ lên xuống! Hãy đặt đầu ngón sát phím và dùng Taubman Forearm Rotation — lắc xoay cẳng tay cực nhỏ qua lại đều theo số chẵn (2 nốt láy trên mỗi nốt móc đơn). Bắt buộc nghỉ 2 phút sau mỗi 10 phút tập trill và dừng ngay nếu thấy tê hoặc đau nhói.",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M09_L03_S08",
+          "type": "show_keys",
+          "text": "Hãy luyện bài tập Xoay cẳng tay cho trill trên cặp E4–F4 (hoặc A4–Bb4) với ngón 2–3 tay phải: lắc nhẹ qua lại thật đều đặn.",
+          "keys": ["F4", "E4", "F4", "E4", "F4", "E4"],
+          "fingers": [3, 2, 3, 2, 3, 2],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M09_L03_S09",
+          "type": "play_notes",
+          "text": "Thực hành chuỗi láy 6 nốt F4-E4-F4-E4-F4-E4 bằng xoay cẳng tay nhẹ, đầu ngón giữ sát mặt phím không nhấc cao.",
+          "expected": ["F4", "E4", "F4", "E4", "F4", "E4"],
+          "hand": "R",
+          "fingers": [3, 2, 3, 2, 3, 2],
+          "bpm": 88,
+          "tolerance": "strict",
+          "hintOnFail": "Đừng cố gõ mạnh từng ngón; hãy tưởng tượng bạn đang lắc nhẹ tay nắm cửa qua lại giữa ngón 3 và ngón 2.",
+          "praise": "Rất đều và nhẹ nhàng! Cổ tay bạn không bị căng chút nào."
+        },
+        {
+          "id": "M09_L03_S10",
+          "type": "quiz",
+          "question": "Khi gặp đoạn Trill kéo dài 3–4 ô nhịp trong BWV 775 (ô 19–21), cách xử lý đúng nhất để không kẹt ngón và không lệch nhịp tay kia là gì?",
+          "options": [
+            "Nhấc cao ngón 3–4 hết cỡ và gõ thật nhanh không cần đếm nhịp.",
+            "Khóa chặt cổ tay để giữ vị trí phím rồi rung cả cánh tay.",
+            "Đặt đầu ngón sát mặt phím, dùng Forearm Rotation lắc nhẹ theo số nốt chẵn khớp với xung móc đơn của tay kia, và nghỉ 2 phút mỗi 10 phút tập.",
+            "Bỏ qua hoàn toàn tất cả nốt trill trong nhạc Bach."
+          ],
+          "correctIndex": 2,
+          "explanation": "Xoay cẳng tay (Forearm Rotation) giúp ngón chạy trill bền bỉ không mỏi, chia số nốt chẵn khớp xung nhịp tay kia giúp không lệch nhịp, và nghỉ 2 phút mỗi 10 phút giúp phòng ngừa viêm gân."
+        },
+        {
+          "id": "M09_L03_S11",
+          "type": "timer_practice",
+          "text": "Tập Reverse Chunking đoạn trill và câu kết của BWV 775 (ô 38–52 và ô 19–33): tập HS tách tay kết hợp vừa đánh trill nhẹ vừa hát bè tay kia.",
+          "minutes": 10,
+          "bpmStart": 80,
+          "bpmTarget": 126,
+          "reminder": "Tốc độ tính theo nốt móc đơn. Áp dụng Luật 3x (+5/-5 BPM) và BẮT BUỘC nghỉ 2 phút sau 10 phút tập trill dài; dừng ngay nếu đau nhói cổ tay."
+        },
+        {
+          "id": "M09_L03_S12",
+          "type": "reflect",
+          "prompt": "Khi chuyển sang dùng Xoay cẳng tay để đánh trill 6 nốt liên tiếp, bạn thấy cổ tay và cẳng tay mình thoải mái hơn trước như thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M09_L04",
+      "week": 8,
+      "title": "Chuỗi Mô phỏng (Sequence) & Chia cụm ngược BWV 775",
+      "goal": "Nhận diện cấu trúc Sequence đi xuống và nối ghép mượt mà 52 ô nhịp của BWV 775 (Rê thứ).",
+      "illustration": "reverse-chunking",
+      "steps": [
+        {
+          "id": "M09_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ khám phá bí mật giúp học thuộc 52 ô nhịp BWV 775 nhanh gấp đôi: nhận diện Chuỗi mô phỏng (Sequence) và khung hòa âm Rê thứ – Fa trưởng – La thứ.",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M09_L04_S02",
+          "type": "posture_check",
+          "text": "Dành 30 giây kiểm tra lại tư thế và thả lỏng trước khi bước vào bài tập hòa âm và ghép cụm:",
+          "checks": [
+            "Hai vai thả lỏng tự nhiên, không nhô lên khi chạy chuỗi mô phỏng đi xuống.",
+            "Khuỷu tay di chuyển ngang theo chiều bàn phím để giữ cổ tay thẳng hàng.",
+            "Đầu ngón cong vững chắc, không sụp đốt ngón đầu tiên."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M09_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Chuỗi mô phỏng (Sequence) giống như bước cầu thang: một mẫu hình ngắn lặp lại nhiều lần nhưng dịch chuyển cao độ lên hoặc xuống từng bậc một. Khi hiểu quy luật dịch bậc, bạn không phải đọc từng nốt lẻ nữa!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M09_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe một mẫu Chuỗi mô phỏng đi xuống từng bậc trên thang âm Rê thứ (F4-E4-D4 -> E4-D4-C#4 -> D4-C4-Bb3) để tai nhận ra 'nấc thang' đi xuống nhé.",
+          "sequence": [
+            { "pitch": "F4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "D4", "beats": 1.0, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C#4", "beats": 1.0, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M09_L04_S05",
+          "type": "show_staff",
+          "text": "Cùng kiểm tra hợp âm trụ cột của giọng Rê thứ (D Minor) và hợp âm Át (A7) tạo sức căng quay về Rê thứ ở đoạn kết ô 50–52.",
+          "clef": "treble",
+          "timeSignature": "4/4",
+          "notes": [
+            { "pitch": "D4", "duration": "q", "finger": 1 },
+            { "pitch": "F4", "duration": "q", "finger": 2 },
+            { "pitch": "A4", "duration": "h", "finger": 4 },
+            { "pitch": "C#4", "duration": "q", "finger": 2 },
+            { "pitch": "E4", "duration": "q", "finger": 3 },
+            { "pitch": "A4", "duration": "h", "finger": 5 }
+          ]
+        },
+        {
+          "id": "M09_L04_S06",
+          "type": "play_chord",
+          "text": "Hãy bấm hợp âm chủ Rê thứ (Dm: D - F - A) để khóa tai vào ngôi nhà của BWV 775 nhé!",
+          "expectedPitchClasses": ["D", "F", "A"],
+          "hintOnFail": "Hợp âm Rê thứ gồm 3 phím trắng: D, F và A.",
+          "praise": "Chuẩn rồi! Màu sắc trầm lắng của Rê thứ vang rất rõ."
+        },
+        {
+          "id": "M09_L04_S07",
+          "type": "play_chord",
+          "text": "Tiếp theo, bấm hợp âm Át bậc V dẫn về Rê thứ: La trưởng 7 (A7: A - C# - E - G) với nốt C# đặc trưng của giọng thứ hòa thanh.",
+          "expectedPitchClasses": ["A", "C#", "E", "G"],
+          "hintOnFail": "Hợp âm A7 gồm A, phím đen C#, E và G.",
+          "praise": "Tuyệt vời! Bạn vừa nghe rõ sức căng của C# dẫn về D."
+        },
+        {
+          "id": "M09_L04_S08",
+          "type": "play_notes",
+          "text": "Bây giờ đánh chậm một chuỗi mô phỏng ngắn đi xuống 2 bậc trong Rê thứ (F4-E4-D4 rồi E4-D4-C#4) với tay phải thật đều ngón.",
+          "expected": ["F4", "E4", "D4", "E4", "D4", "C#4"],
+          "hand": "R",
+          "fingers": [4, 3, 2, 4, 3, 2],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Giữ cùng một thế tay đi xuống 3 nốt rồi dịch cả cụm xuống 1 phím trắng, nhớ nốt C#4 ở cuối.",
+          "praise": "Rất gọn gàng! Giữ nguyên thế ngón giống nhau cho mỗi mắt xích Sequence giúp bạn đánh không bao giờ vấp."
+        },
+        {
+          "id": "M09_L04_S09",
+          "type": "quiz",
+          "question": "Trong BWV 775 (nhịp 3/8), nếu bạn cứ nhấn mạnh thật nặng vào phách 1 của từng ô nhịp một, câu nhạc sẽ bị lỗi gì và cách sửa là gì?",
+          "options": [
+            "Bị gãy câu thành từng ô quay vòng nặng nề; cách sửa là đếm gộp theo cụm 2–4 ô nhịp và hát liền hơi một câu dài.",
+            "Bị mất dấu hóa Bb; cách sửa là đạp pedal vang suốt 4 ô.",
+            "Không có lỗi gì, nhạc Baroque phải gõ thật nặng mọi phách 1.",
+            "Bị tăng tốc; cách sửa là bỏ metronome."
+          ],
+          "correctIndex": 0,
+          "explanation": "Đếm gộp 2–4 ô nhịp 3/8 như một hơi thở dài giúp giai điệu Bach tuôn chảy mượt mà thay vì nặng nề từng ô đơn lẻ."
+        },
+        {
+          "id": "M09_L04_S10",
+          "type": "timer_practice",
+          "text": "Ghép toàn bộ BWV 775 theo thứ tự Reverse Chunking: Cụm 1 (ô 38–52) -> Cụm 2 (ô 19–37) -> Cụm 3 (ô 1–18). Kiểm tra hát một bè khi đánh bè kia ở những chỗ đổi giọng.",
+          "minutes": 15,
+          "bpmStart": 84,
+          "bpmTarget": 126,
+          "reminder": "Tốc độ tính theo nốt móc đơn. Tuân thủ Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau mỗi 10 phút luyện đoạn trill và chuỗi móc kép."
+        },
+        {
+          "id": "M09_L04_S11",
+          "type": "reflect",
+          "prompt": "Khi gộp nhịp 3/8 theo từng cụm 2–4 ô nhịp, câu nhạc BWV 775 của bạn nghe liền mạch hơn trước ra sao?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M09_L05",
+      "week": 10,
+      "title": "Canon Đuổi 1 Ô nhịp & Non-legato — Invention No. 8 (BWV 779)",
+      "goal": "Phân tách rõ bước nhảy rải gọn (non-legato) với chuỗi chạy liền bậc (legato) và đuổi nhịp Canon trong BWV 779 (Fa trưởng).",
+      "illustration": "baroque-counterpoint",
+      "steps": [
+        {
+          "id": "M09_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình bước sang tác phẩm thứ ba đầy năng lượng: Bach Invention No. 8 giọng Fa trưởng (BWV 779, nhịp 3/4). Mở đầu bài là một cú đuổi bắt Canon cực kỳ sảng khoái!",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M09_L05_S02",
+          "type": "posture_check",
+          "text": "Chuẩn bị bàn tay linh hoạt cho các bước nhảy hợp âm rải đầu bài BWV 779:",
+          "checks": [
+            "Vai thả lỏng, cánh tay di chuyển nhẹ theo chiều ngang khi nhảy quãng lên F5.",
+            "Cổ tay nảy đàn hồi mềm mại ở bước nhảy (non-legato), không đập cứng ngón xuống phím.",
+            "Nhớ hóa biểu giọng Fa trưởng có 1 dấu giáng Bb (Si giáng)."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M09_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Canon (Mô phỏng nghiêm ngặt) nghĩa là tay phải mở Chủ đề ở ô nhịp 1, rồi đúng 1 ô nhịp sau (ô 2) tay trái nhảy vào đánh Y HỆT Chủ đề đó ở quãng thấp hơn 1 quãng tám! Về chạm phím: các nốt móc đơn nhảy hợp âm rải chơi nảy gọn (non-legato Baroque), còn các nốt móc kép đi liền bậc ở ô 2 chơi mượt mà (legato).",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M09_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe cú nhảy hợp âm rải Fa trưởng nảy gọn mở đầu ô 1 của BWV 779 (F4-A4-C5-F5) rồi lướt xuống nhé.",
+          "sequence": [
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F5", "beats": 1.0, "finger": 5, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "F5", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M09_L05_S05",
+          "type": "play_chord",
+          "text": "Trước khi nhảy quãng, hãy bấm nguyên khối hợp âm Fa trưởng (F - A - C) để bàn tay nhớ hình dáng hợp âm nền nhé!",
+          "expectedPitchClasses": ["F", "A", "C"],
+          "hintOnFail": "Hợp âm Fa trưởng gồm 3 phím trắng F, A và C.",
+          "praise": "Rất gọn! Nhìn thấy khối hợp âm giúp cú nhảy quãng ở ô 1 chính xác ngay."
+        },
+        {
+          "id": "M09_L05_S06",
+          "type": "play_notes",
+          "text": "Bây giờ chơi 4 nốt nhảy hợp âm rải mở đầu của tay phải (F4-A4-C5-F5) với ngón 1-2-3-5. Hãy nhấc thả cổ tay mềm gọn (non-legato) và đừng đập mạnh vào nốt F5 đỉnh nhé!",
+          "expected": ["F4", "A4", "C5", "F5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1 ở F4, 2 ở A4, 3 ở C5 và 5 ở F5. Tách nhẹ từng nốt như bước nhảy vui tươi.",
+          "praise": "Âm thanh nảy tròn và rộn ràng đúng chất Baroque rồi đấy!"
+        },
+        {
+          "id": "M09_L05_S07",
+          "type": "play_notes",
+          "text": "Giờ tới lượt tay trái bước vào đuổi Canon ở ô nhịp 2 với đúng 4 nốt F3-A3-C4-F4 (ngón 5-3-2-1). Chú ý thả nhẹ Trọng lượng cánh tay để tiếng bass nổi rõ nhé!",
+          "expected": ["F3", "A3", "C4", "F4"],
+          "hand": "L",
+          "fingers": [5, 3, 2, 1],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái bắt đầu từ F3 bằng ngón út (5), đi lên A3 (3), C4 (2) và F4 (1).",
+          "praise": "Chuẩn không cần chỉnh! Tay trái vào đuổi cực kỳ dứt khoát."
+        },
+        {
+          "id": "M09_L05_S08",
+          "type": "rhythm_tap",
+          "text": "Vỗ nhịp 3/4 cho BWV 779 ở 72 BPM (1-2-3 | 1-2-3) để giữ khung thời gian ổn định khi hai tay đuổi nhau sát nút.",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 72,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M09_L05_S09",
+          "type": "quiz",
+          "question": "Ở ô nhịp 2 của BWV 779, tay phải bắt đầu chạy các chuỗi 16th-note đi xuống trong khi tay trái nhảy vào Chủ đề F3-A3-C4-F4. Ta nên xử lý tương quan âm lượng và chạm phím ra sao?",
+          "options": [
+            "Tay phải đánh thật to chuỗi 16th-note, tay trái đánh thật nhỏ để đỡ rối.",
+            "Cả hai tay đều nối dính legatissimo và đạp pedal vang.",
+            "Tay trái nhảy vào Chủ đề (non-legato) nổi bật hơn (mf), tay phải hạ nhẹ xuống (mp) chạy mượt legato để làm nền.",
+            "Dừng tay phải lại đợi tay trái đánh xong Chủ đề."
+          ],
+          "correctIndex": 2,
+          "explanation": "Tại ô 2, Chủ đề vừa chuyển sang tay trái nên tay trái cần nổi bật (mf) với độ nảy gọn non-legato, trong khi tay phải lùi nhẹ (mp) chạy legato đối đề."
+        },
+        {
+          "id": "M09_L05_S10",
+          "type": "timer_practice",
+          "text": "Tập Reverse Chunking BWV 779: Cụm kết ô 24–31 -> Cụm giữa ô 12–23 -> Cụm Canon mở đầu ô 1–11. Thực hành thêm bài tập 'đánh tay phải ô 1–8 và hát to cú nhảy Fa-La-Đô-Fa của tay trái ở ô 2'.",
+          "minutes": 14,
+          "bpmStart": 60,
+          "bpmTarget": 92,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM): Chỉ tăng tốc khi phân biệt rõ non-legato vs legato và giữ Canon không khựng 3 lần liền. Nghỉ 2 phút nếu mỏi tay."
+        },
+        {
+          "id": "M09_L05_S11",
+          "type": "reflect",
+          "prompt": "Bạn có nghe thấy sự đối thoại thú vị giữa bước nhảy nảy gọn (non-legato) và chuỗi lướt mượt (legato) khi hai tay đuổi Canon trong BWV 779 không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M09_L06",
+      "week": 14,
+      "title": "Thu âm Kiểm tra Đa tuyến & Tổng duyệt Chuẩn GATE_2",
+      "goal": "Hoàn thiện kỹ thuật Dynamic Spotlighting, thị tấu 2 bè Baroque và sẵn sàng 100% cho tác phẩm Bach Invention thi GATE_2.",
+      "illustration": "recording-review",
+      "steps": [
+        {
+          "id": "M09_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi tới giai đoạn tổng duyệt của M09! Hôm nay mình cùng bạn rà soát lại độ sắc nét của bản Invention bạn chọn thi GATE_2 (BWV 772, 775 hoặc 779) và kiểm tra tai nghe qua bản thu âm.",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M09_L06_S02",
+          "type": "posture_check",
+          "text": "Trước lượt chạy tổng duyệt như trên sân khấu, kiểm tra tư thế 30 giây:",
+          "checks": [
+            "Giữ thân người ổn định ở trung tâm bàn phím, mắt bao quát cùng lúc cả hai khuông nhạc.",
+            "Hai vai thả lỏng hoàn toàn trước khi đặt tay vào phím đầu tiên.",
+            "Hít thở sâu 1 nhịp để nghe trước tốc độ chuẩn trong đầu trước khi bắt đầu."
+          ],
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M09_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Để bản Bach Invention đạt chuẩn biểu diễn GATE_2, có 3 tiêu chí vàng: (1) Đúng tốc độ chỉ định với <= 2 lỗi và 0 chỗ vấp nhịp; (2) Hát được bè này khi đánh bè kia suốt >= 16 ô nhịp; (3) Khi nghe lại bản thu âm, người nghe không cần nhìn bản nhạc vẫn chỉ ra được tay nào đang giữ Chủ đề!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M09_L06_S04",
+          "type": "listen_demo",
+          "text": "Nghe lại câu chuyển giọng mẫu sang Sol trưởng (bậc V của Đô trưởng) với nốt dẫn F#4 để chuẩn bị cho phần thị tấu và kiểm tra chuyển giọng nhé.",
+          "sequence": [
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F#4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 4, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M09_L06_S05",
+          "type": "play_notes",
+          "text": "Thị tấu nhanh một câu chuyển giọng sang Sol trưởng (D4-E4-F#4-G4-B4-G4) bằng tay phải thật mượt, không dừng lại dò phím nhé!",
+          "expected": ["D4", "E4", "F#4", "G4", "B4", "G4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5, 3],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý phím đen F#4 ở ngón 3 rồi bước lên G4, nhảy nhẹ lên B4 và hạ về G4.",
+          "praise": "Phản xạ đọc dấu hóa chuyển giọng rất nhanh!"
+        },
+        {
+          "id": "M09_L06_S06",
+          "type": "play_chord",
+          "text": "Bấm hợp âm Át bậc V của Đô trưởng (G7: G - B - D - F) để kiểm tra tai nhận diện điểm kết tạm (Half Cadence) giữa bản Invention.",
+          "expectedPitchClasses": ["G", "B", "D", "F"],
+          "hintOnFail": "G7 gồm 4 phím trắng: G, B, D và F.",
+          "praise": "Chuẩn xác!"
+        },
+        {
+          "id": "M09_L06_S07",
+          "type": "rhythm_tap",
+          "text": "Gõ giữ khung nhịp chuẩn 76 BPM trong 4/4 (tốc độ mục tiêu của BWV 772) để khóa đồng hồ nội tâm trước khi thu âm.",
+          "pattern": [1, 1, 1, 1, 1, 1, 1, 1],
+          "bpm": 76,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M09_L06_S08",
+          "type": "quiz",
+          "question": "Khi tự nghe lại bản thu âm 8 ô nhịp Bach Invention của chính mình để chấm điểm cho GATE_2, dấu hiệu nào cho thấy phần trình diễn ĐẠT chuẩn tách bè?",
+          "options": [
+            "Hai tay kêu to đều nhau như nhau từ đầu đến cuối.",
+            "Nhắm mắt nghe mà phân biệt rõ từng lần Chủ đề xuất hiện luân phiên ở tay phải và tay trái, không có tiếng ồn pedal và nhịp giữ vững.",
+            "Tăng tốc thật nhanh ở các đoạn dễ rồi đánh chậm lại ở đoạn có trill.",
+            "Chỉ nghe thấy giai điệu tay phải còn tay trái hoàn toàn biến mất."
+          ],
+          "correctIndex": 1,
+          "explanation": "Đạt chuẩn GATE_2 khi cả hai bè đều rõ ràng sạch sẽ nhưng Chủ đề luôn được nhấn nổi luân phiên (Dynamic spotlighting) trên nền nhịp ổn định."
+        },
+        {
+          "id": "M09_L06_S09",
+          "type": "timer_practice",
+          "text": "Chạy tổng duyệt tác phẩm Bach Invention bạn chọn thi GATE_2 (BWV 772 ở 72–76 BPM, BWV 775 ở 120–132 BPM móc đơn, hoặc BWV 779 ở 88–96 BPM), sau đó tự thu âm 1 lượt để kiểm chứng.",
+          "minutes": 15,
+          "bpmStart": 64,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) cho mọi đoạn còn hơi chênh trước khi ghép toàn bài. Nếu đánh vấp, không dừng sửa mà đi tiếp giữ khung nhịp như thi thật."
+        },
+        {
+          "id": "M09_L06_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu âm tổng duyệt M09, bạn tự hào nhất về đoạn tách bè nào và còn vị trí nào muốn trau chuốt thêm trước kỳ thi GATE_2?"
+        }
+      ]
+    }
+  ]
+}

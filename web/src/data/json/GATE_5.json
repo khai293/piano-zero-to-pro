@@ -1,0 +1,106 @@
+{
+  "gate_id": "GATE_5",
+  "stage_id": "STAGE_5",
+  "title": "Cổng kiểm duyệt Tốt nghiệp Chuyên nghiệp (GATE_5 — Concert / Pro Capstone Graduation Gate)",
+  "passing_rule": "Đây là Cổng kiểm duyệt cuối cùng của toàn bộ Chương trình Đào tạo Piano Zero-to-Pro. Học viên BẮT BUỘC hoàn thành Đồ án Tốt nghiệp M24 theo một trong hai lộ trình chuẩn (Độc tấu Công khai 60 Phút HOẶC Phát hành Album/Dự án Âm nhạc Chuyên nghiệp) và đạt xác nhận nghiệm thu từ Hội đồng nghệ sĩ/giảng viên hoặc thị trường thương mại thực tế.",
+  "criteria": [
+    {
+      "criterion_id": "GATE_5_C1",
+      "name": "Nghiệm thu Đồ án Tốt nghiệp M24 (Lựa chọn A: Độc tấu 60 Phút Công khai)",
+      "requirement": "Thực hiện trọn vẹn một buổi Độc tấu Piano Công khai kéo dài 60 phút hoàn toàn không nhìn bản nhạc, bao quát các tác phẩm đỉnh cao đa thời kỳ (Baroque WTC -> Beethoven Sonata -> Debussy/Chopin -> Liszt/Rachmaninoff).",
+      "quantitative_threshold": "Thời lượng công diễn: >= 60 phút thực tế (chia 2 hiệp hợp lý) | Thuộc lòng: 100% | Đánh giá từ Hội đồng nghệ sĩ/giảng viên: Đạt chuẩn Chuyên nghiệp (>= 85/100 theo thang thẩm định nghệ thuật, kỹ thuật, âm sắc Neuhaus và bản lĩnh sân khấu) | 0 lần dừng vỡ cấu trúc."
+    },
+    {
+      "criterion_id": "GATE_5_C2",
+      "name": "Nghiệm thu Đồ án Tốt nghiệp M24 (Lựa chọn B: Album / Dự án Âm nhạc Chuyên nghiệp)",
+      "requirement": "Hoàn thiện và phát hành chính thức một Album hoặc Dự án Âm nhạc (tối thiểu 6–10 tác phẩm/bản phối hoàn chỉnh) đạt tiêu chuẩn kỹ thuật phòng thu và nghệ thuật thương mại.",
+      "quantitative_threshold": "Số lượng: >= 6–10 tracks hoàn chỉnh (tổng thời lượng >= 25–35 phút) | Chất lượng Master: đạt chuẩn phát hành kỹ thuật số (không clipping, cân bằng tần số & động lực học tự nhiên) | Nghiệm thu: được phê duyệt bởi Hội đồng sản xuất/nghệ sĩ hoặc phát hành công khai thương mại thực tế."
+    },
+    {
+      "criterion_id": "GATE_5_C3",
+      "name": "Bảo vệ Triết lý Nghệ thuật, Hòa tấu & An toàn Cơ học Toàn trình",
+      "requirement": "Chứng minh năng lực thích nghi đàn lạ 15 phút (M22), kỹ năng tương tác hòa tấu/chuyển soạn (M21), định hướng nghề nghiệp 3 track (M23) và bảo vệ bằng lời luận điểm nghệ thuật trước Hội đồng.",
+      "quantitative_threshold": "Bảo vệ thành công luận điểm nghệ thuật & phân tích hòa âm | Duy trì sức khỏe cơ xương khớp bàn tay – cổ tay – vai an toàn 100% sau toàn bộ lộ trình 24 học phần."
+    }
+  ],
+  "self_check_rubric": [
+    {
+      "check_item": "1. Hoàn thành M24 (Buổi Độc tấu Công khai 60 Phút từ trí nhớ HOẶC Phát hành chính thức Album/Dự án Âm nhạc Chuyên nghiệp).",
+      "pass_condition": "PASS nếu nhận được đánh giá Đạt từ Hội đồng nghệ sĩ/giảng viên hoặc nghiệm thu phát hành thương mại thực tế.",
+      "remediation_if_fail": "Quay lại M24 thực hiện bổ sung buổi chạy thử Dress Rehearsal hoặc chỉnh sửa lại khâu Mixing/Mastering và bảo vệ lại sau 2–4 tuần."
+    },
+    {
+      "check_item": "2. Làm chủ kỹ thuật hòa nhạc đỉnh cao Liszt / Rachmaninoff (M20) an toàn không chấn thương.",
+      "pass_condition": "PASS nếu các đoạn quãng tám, hợp âm hành khúc và đan tay đạt độ vang tròn đều và 0 đau mỏi cơ.",
+      "remediation_if_fail": "Quay lại M20 kiểm tra lại Arm Weight, kỹ thuật rải gọn hợp âm quá tầm và lịch nghỉ 2 phút mỗi 10 phút."
+    },
+    {
+      "check_item": "3. Chứng minh năng lực Hòa tấu Concerto/Thính phòng hoặc Chuyển soạn Đa phong cách (M21).",
+      "pass_condition": "PASS nếu phối hợp nhịp ăn ý với bạn diễn/nhạc đệm và cân bằng tần số âm thanh phòng.",
+      "remediation_if_fail": "Quay lại M21 luyện đọc tổng phổ rút gọn và các tín hiệu bắt nhịp hơi thở (breathing cues)."
+    },
+    {
+      "check_item": "4. Áp dụng thành thạo Giao thức Thích nghi Đàn Lạ 15 Phút và Triết lý Âm thanh Heinrich Neuhaus (M22).",
+      "pass_condition": "PASS nếu calib mượt mà được độ nặng phím, điểm ăn pedal và độ vang hội trường trên cây đàn công diễn.",
+      "remediation_if_fail": "Quay lại M22 thực hành 4 bước test đàn lạ trong 15 phút trên ít nhất 2 cây đàn cơ khác nhau."
+    },
+    {
+      "check_item": "5. Hoàn tất Dự án Chuyển hóa Nghề nghiệp M23 (Biểu diễn / Sư phạm / Sản xuất thương mại) và cập nhật Kho Bảo trì Tác phẩm.",
+      "pass_condition": "PASS nếu có hồ sơ nghề nghiệp hoàn chỉnh và toàn bộ tác phẩm trụ cột nằm ổn định trong Spaced Repetition Vault.",
+      "remediation_if_fail": "Quay lại M23 hoàn thiện hồ sơ nghề nghiệp và rà soát lại các tác phẩm đang ở mốc Ngày 1 trong Kho Bảo trì."
+    }
+  ],
+  "practice_readiness": {
+    "gate_id": "GATE_5",
+    "pass_criteria_summary": [
+      {
+        "criterion": "Hoàn thành Đồ án Tốt nghiệp M24",
+        "requirement": "Thực hiện trọn vẹn một buổi độc tấu công khai dài 60 phút hoàn toàn từ trí nhớ (Phương án A) HOẶC hoàn thiện và phát hành một album/dự án âm nhạc đạt tiêu chuẩn chuyên nghiệp (Phương án B)."
+      },
+      {
+        "criterion": "Nghiệm thu Chuyên môn hoặc Thương mại Thực tế",
+        "requirement": "Đạt đánh giá chuyên môn từ hội đồng nghệ sĩ/giảng viên (cho buổi độc tấu 60 phút) HOẶC đạt nghiệm thu thương mại thực tế (cho album/dự án âm nhạc)."
+      },
+      {
+        "criterion": "Bền vững Cơ học & Bản sắc Nghệ thuật",
+        "requirement": "Duy trì kỹ thuật an toàn tuyệt đối (không chấn thương suốt chương trình 60 phút / tiến trình sản xuất), làm chủ âm học nhạc cụ và thể hiện dấu ấn nghệ thuật cá nhân rõ nét."
+      }
+    ],
+    "spaced_repetition_vault_rules": {
+      "sequence": "Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30",
+      "promote_rule": "Đánh trọn vẹn 1 lần từ đầu đến cuối với <= 1 lỗi nhỏ -> chuyển sang mốc kế tiếp.",
+      "reset_rule": "Vấp nhịp hoặc quên bài tại >= 2 vị trí -> lập tức quay lại Ngày 1 và chỉ tập lại đúng cụm bị vấp bằng Reverse Chunking, HS và Điểm neo phục hồi."
+    }
+  },
+  "anti_injury_posture_checklist_30s": {
+    "duration_seconds": 30,
+    "frequency": "Thực hiện đầu mỗi buổi tập, trước mỗi lần thử một cây đàn hòa nhạc lạ, và trước khi chạy chương trình 60 phút.",
+    "items": [
+      {
+        "body_part": "Vai & Lưng trên (Shoulders & Upper Back)",
+        "check": "Thả rơi vai tự do; lực đánh các hợp âm lớn của Rachmaninoff/Liszt truyền từ lưng trên và thân người qua cánh tay xuống phím, tuyệt đối không gồng cứng cơ cầu vai."
+      },
+      {
+        "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+        "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) trong mọi chuỗi rải rộng, hợp âm vỡ và quãng nhảy kép; khuỷu tay dẫn hướng linh hoạt sát mặt phím."
+      },
+      {
+        "body_part": "Cổ tay (Wrists)",
+        "check": "Cổ tay đàn hồi linh hoạt như bộ giảm xóc tự nhiên, hạ nhẹ để hấp thụ lực khi chạm hợp âm dày và lập tức trở về trạng thái trung tính thư giãn."
+      },
+      {
+        "body_part": "Ngón tay & Vòm bàn tay (Fingers & Arch)",
+        "check": "Khớp gốc bàn tay vững vàng chịu được trọng lượng lớn mà không sụp vòm; thả lỏng nhanh các ngón giữa mỗi bước nhảy rộng để tránh căng cơ liên cốt."
+      },
+      {
+        "body_part": "Quy tắc Bảo toàn Gân khớp Hòa nhạc (Pro Safety Rule)",
+        "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao Liszt/Rachmaninoff; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+      }
+    ]
+  },
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí cho Cổng kiểm duyệt Giai đoạn 5 (GATE_5)."
+  }
+}

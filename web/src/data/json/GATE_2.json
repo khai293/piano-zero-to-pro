@@ -1,0 +1,103 @@
+{
+  "gate_id": "GATE_2",
+  "stage_id": "STAGE_2",
+  "title": "Cổng kiểm duyệt Giai đoạn 2 (GATE_2 — Grade 3–5 Intermediate Mastery Gate)",
+  "passing_rule": "Học viên BẮT BUỘC đạt ĐỦ 3/3 tiêu chí định lượng (cộng video kiểm chứng cơ học thả lỏng) dưới đây trước khi mở khóa sang Giai đoạn 3 (M12 — Trung cấp Nâng cao & Phân nhánh 70/30). Nếu trượt tiêu chí nào, quay lại củng cố đúng lỗ hổng ở M08–M11 trong 1–2 tuần rồi thi lại.",
+  "criteria": [
+    {
+      "criterion_id": "GATE_2_C1",
+      "name": "Chạy trọn bộ 12 Gam Trưởng & 12 Hợp âm Rải 2 Quãng tám",
+      "requirement": "Chạy song song 2 tay, độ dài 2 quãng tám toàn bộ 12 gam trưởng theo Vòng bậc 5 ở 96 BPM và 12 hợp âm rải trưởng tương ứng ở 80 BPM.",
+      "quantitative_threshold": "Số lượng: 12 gam trưởng + 12 hợp âm rải | Tốc độ: 96 BPM (gam) và 80 BPM (hợp âm rải) | Sai sót tối đa: <= 1 lỗi/giọng | Áp dụng xoay cẳng tay mượt mà, không gồng cổ tay hay đau mỏi."
+    },
+    {
+      "criterion_id": "GATE_2_C2",
+      "name": "Trình diễn Bach Two-Part Invention + Clementi Sonatina Op. 36",
+      "requirement": "Trình diễn hoàn chỉnh 1 bản J.S. Bach Two-Part Invention (chọn 1 trong BWV 772, BWV 775 hoặc BWV 779) VÀ 1 chương Clementi Sonatina Op. 36 (ví dụ Op. 36 No. 1 Chương 1 hoặc Op. 36 No. 3 Chương 1) đúng tốc độ chỉ định.",
+      "quantitative_threshold": "Bach Invention: đạt tốc độ chỉ định (72–76 BPM cho BWV 772; 120–132 BPM móc đơn cho BWV 775; 88–96 BPM cho BWV 779), <= 2 lỗi, tách bạch rõ Chủ đề hai tay, 0 pedal | Clementi Op. 36: đạt tốc độ Allegro/Spiritoso (96–120 BPM), <= 2 lỗi, tiếng jeu perlé sáng đều và Alberti bass êm nhẹ."
+    },
+    {
+      "criterion_id": "GATE_2_C3",
+      "name": "Tự đệm trôi chảy 1 Bài hát Pop hoàn chỉnh từ Lead Sheet",
+      "requirement": "Nhìn Lead sheet (1 dòng giai điệu + ký hiệu hợp âm) tự đệm hoàn chỉnh 1 bài hát Pop (có đầy đủ Verse và Chorus) với ít nhất 2 mẫu tiết tấu tay trái khác nhau.",
+      "quantitative_threshold": "Tối thiểu 2 mẫu tiết tấu tay trái đối lập (ví dụ: rải arpeggio 8th-note ở Verse và nhịp dậm Ballad/Pop-Rock ở Chorus) | Sử dụng đảo hợp âm nối mượt (voice leading) | Đạp pedal trễ sạch sẽ không nhòe hòa âm | Giữ vững khung nhịp 0 lần dừng."
+    }
+  ],
+  "self_check_rubric": [
+    {
+      "check_item": "1. Bộ 12 gam trưởng (2 tay, 2 quãng tám) đạt 96 BPM và 12 hợp âm rải tương ứng đạt 80 BPM không lỗi dấu hóa, không đau cổ tay.",
+      "pass_condition": "PASS nếu thuộc Vòng bậc 5 và chạy trọn cả 12 giọng đạt Luật 3 lần đúng liên tiếp ở 96/80 BPM.",
+      "remediation_if_fail": "Quay lại M08, ôn lại các giọng nhiều phím đen (B, F#, Db, Gb) ở 76 BPM kết hợp Forearm Rotation và nghỉ 2 phút mỗi 10 phút."
+    },
+    {
+      "check_item": "2. Một bản Bach Two-Part Invention (BWV 772, 775 hoặc 779) chơi đúng tốc độ với <= 2 lỗi và tách bè rõ ràng.",
+      "pass_condition": "PASS nếu nổi bật được Chủ đề mỗi khi chuyển từ tay phải sang tay trái và hát được bè này khi đánh bè kia.",
+      "remediation_if_fail": "Quay lại M09, thực hành bài tập hát một bè đánh bè còn lại và Reverse Chunking đoạn Phát triển giữa bài."
+    },
+    {
+      "check_item": "3. Một chương Clementi Sonatina Op. 36 chơi đúng tốc độ chỉ định với <= 2 lỗi, phân tích được Trình bày – Phát triển – Tái hiện.",
+      "pass_condition": "PASS nếu chất âm jeu perlé sáng đều, Alberti bass tay trái nhẹ nhàng không mỏi và không nhầm giọng ở đoạn Tái hiện.",
+      "remediation_if_fail": "Quay lại M10, luyện lại Alberti bass bằng Forearm Rotation và tập riêng phần Tái hiện theo Reverse Chunking."
+    },
+    {
+      "check_item": "4. Đệm trọn vẹn 1 bài Pop từ Lead sheet dùng ít nhất 2 mẫu tiết tấu tay trái khác nhau, nối hợp âm bằng thế đảo và sạch pedal.",
+      "pass_condition": "PASS nếu giữ đều nhịp từ đầu đến cuối, chuyển mượt từ Verse sang Chorus và đổi pedal sạch theo hợp âm.",
+      "remediation_if_fail": "Quay lại M11, luyện nối thế đảo vòng I–IV–V–vi và tập riêng 2 ô chuyển tiếp giữa Verse và Chorus."
+    },
+    {
+      "check_item": "5. Video kiểm chứng tư thế & Nhạc lý ABRSM Grade 3–5 đạt chuẩn an toàn cơ học (không gồng cứng khi đánh Hanon/Alberti bass/rải rộng).",
+      "pass_condition": "PASS nếu đạt >= 85% bài kiểm tra nhạc lý Grade 3–5 và video 60 giây cho thấy cổ tay mềm, vai thấp tự nhiên.",
+      "remediation_if_fail": "Ôn lại các chủ đề hòa âm trong ABRSM Music Theory Grade 3–5 và kiểm tra lại cơ học Taubman Forearm Rotation."
+    }
+  ],
+  "practice_readiness_summary": [
+    {
+      "criterion": "12 Gam trưởng & Hợp âm rải 2 quãng tám",
+      "requirement": "Chạy trọn bộ 12 gam trưởng 2 tay 2 quãng tám ở 96 BPM và hợp âm rải tương ứng ở 80 BPM đều tiếng, áp dụng Xoay Cẳng tay không vấp."
+    },
+    {
+      "criterion": "Trình diễn Bach & Clementi",
+      "requirement": "Trình diễn hoàn chỉnh 1 bản Bach Two-Part Invention (BWV 772, 775 hoặc 779 — nổi rõ 2 bè) và 1 chương Clementi Sonatina Op. 36 đúng tốc độ chỉ định, tròn tiếng Jeu perlé."
+    },
+    {
+      "criterion": "Đệm hát thực chiến từ Lead sheet",
+      "requirement": "Nhìn Lead sheet tự đệm trôi chảy 1 bài hát Pop hoàn chỉnh với ít nhất 2 mẫu tiết tấu tay trái khác nhau (ví dụ rải Ballad ở Phiên khúc và nhịp Pop syncopated ở Điệp khúc)."
+    }
+  ],
+  "spaced_repetition_vault_rules": {
+    "sequence": "Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30",
+    "promote_rule": "Đánh trọn vẹn 1 lần từ đầu đến cuối với <= 1 lỗi nhỏ -> chuyển sang mốc kế tiếp.",
+    "reset_rule": "Vấp nhịp hoặc quên bài tại >= 2 vị trí -> lập tức quay lại Ngày 1 và chỉ tập lại đúng cụm bị vấp bằng Reverse Chunking và HS."
+  },
+  "anti_injury_posture_checklist_30s": {
+    "duration_seconds": 30,
+    "frequency": "Thực hiện đầu mỗi buổi tập và lặp lại ngay trước mỗi lượt chạy Hanon, hợp âm rải 2 quãng tám hoặc Czerny Op. 849.",
+    "items": [
+      {
+        "body_part": "Vai (Shoulders)",
+        "check": "Thả rơi hai vai hoàn toàn tự nhiên; không nhún vai khi kéo cánh tay sang hai đầu bàn phím trong gam 2 quãng tám hoặc hợp âm rải."
+      },
+      {
+        "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+        "check": "Khuỷu tay di chuyển tự do theo chiều ngang của đàn để dẫn bàn tay luôn nằm thẳng hàng với phím đang bấm; dùng Xoay Cẳng tay (Forearm Rotation) thay cho lực ngón."
+      },
+      {
+        "body_part": "Cổ tay (Wrists)",
+        "check": "Cổ tay mềm dẻo, không khóa cứng khi đánh Alberti bass hay Hanon; giữ thẳng trục cẳng tay – mu bàn tay khi luồn ngón cái qua hợp âm rải."
+      },
+      {
+        "body_part": "Ngón tay (Curved Fingers)",
+        "check": "Giữ vòm bàn tay cong tự nhiên, không ép thẳng căng ngón tay hoặc nhấc ngón cao hết cỡ rồi đập xuống phím."
+      },
+      {
+        "body_part": "Cảnh báo Viêm gân & Nghỉ 2 phút (Tendinitis Safety Rule)",
+        "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập Hanon, Czerny Op. 849 hoặc hợp âm rải; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+      }
+    ]
+  },
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí cho Cổng kiểm duyệt Giai đoạn 2 (GATE_2)."
+  }
+}

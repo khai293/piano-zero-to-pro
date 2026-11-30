@@ -1,0 +1,22 @@
+# Dependencies & build outputs
+web/node_modules/
+web/dist/
+web/android/.gradle/
+web/android/build/
+web/android/app/build/
+web/android/local.properties
+web/android/capacitor-cordova-android-plugins/build/
+
+# Environment & secrets
+.env
+.env.*
+*.keystore
+*.jks
+
+# Intermediate drafts, generated bundles & logs
+drafts/
+piano-zero-to-pro.html
+*.apk
+*.log
+.DS_Store
+Thumbs.db

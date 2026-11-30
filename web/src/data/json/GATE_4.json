@@ -1,0 +1,106 @@
+{
+  "gate_id": "GATE_4",
+  "stage_id": "STAGE_4",
+  "title": "Cổng kiểm duyệt Giai đoạn 4 (GATE_4 — Grade 8 / Diploma Recital Mastery Gate)",
+  "passing_rule": "Học viên BẮT BUỘC hoàn thành ĐỦ cả tiêu chí Ghi hình Độc tấu One-Take 30–40 Phút từ trí nhớ VÀ đạt ngưỡng Điểm Thẩm định Thu âm 5 Lớp (>= 85/100) trước khi mở khóa sang Giai đoạn 5 (M20 — Chuyên nghiệp / Concert Level).",
+  "criteria": [
+    {
+      "criterion_id": "GATE_4_C1",
+      "name": "Ghi hình Độc tấu Trọn vẹn 30–40 Phút One-Take Không Nhìn Bản nhạc",
+      "requirement": "Thực hiện một buổi độc tấu cá nhân hoàn chỉnh kéo dài 30–40 phút hoàn toàn từ trí nhớ (0 bản nhạc trên giá đàn), ghi hình một mạch duy nhất (one-take, không cắt ghép) bao gồm đầy đủ chương trình đỉnh cao Giai đoạn 4 (Bach WTC Prelude & Fugue + trọn bộ 3 chương Beethoven Sonata + Debussy Suite Bergamasque/Preludes + Chopin Ballade/Scherzo/Etudes).",
+      "quantitative_threshold": "Thời lượng liên tục: 30–40 phút | Số lần cắt ghép video: 0 (100% one-take) | Nhìn bản nhạc: 0 | Số lần vỡ cấu trúc / dừng lại đánh lại từ đầu: 0 | Sai sót nhỏ cho phép: tối đa <= 2 lỗi nốt nhỏ mỗi tác phẩm không làm gãy mạch âm nhạc."
+    },
+    {
+      "criterion_id": "GATE_4_C2",
+      "name": "Kiểm định Chất lượng Âm thanh 5 Lớp (Self-Recording Audit >= 85/100)",
+      "requirement": "Chấm điểm bản ghi hình one-take theo đúng Bảng Quy chuẩn Tự Thẩm định 5 Lớp của M19 (Voice Balance, Pedal Transparency, Rhythm & Rubato, Emotional & Structural Arc, Accuracy & Biomechanics).",
+      "quantitative_threshold": "Tổng điểm: >= 85/100 (không tiêu chí nào dưới 16/20) | Độ trong pedal: sạch sẽ ở nửa pedal/una corda/flutter pedal | Cân bằng bè: tách rõ 3–4 bè Bach WTC và Voicing giai điệu Chopin/Debussy."
+    },
+    {
+      "criterion_id": "GATE_4_C3",
+      "name": "An toàn Cơ học & Sức bền Thể lực Xuyên suốt 40 Phút",
+      "requirement": "Video quay góc ngang/chếch phím đàn chứng minh khả năng duy trì sức bền an toàn suốt 30–40 phút biểu diễn cường độ cao (tremolo, quãng tám cổ tay, hợp âm rải Presto).",
+      "quantitative_threshold": "0 dấu hiệu khóa cứng cổ tay (zero wrist locking) | 0 lần nhún vai gồng cứng ở cao trào | Áp dụng đầy đủ micro-releases và nghỉ thả tay 5–10 giây giữa các tác phẩm | 0 đau nhói hay tê bì sau buổi ghi hình."
+    }
+  ],
+  "self_check_rubric": [
+    {
+      "check_item": "1. Video ghi hình one-take đạt trọn vẹn độ dài 30–40 phút liên tục, không cắt ghép và hoàn toàn không nhìn bản nhạc.",
+      "pass_condition": "PASS nếu buổi diễn đi xuyên suốt từ nốt đầu tiên của bài 1 đến nốt cuối cùng của bài cuối không bị dừng lại hay gãy cấu trúc.",
+      "remediation_if_fail": "Quay lại M15 & M19 bổ sung Điểm neo phục hồi tại vị trí bị vấp và thực hiện lại Mock Recital sau 1 tuần."
+    },
+    {
+      "check_item": "2. Bach WTC Prelude & Fugue tách bạch rõ 3–4 bè, giữ vững Subject/Countersubject và kết thúc sạch sẽ.",
+      "pass_condition": "PASS nếu người nghe theo dõi được rõ mọi lần Subject vào ở tất cả các bè với <= 2 lỗi nhỏ.",
+      "remediation_if_fail": "Quay lại M17 tập lại theo từng cặp bè và hát bè giữa Alto/Tenor."
+    },
+    {
+      "check_item": "3. Trọn bộ 3 chương Beethoven Sonata (Op. 13, Op. 27 No. 2 hoặc Op. 31 No. 2) giữ vững đường dây kiến trúc 15–20 phút và sức bền ổn định tới phút cuối.",
+      "pass_condition": "PASS nếu Chương 3 giữ nguyên tốc độ và sự sắc nét tương đương Chương 1, tay trái tremolo/arpeggio không bị kiệt sức.",
+      "remediation_if_fail": "Quay lại M17 chỉnh lại Dynamic Pacing Chart và chèn micro-releases xả cơ tay trái."
+    },
+    {
+      "check_item": "4. Tổ hợp Debussy (Una Corda + Half/Flutter Pedaling) và Chopin (Rubato + Etudes/Ballade/Scherzo) thể hiện rõ màu âm tinh tế và bảng tự thẩm định thu âm đạt >= 85/100.",
+      "pass_condition": "PASS nếu đạt >= 85/100 trên đủ 5 lớp thẩm định, rubato không vỡ khung nhịp và pedal không bị ù đục.",
+      "remediation_if_fail": "Quay lại M18 & M19 nghe đối chiếu bản nhạc từng ô nhịp sai pedal/rubato để tinh chỉnh lại."
+    },
+    {
+      "check_item": "5. Hoàn thành kỹ thuật quãng tám cổ tay dẻo, quãng 3/6 đôi, nhảy rộng an toàn (M16) và đạt >= 85% bài kiểm tra ABRSM Music Theory Grade 6–8 (M18).",
+      "pass_condition": "PASS nếu cơ thể hoàn toàn thoải mái không đau nhức sau buổi diễn 40 phút và đạt điểm lý thuyết Grade 6–8.",
+      "remediation_if_fail": "Quay lại M16 tập chậm các kỹ thuật cổ tay dẻo của Cortot/Czerny Op. 740 và ôn lại phần lý thuyết còn hổng."
+    }
+  ],
+  "practice_readiness": {
+    "gate_id": "GATE_4",
+    "pass_criteria_summary": [
+      {
+        "criterion": "Độc tấu liên tục 30-40 phút từ trí nhớ",
+        "requirement": "Độc tấu trọn vẹn một chương trình dài 30-40 phút hoàn toàn không nhìn bản nhạc (gồm tác phẩm M16-M18: Chopin Etude, Bach WTC Prelude & Fugue, Beethoven Sonata, Debussy/Chopin Ballade hoặc Scherzo)."
+      },
+      {
+        "criterion": "Ghi hình một mạch (One-take)",
+        "requirement": "Ghi hình một mạch (one-take) đạt chuẩn biểu diễn mà không dừng lại hay bị vấp vỡ cấu trúc tác phẩm; biết phục hồi mượt mà qua Điểm neo nếu có sơ suất nhỏ."
+      },
+      {
+        "criterion": "Tự thẩm định Thu âm & An toàn Cơ học",
+        "requirement": "Hoàn thành Bảng Tự thẩm định Thu âm (cân bằng bè, độ sạch pedal, đường dây cảm xúc) và video chứng minh vai thả lỏng, cổ tay đàn hồi không chấn thương suốt 30-40 phút."
+      }
+    ],
+    "spaced_repetition_vault_rules": {
+      "sequence": "Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30",
+      "promote_rule": "Đánh trọn vẹn 1 lần từ đầu đến cuối với <= 1 lỗi nhỏ -> chuyển sang mốc kế tiếp.",
+      "reset_rule": "Vấp nhịp hoặc quên bài tại >= 2 vị trí -> lập tức quay lại Ngày 1 và chỉ tập lại đúng cụm bị vấp bằng Reverse Chunking, HS và Điểm neo phục hồi."
+    }
+  },
+  "anti_injury_posture_checklist_30s": {
+    "duration_seconds": 30,
+    "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp quãng tám, quãng 3 đôi, Beethoven tremolo hoặc chạy recital one-take.",
+    "items": [
+      {
+        "body_part": "Vai (Shoulders)",
+        "check": "Thả rơi hai vai hoàn toàn; kiểm tra vai không bị kéo lên tai khi đánh quãng tám nhanh, nhảy xa hoặc trong các đoạn cao trào ff của Beethoven/Chopin."
+      },
+      {
+        "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+        "check": "Khuỷu tay mở linh hoạt dẫn bàn tay bay thấp theo đường vòng cung khi nhảy quãng rộng; cẳng tay xoay nhẹ quanh trục (Forearm Rotation) trong quãng 3/6 đôi và arpeggio rộng của Chopin."
+      },
+      {
+        "body_part": "Cổ tay (Wrists)",
+        "check": "Cổ tay đàn hồi như lò xo mềm trong quãng tám cổ tay (Wrist Octaves); buông thả áp lực tức thì sau mỗi nốt chạm đáy phím, tuyệt đối không khóa cứng."
+      },
+      {
+        "body_part": "Ngón tay & Lòng bàn tay (Fingers & Arch)",
+        "check": "Khi đánh quãng tám hoặc bước giãn rộng, thu hẹp nhanh vòm bàn tay ngay khi nhấc phím để giải phóng cơ liên cốt; các ngón trong Chopin Op. 25 No. 1/2 giữ độ cong tự nhiên."
+      },
+      {
+        "body_part": "Cảnh báo Chống Chấn thương 10 phút (M16-M18 Safety Rule)",
+        "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập quãng tám, quãng 3 đôi, Czerny Op. 740 hoặc Cortot; dừng tập ngay lập tức nếu thấy nóng rát, đau nhói hoặc tê bì cẳng tay/cổ tay."
+      }
+    ]
+  },
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí cho Cổng kiểm duyệt Giai đoạn 4 (GATE_4)."
+  }
+}

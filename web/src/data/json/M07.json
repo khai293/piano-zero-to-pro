@@ -1,0 +1,618 @@
+{
+  "module_id": "M07",
+  "stage_id": "STAGE_1",
+  "title": "Xây nền Thị tấu theo Quãng & Giọng thứ",
+  "abrsm_equivalent": "Grade 1-2",
+  "estimated_weeks": 7,
+  "canonical_sources": [
+    {
+      "book_title": "Paul Harris – Improve Your Sight-Reading! Grade 1 & 2",
+      "section": "Toàn bộ hệ thống bài tập thị tấu Grade 1 & Grade 2"
+    },
+    {
+      "book_title": "Czerny Op. 599",
+      "section": "Bài 26-50"
+    },
+    {
+      "book_title": "ABRSM Discovering Music Theory Grade 2",
+      "section": "Giọng thứ hòa thanh, quãng, nhịp mới và sắc thái Grade 2"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 25,
+    "read": 20,
+    "theory": 15,
+    "ear": 15,
+    "rep": 25
+  },
+  "learning_outcomes": {
+    "tech": "Chạy mượt mà 3 gam thứ hòa thanh (Harmonic minor scales — gam thứ có bậc 7 tăng lên 1 nửa cung tạo sức hút về nốt chủ): La thứ (A minor — có Sol#), Mi thứ (E minor — có Fa# ở hóa biểu và Rê# bất thường), Rê thứ (D minor — có Sib ở hóa biểu và Do# bất thường) 2 tay 1 quãng tám ở tốc độ chuẩn 80 BPM với kỹ thuật luồn ngón cái mềm mại không vặn cổ tay; làm chủ đọc và chơi khóa Fa thật sự cùng các giọng mới (Sib trưởng, Rê trưởng) trong Czerny Op. 599 Bài 26–50.",
+    "read": "Chuyển đổi hoàn toàn tư duy từ 'đọc đánh vần từng nốt lẻ' sang đọc theo khoảng cách quãng (intervals 2, 3, 4, 5 — nhìn nhanh khoảng cách dòng-khe giữa hai nốt) và hình dáng đường cong giai điệu (melodic contour — đi lên, đi xuống, hình vòm); thị tấu trực tiếp một đoạn nhạc mới 8 ô nhịp trình độ Grade 1–2 không dừng nhịp.",
+    "theory": "Hoàn thành toàn bộ kiến thức ABRSM Discovering Music Theory Grade 2: cấu trúc gam thứ hòa thanh (A, E, D minor), xác định quãng số (quãng 2, 3, 4, 5) và tính chất cơ bản, làm quen nhịp mới (như 2/2, 3/8) và bộ từ vựng chỉ dẫn tốc độ/biểu cảm Grade 2 (Andante, Allegro, Moderato, ritardando).",
+    "ear": "Nghe và nhận diện chính xác bằng tai khoảng cách các quãng 2, 3, 4, 5 đi lên (gắn với các giai điệu quen thuộc) và nhận biết ngay lập tức bậc 7 tăng (raised 7th — khoảng nhảy 1.5 cung ma mị đặc trưng giữa bậc 6 và bậc 7 của gam thứ hòa thanh).",
+    "rep": "Chơi hoàn chỉnh tối thiểu 2 bài chọn lọc từ Czerny Op. 599 phần nâng cao (Bài 32 — khóa Fa thực chiến và Bài 48 — dấu giáng Sib trưởng) ở tốc độ 80–88 BPM với <= 2 lỗi, đồng thời hoàn thành chuỗi kiểm tra thị tấu Grade 1–2 không vấp nhịp."
+  },
+  "weekly_roadmap": [
+    {
+      "week": 1,
+      "theme": "Cách mạng Thị tấu: Đọc Quãng 2–3 & Đường cong Giai điệu",
+      "focus_by_pillar": {
+        "TECH": "Khởi động chạy lại 3 gam trưởng cũ (Đô, Sol, Fa) 2 tay ở 80 BPM + tập chạy tay riêng 1 quãng tám gam La thứ hòa thanh (A-B-C-D-E-F-G#-A, số ngón giống Đô trưởng 1-2-3-1-2-3-4-5 tay phải, chú ý bước vươn nhẹ từ F lên G#).",
+        "READ": "Áp dụng phương pháp Paul Harris (Grade 1, phần đầu): nhìn nhận diện ngay Quãng 2 (dòng sang khe kề nhau) và Quãng 3 (dòng sang dòng kế tiếp, hoặc khe sang khe kế tiếp) mà KHÔNG cần gọi tên từng nốt.",
+        "THEORY": "Tìm hiểu khái niệm Quãng (Interval — khoảng cách cao độ giữa hai nốt) và công thức gam thứ hòa thanh (từ gam thứ tự nhiên tăng bậc 7 lên 1 nửa cung) theo ABRSM Grade 2.",
+        "EAR": "Nghe phân biệt quãng 2 (chật, liền kề) với quãng 3 (ấm áp, mở nhẹ) và nghe âm hưởng 'Phương Đông/kịch tính' của bậc 6 lên bậc 7 tăng (F lên G#) trong gam La thứ hòa thanh.",
+        "REP": "Khởi công Czerny Op. 599 Bài 26–31 (vượt ra khỏi phạm vi 1 quãng tám, làm quen các thế chuyển tay mở rộng) theo Reverse Chunking."
+      },
+      "week_milestone": "Phân biệt bằng mắt quãng 2 và quãng 3 trong 0.5 giây; chạy riêng từng tay gam La thứ hòa thanh đều ở 72 BPM."
+    },
+    {
+      "week": 2,
+      "theme": "Đọc Quãng 4–5 & Khóa Fa Thực chiến (Czerny Bài 32–38)",
+      "focus_by_pillar": {
+        "TECH": "Ghép hai tay gam La thứ hòa thanh 1 quãng tám ở 72 -> 80 BPM theo Luật 3x; tập riêng từng tay gam Mi thứ hòa thanh (E-F#-G-A-B-C-D#-E — có 1 dấu thăng Fa# đầu hóa biểu và dấu D# bất thường).",
+        "READ": "Luyện Paul Harris Grade 1 (phần giữa): nhận diện Quãng 4 (dòng lên khe cách 1 bước hoặc ngược lại) và Quãng 5 (cách 1 dòng sang dòng thứ 3 / khe sang khe thứ 3) theo hình khối trực quan.",
+        "THEORY": "Hệ thống hóa cách nhận diện chẵn/lẻ của quãng: quãng LẺ (3, 5) có hai nốt cùng nằm trên dòng hoặc cùng trong khe; quãng CHẴN (2, 4) có một nốt trên dòng và một nốt trong khe.",
+        "EAR": "Bài luyện nghe phân biệt quãng 4 đi lên (âm thanh mở đầu hành khúc/quốc ca) và quãng 5 đi lên (âm thanh rỗng mở rộng hùng tráng).",
+        "REP": "Mổ xẻ và hoàn thiện Czerny Op. 599 Bài 32 (16 ô nhịp — chính thức chuyển tay trái sang khóa Fa thực thụ) bằng HS trước HT từ 60 BPM lên 76–80 BPM."
+      },
+      "week_milestone": "Đọc chính xác quãng 2–5 bằng mắt theo luật dòng/khe; chơi Czerny Bài 32 mượt hai tay ở 76–80 BPM."
+    },
+    {
+      "week": 3,
+      "theme": "Gam Rê thứ Hòa thanh & Quy trình Thị tấu 5 Bước Paul Harris",
+      "focus_by_pillar": {
+        "TECH": "Ghép hai tay gam Mi thứ hòa thanh đạt 80 BPM; tập riêng tay phải và tay trái gam Rê thứ hòa thanh (D-E-F-G-A-Bb-C#-D — có Sib đầu hóa biểu và C# bất thường), chú ý đưa ngón tay vào sâu nhẹ để tránh rướn khi bấm Sib và C#.",
+        "READ": "Thực hành quy trình thị tấu chuẩn Paul Harris Grade 1 (cuối sách): (1) Quét nhịp & hóa biểu, (2) Vỗ tay tiết tấu khó nhất, (3) Quét hình dáng quãng giai điệu, (4) Đọc nhẩm điểm đặt tay, (5) Đánh liền không dừng.",
+        "THEORY": "Ôn tập bảng dấu hóa của 3 giọng thứ hòa thanh (Am: 0 dấu hóa + G#; Em: Fa# + D#; Dm: Sib + C#) và khái niệm nhịp cắt đôi 2/2 (Alla breve) trong ABRSM Grade 2.",
+        "EAR": "Nghe 6 gam (3 trưởng + 3 thứ hòa thanh) bất kỳ và gọi tên đúng loại gam (Trưởng tươi sáng hay Thứ hòa thanh kịch tính).",
+        "REP": "Tập Czerny Op. 599 Bài 35–38 (luyện tay trái khóa Fa kết hợp nhịp 6/8 trôi chảy) đạt 76–80 BPM."
+      },
+      "week_milestone": "Hoàn thành phần Grade 1 của Paul Harris; chạy được gam Rê thứ hòa thanh tay riêng đạt 76 BPM."
+    },
+    {
+      "week": 4,
+      "theme": "Đủ Bộ 6 Gam Chuẩn GATE_1 ở 80 BPM & Bước Sang Thị tấu Grade 2",
+      "focus_by_pillar": {
+        "TECH": "Ghép hai tay gam Rê thứ hòa thanh đạt 80 BPM theo Luật 3x; chạy nối tiếp liên hoàn đủ 6 gam thi GATE_1 (Đô, Sol, Fa trưởng; La, Mi, Rê thứ hòa thanh) 2 tay 1 quãng tám ở 80 BPM.",
+        "READ": "Bắt đầu sách Paul Harris – Improve Your Sight-Reading! Grade 2 (phần đầu): thị tấu các đoạn nhạc có thêm dấu hóa bất thường đơn giản và bước nhảy quãng 4–5 giữa hai tay.",
+        "THEORY": "Học các thuật ngữ tốc độ và biểu cảm Grade 2 từ ABRSM Discovering Music Theory Grade 2 (Andante — bước đi thư thái, Allegro — nhanh vui, Moderato — vừa phải, ritardando — chậm dần).",
+        "EAR": "Luyện vỗ tay tiết tấu hỗn hợp có nốt móc kép đơn giản và dấu lặng móc đơn trước khi chạm phím trong bài thị tấu Grade 2.",
+        "REP": "Hoàn thành Czerny Op. 599 Bài 39–44 (phối hợp giai điệu hát và độ chính xác tiết tấu tay trái)."
+      },
+      "week_milestone": "Chạy đủ 6 gam GATE_1 ở 80 BPM mượt mà, không sai dấu hóa hay giật ngón cái."
+    },
+    {
+      "week": 5,
+      "theme": "Khởi công Czerny Bài 48 (Giọng Sib Trưởng) & Thị tấu Grade 2 Nâng cao",
+      "focus_by_pillar": {
+        "TECH": "Làm quen công thái học phím đen trong Czerny Op. 599 Bài 48 (giọng Sib trưởng — có 2 dấu giáng Sib, Mib): đẩy vị trí bàn tay sâu vào gần nắp đàn hơn 1.5 cm để ngón 2–3–4 bấm phím đen tự nhiên, không vươn cổ tay.",
+        "READ": "Luyện Paul Harris Grade 2 (phần giữa): kết hợp đọc đồng thời cả hai tay ở 2 khóa nhạc với mắt luôn đi trước tay nửa ô nhịp (looking ahead).",
+        "THEORY": "Làm quen công thức tạo giọng có 2 dấu giáng (Sib trưởng: Sib, Mib) và ôn tập quãng 2–5 đi lên/đi xuống trên bản nhạc.",
+        "EAR": "Nghe phân biệt quãng 2, 3, 4, 5 khi chỉ bấm từng cặp nốt bất kỳ đạt >= 80% chính xác.",
+        "REP": "Mổ xẻ Czerny Op. 599 Bài 48 (ô 13–16 -> ô 9–12 -> ô 5–8 -> ô 1–4) bằng HS trước HT ở 60–72 BPM."
+      },
+      "week_milestone": "Bấm tự tin phím đen Sib và Mib trong Czerny Bài 48 ở 72 BPM; mắt giữ thói quen nhìn trước nửa ô nhịp khi thị tấu."
+    },
+    {
+      "week": 6,
+      "theme": "Hoàn thiện Czerny Op. 599 Bài 48–50 & Thị tấu Không Dừng Nhịp",
+      "focus_by_pillar": {
+        "TECH": "Hoàn thiện Czerny Bài 48 và thử thách Bài 50 (giọng Rê trưởng 2# Fa#, Do#); kết hợp kiểm soát Xoay cẳng tay khi tay di chuyển giữa phím trắng và phím đen.",
+        "READ": "Hoàn thành Paul Harris Grade 2 (phần cuối): thực hiện 3 bài thi thử thị tấu 8 ô nhịp trình độ Grade 1–2 liên tiếp không được dừng lại sửa lỗi dù có đánh nhầm 1 nốt.",
+        "THEORY": "Làm bài tổng ôn ABRSM Discovering Music Theory Grade 2 (giọng thứ hòa thanh, quãng, nhịp, thuật ngữ tốc độ) tự chấm đạt >= 85%.",
+        "EAR": "Kiểm tra tổng hợp nghe nhận diện quãng 2–5 và 6 gam trưởng/thứ hòa thanh.",
+        "REP": "Đưa Czerny Op. 599 Bài 48 lên tốc độ chuẩn 80–88 BPM với <= 2 lỗi theo Luật 3x."
+      },
+      "week_milestone": "Hoàn thành Czerny Op. 599 tới Bài 50 và thị tấu mượt đoạn Grade 1–2 không gãy khung nhịp."
+    },
+    {
+      "week": 7,
+      "theme": "Tổng duyệt Cổng kiểm duyệt Giai đoạn 1 (GATE_1)",
+      "focus_by_pillar": {
+        "TECH": "Chạy tổng duyệt 6 gam GATE_1 (Đô, Sol, Fa trưởng; La, Mi, Rê thứ hòa thanh) 2 tay 1 quãng tám ở 80 BPM đạt Luật 3 lần đúng liên tiếp.",
+        "READ": "Thi thử thị tấu trực tiếp 1 đoạn nhạc hoàn toàn mới 8 ô nhịp trình độ Grade 1 (từ Paul Harris Grade 1) giữ nguyên khung nhịp không dừng.",
+        "THEORY": "Kiểm tra nhanh kiến thức nhạc lý nền tảng Grade 1–2 trước khi bước sang Giai đoạn 2.",
+        "EAR": "Ôn tập hát bè và kiểm tra độ sạch của bản thu âm hai tác phẩm thi GATE_1.",
+        "REP": "Tổng duyệt trình diễn liên tục bộ đôi tác phẩm GATE_1: Minuet in G Major BWV Anh. 114 (từ M05) và Burgmüller Arabesque Op. 100 No. 2 (từ M06) đúng sắc thái, sạch pedal, không sai quá 2 lỗi/bài."
+      },
+      "week_milestone": "Đạt đủ 100% tiêu chí GATE_1, sẵn sàng mở khóa Giai đoạn 2 (M08)."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Gam Thứ Hòa thanh & Bậc 7 Tăng: Khi chạy gam La thứ hòa thanh (F lên G#), Mi thứ hòa thanh (C lên D#) hay Rê thứ hòa thanh (Bb lên C#), khoảng cách từ bậc 6 lên bậc 7 tăng là 1.5 cung (3 nửa cung) và phải chuyển từ phím trắng lên phím đen (hoặc trong Dm là từ phím đen Bb xuống phím trắng hay lên C#). Đừng bao giờ giữ bàn tay sát mép ngoài phím trắng rồi banh căng ngón 3–4 để với lên phím đen! Hãy áp dụng quy tắc 'In-and-Out Arm Movement' (Chuyển động ra-vào của cánh tay): đẩy toàn bộ cẳng tay tiến vào sâu bên trong khoảng 1–2 cm sao cho ngón dài (ngón 3, 4) nằm sẵn ngay phía trước phím đen G#/D#/C#, kết hợp Xoay cẳng tay (Forearm Rotation) cực nhẹ để bấm phím tự nhiên mà không căng khớp giữa hai ngón. 2) Cơ học Thị tấu Không nhìn tay: Trong quá trình thị tấu (Paul Harris Grade 1 & 2), mắt phải giữ cố định trên bản nhạc; bàn tay dùng cảm giác xúc giác sờ nhẹ nhóm 2–3 phím đen làm mốc định vị mà không cúi xuống nhìn tay, cổ tay luôn mềm để không gồng cứng khi đọc nốt lạ.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Khoảng cách quãng 2 tăng (1.5 cung giữa bậc 6 và bậc 7 tăng) ở gam thứ hòa thanh rất dễ gây thói quen banh căng ngón 3 và ngón 4 nếu không đưa cánh tay tiến vào sâu. BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập chạy gam và Czerny Bài 26–50; dừng ngay lập tức nếu cảm thấy đau căng giữa khe ngón 3–4, cổ tay hoặc tê bì cẳng tay.",
+    "posture_checklist": [
+      "Đẩy bàn tay vào sâu vừa đủ khi chơi các gam có phím đen (Sol trưởng, Fa trưởng, Mi thứ, Rê thứ, Sib trưởng), không rướn cổ tay.",
+      "Khi chạy gam bằng hai tay, trục cổ tay – cẳng tay vẫn thẳng hàng từ trên xuống, không vẹo cổ tay khi luồn ngón cái.",
+      "Trong lúc thị tấu, vai hạ thấp thả lỏng dù gặp đoạn nhạc mới lạ, giữ nhịp thở đều đặn.",
+      "Áp dụng Arm Weight ổn định ở đầu ngón tay để âm thanh các bậc gam thứ hòa thanh tròn đều như nhau."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và kiểm tra lại trước khi tập phần REP (Tác phẩm) hoặc chạy gam nhanh.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai tự nhiên, không nhún vai lên khi luồn ngón cái, khi đánh quãng nhảy hoặc khi đánh sắc thái mạnh (f/ff)."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay treo tự do hơi phía trước thân, cẳng tay song song mặt phím và sẵn sàng xoay nhẹ quanh trục (Forearm Rotation) trong các mẫu rải hoặc móc kép."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay thẳng hàng tự nhiên, mềm dẻo đàn hồi; tuyệt đối không vặn nghiêng cổ tay khi luồn ngón cái và không khóa cứng khi bấm hợp âm 3 nốt."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Ngón tay cong tự nhiên hình vòm, các đốt ngón đầu chịu lực tốt không sụp lõm; các ngón không dùng đến luôn thả lỏng trên mặt phím."
+        },
+        {
+          "body_part": "Nghỉ phục hồi & Dừng khẩn cấp (Rest & Strain Rule)",
+          "check": "Nghỉ 2 phút sau mỗi 10 phút tập kỹ thuật Burnam/Czerny hoặc chạy gam tốc độ; dừng tập ngay lập tức nếu thấy đau nhói, nóng rát hoặc tê bì ở cẳng tay và cổ tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Đọc Thị tấu theo Quãng (Interval Sight-Reading — Quãng 2, 3, 4, 5)**: Khi đọc một bản nhạc mới hoàn toàn (*Sight-reading* — theo phương pháp của *Paul Harris – Improve Your Sight-Reading! Grade 1 & 2*), người chơi giỏi không đọc tên từng nốt rời rạc (`C - E - G - D...`) mà đọc **khoảng cách (Quãng)** và **hướng chuyển động (Đường nét giai điệu / Melodic contour)**. Trên khuông nhạc 5 dòng, có một quy luật hình học cực kỳ dễ nhớ:\n   - **Quãng lẻ (Quãng 3, Quãng 5)** luôn có hai nốt **GIỐNG LOẠI NHAU**: **Dòng -> Dòng** hoặc **Khe -> Khe**. Cụ thể: Quãng 3 nhảy từ Dòng sang Dòng kế tiếp (hoặc Khe sang Khe kế tiếp); Quãng 5 nhảy bỏ qua 1 Dòng ở giữa (từ Dòng 1 lên Dòng 3, hoặc Khe 1 lên Khe 3).\n   - **Quãng chẵn (Quãng 2, Quãng 4)** luôn có hai nốt **KHÁC LOẠI NHAU**: **Dòng -> Khe** hoặc **Khe -> Dòng**. Cụ thể: Quãng 2 bước ngay sang Khe/Dòng sát bên; Quãng 4 nhảy từ Dòng sang Khe xa hơn (bỏ qua 1 Khe và 1 Dòng ở giữa, ví dụ Dòng 1 lên Khe 2).\n2) **Gam Thứ Tự nhiên (Natural Minor) và Gam Thứ Hòa thanh (Harmonic Minor — Trọng tâm M07 & GATE_1)**: Giống như mỗi ngôi nhà lớn (Giọng Trưởng) đều có một 'người anh em song sinh giàu tâm sự' (Giọng Thứ song song dùng chung hóa biểu), ta có 3 giọng thứ nền tảng của Giai đoạn 1:\n   - **La thứ (A minor — song song với C Major, 0 dấu hóa ở hóa biểu):** Gam thứ tự nhiên là `A - B - C - D - E - F - G - A`. Nhưng khi nghe từ `G` lên `A`, khoảng cách là 1 cung nên âm thanh hơi 'lửng lơ', chưa đủ lực hút mạnh để kết thúc câu nhạc về chủ âm `A`. Vì vậy nhạc sĩ nâng **bậc 7 (`G`) lên nửa cung thành `G#`** để tạo thành **Âm dẫn (Leading tone)** chỉ cách chủ âm đúng nửa cung -> tạo ra **Gam La thứ hòa thanh (A Harmonic Minor)**: `A - B - C - D - E - F - G# - A`. Khoảng cách từ bậc 6 (`F`) lên bậc 7 (`G#`) rộng tới `1.5 cung` (3 nửa cung — gọi là *Quãng 2 tăng / Augmented 2nd*), tạo nên màu sắc âm thanh hơi bí ẩn, kịch tính rất đặc trưng!\n   - **Mi thứ hòa thanh (E Harmonic Minor — hóa biểu 1 dấu thăng `F#`, nâng bậc 7 `D` thành `D#`):** `E - F# - G - A - B - C - D# - E` (chú ý có 2 phím đen là `F#` và `D#`).\n   - **Rê thứ hòa thanh (D Harmonic Minor — hóa biểu 1 dấu giáng `Bb`, nâng bậc 7 `C` thành `C#`):** `D - E - F - G - A - Bb - C# - D` (chú ý có 2 phím đen là `Bb` và `C#`).",
+    "why_it_matters": "Năng lực thị tấu quyết định tốc độ học bài mới của bạn trong suốt nhiều năm tới: đọc được hình dáng Quãng 2–5 và đường nét giai điệu giúp bạn lướt qua 8 ô nhịp nhạc mới trình độ Grade 1–2 mà **không bị dừng nhịp** — đây là yêu cầu bắt buộc của Cổng kiểm duyệt `GATE_1`. Đồng thời, làm chủ 3 gam thứ hòa thanh (La, Mi, Rê thứ) giúp tai và tay bạn quen ngay với nốt bậc 7 tăng (`G#`, `D#`, `C#`) thường xuyên xuất hiện trong các tác phẩm Cổ điển và Lãng mạn từ Giai đoạn 1 lên Giai đoạn 2.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Phản xạ bấm quãng không nhìn tay + Bắt âm bậc 7 gam thứ hòa thanh):\n- Phút 1 (Cảm nhận kích thước Quãng 2–5 bằng mắt nhắm): Đặt tay phải lên thế `C4-D4-E4-F4-G4`. Nhắm mắt, thả trọng lượng cánh tay bấm lần lượt từng cặp quãng (bấm tách rời 2 nốt rồi bấm chập 2 nốt cùng lúc): Quãng 2 (`C-D`, ngón `1-2`), Quãng 3 (`C-E`, ngón `1-3`), Quãng 4 (`C-F`, ngón `1-4`), Quãng 5 (`C-G`, ngón `1-5`). Cảm nhận độ mở tự nhiên của bàn tay cho từng con số 2-3-4-5 mà không nhìn xuống phím.\n- Phút 2 (Chạy chậm La thứ hòa thanh — A Harmonic Minor): Tay phải chạy 1 quãng tám (`A4-B4-C5-D5-E5-F5-G#5-A5`, thế ngón `1-2-3-1-2-3-4-5`) ở 60 BPM. Dừng nhẹ 1 nhịp ở `F5 -> G#5 -> A5` để ngón 4 vươn nhẹ lên phím đen `G#5` mà không khóa cổ tay, lắng nghe lực hút rất mạnh từ `G#5` về `A5`.\n- Phút 3 (Mi thứ hòa thanh — E Harmonic Minor): Tay phải chạy 1 quãng tám (`E4-F#4-G4-A4-B4-C5-D#5-E5`, thế ngón `1-2-3-1-2-3-4-5`). Nhớ rõ 2 phím đen nằm ở ngón 2 (`F#4`) và ngón 4 (`D#5`). Sau đó tập riêng tay trái 1 quãng tám (`E3 -> E4`, thế ngón `5-4-3-2-1-3-2-1`).\n- Phút 4 (Rê thứ hòa thanh — D Harmonic Minor): Tay phải chạy 1 quãng tám (`D4-E4-F4-G4-A4-Bb4-C#5-D5`, thế ngón `1-2-3-1-2-3-4-5`). Chú ý đoạn cuối tay phải bấm liên tiếp hai phím đen `Bb4` (ngón 3) -> `C#5` (ngón 4) -> `D5` (ngón 5) thật mềm cổ tay. Thực hành riêng tay trái `D3 -> D4` (`5-4-3-2-1-3-2-1`).\n- Phút 5 (Thị tấu không dừng '15 giây quét trước'): Mở một bài bất kỳ trong *Paul Harris – Improve Your Sight-Reading! Grade 1* (hoặc *Czerny Op. 599* bài 26–35 chưa từng tập). Dành 15 giây chỉ dùng mắt tìm nốt đầu tiên, nhận diện hóa biểu, đếm thầm 1 ô nhịp nhịp điệu, rồi chơi liền một mạch 4–8 ô nhịp ở tốc độ thật chậm (55–60 BPM) với quy tắc sắt: **lỡ bấm nhầm nốt vẫn giữ nhịp đi tiếp, tuyệt đối không quay lại sửa**.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu thị tấu): Đọc trước tiết tấu có nốt đen chấm dôi và dấu lặng trước khi chạm phím",
+        "instructions": "Theo phương pháp *Paul Harris*, nhịp điệu chiếm 70% thành công của thị tấu (sai 1 nốt nhỏ ít lộ hơn việc đứng khựng lại mất nhịp). Hãy luyện vỗ tay và đếm miệng 4 mẫu tiết tấu Grade 1–2 rất hay gặp (bao gồm **Nốt đen chấm dôi — Dotted quarter note** dài `1.5 phách`, thường đi kèm 1 nốt móc đơn tạo nhịp '1 - 2 - VÀ - 3 - 4') cùng metronome 68 BPM:\n- **Ô 1 (4/4):** `[Đen chấm dôi] [Móc đơn] [Đen] [Đen]` -> Đếm & vỗ: `1 - (2) - VÀ | 3 | 4` (tay vỗ ở `1`, giữ qua tiếng gõ `2`, vỗ `VÀ` ngay chính giữa khoảng từ tiếng `2` sang `3`, rồi vỗ `3`, vỗ `4`).\n- **Ô 2 (4/4):** `[2 Móc đơn] [Đen] [Đen chấm dôi] [Móc đơn]` -> Đếm & vỗ: `1 - VÀ | 2 | 3 - (4) - VÀ`.\n- **Ô 3 (3/4):** `[Đen chấm dôi] [Móc đơn] [Đen]` -> Đếm & vỗ: `1 - (2) - VÀ | 3`.\n- **Ô 4 (3/4):** `[Đen] [Lặng đen] [2 Móc đơn]` -> Đếm & vỗ: `1 | (suỵt 2) | 3 - VÀ`.\nThử thách mắt nhìn trước (Eye-ahead): Vỗ tay liên tục từ Ô 1 đến Ô 4 không dừng; ngay khi tay đang vỗ Ô 1, mắt phải liếc trước sang đầu Ô 2.",
+        "self_check_answer": "Cách tự chấm: Ghi âm lượt vỗ liên hoàn Ô 1 -> Ô 2 -> Ô 3 -> Ô 4 cùng metronome 68 BPM (lưu ý chỉnh metronome thành tiếng gõ đều không chia ô vì Ô 1–2 là 4/4 còn Ô 3–4 là 3/4). Kiểm tra khi nghe lại:\n- Ở Ô 1 và Ô 3: Tiếng vỗ `VÀ` (nốt móc đơn sau đen chấm dôi) phải rơi ĐÚNG CHÍNH GIỮA sau tiếng gõ phách 2 — không được vội vỗ sớm ngay sau phách 1 và cũng không được trùng vào phách 3.\n- Ở Ô 4: Phách 2 im lặng hoàn toàn.\nĐạt chuẩn khi hoàn thành liền mạch cả 4 ô nhịp 2 lần liên tiếp không vấp nhịp."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Quãng 2–5 & Giọng Thứ): Phân biệt Quãng 2, 3, 4, 5 và Gam Thứ Tự nhiên vs Thứ Hòa thanh",
+        "instructions": "Phần A — Nghe phân biệt Quãng 2, 3, 4, 5 khi đi lên và đi xuống:\nBấm cặp nốt gốc từ `C4` (đi lên) và từ `G4` (đi xuống), nhắm mắt nghe trước 6 cặp và gọi tên đúng con số quãng (2, 3, 4 hay 5):\n1) `C4 -> F4` | 2) `G4 -> C4` | 3) `C4 -> E4` | 4) `G4 -> E4` | 5) `C4 -> G4` | 6) `G4 -> F4`.\n(Gợi nhớ giai điệu chuẩn: Quãng 2 đi liền bậc như 'Kìa con...'; Quãng 3 như đầu bài 'Oh when the Saints...'; Quãng 4 đi lên như 'Here Comes the Bride'; Quãng 5 đi lên như 'Twinkle Twinkle Little Star').\nPhần B — Nghe phân biệt **Thứ Tự nhiên (Natural Minor)** và **Thứ Hòa thanh (Harmonic Minor)**:\nNgồi trước đàn ở giọng La thứ, nhắm mắt nghe hai chuỗi 4 nốt cuối của gam đi lên:\n- Chuỗi X: `E4 - F4 - G4 - A4` (bậc 5 - 6 - 7 tự nhiên - 8).\n- Chuỗi Y: `E4 - F4 - G#4 - A4` (bậc 5 - 6 - 7 nâng nửa cung - 8).\nSau đó thử cặp đối chiếu ở giọng Rê thứ (`A4 - Bb4 - C5 - D5` vs `A4 - Bb4 - C#5 - D5`) và Mi thứ (`B4 - C5 - D5 - E5` vs `B4 - C5 - D#5 - E5`). Lắng nghe sự khác biệt giữa màu âm dân ca nhẹ nhàng (Thứ tự nhiên) và màu âm kịch tính, hút mạnh về nốt cuối (Thứ hòa thanh).",
+        "self_check_answer": "Đáp án chuẩn:\n- Phần A:\n  1) `C4 -> F4`: **Quãng 4 đi lên**.\n  2) `G4 -> C4`: **Quãng 5 đi xuống** (ngược lại với `C -> G`).\n  3) `C4 -> E4`: **Quãng 3 đi lên**.\n  4) `G4 -> E4`: **Quãng 3 đi xuống**.\n  5) `C4 -> G4`: **Quãng 5 đi lên**.\n  6) `G4 -> F4`: **Quãng 2 đi xuống**.\n- Phần B:\n  - Chuỗi X (`E-F-G-A`, `A-Bb-C-D`, `B-C-D-E`) là **Thứ Tự nhiên**: bước 7 lên 8 cách 1 cung nên âm thanh mềm, không gắt.\n  - Chuỗi Y (`E-F-G#-A`, `A-Bb-C#-D`, `B-C-D#-E`) là **Thứ Hòa thanh**: bước 6 lên 7 có khoảng nhảy 1.5 cung rất đặc trưng và bậc 7 chỉ cách chủ âm 1/2 cung nên tạo sức hút kết thúc cực rõ.\nNgưỡng đạt: Đúng >= 5/6 câu Phần A và phân biệt chính xác 3/3 cặp Phần B."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M07 & chuẩn bị GATE_1): Đọc quãng nhanh, Gam thứ hòa thanh & Thị tấu",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra tổng hợp (không nhìn sách):\n1. Nhìn trên khuông nhạc Khóa Sol: nếu nốt 1 nằm trên Dòng 1 (`E4`) và nốt 2 nằm trên Dòng 3 (`B4`), không cần đếm tên chữ cái, đó là Quãng mấy? (Gợi ý: dùng quy tắc Dòng->Dòng).\n2. Nếu nốt 1 nằm ở Khe 1 (`F4`) và nốt 2 nằm ở Dòng 3 (`B4`), hai nốt khác loại (Khe -> Dòng) và cách một dòng ở giữa, đó là Quãng mấy?\n3. Kể tên chính xác tất cả các phím đen xuất hiện trong gam **La thứ hòa thanh (A Harmonic Minor)** 1 quãng tám.\n4. Kể tên chính xác tất cả các phím đen xuất hiện trong gam **Mi thứ hòa thanh (E Harmonic Minor)** 1 quãng tám.\n5. Kể tên chính xác tất cả các phím đen xuất hiện trong gam **Rê thứ hòa thanh (D Harmonic Minor)** 1 quãng tám.\n6. Khi chơi gam Rê thứ hòa thanh đi xuống bằng tay phải, ngón 4 và ngón 3 bấm hai phím đen nào trước khi chuyển sang phím trắng A4?\n7. Trong kỳ thi `GATE_1`, học viên cần chạy đều 6 gam (C, G, F Major và A, E, D Harmonic Minor) 2 tay 1 quãng tám ở tốc độ tối thiểu bao nhiêu BPM?\n8. Quy tắc vàng khi đánh sai 1 nốt giữa chừng lúc đang thi Thị tấu 8 ô nhịp trong `GATE_1` là gì?\n9. Thực hành nghe kiểm tra: Tự bấm (không nhìn phím) `D4 -> A4` rồi `D4 -> G4`. Cặp nào là Quãng 5, cặp nào là Quãng 4?\n10. Thực hành kiểm chứng tốc độ trên đàn: Đọc thị tấu một đoạn 8 ô nhịp mới tinh ở mức Grade 1 (ví dụ 1 bài đầu sách *Paul Harris Grade 1*) sau 30 giây đọc nhẩm trước ở 60–66 BPM mà không dừng nhịp.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng các câu 3, 4, 5 về phím đen gam thứ và câu 10 thị tấu là điều kiện bắt buộc trước khi vào `GATE_1`):\n1. **Quãng 5** (Dòng 1 -> bỏ qua Dòng 2 -> Dòng 3).\n2. **Quãng 4** (Khe 1 -> Dòng 2 -> Khe 2 -> Dòng 3, gồm 4 bậc: F-G-A-B).\n3. Chỉ có 1 phím đen: **G#** (bậc 7 nâng lên nửa cung).\n4. Có 2 phím đen: **F#** (thuộc hóa biểu giọng Mi thứ) và **D#** (bậc 7 nâng lên nửa cung).\n5. Có 2 phím đen: **Bb** (thuộc hóa biểu giọng Rê thứ) và **C#** (bậc 7 nâng lên nửa cung).\n6. Ngón 4 bấm **C#5** và ngón 3 bấm **Bb4** (`D5 (5) -> C#5 (4) -> Bb4 (3) -> A4 (2)`).\n7. Tối thiểu **80 BPM** (theo chuẩn `GATE_1` trong `01_PIANO_MASTER_SPEC.md`).\n8. **Tuyệt đối không dừng lại hay quay lại bấm sửa nốt sai**; giữ nguyên khung nhịp đều cùng mạch phách và cho mắt tiếp tục đọc các nốt kế tiếp phía trước.\n9. `D4 -> A4` là **Quãng 5**; `D4 -> G4` là **Quãng 4**.\n10. Đạt câu 10 khi ghi âm lượt thị tấu 8 ô nhịp (chỉ cho phép 30 giây nhìn trước) giữ trọn vẹn nhịp phách liên tục từ ô 1 đến ô 8 ở 60–66 BPM mà không khựng quá nửa phách ở bất kỳ ô nhịp nào."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Czerny Op. 599 — Bài 32 (Exercise No. 32 — Khóa Fa thực chiến & Chuyển vị trí tay)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — chính thức áp dụng khóa Fa thực thụ cho tay trái kết hợp dịch chuyển vị trí nhẹ",
+      "hs_before_ht_protocol": "Tập riêng tay trái (HS) đọc to tên nốt khóa Fa để xóa thói quen đọc khóa Sol cũ cho tay trái; tập riêng tay phải (HS) giữ giai điệu rõ nét. Chỉ ghép hai tay (HT) từng cụm 4 ô nhịp khi tay trái đạt 3 lần đúng liên tiếp ở 72 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập ngược từ cụm 13–16: chú ý chuyển vị trí tay trái ở khóa Fa kết về nốt C3 ổn định cùng lúc với tay phải.",
+          "common_traps_and_fixes": "Bẫy 1 (Tay trái đọc nhầm nốt khóa Fa theo hệ quy chiếu khóa Sol — ví dụ nhìn khe 2 đọc thành La thay vì Đô): Cách sửa: Neo mắt vào hai dấu chấm của khóa Fa (nốt Fa3 ở dòng 4) trước khi bắt đầu cụm."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 9–12, chú ý mẫu đệm tay trái chạy nốt nhảy quãng nhẹ kết hợp Forearm Rotation. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Tay trái đệm quá ồn do mải tập trung đọc khóa Fa mà quên kiểm soát lực): Cách sửa: Đặt đầu ngón tay trái sát phím hơn và dùng Arm Weight nhẹ bằng 50% tay phải."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập cụm 5–8 trước rồi tới 1–4 HS -> HT, nối trọn bộ C3 -> C2 -> C1 theo Luật 3x từ 60 BPM lên 80 BPM.",
+          "common_traps_and_fixes": "Bẫy 3 (Bị khựng nhịp mỗi khi phải dịch chuyển bàn tay sang thế mới giữa các ô nhịp): Cách sửa: Dùng động tác dịch chuyển ngang cánh tay (Lateral Arm Shift) trong lúc ngón cuối của cụm cũ đang buông ra."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhầm lẫn đọc nốt khóa Fa theo khóa Sol: khắc phục bằng đọc to tên nốt khóa Fa trong lượt tập tay trái riêng HS.",
+        "Khựng nhịp khi chuyển thế tay: khắc phục bằng tập riêng điểm nối giữa hai ô nhịp chuyển vị trí.",
+        "Âm lượng tay trái nặng hơn tay phải: khắc phục bằng giảm độ cao thả Arm Weight của tay trái."
+      ]
+    },
+    {
+      "piece_name": "Czerny Op. 599 — Bài 48 (Exercise No. 48 — Dấu hóa Giáng Sib trưởng & Ergonomics Phím đen)",
+      "total_measures": 16,
+      "time_signature": "2/4",
+      "key_or_position": "Si giáng trưởng (Bb Major — 2 dấu giáng Sib, Mib)",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) và tay trái (HS) giữ bàn tay tiến sâu nhẹ vào trong phím trắng để ngón tay luôn sẵn sàng chạm Sib và Mib mà không xoay vẹo cổ tay. Ghép HT từ 58 BPM lên 84 BPM theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 58,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập ngược từ cụm kết 13–16: chú ý nốt kết về Bb của cả hai tay ở tư thế bàn tay sâu vào phím, đầu ngón chạm chắc chắn trên phím đen hẹp.",
+          "common_traps_and_fixes": "Bẫy 1 (Trượt ngón khỏi mặt phím đen Sib hoặc Mib khi đánh hơi nhanh): Cách sửa: Đánh bằng phần thịt đầy của đầu ngón hơi duỗi nhẹ (không quá cụp nhọn) và hướng thẳng lực theo phương thẳng đứng xuống đáy phím đen."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 58,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT cụm 9–12, chú ý những chỗ chuyển từ phím đen Mib sang phím trắng Fa/Sol mượt mà bằng Forearm Rotation. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Đánh nhầm thành Mi bình hoặc Si bình khi gặp tốc độ): Cách sửa: Chơi riêng cụm 9–12 ở 58 BPM và đọc to 'Sib - Mib' mỗi lần sắp chạm tới phím đen."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-8",
+          "practice_order": 3,
+          "bpm_start": 58,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập cụm 5–8 trước rồi tới 1–4 HS -> HT, nối toàn bài C3 -> C2 -> C1 lên 80–84 BPM đạt Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Bị gồng cổ tay khi phải đẩy ngón cái lên gần khu vực phím đen): Cách sửa: Tiến đều cả hai khuỷu tay về phía trước thêm 1.5 cm ngay từ ô 1, tránh giữ thân tay đứng im ở mép ngoài phím trắng."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Trượt ngón khỏi phím đen Sib/Mib: khắc phục bằng tăng diện tích tiếp xúc đầu ngón và ấn thẳng đứng.",
+        "Quên dấu giáng ở hóa biểu: khắc phục bằng tô dấu hiệu nhận biết hoặc kiểm tra vị trí Sib/Mib trước khi vào bài.",
+        "Rướn gồng cổ tay để với phím đen: khắc phục bằng đặt thế bàn tay vào sâu bên trong ngay từ đầu."
+      ]
+    },
+    {
+      "piece_name": "Paul Harris – Improve Your Sight-Reading! Grade 1 & 2 (Quy trình Thị tấu Quãng 2–5 thực chiến)",
+      "total_measures": 8,
+      "time_signature": "4/4, 3/4 hoặc 2/4 (đa dạng theo từng bài thị tấu mới)",
+      "key_or_position": "Các giọng tối đa 2 dấu thăng/2 dấu giáng (C, G, F, D, Bb Major và A, E, D Minor)",
+      "hs_before_ht_protocol": "Khác với luyện tác phẩm biểu diễn (tách HS trước HT), mục tiêu của thị tấu thực chiến là luyện khả năng phản xạ trực tiếp 2 tay ngay từ lần đọc đầu tiên sau 30 giây chuẩn bị! Nếu vấp quá nặng ở lần đọc 1, chỉ dùng HS để gỡ đúng chỗ 2 ô bị nghẽn rồi bỏ qua chuyển sang bài mới tinh kế tiếp (không tập thuộc lòng bài thị tấu).",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Bước 1-2 (30 giây Quét bản nhạc trước khi chạm phím)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 76,
+          "hs_before_ht": "Trong 15 giây đầu: kiểm tra số chỉ nhịp, hóa biểu, nốt xuất phát của hai tay và vỗ tay nhẩm ô nhịp có tiết tấu khó nhất. Trong 15 giây sau: dùng mắt đọc lướt hình dáng quãng (lên 2, xuống 3, nhảy 4, nhảy 5) từ ô 8 ngược về ô 1 để biết đích đến của bài.",
+          "common_traps_and_fixes": "Bẫy 1 (Đọc nhầm quãng 4 thành quãng 5 khi hai nốt cách xa nhau): Cách sửa: Dùng luật Chẵn/Lẻ — quãng 4 có 1 nốt trên dòng + 1 nốt trong khe, còn quãng 5 thì cả hai nốt cùng nằm trên dòng hoặc cùng trong khe."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Bước 3 (Đánh liền mạch ô 1-8 KHÔNG DỪNG NHỊP)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 76,
+          "hs_before_ht": "Đếm to 1 ô nhịp chuẩn bị rồi đánh liền mạch từ ô 1 đến ô 8 cùng nhịp đếm trong đầu. Mắt luôn đi trước ngón tay từ nửa ô đến 1 ô nhịp.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị thói quen đánh nhầm 1 nốt rồi dừng lại đánh sửa cho đúng làm vỡ toàn bộ khung nhịp): Cách sửa: Chơi trên nền metronome 64 BPM hoặc tưởng tượng bạn đang đệm cho một ca sĩ hát — ca sĩ không bao giờ dừng lại đợi bạn sửa nốt; lỡ sai nốt thì bỏ qua đi tiếp đúng phách."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Bước 4 (Kiểm tra chẩn đoán sau lượt đánh)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 76,
+          "hs_before_ht": "Chỉ sau khi hoàn thành trọn 8 ô nhịp mới nhìn xuống xem vị trí nào bị sai quãng hoặc sai dấu hóa, đánh lại đúng 1 lần cụm 2 ô nhịp đó rồi chuyển ngay sang bài mới khác.",
+          "common_traps_and_fixes": "Bẫy 3 (Cúi đầu nhìn bàn phím liên tục làm mất dấu vị trí đang đọc trên bản nhạc): Cách sửa: Che tạm bàn tay bằng một tờ giấy cứng hoặc rèn cảm giác chạm nhóm 2–3 phím đen bằng ngón tay mà không nhìn xuống."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Dừng lại sửa nốt sai khiến khung nhịp bị vỡ nát: khắc phục bằng đặt luật bất di bất dịch 'nhịp quan trọng hơn nốt' khi thị tấu.",
+        "Cúi đầu nhìn bàn phím liên tục làm lạc dòng nhạc: khắc phục bằng định vị phím đen bằng xúc giác.",
+        "Đánh vần từng nốt lẻ quá chậm thay vì đọc hình khối quãng: khắc phục bằng nhận diện tức thì quãng chẵn (2, 4) vs quãng lẻ (3, 5)."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Paul Harris – Improve Your Sight-Reading! Grade 1 & Grade 2",
+    "level_note": "Hệ thống bài đọc trực tiếp từ Grade 1 tiến lên Grade 2, tập trung nhận diện quãng 2, 3, 4, 5 và tiết tấu nhịp đơn/kép cơ bản.",
+    "daily_protocol": "Mỗi ngày đọc 2 bài mới hoàn toàn (mỗi bài 8 ô nhịp) theo đúng quy trình 30 giây chuẩn bị + đánh 1 lượt duy nhất ở 68–76 BPM không dừng lại sửa lỗi.",
+    "target_metrics": {
+      "bpm": "68-76 BPM",
+      "max_errors": "<= 2 lỗi nốt nhỏ/8 ô nhịp (0 lần dừng nhịp)",
+      "reading_speed_limit": "<= 1.2 giây/nốt hoặc đọc trực tiếp theo cụm quãng"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "62-74",
+            "task": "Thực hiện Checklist tư thế 30 giây. Tập chạy gam La thứ hòa thanh (A Harmonic Minor: A-B-C-D-E-F-G#-A — chú ý nâng nốt Sol lên Sol# tạo bước quãng 2 tăng thú vị trước khi về La) 1 quãng tám HS từng tay với thế ngón chuẩn (RH 1-2-3-1-2-3-4-5; LH 5-4-3-2-1-3-2-1), giữ ngón cái luồn êm không vặn cổ tay ở 62-74 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy căng."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thực hành phương pháp 3 bước của Paul Harris – Improve Your Sight-Reading! Grade 1 (các Stage đầu): (1) Kiểm tra hóa biểu & số chỉ nhịp trong 15 giây, (2) Vỗ tay tiết tấu toàn bài, (3) Đọc lướt nhận diện quãng 2, quãng 3, quãng 4, quãng 5 (Interval) và đường nét giai điệu (Melodic Contour) rồi đánh liền mạch 8 ô nhịp ở 58 BPM không nhìn xuống tay."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 599 (Bài 26-30). Áp dụng Reverse Chunking: chia cụm 4 ô nhịp từ cuối lên đầu, tập HS tay phải các câu chạy liên tiếp có dấu hóa bất thường ở 62-74 BPM (3 lần đúng liên tiếp), tập HS tay trái đệm nhẹ bằng Trọng lượng Cánh tay, rồi ghép HT ở 62-72 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học cấu trúc gam Thứ hòa thanh (Harmonic Minor — nâng bậc 7 lên nửa cung) trong ABRSM Discovering Music Theory Grade 2 và cách nhìn nhanh độ rộng quãng 2, 3, 4, 5 trên khuông nhạc (quãng lẻ 3, 5 cùng nằm trên dòng hoặc cùng trong khe; quãng chẵn 2, 4 một nốt dòng một nốt khe). Nghe phân biệt bậc 7 của La thứ tự nhiên (G) và La thứ hòa thanh (G#)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Burgmüller Op. 100 No. 2 (Arabesque — M06) ở 82 BPM và Mốc Ngày 14 cho Minuet in G Major BWV Anh. 114 (M05) ở 84 BPM."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-76",
+            "task": "Tập gam Mi thứ hòa thanh (E Harmonic Minor: E-F#-G-A-B-C-D#-E — có F# trong hóa biểu và D# ở bậc 7) 1 quãng tám HS từng tay (RH 1-2-3-1-2-3-4-5; LH 5-4-3-2-1-3-2-1). Chú ý ngón 4 tay phải vươn nhẹ vào phím đen D# bằng Xoay Cẳng tay thay vì bẻ cổ tay ra ngoài. Chạy 64-76 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu chuỗi bài tập trong Paul Harris – Improve Your Sight-Reading! Grade 1 (phần nhận diện quãng 3, quãng 4 và đổi vị trí nhẹ) ở 60 BPM, tuyệt đối không dừng lại sửa nốt nếu bấm nhầm 1 phím lẻ."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 599 (Bài 31-35). Áp dụng Reverse Chunking: tập 4 ô cuối trước bằng HS ở 62-76 BPM (3x đúng), chú ý dùng Trọng lượng Cánh tay và Xoay Cẳng tay trong các mẫu quãng 3 đôi sơ khởi hoặc mẫu rải tay trái ở Bài 33-35, rồi ghép HT ở 64-74 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học nhận biết bằng mắt và tai 4 loại quãng cơ bản (quãng 2, quãng 3, quãng 4, quãng 5) theo ABRSM Discovering Music Theory Grade 2, gắn mỗi quãng với một giai điệu quen thuộc dễ nhớ. Tự bấm hai nốt liên tiếp trong cụm 5 ngón không nhìn và gọi tên đúng quãng."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn gam La thứ hòa thanh (68-76 BPM) và chạy lại La Candeur (Op. 100 No. 1) ở 74 BPM."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "66-78",
+            "task": "Tập gam Rê thứ hòa thanh (D Harmonic Minor: D-E-F-G-A-Bb-C#-D — có Bb ở bậc 6 và C# ở bậc 7) 1 quãng tám HS từng tay (RH 1-2-3-1-2-3-4-5; LH 5-4-3-2-1-3-2-1). Kiểm tra độ mở mềm của cổ tay giữa ngón 3 (Bb) và ngón 4 (C#) ở tay phải; tập 66-78 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu mỏi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nâng độ khó sang Paul Harris – Improve Your Sight-Reading! Grade 1 phần cuối và mở đầu Grade 2 (đọc các mẫu có quãng 5, nốt móc đơn và dấu hóa tạm thời) ở 60-62 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 599 (Bài 36-40). Áp dụng Reverse Chunking: cắt cụm 4 ô cuối tập HS ở 64-78 BPM (3 lần đúng liên tiếp), xử lý các câu đảo ngón nhanh bằng cách buông nhẹ cổ tay sau mỗi câu 2 ô nhịp, rồi ghép HT từ cuối lên đầu ở 64-76 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tổng hợp hệ thống 3 giọng thứ hòa thanh song song (La thứ - Đô trưởng, Mi thứ - Sol trưởng, Rê thứ - Fa trưởng) theo ABRSM Discovering Music Theory Grade 2. Nghe 6 gam ngẫu nhiên và phân biệt đúng gam Trưởng với gam Thứ hòa thanh."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Czerny Op. 599 (Bài 35) ở 74 BPM và rà lại 2 ô khó nhất của Arabesque Op. 100 No. 2 ở 84 BPM."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-80",
+            "task": "Ghép 2 tay song song 1 quãng tám cả 3 gam thứ hòa thanh (La thứ, Mi thứ, Rê thứ) từ 68 lên 80 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM), bảo đảm ngón cái luồn êm và hai tay không bị lệch khi gặp phím đen bậc 7 nâng cao."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu các bài trong Paul Harris – Improve Your Sight-Reading! Grade 2 (phần giọng thứ La, Mi, Rê thứ và nhịp 3/4, 4/4 có dấu lặng giữa ô) ở 62 BPM; tập đọc cụm quãng 2-5 mà không đánh vần từng nốt."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 599 (Bài 41-45). Áp dụng Reverse Chunking: tập HS cụm 4 ô cuối từ 64 lên 78 BPM (3x đúng), kiểm tra không gồng cứng ngón 4-5 trong các câu lặp lại nhanh ở Bài 43-45, ghép HT ở 66-76 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành các bài tập đọc nhịp nâng cao (nhịp 2/2 hoặc nhịp có nốt móc đơn liên tiếp) và dấu hóa giọng thứ trong ABRSM Discovering Music Theory Grade 2. Nghe một giai điệu ngắn 4 ô nhịp mức Grade 1 và vỗ tay hoặc đánh lại quãng chuyển động."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 7 cho Schumann Op. 68 No. 1-2 và kiểm tra bộ 3 gam trưởng C, G, F 2 tay ở 80 BPM."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-80",
+            "task": "Chạy kiểm tra toàn bộ 6 gam chuẩn GATE_1 (Đô trưởng, Sol trưởng, Fa trưởng; La thứ, Mi thứ, Rê thứ hòa thanh) 2 tay 1 quãng tám ở tốc độ mục tiêu 80 BPM theo Luật 3x (+5/-5 BPM). Nếu gam nào vấp 2 lần liên tiếp ở 80 BPM, lập tức lùi về 75 BPM đánh sạch 3 lần trước khi lên lại. Nghỉ 2 phút nếu thấy mỏi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thực hành thi thử thị tấu 2 bài liên tiếp (mỗi bài 8 ô nhịp) từ Paul Harris – Improve Your Sight-Reading! Grade 1 & Grade 2 ở 64 BPM: dành 30 giây quét bản nhạc bằng mắt rồi đánh liền một mạch không dừng."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 599 (Bài 46-50) và tổng duyệt 2 tác phẩm thi GATE_1 (Minuet in G Major BWV Anh. 114 và Burgmüller Op. 100 No. 2 Arabesque). Dùng Reverse Chunking sửa mọi điểm nghẽn nhỏ còn sót trong Arabesque và Czerny Bài 48-50 bằng HS ở 72-84 BPM (3x đúng), sau đó ghép HT hoàn chỉnh ở 76-86 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Làm bài tự kiểm tra tổng hợp ABRSM Discovering Music Theory Grade 2 (đọc nốt 2 khóa, xác định quãng 2-3-4-5, nhận diện hóa biểu 3 gam trưởng và 3 gam thứ hòa thanh) + nghe phân biệt 6 câu quãng và bậc 7 tăng trong gam thứ hòa thanh."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho Czerny Op. 599 (Bài 45) và rà soát độ sạch pedal của La Candeur (Op. 100 No. 1) ở 76 BPM."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-82",
+            "task": "Chạy liên hoàn 6 gam GATE_1 (C, G, F Major; A, E, D Harmonic Minor) 2 tay 1 quãng tám từ 76 lên 82 BPM theo Luật 3x (+5/-5 BPM), bảo đảm tính liên tục, tròn tiếng và cổ tay thư giãn hoàn toàn."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Luyện thị tấu trực tiếp 2 đoạn 8 ô nhịp chưa từng thấy trong Paul Harris – Improve Your Sight-Reading! Grade 1 & 2 tại 64-68 BPM theo đúng quy trình kiểm tra GATE_1 (không dừng giữa bài)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện Czerny Op. 599 (Bài 50) và tổng dượt chương trình GATE_1 gồm Burgmüller Op. 100 No. 2 (Arabesque) và Minuet in G Major BWV Anh. 114. Áp dụng Reverse Chunking cho 1-2 chỗ hay hồi hộp nhất trong cả hai bài (tập HS 3 lần đúng rồi ghép HT), giữ sắc thái rõ nét và không đạp pedal làm nhòe Bach."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe lại bản thu âm dượt thử của Arabesque và BWV Anh. 114 để tự đánh giá cân bằng 2 tay, độ đều nhịp và sắc thái. Thực hành 3 câu nghe nhận biết quãng 2-5 và giọng thứ hòa thanh để chốt mốc >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho La Candeur và Mốc Ngày 7 cho Ballade (Op. 100 No. 15) trong Repertoire Vault ở 76 BPM."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "75-80",
+            "task": "Thi thử GATE_1 phần Kỹ thuật: chạy đều trọn bộ 6 gam (Đô, Sol, Fa trưởng; La, Mi, Rê thứ hòa thanh) 2 tay 1 quãng tám ở đúng 80 BPM theo Luật 3x (+5/-5 BPM), vai thả lỏng, ngón cái luồn mượt."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử GATE_1 phần Thị tấu: đọc lướt 30 giây rồi thị tấu trực tiếp 1 đoạn nhạc mới 8 ô nhịp trình độ Grade 1 (từ Paul Harris Grade 1) tại 64 BPM hoàn toàn không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thi thử GATE_1 phần Biểu diễn tác phẩm: quay video/thu âm một mạch (one-take) trọn vẹn Burgmüller Op. 100 No. 2 (Arabesque) ở 84-88 BPM và Minuet in G Major BWV Anh. 114 ở 82-86 BPM đúng sắc thái, sạch âm, <= 2 lỗi nhỏ. Nếu có điểm vấp > 2 lỗi, dừng ngay và dùng Reverse Chunking sửa riêng cụm lỗi bằng HS rồi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Kiểm tra nhanh 10 câu hỏi lý thuyết & cảm âm tổng hợp Giai đoạn 1 (nhận biết quãng 2-5, 3 gam thứ hòa thanh, ký hiệu pedal và sắc thái Grade 2), tự chấm đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Kiểm tra video góc ngang 30 giây từ buổi thi thử GATE_1 (vai thả lỏng, cổ tay không vặn khi luồn ngón). Nạp Czerny Op. 599 Bài 50 và cặp bài thi GATE_1 vào Repertoire Vault với chu kỳ Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy 1-2 gam thứ hòa thanh (A, E, D minor) hoặc ôn 6 gam GATE_1 ở 72-80 BPM theo Luật 3x.",
+        "READ": "5 phút: Thực hành đúng 1 bài thị tấu 8 ô nhịp trong Paul Harris – Improve Your Sight-Reading! Grade 1 & 2 không dừng nhịp.",
+        "REP": "15 phút: Tập 1 cụm 4 ô nhịp theo Reverse Chunking cho Czerny Op. 599 (26-50) hoặc ôn ghép 2 bài thi GATE_1 (8 phút HS + 7 phút HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 làm bài tập ABRSM Discovering Music Theory Grade 2 (gam thứ hòa thanh & quãng); Ngày 2, 4, 6 nghe nhận diện quãng 2-5 và bậc 7 tăng."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Thi thử 6 gam GATE_1 2 tay 1 quãng tám ở 80 BPM.",
+        "READ": "5 phút: Thị tấu 8 ô nhịp Grade 1 không dừng nhịp.",
+        "REP": "10 phút: Chạy kiểm tra Arabesque Op. 100 No. 2 và Minuet in G Major BWV Anh. 114 (chọn lọc đoạn tổng duyệt).",
+        "THEORY_EAR": "5 phút: Tự test nhanh 5 câu nhận diện quãng và gam thứ hòa thanh.",
+        "REVIEW": "5 phút: Rà lại video góc ngang tư thế tay và cập nhật Repertoire Vault cho M04-M07."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Chạy trọn bộ 6 gam GATE_1 (C, G, F Major; A, E, D Harmonic Minor) 2 tay 1 quãng tám từ 68 lên 84 BPM theo Luật 3x (chú ý thế ngón tay phải Fa trưởng và bậc 7 nâng cao), có 2 phút nghỉ sau phút thứ 10.",
+        "READ": "10 phút: Hoàn thành 2-3 bài thị tấu liên tiếp trong Paul Harris Grade 1 & 2 (đọc theo quãng 2-5 và đường nét giai điệu) không dừng nhịp.",
+        "REP": "40 phút: Tập sâu Czerny Op. 599 Bài 26-50 (20 phút Reverse Chunking HS/HT) + 20 phút tổng duyệt chi tiết hai bài thi GATE_1 (Arabesque Op. 100 No. 2 và Minuet in G Major BWV Anh. 114), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Làm trọn bài thực hành ABRSM Discovering Music Theory Grade 2 trên phím (10 phút) + nghe phân tích 6 gam và quãng 2-5 (5 phút).",
+        "REVIEW": "10 phút: Vận hành đầy đủ Spaced Repetition cho kho bài Stage 1 (M04-M06) ở tốc độ biểu diễn chuẩn bị thi GATE_1."
+      }
+    }
+  },
+  "stage_1_execution_notes": {
+    "biomechanics_upgrades_from_stage_0": [
+      "Trong Giai đoạn 1, người học bắt đầu di chuyển vượt ra ngoài phạm vi 5 ngón (chạy gam 1 quãng tám, đánh hợp âm 3 nốt và câu lướt 16th-note trong Arabesque). Mọi chuyển động đều phải giữ nguyên 2 nguyên tắc lõi: Trọng lượng Cánh tay (Arm Weight) và Xoay Cẳng tay (Forearm Rotation).",
+      "Khi tập luồn ngón cái (Thumb-under) ở M04 và M07, tuyệt đối không vặn xoắn cổ tay ra ngoài hoặc hất khuỷu tay lên cao; thay vào đó, dẫn cả cẳng tay trượt ngang mượt mà cùng hướng chạy gam.",
+      "Với các bài tập ngón trong Edna-Mae Burnam (A Dozen a Day Book 1) và Czerny Op. 599, bắt buộc nghỉ giải lao 2 phút sau mỗi 10 phút tập lặp lại để tránh căng gân cẳng tay.",
+      "Khi học đạp pedal trễ (Syncopated Pedaling) ở M06, giữ gót chân phải cố định trên sàn, chỉ dùng phần mũi bàn chân nâng lên hạ xuống nhẹ nhàng và dùng tai nghe độ sạch của âm thanh làm chuẩn."
+    ],
+    "spaced_repetition_transition": "Các tác phẩm Giai đoạn 0 (M03: Beyer Op. 101 Bài 38-40 và Bartók Mikrokosmos Vol. 1 Bài 18-20) tiếp tục nằm trong Repertoire Vault ở mốc Ngày 14 và Ngày 30, đồng thời các tác phẩm mới của M04-M07 được đưa vào chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30 ngay khi đạt chuẩn."
+  },
+  "glossary_first_use_vietnamese": {
+    "Thumb-under (Luồn ngón cái)": "Đưa ngón cái luồn nhẹ dưới lòng bàn tay để chuyển vị trí khi chạy gam mà không vặn cổ tay hay nhấc khuỷu tay; kết hợp dịch nhẹ cả cánh tay theo chiều ngang.",
+    "Triad / Root Position (Hợp âm 3 nốt thế gốc)": "Chồng 3 nốt cách nhau từng quãng 3 (ví dụ C-E-G), trong đó nốt gốc (Root) nằm ở vị trí thấp nhất.",
+    "Harmonic Minor Scale (Gam thứ hòa thanh)": "Âm giai thứ tự nhiên có bậc 7 được nâng lên nửa cung (ví dụ La thứ hòa thanh có nốt Sol#), tạo màu sắc căng và dẫn mạnh về nốt chủ.",
+    "Articulation (Kiểu chạm phím)": "Cách nhấn và nhả phím để tạo sắc thái âm thanh khác nhau: Legato (nối liền), Staccato (ngắt nảy gọn), Non-legato (tách nhẹ tự nhiên).",
+    "Damper Pedal / Syncopated Pedaling (Pedal vang / Đạp pedal trễ)": "Bàn đạp bên phải giúp dây đàn ngân vang; kỹ thuật đạp trễ là bấm phím xuống trước rồi mới nhấc và đạp lại pedal ngay sau đó để âm thanh hòa quyện sạch sẽ không bị nhòe.",
+    "Crescendo / Diminuendo": "Crescendo (cresc.) là tăng dần âm lượng từ nhỏ lên to bằng cách tăng dần Trọng lượng Cánh tay; Diminuendo (dim.) là giảm dần âm lượng từ to xuống nhỏ.",
+    "pp - ff (Pianissimo đến Fortissimo)": "Các mức âm lượng chuẩn: pp (cực nhẹ), p (nhẹ), mp (nhẹ vừa), mf (to vừa), f (vang mạnh), ff (cực vang mạnh dùng toàn bộ Trọng lượng Cánh tay, không đập cứng cổ tay).",
+    "Interval (Quãng)": "Khoảng cách cao độ giữa hai nốt nhạc (quãng 2, quãng 3, quãng 4, quãng 5), giúp mắt đọc nhạc theo cụm hình khối thay vì đếm từng nốt lẻ.",
+    "Melodic Contour (Đường nét giai điệu)": "Hình dáng chuyển động đi lên, đi xuống hay lượn sóng của một câu nhạc trên khuông nhạc.",
+    "Binary Form (Hình thức 2 đoạn A-B)": "Cấu trúc gồm 2 phần A và B (mỗi phần thường có dấu nhắc lại) rất phổ biến trong các vũ khúc Baroque như Minuet và Musette."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "3 Gam thứ hòa thanh 1 quãng tám",
+      "threshold": "Chạy song song 2 tay 1 quãng tám các giọng La, Mi, Rê thứ hòa thanh ở 80 BPM với <= 1 lỗi và đúng bậc 7 tăng."
+    },
+    {
+      "metric": "Thị tấu Grade 1–2 không dừng nhịp",
+      "threshold": "Đọc lướt 30 giây rồi đánh liền mạch 1 đoạn nhạc mới 8 ô nhịp trình độ Grade 1–2 không dừng lại sửa lỗi (tối đa 1–2 lỗi nốt nhỏ)."
+    },
+    {
+      "metric": "Nhạc lý & Cảm âm quãng Grade 2",
+      "threshold": "Đạt >= 85% bài kiểm tra nhận diện quãng 2–5 bằng tai và bài kiểm tra ABRSM Discovering Music Theory Grade 2."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 2 (luồn ngón cái M04, pedal trễ M06, mổ xẻ sâu BWV Anh. 114 & Arabesque Op. 100 No. 2)."
+  }
+}

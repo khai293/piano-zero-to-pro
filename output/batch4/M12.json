@@ -1,0 +1,583 @@
+{
+  "module_id": "M12",
+  "stage_id": "STAGE_3",
+  "branch": "CORE_70",
+  "title": "Bứt phá Tốc độ & Nốt hoa mỹ",
+  "abrsm_equivalent": "Grade 6-7",
+  "estimated_weeks": 16,
+  "canonical_sources": [
+    {
+      "book_title": "Czerny Op. 299 (School of Velocity)",
+      "section": "Các bài luyện tốc độ nền tảng (chọn lọc Book 1–2: Bài 1–15)"
+    },
+    {
+      "book_title": "Seymour Fink – Mastering Piano Technique",
+      "section": "Chuyển động cơ bản, vận chuyển cánh tay & cơ học nốt hoa mỹ"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 20,
+    "read": 15,
+    "theory": 15,
+    "ear": 10,
+    "rep": 40
+  },
+  "learning_outcomes": {
+    "tech": "Phá vỡ điểm nghẽn tốc độ (speed plateaus) bằng kỹ thuật Chia cụm xung lực (impulse grouping — gói gọn 4, 8 hoặc 12 nốt vào một động tác thở/xoay cẳng tay thống nhất rồi giải phóng lực ngay tại điểm nghỉ, sau đó mới nối hai cụm thành một xung lực dài); thực hiện mượt mà tất cả nốt hoa mỹ (ornaments) gồm láy rền (trill), láy đơn (mordent), láy vòng (turn) và nốt dựa nhanh (grace notes) mà cổ tay và ngón tay hoàn toàn không căng cứng.",
+    "read": "Đọc nhanh toàn bộ cụm chạy tốc độ cao trong Czerny Op. 299 theo hình khối xung lực (xem cả nhóm 8–16 nốt như một đường cong duy nhất); nhận diện chuẩn xác ký hiệu các loại nốt hoa mỹ theo phong cách Baroque và Cổ điển/Lãng mạn.",
+    "theory": "Hiểu quy tắc thực hiện nốt hoa mỹ theo từng thời kỳ (trill thời Baroque thường bắt đầu từ nốt phụ trên phách mạnh; thời Cổ điển/Lãng mạn linh hoạt hơn về điểm xuất phát và số lần láy) và nguyên lý vận chuyển năng lượng của Seymour Fink (cánh tay dẫn đường, ngón tay tiếp nhận).",
+    "ear": "Nghe phân biệt được ngay khi nào chuỗi chạy tốc độ bị 'nuốt nốt/dính nốt' do thiếu định hướng xung lực, và nghe kiểm tra độ sáng đều của trill/turn không làm gãy mạch nhịp chính.",
+    "rep": "Hoàn thành tối thiểu 4–5 bài luyện tốc độ trọng tâm từ Czerny Op. 299 (trọng tâm Bài 1, Bài 3, Bài 6/10) kết hợp chuỗi bài tập vận động Seymour Fink đạt tốc độ mượt mà (104–126 BPM) với <= 2 lỗi và 0 dấu hiệu mỏi cơ."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–4",
+      "theme": "Cơ học Seymour Fink & Chia Cụm Xung lực (Impulse Grouping)",
+      "focus_by_pillar": {
+        "TECH": "Thực hành các bài tập vận động gốc từ Seymour Fink – Mastering Piano Technique (vận chuyển toàn cánh tay, trượt bàn tay không gồng ngón, xoay cẳng tay liên hoàn); áp dụng Impulse Grouping (chơi 5 nốt cực nhanh trong 1 hơi thở -> dừng nghỉ thả lỏng hoàn toàn trên nốt thứ 5 -> lặp lại với nhóm 9 nốt) lên Czerny Op. 299 Bài 1.",
+        "READ": "Đọc phác thảo Czerny Op. 299 Bài 1–4, gạch chia các đường gợn sóng đánh dấu từng cụm xung lực 4–8 nốt thay vì nhìn từng nốt rời.",
+        "THEORY": "Tìm hiểu cơ chế thần kinh của 'Điểm nghẽn tốc độ' (tại sao cố tăng đều từng BPM sẽ đụng trần ở ~110 BPM nếu não vẫn ra lệnh từng ngón đơn lẻ, và cách Impulse Grouping chuyển sang điều khiển theo bó chuyển động).",
+        "EAR": "Nghe độ sáng rõ của nốt đầu và nốt đích mỗi cụm xung lực trong Czerny Op. 299 Bài 1.",
+        "REP": "Mổ xẻ Czerny Op. 299 Bài 1 (thang âm Đô trưởng tốc độ cao) theo Reverse Chunking và Impulse Grouping ở 80 -> 112 BPM."
+      },
+      "week_milestone": "Thực hiện được cụm xung lực 9 nốt sạch sẽ ở tốc độ cao với điểm dừng xả cơ 100% ở cuối cụm; hoàn thành Czerny Op. 299 Bài 1 ở 108–112 BPM."
+    },
+    {
+      "week_range": "Tuần 5–8",
+      "theme": "Giải phóng Nốt Hoa mỹ (Grace Notes, Mordent, Turn) Không Căng Cứng",
+      "focus_by_pillar": {
+        "TECH": "Tập cơ học đánh grace notes (nốt tựa lướt nhanh trước nốt chính bằng một cú xoay cẳng tay chéo duy nhất), mordent (láy 3 nốt nhanh chính–phụ–chính) và turn (láy 4–5 nốt vòng quanh nốt chính) bằng rung Forearm Rotation nhẹ, tuyệt đối không giật cổ tay.",
+        "READ": "Nhận diện ký hiệu appoggiatura (nốt tựa dài lấy nửa phách), acciaccatura (nốt tựa có gạch chéo cực nhanh), mordent (có/không gạch dọc) và turn (hình chữ S nằm ngang).",
+        "THEORY": "Phân biệt quy tắc chia phách của các loại nốt hoa mỹ trên nền nhịp 4/4 và 3/4 để không làm xô lệch phách mạnh của tay trái.",
+        "EAR": "Nghe thu âm chậm các mẫu hoa mỹ để kiểm tra: nốt hoa mỹ phải nhẹ thanh thoát làm đẹp cho nốt chính chứ không bao giờ nặng hơn nốt chính.",
+        "REP": "Mổ xẻ Czerny Op. 299 Bài 3 và Bài 5 (kết hợp hợp âm rải nhanh và nốt hoa mỹ/nhảy quãng) bằng HS trước HT từ 76 BPM lên 108–116 BPM."
+      },
+      "week_milestone": "Chơi trôi chảy grace notes, mordent và turn trên cả hai tay không bị gồng ngón; hoàn thành Czerny Op. 299 Bài 3."
+    },
+    {
+      "week_range": "Tuần 9–12",
+      "theme": "Làm chủ Trill Dài & Tốc độ Hợp âm Rải Rộng (Czerny Op. 299 Bài 6–10)",
+      "focus_by_pillar": {
+        "TECH": "Luyện trill dài ổn định trên các cặp ngón khó (2-3, 3-4, và 1-3 đổi ngón luân phiên kiểu 1-3-2-3 để chia tải cho cơ) áp dụng xoay cẳng tay Seymour Fink; kết hợp vận chuyển cánh tay (whole-arm transport) cho các bài chạy hợp âm rải rộng ở Czerny Op. 299 Bài 6–10.",
+        "READ": "Đọc mượt các chuỗi hợp âm rải kéo dài 3–4 quãng tám trong Czerny Op. 299 Bài 6–10.",
+        "THEORY": "Phân tích khung hòa âm ẩn dưới các chuỗi chạy tốc độ cao của Czerny Op. 299 (Blocking Chords để nhớ bài nhanh gấp 3 lần).",
+        "EAR": "Nghe độ mượt khi chuyển đổi giữa các chùm nốt tốc độ cao và nốt trill mà tay trái vẫn giữ vững nhịp nền.",
+        "REP": "Mổ xẻ và hoàn thiện Czerny Op. 299 Bài 6 (hoặc Bài 8/10) theo Reverse Chunking từ 80 BPM lên 112–120 BPM theo Luật 3x."
+      },
+      "week_milestone": "Chạy hợp âm rải rộng và đánh trill dài êm nhẹ không mỏi cẳng tay; hoàn thành Czerny Op. 299 Bài 6."
+    },
+    {
+      "week_range": "Tuần 13–16",
+      "theme": "Tổng hợp Bứt phá Vận tốc & Kiểm tra An toàn Cơ học M12",
+      "focus_by_pillar": {
+        "TECH": "Nối 2–3 cụm xung lực nhỏ thành các đường chạy dài 16–32 nốt liên tục trong một hơi thở cánh tay duy nhất; kiểm tra không để xảy ra kẹt khớp hay giữ lực dư ở bất kỳ ngón nào.",
+        "READ": "Thị tấu hàng ngày các đoạn trích Grade 4–5 chứa nốt hoa mỹ và chùm 16th-note ở 80 BPM không dừng nhịp.",
+        "THEORY": "Tổng ôn nhận diện và viết lại cách đánh đúng của 4 loại nốt hoa mỹ chuẩn (trill, mordent, turn, grace notes).",
+        "EAR": "Thu âm các bài Czerny Op. 299 đã tập, tự kiểm tra độ tròn đều từng nốt ở tốc độ 112–120 BPM.",
+        "REP": "Trình diễn tổng duyệt 2 bài Czerny Op. 299 (chọn Bài 1 và Bài 6/10) đạt tốc độ mượt mà với <= 2 lỗi và thả lỏng tuyệt đối."
+      },
+      "week_milestone": "Phá vỡ điểm nghẽn tốc độ an toàn; hoàn thành toàn bộ tiêu chí M12 để bước vào M13."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Kỹ thuật Chia cụm Xung lực (Impulse Grouping — Vượt điểm nghẽn tốc độ): Thay vì tập toàn bộ câu chạy dài ở tốc độ nhanh ngay (gây tắc nghẽn thần kinh và gồng cứng), hãy tập theo 3 nấc: Nấc 1 (Cụm 4–5 nốt): chơi 5 nốt ở tốc độ mục tiêu (120 BPM) trong MỘT chuyển động xoay/lướt cánh tay duy nhất, sau đó DỪNG hẳn 2 giây trên nốt thứ 5 để xả toàn bộ cơ vai–cổ tay về trạng thái mềm như bún. Nấc 2 (Nối đôi): ghép 2 cụm thành 9 nốt rồi dừng xả ở nốt thứ 9. Nấc 3 (Chạy dài): nối liền toàn bộ câu nhưng giữ nguyên cảm giác cổ tay luôn có điểm thở nhỏ sau mỗi phách mạnh. 2) Cơ học Nốt Hoa mỹ (Seymour Fink & Taubman): Nốt hoa mỹ (grace note, mordent, turn, trill) KHÔNG bao giờ được đánh bằng cách 'nhấc cao ngón co giật'. Hãy dùng chuyển động Xoay cẳng tay (Forearm Rotation) cực nhỏ kết hợp nhích cổ tay nhẹ lên phía trước (in-and-up motion) cho nốt tựa và xoay rung nhanh quanh trục cẳng tay cho trill/turn.",
+    "safety_warning": "CẢNH BÁO AN TOÀN TỐC ĐỘ CAO: Czerny Op. 299 (School of Velocity) có cường độ lặp lại chuyển động rất cao. Tuyệt đối KHÔNG tập tốc độ tối đa liên tục quá 10 phút; BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập tốc độ hoặc trill. Dừng ngay lập tức trong ngày nếu xuất hiện đau nhói cẳng tay, căng rát cổ tay hoặc tê đầu ngón tay.",
+    "posture_checklist": [
+      "Áp dụng quy tắc Seymour Fink: cánh tay trên và vai dẫn đường đưa bàn tay tới đúng vị trí trước khi ngón tay chạm phím.",
+      "Khi đánh chuỗi chạy nhanh Czerny Op. 299, không giữ ngón tay quá cao trên phím và không khóa cổ tay bất động.",
+      "Trong các cụm trill và turn, hàm răng và vai luôn thả lỏng (không nghiến răng hay nín thở).",
+      "Luôn có điểm nghỉ xả cơ 100% giữa các cụm xung lực khi luyện tốc độ."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp tập tốc độ Czerny Op. 299, hoa mỹ hoặc đa tiết tấu.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả lỏng hoàn toàn hai vai; không nhún vai khi đánh các chuỗi trill, hợp âm rải nhanh của Czerny Op. 299 hoặc khi dồn trọng lượng vào một ngón để tách giọng (Voicing)."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) giải phóng áp lực cho các nốt hoa mỹ (trill/mordent) và dẫn chuyển động gộp cụm xung lực (Impulse Grouping)."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi theo vòng thở tự nhiên của mỗi cụm 4-8 nốt; tuyệt đối không khóa cứng cổ tay khi đánh trill dài hoặc bấm rootless voicings 4 nốt."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Đầu ngón chắc chắn nhưng phần khớp gốc bàn tay mềm dẻo; các ngón đệm trong Voicing thả lỏng hơn ngón giai điệu thay vì co quắp."
+        },
+        {
+          "body_part": "Cảnh báo Quá tải Tốc độ (Velocity Rest Rule)",
+          "check": "Nghỉ 2 phút sau mỗi 10 phút tập Czerny Op. 299, hoa mỹ hoặc Cramer-Bülow; dừng tập ngay lập tức nếu xuất hiện nóng rát, đau nhói hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Chia cụm Xung lực (Impulse Grouping — bí quyết vượt điểm nghẽn tốc độ trong *Czerny Op. 299* & *Seymour Fink*)**: Khi gặp một chuỗi 16 hoặc 32 nốt chạy tốc độ cao, nếu não bạn cố ra lệnh riêng cho từng ngón tay một, tay sẽ lập tức bị khóa cứng ở ngưỡng 100–110 BPM. **Chia cụm xung lực** là gom 4, 6 hoặc 8 nốt thành **một cú động tác mềm duy nhất** (giống vẩy một nét bút lông dài), kết thúc bằng một điểm thả lỏng cổ tay ở nốt đích trước khi phóng cụm tiếp theo.\n2) **4 Loại Nốt hoa mỹ kinh điển (Ornaments — 'Gia vị lấp lánh' của giai điệu)**: Khi viết, nhạc sĩ dùng ký hiệu tắt để làm duyên cho giai điệu; nhiệm vụ của bạn là đọc ra đúng số lượng nốt và tiết tấu bên dưới mà không gồng ngón tay:\n   - **Láy rền (*Trill* — ký hiệu `tr`):** Luân phiên nhanh giữa nốt chính và nốt nằm ngay trên nó theo hóa biểu (ví dụ `C` và `D`). *Mẹo lịch sử:* Trong nhạc Baroque/Cổ điển thường bắt đầu từ **nốt trên** (`D-C-D-C...`) để tạo sức căng hòa âm; trong nhạc Lãng mạn/Hiện đại thường bắt đầu từ **nốt chính** (`C-D-C-D...`). Thực hiện bằng **Xoay Cẳng tay (Forearm Rotation)** cực nhỏ chứ không giật từng ngón tay.\n   - **Láy ngắn (*Mordent*):** Chùm 3 nốt cực nhanh. *Mordent trên* (hình gợn sóng không gạch) đi `Chính -> Trên -> Chính`; *Mordent dưới* (hình gợn sóng có gạch dọc) đi `Chính -> Dưới -> Chính`.\n   - **Láy lượn (*Turn / Gruppetto* — ký hiệu `~` nằm ngang):** Vòng 4 nốt uốn lượn quanh nốt chính theo hình chữ S: `Trên -> Chính -> Dưới -> Chính` (nếu nằm giữa hai nốt thì xoay mượt vào giữa phách).\n   - **Nốt hoa mỹ nhỏ (*Grace notes*):** Gồm *Acciaccatura* (nốt nhỏ **có gạch chéo** — lướt cực nhanh 'vấp nhẹ' vào nốt chính, không lấy độ dài đáng kể) và *Appoggiatura* (nốt nhỏ **không có gạch chéo** — tựa nhẹ vào phách chính và lấy một nửa độ dài của nốt chính trước khi giải tỏa).\n**Cảnh báo an toàn:** Nghỉ giải lao **2 phút sau mỗi 10 phút** tập *Czerny Op. 299* tốc độ cao hoặc láy *trill*; dừng ngay nếu thấy nóng rát hay mỏi căng cẳng tay.",
+    "why_it_matters": "Ở trình độ Grade 6–7, mọi tác phẩm từ *Mozart*, *Bach* đến *Chopin* đều dày đặc câu chạy tốc độ và nốt hoa mỹ. Nếu không biết chia cụm xung lực và phân tích đúng tiết tấu ẩn bên trong *trill*, *mordent*, *turn*, người chơi thường bị 'tắt thở nhịp' mỗi khi gặp ký hiệu hoa mỹ — hoặc cố gồng ngón đánh *trill* dẫn đến chuột rút cẳng tay.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Xung lực cụm + Xoay cẳng tay trên Hoa mỹ — thả lỏng vai, cổ tay đàn hồi):\n- Phút 1 (Bùng nổ xung lực cụm 4 -> cụm 8 trên *Czerny Op. 299* Bài 1): Ở tốc độ vừa 72 BPM, đánh nhóm 4 nốt `C4-D4-E4-F4` thật nhanh và dừng lại thả lỏng cổ tay hoàn toàn trên nốt `G4` (đếm nghỉ 2 phách để vai rũ xuống). Sau 3 lần thoải mái, nối thành cụm 8 nốt `C4->B4` dừng thả lỏng trên `C5`.\n- Phút 2 (Đo nhịp chuẩn cho *Trill* — từ 2 lên 4 rồi 6 nốt): Đặt ngón `2-3` tay phải lên `D4-E4` (giữ thế thoải mái). Đánh *trill* có kiểm soát theo thước đo: 1 phách gồm `2 nốt (E-D)`, nâng lên `4 nốt (E-D-E-D)`, nâng lên `6 nốt chùm ba kép` bằng **Xoay Cẳng tay** nhẹ qua lại giữa ngón 3 và ngón 2, tuyệt đối không nâng cao ngón tay đập xuống.\n- Phút 3 (Thực hành *Mordent* trên và dưới): Dùng ngón `2-3-2` đánh `D4-E4-D4` thật gọn trong 1 cái xoay cổ tay nhỏ (*Upper mordent*), rồi dùng `2-1-2` hoặc `3-2-3` đánh `D4-C#4-D4` (*Lower mordent*).\n- Phút 4 (Thực hành *Turn* mượt 4 nốt): Trên phím `G4`, đặt sẵn ngón `3-2-1-2` (hoặc `4-3-2-3`) đánh vòng `A4-G4-F#4-G4` (chú ý uốn cổ tay thành một vòng tròn cực nhỏ thay vì gồng từng ngón).\n- Phút 5 (Phân biệt *Acciaccatura* vs *Appoggiatura*): Đánh nốt hoa mỹ có gạch chéo `D#5` lướt sát vào `E5` (gần như cùng khoảnh khắc phách 1), sau đó đánh *Appoggiatura* `F4` giữ 1 phách giải tỏa sang `E4` 1 phách (chia đôi đều nốt trắng).",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu & Xung lực): Bật cụm tốc độ theo Metronome và Chia nhịp Nốt hoa mỹ",
+        "instructions": "Bật metronome ở 68 BPM (mỗi tiếng gõ là 1 phách). Luyện 3 bài tập kiểm soát nhịp cho tốc độ và hoa mỹ:\n- **Phần A (Xung lực cụm 4 + 1 nốt đích — *Impulse Burst*):** Gõ trên bàn hoặc đàn theo mẫu: `[Cụm 4 móc kép thật gọn hướng về nốt đích phách 2] + [Giữ nghỉ thả lỏng suốt phách 2, 3, 4]`. Miệng đọc: `1-e-&-a-HAI (thở) - ba - bốn`. Tiếp theo ghép 2 cụm liên tiếp: `1-e-&-a-2-e-&-a-BA (thở) - bốn`.\n- **Phần B (Đo nốt hoa mỹ bằng số đếm cụ thể):** Bật metronome 60 BPM, đánh lần lượt 3 loại trên nền tay trái giữ hợp âm C Major:\n  1) *Mordent* trên C5 (`C5-D5-C5`): 2 nốt đầu chạy nhanh ngay trước/vào phách 1 để nốt thứ 3 đáp vững vào nhịp.\n  2) *Turn* sau nốt trắng `G4` (ô nhịp 4/4): Phách 1–2 giữ `G4`, phách `3 - 4` chia đều 4 nốt `A4-G4-F#4-G4` (`3-e-&-a`) đáp vào `G4` ở ô sau.\n  3) *Trill* có đuôi kết (*Termination*): Đánh `D5-C5-D5-C5` (phách 1), `D5-C5-B4-C5` (phách 2 -> thêm nốt dưới `B4` làm đuôi kết đáp vào `C5` phách 3).",
+        "self_check_answer": "Cách tự chấm: Thu âm toàn bộ Phần A và Phần B cùng metronome 60–68 BPM. Khi nghe lại: (1) Ở Phần A, nốt đích phách 2 (và phách 3) phải rơi ĐÚNG CHÍNH XÁC vào tiếng gõ metronome — nếu bị hụt tới sớm hoặc trễ là tay đang bị rối; (2) Ở Phần B, âm thanh hoa mỹ phải mượt, nhẹ hơn hoặc duyên dáng dẫn vào nốt chính chứ không nghe nặng nề như gõ máy chữ; (3) Sau 10 phút tập xung lực, nghỉ tay 2 phút kiểm tra cẳng tay hoàn toàn mềm."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Hoa mỹ): Nghe phân biệt Trill, Upper/Lower Mordent, Turn và Grace note",
+        "instructions": "Bước 1 — Neo trí nhớ bằng hình dáng âm thanh:\n- *Upper Mordent*: Nghe như 'nháy mắt lên' 1 cái rất nhanh rồi quay về ngay (`Đồ-Rê-Đồ`).\n- *Lower Mordent*: Nghe như 'bước hụt xuống nửa cung' đầy kịch tính kiểu Bach (`Rê-Đô#-Rê`).\n- *Turn*: Nghe như 'vẽ một vòng tròn' uốn lượn êm ái quanh nốt chính (`La-Sol-Fa#-Sol`).\n- *Trill*: Nghe như 'tiếng chim hót rung rền' kéo dài qua ít nhất 4–6 lần đổi nốt.\n- *Acciaccatura* (lướt có gạch chéo): Nghe như 'tiếng gõ xẹt nhẹ' ngay sát trước nốt chính.\nBước 2 — Nghe kiểm tra 6 mẫu (tự bấm không nhìn hoặc nhờ bạn bấm chậm từ vùng `G4–E5`):\n1) `G4-A4-G4-F#4-G4` | 2) `E5-D5-E5` | 3) `C5-D5-C5-D5-C5-D5-B4-C5` | 4) `D#5(lướt)->E5` | 5) `A4-B4-A4` | 6) `F#4(giữ 1 phách)->G4(1 phách)`.",
+        "self_check_answer": "Đáp án chuẩn 6 mẫu:\n1) `G4-A4-G4-F#4-G4`: **Turn (Gruppetto)** (với nốt `G4` dẫn vào vòng `A-G-F#-G`).\n2) `E5-D5-E5`: **Lower Mordent** (láy xuống dưới rồi quay lại E5).\n3) `C5-D5-C5-D5-C5-D5-B4-C5`: **Trill có đuôi kết (`B4-C5`)**.\n4) `D#5 -> E5`: **Acciaccatura** (nốt hoa mỹ lướt có gạch chéo).\n5) `A4-B4-A4`: **Upper Mordent** (láy lên trên rồi quay lại A4).\n6) `F#4 -> G4`: **Appoggiatura** (nốt tựa không gạch chéo, tạo sức căng giải tỏa nửa cung).\nNgưỡng đạt: Nhận diện chính xác >= 5/6 mẫu (>= 83%)."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M12): Cơ chế Tốc độ, Quy tắc Hoa mỹ & An toàn",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không mở tài liệu):\n1. Tại sao cố gắng 'nhấc cao từng ngón tay rồi đập thật nhanh' lại tạo ra bức tường chặn tốc độ ở *Czerny Op. 299*?\n2. Nguyên lý **Chia cụm xung lực (Impulse Grouping)** xử lý một câu chạy 16 nốt như thế nào?\n3. Trong một bản *Bach* (Baroque) hoặc *Mozart* (Cổ điển), một dấu `tr` (*Trill*) trên nốt `D5` thường bắt đầu từ nốt nào trước (`D5` hay `E5`)?\n4. Điểm khác nhau về cách đánh giữa **nốt hoa mỹ có gạch chéo (*Acciaccatura*)** và **nốt hoa mỹ không gạch chéo (*Appoggiatura*)** là gì?\n5. Kể tên 4 nốt theo thứ tự của một ký hiệu **Turn (`~`)** đặt trên nốt `C5` trong giọng Đô trưởng.\n6. Phân biệt **Upper Mordent** và **Lower Mordent** về ký hiệu và hướng âm thanh.\n7. Cặp ngón tay nào thường cho *Trill* ổn định và ít mỏi nhất nhờ kết hợp tốt với Xoay cẳng tay (gợi ý: tránh dùng quá nhiều cặp yếu `4-5` khi không bắt buộc)?\n8. Theo *Seymour Fink – Mastering Piano Technique*, vai trò của điểm dừng thả lỏng giữa các cụm xung lực là gì?\n9. Khi tập *Czerny Op. 299*, nhắc lại quy định nghỉ chống viêm gân bắt buộc.\n10. Kiểm chứng thực hành: Đánh 8 ô nhịp đầu của một bài *Czerny Op. 299* (hoặc bài chạy tốc độ tương ứng) bằng phương pháp chia cụm 4 nốt có điểm dừng thả lỏng cổ tay, sau đó nối liền mạch 2 cụm không gồng vai.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%):\n1. Vì nhấc cao ngón tạo chuyển động thừa tốn thời gian và khiến hai nhóm cơ đối lập co cùng lúc (gồng cứng cổ tay/cẳng tay), dễ gây đau gân.\n2. Gom 4 hoặc 8 nốt vào **một động tác lướt liên kết duy nhất** hướng tới nốt đích rồi thả lỏng tức thì ở nốt đích.\n3. Thường bắt đầu từ **nốt phụ phía trên (`E5`)** (`E5-D5-E5-D5...`) để nhấn mạnh độ căng hòa âm ngay trên phách.\n4. *Acciaccatura* (có gạch chéo) đánh lướt cực ngắn sát vào nốt chính; *Appoggiatura* (không gạch chéo) giữ dài đáng kể (thường bằng 1/2 nốt chính) trên phách rồi mới giải tỏa.\n5. **`D5 - C5 - B4 - C5`** (`Trên -> Chính -> Dưới -> Chính`).\n6. *Upper mordent* không có vạch dọc cắt ngang (đi `Chính -> Trên -> Chính`); *Lower mordent* có một vạch dọc cắt giữa hình gợn sóng (đi `Chính -> Dưới -> Chính`).\n7. Thường ưu tiên **`2-3`**, **`1-3`**, hoặc **`2-4`** (xoay cẳng tay rất cân bằng), hạn chế lạm dụng `3-4` hoặc `4-5` kéo dài nếu có thể đổi thế ngón thuận tiện.\n8. Giúp cơ bắp xả toàn bộ lực căng tích tụ trong tích tắc (*release tension*), nạp lại trạng thái mềm dẻo cho cụm xung lực kế tiếp.\n9. Nghỉ ít nhất **2 phút sau mỗi 10 phút tập** và **dừng ngay lập tức** nếu cảm thấy đau nhói hoặc tê bì.\n10. Đạt câu 10 khi ghi âm nghe rõ từng cụm nối đều tăm tắp, không hụt nhịp ở điểm nối và video góc ngang cho thấy vai và cổ tay hoàn toàn mềm."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Czerny Op. 299 (School of Velocity) — Bài 1 (Chạy thang âm Đô trưởng tốc độ cao)",
+      "total_measures": 32,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — chuỗi 32nd-note/16th-note chạy suốt 3–4 quãng tám trên nền hợp âm đơn giản",
+      "hs_before_ht_protocol": "BẮT BUỘC tập riêng tay chạy giai điệu (HS) bằng Impulse Grouping (nhóm 5 nốt -> dừng xả -> nhóm 9 nốt -> dừng xả -> toàn câu) trước khi ghép hợp âm tay trái (HS riêng). Chỉ ghép HT khi mỗi tay đạt 3 lần đúng liên tiếp ở 100 BPM rồi tăng dần +5 BPM lên 116–126 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "25-32 (Đoạn kết vút lên & hạ cánh C Major)",
+          "practice_order": 1,
+          "bpm_start": 76,
+          "bpm_target": 120,
+          "hs_before_ht": "Tập ngược từ 8 ô kết 25–32: thực hành cụm xung lực nối thẳng lên nốt C6 cao nhất rồi thả lỏng hoàn toàn ở hợp âm kết.",
+          "common_traps_and_fixes": "Bẫy 1 (Bị hụt ngón và mất đều tiếng khi chạy vút lên vùng phím cao C5–C6): Cách sửa: Để thân người hơi nghiêng nhẹ sang phải theo cánh tay phải ngay từ ô 25 để trục cổ tay luôn thẳng khi vươn lên quãng cao."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "13-24 (Phần giữa chuyển qua các thang âm liên tiếp & dấu hóa nhẹ)",
+          "practice_order": 2,
+          "bpm_start": 76,
+          "bpm_target": 120,
+          "hs_before_ht": "Tập HS -> HT cụm 13–24 bằng Impulse Grouping 8 nốt/xung lực. Nối liền C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị sững lại ở điểm luồn ngón cái khi đang chạy nhanh): Cách sửa: Tập tách riêng đúng 4 nốt quanh điểm luồn ngón với cánh tay trượt ngang liên tục (Fink hand tracking), không bẻ cổ tay."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-12 (Phần mở đầu thiết lập tốc độ & xung lực)",
+          "practice_order": 3,
+          "bpm_start": 76,
+          "bpm_target": 120,
+          "hs_before_ht": "Tập HS -> HT cụm 1–12, rồi ghép toàn bài C3 -> C2 -> C1 theo Luật 3x lên 112–120 BPM.",
+          "common_traps_and_fixes": "Bẫy 3 (Tay trái đánh hợp âm đệm quá nặng làm tay phải vô thức gồng lên gõ theo): Cách sửa: Giữ tay trái cực gọn và nhẹ như tiếng trống chổi (p) để tay phải lướt nhẹ nhàng."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đụng trần tốc độ (~100 BPM) do cố gõ từng nốt rời rạc: khắc phục bằng Impulse Grouping 5–9 nốt có điểm dừng xả cơ.",
+        "Vấp tại điểm luồn ngón cái ở tốc độ cao: khắc phục bằng chuyển động trượt ngang toàn cánh tay (Seymour Fink).",
+        "Căng cơ cẳng tay do tập quá 10 phút liên tục: khắc phục bằng chuông nghỉ 2 phút sau mỗi 10 phút."
+      ]
+    },
+    {
+      "piece_name": "Czerny Op. 299 — Bài 6 (Hợp âm rải nhanh & Xoay cẳng tay vận chuyển toàn cánh tay)",
+      "total_measures": 32,
+      "time_signature": "4/4 hoặc 3/4 (mẫu chạy hợp âm rải rộng luân phiên)",
+      "key_or_position": "Đô trưởng / Các giọng gần — rải hợp âm rộng đòi hỏi vận chuyển cánh tay mượt",
+      "hs_before_ht_protocol": "Tập Blocking Chords (chập khối hợp âm) cho mọi nhóm rải để tay ghi nhớ hình dáng, sau đó tập đánh rải HS theo Impulse Grouping trước khi ghép HT ở 76 -> 112 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "25-32",
+          "practice_order": 1,
+          "bpm_start": 72,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập ngược từ đoạn kết 25–32 theo Blocking -> Impulse Grouping HS -> HT.",
+          "common_traps_and_fixes": "Bẫy 1 (Bị sập ngón út hoặc đánh trượt nốt đỉnh của hợp âm rải): Cách sửa: Đưa cánh tay chuyển tới phía trên phím đỉnh trước (whole-arm transport) rồi xoay nhẹ cẳng tay thả vào cạnh ngoài ngón 5."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "13-24",
+          "practice_order": 2,
+          "bpm_start": 72,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập HS -> HT cụm 13–24, chú ý các đoạn đổi hòa âm nhanh giữa các ô nhịp. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Banh căng ngón tay giữ nốt gốc gây mỏi bàn tay): Cách sửa: Buông nốt cũ ngay sau khi chạm phím mới, giữ bàn tay thu gọn tự nhiên trong lúc di chuyển."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-12",
+          "practice_order": 3,
+          "bpm_start": 72,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập HS -> HT cụm 1–12, ghép toàn bài C3 -> C2 -> C1 đạt 108–112 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Chạy vội ở chiều đi xuống dẫn đến nuốt mất các nốt giữa): Cách sửa: Tập biến tấu nhịp nhấn nhẹ vào nốt ngón 2/3 để kiểm soát độ rõ mọi nốt."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Cố giãn bàn tay thay vì dùng vận chuyển cánh tay (whole-arm transport): khắc phục bằng thu hẹp tay và lướt ngang cánh tay.",
+        "Nuốt nốt giữa ở chiều chạy xuống nhanh: khắc phục bằng biến tấu nhấn nốt giữa khi tập chậm.",
+        "Đau cổ tay do giữ lực dư: khắc phục bằng Blocking Chords kèm nhún xả cổ tay."
+      ]
+    },
+    {
+      "piece_name": "Seymour Fink – Mastering Piano Technique (Tổ hợp bài luyện Nốt hoa mỹ: Trill, Mordent, Turn, Grace Notes)",
+      "total_measures": 16,
+      "time_signature": "4/4 (Chuỗi mô phỏng 4 loại hoa mỹ chuẩn trên cả hai tay)",
+      "key_or_position": "Các giọng Đô, Sol, Rê, Fa trưởng — áp dụng trực tiếp kỹ thuật xoay cẳng tay và nhích ra-vào",
+      "hs_before_ht_protocol": "Tập riêng từng tay (HS) ở tốc độ chậm để cảm nhận hướng xoay cẳng tay cho từng loại hoa mỹ, sau đó ghép trên nền nhịp tay trái nốt đen/trắng đều đặn ở 64 -> 88 BPM theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Ô 13-16 (Trill dài & Đổi ngón 1-3-2-3 không căng cơ)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 88,
+          "hs_before_ht": "Tập ngược từ bài tập trill kết: luyện trill theo nhóm 4 nốt có điểm nghỉ, sau đó nối thành trill liên tục bằng rung Forearm Rotation cực nhẹ.",
+          "common_traps_and_fixes": "Bẫy 1 (Đứng cứng cặp ngón 3–4 sau 2 phách đánh trill): Cách sửa: Dùng cặp ngón tối ưu (như 2-3 hoặc đổi ngón 1-3-2-3) và lắc xoay nhẹ cẳng tay thay vì gõ ngón."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Ô 7-12 (Mordent & Turn quanh nốt chính)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 88,
+          "hs_before_ht": "Tập HS -> HT cụm mordent và turn: giữ cho đường xoay cẳng tay vẽ một vòng tròn nhỏ liên tục khi đánh turn 4–5 nốt. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Đánh các nốt trong turn quá nặng và làm chậm nhịp chính): Cách sửa: Nhẹ lực trên 3 nốt lướt đầu và đặt Arm Weight vào nốt đích cuối cùng."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Ô 1-6 (Grace Notes — Nốt tựa lướt nhanh & Appoggiatura)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 88,
+          "hs_before_ht": "Tập HS -> HT cụm grace notes: thực hiện nốt tựa và nốt chính như MỘT cử động hất xoay nhẹ duy nhất vào phím, nối trọn C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Bấm dính cả nốt tựa và nốt chính cùng lúc thành âm chát): Cách sửa: Thả lỏng ngón đánh nốt tựa ngay khoảnh khắc cẳng tay xoay sang nốt chính."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Dính ngón tựa vào nốt chính tạo nghịch âm bẩn: khắc phục bằng xoay cẳng tay dứt khoát nhả nốt tựa ngay tức thì.",
+        "Gồng cứng cổ tay khi giữ trill dài: khắc phục bằng Forearm Rotation và đổi ngón chia tải.",
+        "Nốt hoa mỹ làm trễ phách tay trái: khắc phục bằng tập riêng tay trái giữ nhịp chuẩn rồi thả hoa mỹ lên trên."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tài liệu đọc mới trình độ Grade 4–5 (trích đoạn ngắn có nốt hoa mỹ cơ bản và nhóm chạy 16th-note)",
+    "level_note": "Mức Grade 4–5 (dễ hơn 1–2 cấp so với tốc độ Czerny Op. 299) giúp rèn mắt nhìn bao quát cả cụm chạy nốt và nốt hoa mỹ mà không hoảng.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 8–12 ô nhịp: 30 giây nhận diện tất cả nốt hoa mỹ (quyết định đánh đơn giản đúng nhịp) và khung hợp âm của các chuỗi chạy. Đánh một mạch ở 76–84 BPM.",
+    "target_metrics": {
+      "bpm": "76-84 BPM",
+      "max_errors": "<= 2 lỗi/12 ô nhịp",
+      "reading_speed_limit": "Không dừng lại khi gặp nốt hoa mỹ"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-104",
+            "task": "Thực hiện Checklist tư thế 30 giây. Tập các bài giải phóng khớp vai, khuỷu tay và cổ tay theo Seymour Fink – Mastering Piano Technique (động tác thả rơi Trọng lượng Cánh tay và kéo nhẹ cổ tay về phía trước ở cuối cụm), kết hợp chia cụm xung lực (Impulse Grouping) 4 nốt + 1 nốt đích trên 1 gam trưởng 2 quãng tám ở 84-104 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau 10 phút tập tốc độ."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu chậm 12-16 ô nhịp mức Grade 4-5 (dễ hơn 1-2 cấp) chứa các nốt lướt nhỏ (grace notes) và nhóm 4 nốt móc kép ở 76 BPM, rèn mắt đọc nhóm 4 nốt như một đơn vị duy nhất."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 299 (Bài 1-3). Áp dụng Reverse Chunking: chia mỗi bài thành cụm 4 ô nhịp từ cuối bài lên đầu; tập riêng từng tay (HS) ở tốc độ chậm 76-92 BPM bằng cách gộp từng ô 4-8 nốt vào một nhịp xoay cổ tay mềm (Impulse Grouping, đúng 3 lần liên tiếp mới +5 BPM), dừng thả lỏng nhẹ ở điểm chuyển cụm trước khi ghép hai tay (HT) ở 78-90 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học quy tắc chuẩn xác về cách đọc và phân nhịp cho nốt hoa mỹ: Grace note (nốt lướt đánh nhanh trước hoặc đúng phách tùy thời kỳ) và Mordent (láy 3 nốt chớp nhoáng bằng Xoay Cẳng tay). Nghe và vỗ tay phân biệt một câu có mordent đánh gọn đúng nhịp so với bị trễ phách."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho các bài thi GATE_2 (Bach Invention hoặc Clementi Sonatina Op. 36) trong Repertoire Vault ở 96 BPM: <= 1 lỗi nhỏ -> thăng Mốc Ngày 30; >= 2 chỗ vấp -> quay lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "88-108",
+            "task": "Luyện kỹ thuật Trill (láy rền) không căng cứng ngón dựa trên Seymour Fink – Mastering Piano Technique: dùng chuyển động Xoay Cẳng tay (Forearm Rotation) cực nhỏ quanh trục giữa hai ngón (1-2, 2-3, 3-4) với số lượng nốt đo được (nhóm 4 nốt -> nhóm 6 nốt -> nhóm 8 nốt) ở 88-108 BPM theo Luật 3x (+5/-5 BPM). Dừng nghỉ ngay 2 phút nếu thấy căng cẳng tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu các mẫu chạy rải và gam liên tiếp trong Czerny Op. 299 (Bài 4-6) ở 78 BPM, tập nhận diện hợp âm ẩn sau các chuỗi nốt chạy nhanh."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 299 (Bài 4-6). Áp dụng Reverse Chunking: tập HS cụm 4 ô cuối trước ở 80-100 BPM (Luật 3x), kết hợp luyện biến tấu điểm dừng (dừng nghỉ 1 giây ngay trước mỗi lần đổi thế tay để xóa điểm nghẽn tốc độ), sau đó nối dần lên đầu bài và ghép HT ở 82-96 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu cấu tạo và cách chia nhịp cho Turn (nốt lượn 4 nốt: nốt trên - nốt chính - nốt dưới - nốt chính) và Trill dài có nốt kết (termination). Thực hành nghe một chuỗi Trill ở 90 BPM và kiểm tra xem độ đều âm lượng giữa hai ngón có cân bằng không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Czerny Op. 299 (Bài 1-2) từ Ngày 1 ở 92-98 BPM, kiểm tra lại sự thả lỏng cổ tay ở các điểm nối cụm."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "92-112",
+            "task": "Thực hành bài tập chuyển động lượn tròn cổ tay (Wrist Circles) của Seymour Fink kết hợp chạy chuỗi hợp âm rải nhanh 2-3 quãng tám và các câu láy Turn ở 92-112 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh một đoạn 12 ô nhịp có ký hiệu tr, mordent và turn (mức Grade 4-5) ở 80 BPM, mắt nhận diện nốt hoa mỹ mà không bị giật mình làm chậm nhịp phách chính."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 299 (Bài 7-10 — tập trung vào các bài phát triển tay trái và độ linh hoạt luồn ngón nhanh). Dùng Reverse Chunking: ưu tiên tập HS tay trái 4 ô cuối ở 84-104 BPM (3 lần đúng liên tiếp), dùng Xoay Cẳng tay khi tay trái chạy câu móc kép, rồi tập HS tay phải và ghép HT ở 86-100 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân biệt phong cách chơi nốt hoa mỹ thời Cổ điển (thường bắt đầu từ nốt chính hoặc nốt phụ trên tùy ngữ cảnh Mozart/Clementi) và cách tập đếm nhẩm khung nhịp lớn (1 phách mỗi ô hoặc 2 phách lớn mỗi ô) để không bị rối khi chạy tốc độ nhanh. Nghe và vỗ nhịp lớn cho một đoạn Czerny Op. 299."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Czerny Op. 299 (Bài 3 và Bài 6) ở 96-102 BPM: <= 1 lỗi -> thăng Mốc Ngày 7; >= 2 vấp -> quay lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "96-116",
+            "task": "Áp dụng bài tập Impulse Grouping nâng cao (nhóm 8 nốt + 1 nốt đích, sau đó gộp 16 nốt liên tiếp trong một hơi thở cánh tay) theo Seymour Fink – Mastering Piano Technique ở 96-116 BPM theo Luật 3x (+5/-5 BPM), bảo đảm ngón tay chỉ bám chắc chứ không gõ mạnh xuống đáy phím. Nghỉ 2 phút nếu mỏi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Czerny Op. 299 (Bài 11-12) ở tốc độ đọc vừa phải 82 BPM, luyện nhìn trước cả câu 2 ô nhịp và đọc hợp âm nền tay trái."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 299 (Bài 11-14). Áp dụng Reverse Chunking: chia cụm 2-4 ô nhịp chứa các quãng nhảy hoặc đổi hướng đột ngột (ví dụ đoạn giữa và đoạn kết), tập HS từ 88 lên 108 BPM (3x đúng), kiểm tra không bị căng ngón cái khi luồn ở tốc độ cao trước khi ghép HT ở 90-104 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành bài tập 'Nghe điểm rơi phách mạnh trong câu chạy nhanh': đánh một câu chạy 16 nốt của Czerny Op. 299 và kiểm soát tai nghe xem 16 nốt đó có bị dồn cục (rushing) trước phách tiếp theo không. Luyện đánh cặp nốt hoa mỹ mordent ở nhiều cặp ngón khác nhau."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập bài tập Trill ngón 2-3 và 3-4 bằng Xoay Cẳng tay ở 104 BPM và rà lại đoạn khó nhất của Czerny Bài 10."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "100-120",
+            "task": "Chạy kiểm tra độ bứt tốc với bài tập gộp cụm xung lực trên các gam có nhiều phím đen (B, F#, Eb trưởng) 2 quãng tám ở 100-120 BPM + luyện chuỗi hoa mỹ kết hợp (grace note -> mordent -> trill) ở 96-112 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau 10 phút tập tốc độ."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu 16 ô nhịp mức Grade 5 có nốt hoa mỹ và câu chạy 16th-note liên tục ở 84 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 299 (Bài 15-17). Áp dụng Reverse Chunking: tập HS 4 ô cuối trước từ 92 lên 112 BPM (Luật 3x), sử dụng phương pháp tập chậm-nhanh xen kẽ (1 lần thật chậm thả lỏng kiểm soát vị trí -> 1 lần bứt tốc theo cụm xung lực -> 1 lần chậm lại kiểm chứng), sau đó ghép HT ở 94-108 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích hòa âm ẩn dưới các câu chạy tốc độ cao của Czerny Op. 299 (nhận ra chuỗi 16 nốt thực chất chỉ là hợp âm I, IV hoặc V7 được trải ra) để bộ não nhớ nhanh gấp đôi. Nghe một câu chạy nhanh tự thu âm để phát hiện những nốt bị nuốt tiếng hoặc đánh thiếu lực."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Czerny Op. 299 (Bài 6) và Mốc Ngày 3 cho Bài 14 ở 104 BPM."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "104-124",
+            "task": "Tổng ôn kỹ thuật Seymour Fink – Mastering Piano Technique (giải phóng cổ tay + xung lực 8-16 nốt) kết hợp chạy Trill và Turn 2 tay ở 104-124 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút bắt buộc."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu Czerny Op. 299 (Bài 18-19) ở 88 BPM và đọc nhanh các ký hiệu hoa mỹ phối hợp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 299 (Bài 18-20) và đánh bóng toàn bộ nhóm bài chủ lực (ví dụ Bài 5, 10, 15, 20). Áp dụng Reverse Chunking: xử lý dứt điểm mọi điểm nghẽn ở 1/3 cuối bài trước bằng HS ở 96-116 BPM (3x đúng), rồi ghép HT nâng dần tốc độ từ 98 lên 116 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thu âm lại Czerny Op. 299 Bài 15 hoặc Bài 20 ở tốc độ cao, nghe lại kỹ để kiểm tra độ rõ từng nốt (clarity) và sự đồng đều phách, tự chấm xem có bị gồng cứng tạo âm thanh chát ở phách mạnh không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 30 cho bài Pop Lead sheet (M11) hoặc Clementi Sonatina (M10) và rà lại câu kết của Czerny Bài 17."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "104-120",
+            "task": "Khởi động các cụm xung lực 8 nốt, trill (1-2, 2-3, 3-4) và mordent/turn bằng Xoay Cẳng tay ở 104-120 BPM theo Luật 3x (+5/-5 BPM), giữ vai hoàn toàn thư giãn."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 16 ô nhịp mức Grade 5 có nốt hoa mỹ và câu chạy móc kép ở 84 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra hoàn chỉnh 2 bài Czerny Op. 299 tiêu biểu (ví dụ Bài 15 và Bài 20) ở tốc độ cao mục tiêu (112-120 BPM với <= 2 lỗi nhỏ). Nếu vấp ở ô nào, dừng chạy cả bài và áp dụng Reverse Chunking cắt cụm 2-4 ô đó tập HS chậm lại theo cụm xung lực rồi nối HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự kiểm tra: (1) Đánh mẫu đúng kỹ thuật cả 4 loại hoa mỹ (trill, mordent, turn, grace note) không căng ngón; (2) Nghe nhận diện đúng 4 mẫu hoa mỹ và phân tích khung hợp âm của 1 bài Czerny Op. 299 đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang khi chạy tốc độ cao Czerny Op. 299 (kiểm chứng cổ tay đàn hồi, không gồng vai/cẳng tay). Nạp Czerny Op. 299 (Bài 15 & Bài 20) vào Repertoire Vault theo lịch Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập bài giải phóng cổ tay Seymour Fink + Impulse Grouping 4-8 nốt hoặc Trill Xoay Cẳng tay ở 90-120 BPM (Luật 3x).",
+        "READ": "5 phút: Thị tấu 8-12 ô nhịp mức Grade 4-5 có nốt hoa mỹ và móc kép.",
+        "REP": "15 phút: Tập trung 1 cụm 4 ô nhịp theo Reverse Chunking cho Czerny Op. 299 (8 phút HS bứt tốc cụm xung lực + 7 phút HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 phân tích hợp âm ẩn & quy tắc chia nhịp hoa mỹ; Ngày 2, 4, 6 thu âm nghe độ tròn rõ của câu chạy nhanh."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Kiểm tra cụm xung lực & 4 loại hoa mỹ ở 108-120 BPM.",
+        "READ": "5 phút: Thị tấu 16 ô nhịp Grade 5.",
+        "REP": "10 phút: Chạy trọn vẹn 1 bài Czerny Op. 299 (Bài 15 hoặc 20) ở 112-120 BPM (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Test nghe phân biệt trill, mordent, turn, grace note.",
+        "REVIEW": "5 phút: Ôn bài GATE_2 trong Repertoire Vault và kiểm tra video góc ngang cổ tay."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Thực hành đầy đủ các bài tập cơ học của Seymour Fink – Mastering Piano Technique (6 phút) + chạy Trill, Turn, Mordent và Impulse Grouping lên 124 BPM (7 phút) + bắt buộc 2 phút nghỉ chống quá tải gân.",
+        "READ": "10 phút: Thị tấu 2 bài mức Grade 4-5 chứa chuỗi chạy nhanh và hoa mỹ.",
+        "REP": "40 phút: Tập sâu 2 bài Czerny Op. 299 mỗi buổi bằng Reverse Chunking (20 phút HS chậm-nhanh xen kẽ + 20 phút HT nâng tốc độ theo Luật 3x), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Giải mã cấu trúc hòa âm ẩn dưới câu chạy nhanh và nghe phân tích bản thu tự chơi từng ô nhịp.",
+        "REVIEW": "10 phút: Ôn kho bài GATE_2 (5 phút) và các bài Czerny Op. 299 đã hoàn thành (5 phút) theo Spaced Repetition."
+      }
+    }
+  },
+  "stage_3_execution_notes": {
+    "biomechanics_and_branching_guidance": [
+      "Giai đoạn 3 chia lộ trình 70% Lõi chung (M12, M13, M15) và 30% Phân nhánh chuyên sâu (chọn M14A Cổ điển hoặc M14B Hiện đại/Jazz; tài liệu cung cấp lịch tập đầy đủ cho cả hai nhánh).",
+      "Với Czerny Op. 299 (M12), tốc độ cao dễ gây quá tải gân cẳng tay: BẮT BUỘC dùng Impulse Grouping kết hợp Xoay Cẳng tay (Forearm Rotation) và Trọng lượng Cánh tay, nghỉ tối thiểu 2 phút sau mỗi 10 phút tập tốc độ.",
+      "Với Đa tiết tấu 3:2 và 4:3 (M13), luôn tập tách nhịp trên đùi/nắp đàn đóng theo khẩu lệnh tiết tấu trước khi đặt tay lên phím để tránh gồng cứng.",
+      "Với M14A (Voicing & Half-pedaling), luôn luyện đánh không pedal trước để tai kiểm soát 100% độ tách tầng giữa các ngón trong cùng bàn tay, sau đó mới đặt chân phải lên pedal.",
+      "Với M14B (Rootless Voicings II-V-I), giữ thế bấm tay trái nằm trọn ở quãng trung tâm ấm (từ E3 đến G4) để âm thanh không bị đục và chuyển giọng bằng dịch chuyển nửa cung tối thiểu.",
+      "Với M15 (Ghi nhớ 4 kênh), luôn luyện thói quen kiểm tra từng Điểm neo phục hồi (Memory Anchor) ngẫu nhiên chứ không chỉ đánh xuôi từ đầu bài."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm chuẩn GATE_2 (Bach Two-Part Invention, Clementi Sonatina Op. 36, bài đệm Pop Lead sheet) tiếp tục được ôn tại Mốc Ngày 14 và Ngày 30 trong Repertoire Vault trong khi các tác phẩm mới của M12-M15 đi vào lịch Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30."
+  },
+  "glossary_first_use_vietnamese": {
+    "Impulse Grouping (Chia cụm xung lực)": "Gộp 4–8 nốt chạy nhanh thành một chuyển động cánh tay và cổ tay duy nhất thay vì ra lực từng ngón riêng lẻ, giúp phá vỡ điểm nghẽn tốc độ.",
+    "Ornaments (Nốt hoa mỹ: Trill, Mordent, Turn, Grace Notes)": "Các nốt trang trí nhanh: Trill (láy rền luân phiên 2 nốt liền kề), Mordent (láy 3 nốt chớp nhoáng), Turn (lượn 4 nốt quanh nốt chính), Grace notes (nốt lướt nhỏ trước phách chính).",
+    "Three-Part Counterpoint (Phức điệu 3 bè)": "Tác phẩm có 3 đường giai điệu độc lập cùng lúc (Soprano – Alto – Bass), trong đó một bàn tay phải chia đôi đảm nhận đồng thời 2 bè.",
+    "Polyrhythm 3:2 & 4:3 (Đa tiết tấu)": "Hai tay chơi hai cách chia nhịp khác nhau trong cùng một khoảng thời gian: 3:2 (một tay 3 nốt đều khớp với tay kia 2 nốt đều) và 4:3 (4 nốt đều khớp với 3 nốt đều).",
+    "Voicing (Tách tầng âm thanh)": "Kỹ thuật kiểm soát Trọng lượng Cánh tay dồn vào một ngón cụ thể trong cùng bàn tay để giai điệu chính hát nổi bật lên trên nền đệm êm dịu.",
+    "Half-Pedaling (Nửa Pedal)": "Kỹ thuật nhấc mũi chân lên khoảng một nửa hành trình bàn đạp vang để làm tan bớt độ đục của âm trung/cao trong khi vẫn giữ âm bass trầm ấm.",
+    "Flutter Pedaling (Pedal rung)": "Kỹ thuật rung nhẹ bàn đạp vang liên tục rất nông trên những đoạn chạy giai điệu dài để giảm nhòe âm mà không làm khô tiếng đàn.",
+    "Extended Chords (Hợp âm mở rộng 7, 9, 11, 13)": "Hợp âm chồng thêm các bậc màu sắc phía trên bậc 5 (bậc 7, bậc 9, bậc 11, bậc 13) tạo âm sắc Jazz phong phú.",
+    "Rootless Voicings (Thế bấm bỏ nốt gốc kiểu Bill Evans)": "Xếp thế bấm hợp âm tay trái chỉ gồm các nốt màu sắc quan trọng (bậc 3, 5, 7, 9 hoặc 13) và bỏ nốt gốc (nhường nốt gốc cho bass hoặc tự hiểu ngầm), chia thành Form A (bậc 3 ở dưới cùng) và Form B (bậc 7 ở dưới cùng).",
+    "Swing Feel (Cảm nhịp Swing)": "Cách chơi 2 nốt móc đơn theo tỷ lệ lướt ba liên (dài-ngắn mềm mại) kết hợp nhấn nhẹ vào phách 2 và phách 4 thay vì đánh thẳng đều kiểu cổ điển.",
+    "4-Channel Memory System (Ghi nhớ 4 kênh)": "Kết hợp đồng thời 4 kênh ghi nhớ: Cơ bắp (Kinesthetic), Thính giác (Auditory), Thị giác (Visual) và Phân tích Hòa âm/Cấu trúc (Analytical-Harmonic).",
+    "Memory Anchors (Điểm neo phục hồi)": "Các vị trí đánh dấu cố định ở đầu đoạn hoặc điểm chuyển giọng trong tác phẩm cho phép người chơi bắt đầu đánh ngay lập tức từ điểm đó nếu lỡ quên bài trên sân khấu."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Phá vỡ điểm nghẽn tốc độ (Czerny Op. 299)",
+      "threshold": "Chơi hoàn chỉnh tối thiểu 2 bài Czerny Op. 299 (Bài 1 & Bài 6/10) ở 108–120 BPM với <= 2 lỗi và 0 dấu hiệu căng cứng cổ tay."
+    },
+    {
+      "metric": "Làm chủ 4 loại Nốt hoa mỹ",
+      "threshold": "Thực hiện chuẩn xác và thanh thoát trill, mordent, turn, grace notes trên cả hai tay mà không làm xô lệch nhịp nền."
+    },
+    {
+      "metric": "Kỹ thuật Seymour Fink",
+      "threshold": "Áp dụng thành thạo Impulse Grouping và Whole-Arm Transport trong video tự kiểm tra 30 giây không nhún vai."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 4 (đa tiết tấu 3:2/4:3 M13, Voicing & Nửa Pedal M14A, Rootless II-V-I kiểu Bill Evans M14B, 4-Channel Memory M15 và GATE_3 phân nhánh A/B)."
+  }
+}

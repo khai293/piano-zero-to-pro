@@ -1,0 +1,546 @@
+{
+  "module_id": "M01",
+  "stage_id": "STAGE_0",
+  "title": "Tư thế, Bàn phím & Nhịp phách căn bản",
+  "abrsm_equivalent": "Pre-Grade 1",
+  "estimated_weeks": 2,
+  "canonical_sources": [
+    {
+      "book_title": "Faber Adult Piano Adventures Book 1",
+      "section": "Unit 1-3"
+    },
+    {
+      "book_title": "Alfred's Basic Adult All-in-One Course Book 1",
+      "section": "p. 1-25"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 30,
+    "read": 25,
+    "theory": 15,
+    "ear": 15,
+    "rep": 15
+  },
+  "learning_outcomes": {
+    "tech": "Căn chỉnh chuẩn chiều cao ghế và khoảng cách ngồi (cẳng tay song song mặt phím); thả lỏng hoàn toàn vai và cổ tay; biết dùng Trọng lượng cánh tay (Arm Weight) và cảm giác Xoay cẳng tay (Forearm Rotation) sơ khởi khi bấm các cụm phím đen và phím trắng mà không đập ngón.",
+    "read": "Nhận diện tức thì toàn bộ 7 tên phím trắng (A-B-C-D-E-F-G / La-Si-Đô-Rê-Mi-Fa-Sol) thông qua điểm mốc cụm 2 và 3 phím đen; đọc đúng vị trí nốt Đô giữa (Middle C) và các nốt lân cận trong thế 5 ngón trên khuông nhạc bước đầu.",
+    "theory": "Phân biệt chính xác ý nghĩa số chỉ nhịp (time signature) 4/4, 3/4, 2/4; nắm vững giá trị trường độ của nốt đen (quarter note — 1 phách), nốt trắng (half note — 2 phách), nốt trắng chấm dôi (dotted half note — 3 phách) và nốt tròn (whole note — 4 phách).",
+    "ear": "Nghe và nhận biết âm thanh cao – thấp trên bàn phím (trái trầm – phải bổng), phân biệt được nhịp 2, nhịp 3 (điệu van-xơ) và nhịp 4 (nhịp hành khúc/cân đối), giữ phách ổn định khi đếm to và vỗ tay cùng máy đếm nhịp (metronome) ở 60–72 BPM.",
+    "rep": "Chơi hoàn chỉnh tối thiểu 2 tiểu phẩm thế 5 ngón tay phải/trái luân phiên (như Ode to Joy trích đoạn 5 ngón và Aura Lee) ở tốc độ 68–76 BPM với âm thanh tròn đều, vai không nhún và cổ tay mềm."
+  },
+  "weekly_roadmap": [
+    {
+      "week": 1,
+      "theme": "Thiết lập Hình thể Chuẩn, Bản đồ Phím Đen–Trắng & Nhịp 4/4",
+      "focus_by_pillar": {
+        "TECH": "Căn ghế ngồi sao cho khuỷu tay ngang mặt phím trắng; tập thả lỏng toàn bộ cánh tay từ vai xuống bàn tay (Arm Weight drop) lên cụm 2 phím đen và 3 phím đen bằng ngón 2-3 và 2-3-4; làm quen cảm giác xoay nhẹ cẳng tay (Forearm Rotation) khi chuyển từ tay trái sang tay phải.",
+        "READ": "Nhìn phím không nhìn tay: tìm nhanh tất cả phím C (Đô — ngay bên trái cụm 2 phím đen) và F (Fa — ngay bên trái cụm 3 phím đen) khắp đàn 88 phím; đọc ký hiệu ngón tay 1 (ngón cái) đến 5 (ngón út) trên giáo trình Faber Unit 1 và Alfred p. 1–13.",
+        "THEORY": "Làm quen bảng chữ cái âm nhạc A-B-C-D-E-F-G, khái niệm vạch nhịp (bar line), ô nhịp (measure), số chỉ nhịp 4/4 và trường độ nốt đen, nốt trắng, nốt tròn.",
+        "EAR": "Vỗ tay và đếm miệng '1 - 2 - 3 - 4' đều đặn theo máy đếm nhịp 60–68 BPM; nhận diện bước đi lên (cao hơn về bên phải) và đi xuống (trầm hơn về bên trái).",
+        "REP": "Mổ xẻ và đánh hoàn thiện tiểu phẩm 'Ode to Joy' (bản thế 5 ngón C-D-E-F-G tay phải) theo phương pháp Chia cụm & Tập ngược (Reverse Chunking) ở 60 -> 72 BPM."
+      },
+      "week_milestone": "Ngồi đúng tư thế không mỏi vai sau 15 phút; tìm đúng mọi nốt C và F trên đàn trong < 2 giây; đánh trọn Ode to Joy (tay phải) ở 72 BPM đạt Luật 3 lần đúng liên tiếp."
+    },
+    {
+      "week": 2,
+      "theme": "Khám phá Khuông nhạc Kép (Grand Staff), Nhịp 3/4–2/4 & Luân phiên Hai tay",
+      "focus_by_pillar": {
+        "TECH": "Áp dụng Trọng lượng cánh tay kết hợp xoay cẳng tay nhẹ (Forearm Rotation) khi di chuyển giữa ngón cái (ngón 1) và ngón út (ngón 5) trong thế 5 ngón Đô (C Position: C-D-E-F-G) ở cả tay phải và tay trái riêng lẻ; giữ 4 ngón không đánh thả lỏng chạm nhẹ mặt phím.",
+        "READ": "Làm quen khuông nhạc kép (Grand Staff — gồm khóa Sol ở trên cho tay phải và khóa Fa ở dưới cho tay trái) trong Faber Unit 2–3 và Alfred p. 14–25; đọc nốt quanh Đô giữa đi lên/đi xuống từng bậc (step) và nhảy cách 1 phím (skip).",
+        "THEORY": "Nắm vững nhịp 3/4 (3 phách/ô nhịp, có nốt trắng chấm dôi 3 phách) và nhịp 2/4 (2 phách/ô nhịp); hiểu ý nghĩa dấu nhắc lại (repeat sign).",
+        "EAR": "Phân biệt bằng tai nhịp 3/4 (mạnh - nhẹ - nhẹ) với nhịp 4/4 (mạnh - nhẹ - mạnh vừa - nhẹ); nghe nhận biết hai nốt đi liền bậc (step) hay nhảy quãng 3 (skip).",
+        "REP": "Tập hoàn chỉnh tiểu phẩm 'Aura Lee' (Alfred p. 17 — luân phiên khóa Sol và khóa Fa) và củng cố lại 'Ode to Joy' đạt chuẩn tốc độ 72–76 BPM."
+      },
+      "week_milestone": "Đọc và bấm đúng các nốt trong thế 5 ngón ở cả hai khóa với tốc độ <= 3 giây/nốt; chơi mượt cả 2 tiểu phẩm tuần 1–2 ở 76 BPM với tối đa 2 lỗi."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Áp dụng Arm Weight (Trọng lượng cánh tay): Hãy tưởng tượng cánh tay của bạn là một sợi dây nặng treo từ khớp vai. Trước khi chạm phím, nhấc nhẹ cổ tay lên khoảng 2–3 cm, thả lỏng hoàn toàn bả vai rồi để sức nặng tự nhiên của cả cẳng tay rơi xuống đầu ngón tay đang cong tự nhiên như đang cầm một quả bóng nhỏ. Đầu ngón tay đóng vai trò như cái cột chống vững để phím chìm xuống đáy, sau đó giữ phím bằng lực tối thiểu (không ấn dí thêm). 2) Áp dụng Forearm Rotation (Xoay cẳng tay): Khi chuyển từ ngón 1 (ngón cái) sang ngón 2 hoặc ngón 5 (ngón út) trong các mẫu 5 ngón, xoay nhẹ cẳng tay quanh trục khuỷu tay giống động tác vặn tay nắm cửa vài độ về phía ngón sắp đánh, tránh giữ cổ tay đứng im bất động rồi cố vươn/gồng ngón. 3) Cấm tuyệt đối: Không hướng dẫn hay tự ép mình 'gõ mạnh bằng ngón', 'nhấc cao ngón hết cỡ rồi đập xuống', hay gồng cứng cổ tay để đánh nốt to (forte).",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Người mới bắt đầu rất dễ gồng cổ tay và nhún vai do tập trung nhìn nốt. Nếu có cảm giác mỏi bả vai, căng cứng cổ tay hoặc tê bì cẳng tay, DỪNG NGAY LẬP TỨC. Thực hiện nghỉ bắt buộc 2 phút sau mỗi 10 phút tập trung gõ/chạy ngón liên tục; đứng dậy xoay nhẹ vai và lắc lỏng bàn tay trước khi quay lại đàn.",
+    "posture_checklist": [
+      "Chiều cao ghế: Khi đặt ngón tay lên phím trắng, cẳng tay song song với mặt đất (khuỷu tay ngang bằng hoặc cao hơn mặt phím trắng tối đa 1–2 cm).",
+      "Khoảng cách ghế: Ngồi ở nửa trước mặt ghế, hai bàn chân đặt phẳng trên sàn (không vắt chéo chân), thân người hơi nghiêng nhẹ về phía đàn.",
+      "Vai và khuỷu tay: Hai vai hạ thấp thả lỏng tự nhiên, không rụt cổ hay nhún vai; khuỷu tay buông thõng gần hông thoải mái.",
+      "Cổ tay: Cổ tay thẳng hàng tự nhiên với cẳng tay, mềm dẻo có thể nhún nhẹ, tuyệt đối không gãy gập xuống dưới hoặc nhô vồng cao quá mức.",
+      "Bàn tay và ngón tay: Khum tròn tự nhiên như đang úp tay lên đầu gối; ngón cái chạm phím bằng cạnh bên ngoài gần đầu ngón, các ngón 2–3–4–5 chạm bằng phần thịt đầu ngón (không bị gãy lún đốt ngón đầu tiên)."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện trước mỗi buổi tập và kiểm tra lại mỗi khi chuyển sang phần REP (Tác phẩm).",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Hít sâu rồi thở ra để hai vai rơi xuống tự nhiên; kiểm tra vai không bị nhún lên về phía tai khi chuẩn bị đánh đoạn khó."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay mở tự nhiên hơi chếch phía trước thân người (không ép sát sườn, không dang ngang quá rộng); cẳng tay song song với mặt phím đàn."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay ngang bằng với mu bàn tay và cẳng tay, mềm dẻo có thể nhún nhẹ theo nhịp thở; không gãy gập sâu xuống dưới mặt phím hoặc bẻ cong cứng lên trên."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Năm ngón tay cong tự nhiên như đang ôm nhẹ một quả bóng tennis nhỏ; phần thịt gần đầu ngón tiếp xúc chắc chắn trên phím, các đốt ngón đầu không bị sụp lõm vào trong."
+        },
+        {
+          "body_part": "Quy tắc nghỉ phục hồi (Rest & Strain Rule)",
+          "check": "Áp dụng Trọng lượng Cánh tay (Arm Weight) thay vì gõ mạnh bằng ngón; nghỉ tối thiểu 2 phút sau mỗi 10 phút tập trung kỹ thuật và dừng tập ngay lập tức nếu thấy căng mỏi, đau nhói hoặc tê bì ở vai, cổ tay, cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) Bản đồ bàn phím 88 phím không hề rối rắm như một dãy phím trắng vô tận: hãy nhìn vào các **phím đen (Black keys)** — chúng luôn xếp lặp đi lặp lại theo quy luật **cụm 2 phím đen** rồi đến **cụm 3 phím đen**. Phím trắng nằm ngay sát bên trái cụm 2 phím đen luôn là nốt **Đô (C)**; phím trắng nằm ngay sát bên trái cụm 3 phím đen luôn là nốt **Fa (F)**. Từ C đếm sang phải lần lượt là 7 tên nốt gốc: **C (Đô) – D (Rê) – E (Mi) – F (Fa) – G (Sol) – A (La) – B (Si)**, sau B lại quay về C mới cao hơn gọi là lên một **quãng tám (Octave — khoảng cách từ một nốt đến nốt cùng tên kế tiếp)**. Nốt C ở ngay chính giữa đàn (thường thẳng hàng với logo hãng đàn) gọi là **Đô giữa (Middle C / C4)**.\n2) **Cao độ (Pitch — độ cao hay trầm của âm thanh)** đi từ trái sang phải là **đi lên (cao/thanh dần)**, đi từ phải sang trái là **đi xuống (trầm/nặng dần)**.\n3) **Số ngón tay (Fingering)** trên piano được đánh số giống nhau cho cả hai tay để không bị nhầm: Ngón cái = **1**, Ngón trỏ = **2**, Ngón giữa = **3**, Ngón áp út = **4**, Ngón út = **5**.\n4) **Nhịp và Phách (Beat & Meter)**: Hãy tưởng tượng âm nhạc như nhịp tim hoặc bước chân đều đặn; mỗi bước chân đều đó là một **phách (Beat)**. Máy đếm nhịp (**Metronome**) gõ từng tiếng theo tốc độ **BPM (Beats Per Minute — số phách trong 1 phút; ví dụ 60 BPM nghĩa là 1 giây gõ đúng 1 tiếng)**. Các phách được gom vào từng hộp gọi là **ô nhịp (Measure/Bar)** ngăn cách bởi vạch dọc. Đầu bản nhạc có **chỉ số nhịp (Time signature)**: số ở trên cho biết mỗi ô nhịp có mấy phách (nhịp **4/4** có 4 phách mạnh-nhẹ-mạnh vừa-nhẹ; nhịp **3/4** có 3 phách mạnh-nhẹ-nhẹ giống điệu van-xơ; nhịp **2/4** có 2 phách mạnh-nhẹ giống nhịp đi đều). Trong M01, bạn dùng 4 hình nốt cơ bản: **nốt đen (Quarter note)** dài 1 phách, **nốt trắng (Half note)** dài 2 phách, **nốt trắng chấm dôi (Dotted half note)** dài 3 phách, và **nốt tròn (Whole note)** dài 4 phách.",
+    "why_it_matters": "Người mới học thường mất hàng tháng vì phải 'nhìn xuống đếm từng phím trắng từ đầu đàn' hoặc đánh theo cảm tính nhanh chậm thất thường. Khi nắm bản đồ cụm 2–3 phím đen, bạn nhận diện bất kỳ nốt nào trên toàn bộ 88 phím chỉ trong dưới 1 giây bằng mắt (và sau đó bằng cảm giác chạm tay). Khi nắm vững phách và chỉ số nhịp 4/4, 3/4, 2/4 ngay từ tuần đầu, tay bạn sẽ khớp được với bản nhạc nền, chơi cùng người khác và không bị thói quen xấu là 'đánh vấp chỗ khó rồi chạy bù tốc độ ở chỗ dễ'.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Áp dụng Luật Trọng lượng Cánh tay — thả lỏng vai, ngón cong tự nhiên):\n- Phút 1 (Tìm toàn bộ nốt C và F): Đặt ngón giữa (ngón 3) tay phải thả nhẹ rơi xuống phím C thấp nhất rồi di chuyển qua tất cả các phím C từ trái sang phải (C1 -> C8), vừa bấm vừa đọc to tên 'Đô 1, Đô 2... Đô 8'. Dùng ngón giữa (ngón 3) tay trái thả nhẹ lên tất cả các phím Fa (phím trắng ngay bên trái cụm 3 phím đen) từ quãng trầm nhất đến Đô giữa và đọc to 'Fa'.\n- Phút 2 (Đọc nhanh 7 phím trắng quanh Đô giữa): Đặt ngón 1-2-3-4-5 tay phải lên 5 phím C4-D4-E4-F4-G4, thả từng ngón bằng trọng lượng cánh tay (không nhấc cao ngón đánh đập xuống) và đọc to tên nốt cùng số ngón. Sau đó dùng ngón 3 tay phải tìm nhanh A4 (giữa phím đen 2 và 3 của cụm 3 phím đen) và B4 (ngay bên phải cụm 3 phím đen).\n- Phút 3 (Thực hành 4/4 trên phím): Bật metronome 60 BPM. Dùng tay phải bấm lặp lại 1 phím C4 theo các trường độ: 4 nốt đen (đếm '1 - 2 - 3 - 4'), rồi 2 nốt trắng (bấm ở phách 1 giữ qua 2, bấm ở phách 3 giữ qua 4), rồi 1 nốt tròn (bấm phách 1 giữ suốt 1-2-3-4 không nhấc tay sớm).\n- Phút 4 (Thực hành 3/4 và 2/4 với tay trái): Dùng ngón 3 tay trái bấm phím C3 (thấp hơn C4 một quãng tám). Chơi 2 ô nhịp 3/4 gồm nốt trắng chấm dôi (giữ đủ 1-2-3) và 3 nốt đen (1-2-3). Chuyển sang 2 ô nhịp 2/4 gồm 2 nốt đen (1-2) rồi 1 nốt trắng (giữ 1-2).\n- Phút 5 (Thử thách không nhìn phím): Nhắm mắt, dùng tay sờ tìm cụm 2 phím đen ở giữa đàn để định vị Đô giữa (C4) và cụm 3 phím đen để định vị Fa (F4), bấm đúng 5 lần liên tiếp mà không mở mắt.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu): Vỗ tay & đếm trọng âm chỉ số nhịp 4/4, 3/4 và 2/4",
+        "instructions": "Bật metronome ở 66 BPM (chọn chế độ không có tiếng nhấn phách 1 để tự tai bạn tạo trọng âm). Thực hiện lần lượt 3 chuỗi sau, mỗi chuỗi lặp lại 4 ô nhịp liên tục:\n- Chuỗi A (Nhịp 4/4): Vỗ tay mạnh ở phách 1, vỗ nhẹ ở phách 2, vỗ vừa ở phách 3, vỗ nhẹ ở phách 4. Miệng đọc đều: 'MỘT - hai - Ba - bốn'.\n- Chuỗi B (Nhịp 3/4 - điệu Waltz): Vỗ tay mạnh ở phách 1, hai phách sau vỗ nhẹ hơn (hoặc vỗ nhẹ lên đùi ở phách 2 và 3). Miệng đếm: 'MỘT - hai - ba | MỘT - hai - ba'.\n- Chuỗi C (Nhịp 2/4 - nhịp hành khúc): Vỗ mạnh ở phách 1, nhẹ ở phách 2, miệng đếm: 'MỘT - hai | MỘT - hai'.\nSau đó đổi từ vỗ mọi phách sang vỗ theo trường độ: trong nhịp 4/4, vỗ ô 1 bằng 4 nốt đen (vỗ 1-2-3-4), ô 2 bằng 2 nốt trắng (vỗ ở 1 giữ hai tay chụm qua 2; vỗ ở 3 giữ chụm qua 4), ô 3 bằng 1 nốt tròn (vỗ ở 1 và giữ hai tay áp vào nhau suốt 2-3-4).",
+        "self_check_answer": "Cách tự chấm: Quay video hoặc ghi âm điện thoại 30 giây đoạn chuyển từ nốt đen sang nốt trắng và nốt tròn. Khi nghe lại: (1) Tiếng vỗ tay phải trùng khít tiếng metronome, không bị nhanh hơn ở các nốt đen; (2) Với nốt trắng và nốt tròn, tay giữ yên đủ số phách mà không bị sốt ruột vỗ sớm ở phách 2 hay phách 3; (3) Phân biệt rõ bằng tai phách 1 nặng hơn các phách còn lại. Đạt chuẩn nếu hoàn thành cả 3 chuỗi A, B, C liên tiếp không bị hụt phách nào."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm cao độ): Nhận diện hướng đi lên – đi xuống – giữ nguyên gắn với giai điệu quen thuộc",
+        "instructions": "Bước 1 — Neo trí nhớ bằng 3 giai điệu quen thuộc:\n- Hướng ĐI LÊN rõ rệt: Hai chữ đầu bài 'Kìa con bướm vàng' (C4 -> D4 -> E4, nốt sau cao dần lên) hoặc hai nốt bật lên ở câu 'Happy BIRTH-day' (từ nốt lặp thứ 2 nhảy lên nốt thứ 3 cao hơn).\n- Hướng ĐI XUỐNG rõ rệt: Cuối câu bài 'Twinkle Twinkle Little Star' ('how I won-der what you ARE': F4 -> E4 -> D4 -> C4 đi xuống bậc thang về nốt gốc).\n- Hướng GIỮ NGUYÊN (lặp lại): Hai nốt đầu tiên của 'Twinkle Twinkle' ('Twin-kle': C4 -> C4) hoặc 'Happy Birth-' (C4 -> C4).\nBước 2 — Thực hành kiểm tra trên đàn: Tự ngồi trước đàn, nhắm mắt hoặc quay mặt đi (hoặc nhờ bạn bấm), chơi chậm 8 cặp nốt ngắn sau đây (mỗi nốt cách nhau 1 giây) và đoán hướng chuyển động trước khi mở mắt kiểm tra:\n1) C4 -> F4 | 2) G4 -> E4 | 3) D4 -> D4 | 4) E4 -> G4 | 5) F4 -> D4 | 6) C4 -> C5 | 7) A4 -> G4 | 8) E4 -> C4.",
+        "self_check_answer": "Đáp án chuẩn 8 cặp nốt:\n1) C4 -> F4: Đi lên.\n2) G4 -> E4: Đi xuống.\n3) D4 -> D4: Giữ nguyên (hai âm cao độ bằng nhau).\n4) E4 -> G4: Đi lên.\n5) F4 -> D4: Đi xuống.\n6) C4 -> C5: Đi lên (nhảy xa đúng 1 quãng tám).\n7) A4 -> G4: Đi xuống.\n8) E4 -> C4: Đi xuống.\nNgưỡng đạt: Đúng từ 7/8 cặp (>= 87.5%). Nếu nhầm câu 6 (C4 -> C5) thành 'Giữ nguyên' vì nghe giống cùng một tên nốt Đô, hãy bấm lại C4 rồi C5 chậm rãi để tai làm quen sự khác biệt giữa 'cùng tên nhưng cao hơn 1 tầng' (quãng tám) và 'giống hệt cao độ'."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M01): Phản xạ phím đàn & đọc tiết tấu",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra gồm 2 phần (không nhìn tài liệu gợi ý khi làm bài):\n- Phần A (Tìm phím nhanh — 5 câu): Đọc đề và bấm đúng phím trên đàn trong tối đa 2 giây mỗi câu:\n  1. Tìm nốt Fa ở phía dưới Đô giữa (F3).\n  2. Tìm nốt Mi ở ngay trên Đô giữa (E4).\n  3. Tìm nốt La ở ngay trên Đô giữa (A4).\n  4. Tìm nốt Rê ở phía dưới Đô giữa (D3).\n  5. Tìm nốt Si nằm ngay bên trái Đô giữa (B3).\n- Phần B (Tính tổng số phách và vỗ tay — 5 câu): Tính tổng số phách rồi vỗ tay đếm to cùng metronome 66 BPM:\n  6. Trong nhịp 4/4: [1 nốt trắng] + [2 nốt đen] = mấy phách?\n  7. Trong nhịp 3/4: [1 nốt trắng chấm dôi] = mấy phách?\n  8. Trong nhịp 4/4: [1 nốt tròn] = mấy phách?\n  9. Trong nhịp 2/4: [1 nốt đen] + [1 nốt đen] = mấy phách?\n  10. Ô nhịp 4/4 chứa [1 nốt trắng + 1 nốt trắng] có hợp lệ không, và vỗ tay vào những phách số mấy?",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%):\n- Câu 1 (F3): Phím trắng ngay bên trái cụm 3 phím đen kế tiếp bên trái của Đô giữa (C4).\n- Câu 2 (E4): Phím trắng ngay bên phải cụm 2 phím đen ở quãng Đô giữa.\n- Câu 3 (A4): Phím trắng kẹp giữa phím đen thứ 2 và thứ 3 trong cụm 3 phím đen ngay phía trên C4.\n- Câu 4 (D3): Phím trắng kẹp chính giữa cụm 2 phím đen ở quãng thấp hơn C4 một tầng.\n- Câu 5 (B3): Phím trắng sát ngay bên trái phím Đô giữa (C4), nằm ngay bên phải cụm 3 phím đen dưới C4.\n- Câu 6: 2 + 1 + 1 = 4 phách (đủ 1 ô nhịp 4/4). Vỗ vào phách 1 (giữ qua 2), phách 3, phách 4.\n- Câu 7: 3 phách (đủ 1 ô nhịp 3/4). Vỗ vào phách 1 và giữ qua phách 2, 3.\n- Câu 8: 4 phách (đủ 1 ô nhịp 4/4). Vỗ vào phách 1 và giữ qua phách 2, 3, 4.\n- Câu 9: 1 + 1 = 2 phách (đủ 1 ô nhịp 2/4). Vỗ vào phách 1 và phách 2.\n- Câu 10: Hợp lệ (2 + 2 = 4 phách). Vỗ vào phách 1 (giữ qua phách 2) và vỗ vào phách 3 (giữ qua phách 4)."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Ode to Joy (Trích đoạn thế 5 ngón Đô trưởng — Faber Adult Piano Adventures Book 1, Unit 1 / Alfred's Basic Adult All-in-One Course Book 1, p. 13)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Thế 5 ngón Đô (C Position: tay phải ngón 1-2-3-4-5 đặt trên C4-D4-E4-F4-G4)",
+      "hs_before_ht_protocol": "Bài tập trung cho tay phải (ở bản Faber Unit 1 hoặc Alfred p. 13, tay trái có thể giữ nốt trầm đơn giản hoặc tập tay phải riêng 100% trước). Nếu ghép hợp âm/nốt trầm tay trái ở cuối Unit, BẮT BUỘC đánh nhuần nhuyễn từng tay riêng (Hands Separate — HS) đạt chuẩn Luật 3x ở 72 BPM trước khi ghép hai tay (Hands Together — HT). Áp dụng Luật 3 lần đúng liên tiếp: đúng 3 lần liên tiếp mới tăng +5 BPM; vấp 2 lần liên tiếp lập tức lùi -5 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập riêng tay phải (HS) đoạn kết ô 13–16 trước tiên (Reverse Chunking — đi ngược từ cuối bài) vì ô 15–16 có bước chuyển sang nốt trắng (half note — ngân 2 phách) và nhịp đảo hướng kết câu rất dễ bị đếm thiếu phách.",
+          "common_traps_and_fixes": "Bẫy 1 (Đếm thiếu phách ở nốt trắng cuối ô 16): Học viên thường buông nốt trắng sau 1 phách để kết bài sớm. Cách sửa: Bật metronome 56 BPM, đọc to '1 - 2 - 3 - 4' xuyên suốt ô 16 và chỉ nhấc tay lên khi nghe tiếng gõ số 1 của ô nhịp giả định tiếp theo."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập riêng tay phải (HS) cụm 9–12, chú ý mẫu nhảy nhẹ từ ngón 2 (D) lên ngón 4 (F) hoặc nối nốt E-F-E-D đều bằng xoay cẳng tay nhẹ (Forearm Rotation). Sau khi đạt 3 lần đúng liên tiếp ở 68 BPM mới nối liền từ C2 sang C1 (ô 9–16).",
+          "common_traps_and_fixes": "Bẫy 2 (Căng ngón 4 áp út khi chạm phím F4): Người mới hay nhấc cao ngón 3 và ngón 5 lên trời để ấn ngón 4. Cách sửa: Xoay nhẹ cẳng tay 5 độ về phía ngón 4 và dùng Trọng lượng cánh tay (Arm Weight) thả xuống, để ngón 3 và 5 nghỉ tự nhiên trên phím E và G."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "5-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập riêng tay phải (HS) cụm 5–8; chú ý ô 7–8 có sự đổi nhịp kết câu khác nhẹ so với ô 3–4 (nốt D4 ở cuối ô 8 ngân dài 2 phách thay vì về C4). Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Đánh theo quán tính nhầm ô 7–8 thành ô 3–4): Do giai điệu ô 5–6 giống hệt ô 1–2 nên trí nhớ tay dễ đánh nhầm cái kết ở ô 8. Cách sửa: Đọc to tên nốt và số ngón của ô 7–8 ('Mi - Rê - Đô - Rê - Rê hai') trước khi chạm phím 3 lần."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-4",
+          "practice_order": 4,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập riêng tay phải (HS) cụm mở đầu 1–4, giữ nhịp nốt đen đều đặn và ngân đủ 2 phách ở nốt trắng ô 4. Cuối cùng ghép trọn vẹn C4 -> C3 -> C2 -> C1 (ô 1–16) theo Luật 3x từ 60 BPM tăng mỗi nấc +5 BPM tới 76 BPM.",
+          "common_traps_and_fixes": "Bẫy 4 (Đập ngón 3 vào nốt Mi đầu bài quá mạnh do tâm lý vào bài): Cách sửa: Đặt sẵn đầu ngón 3 tiếp xúc mặt phím E4 trước khi bắt đầu, chỉ thả nhẹ trọng lượng cánh tay xuống sau tiếng đếm chuẩn bị '1-2-3-4'."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhầm lẫn cái kết giữa ô 7–8 (kết lửng ở nốt Rê — D4) và ô 15–16 (kết trọn ở nốt Đô — C4): khắc phục bằng cách tập cụm cuối (ô 13–16) đầu tiên theo Reverse Chunking.",
+        "Cắt xén trường độ nốt trắng (half note) ở ô 4, 8, 12, 16: khắc phục bằng việc đếm to '1-2' cho mỗi nốt trắng cùng máy đếm nhịp.",
+        "Ngón 4 (ngón áp út) yếu và kéo theo ngón 5 nhổng lên trời: khắc phục bằng Forearm Rotation nhẹ sang phải kết hợp thả lỏng Arm Weight."
+      ]
+    },
+    {
+      "piece_name": "Aura Lee (Alfred's Basic Adult All-in-One Course Book 1, p. 17 — Khóa Sol & Khóa Fa luân phiên)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Thế 5 ngón Đô (C Position: tay trái C3-D3-E3-F3-G3 ở khóa Fa, tay phải C4-D4-E4-F4-G4 ở khóa Sol)",
+      "hs_before_ht_protocol": "Mặc dù hai tay chơi luân phiên câu nhạc trên Grand Staff, BẮT BUỘC tách tập phần khóa Fa (tay trái — HS) riêng và phần khóa Sol (tay phải — HS) riêng trước, đảm bảo mỗi tay giữ đúng vị trí và đếm phách không vấp, sau đó mới nối hai tay theo từng cụm 4 ô nhịp.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 72,
+          "hs_before_ht": "Tập riêng từng tay phần câu kết ô 13–16 (Reverse Chunking), đặc biệt chú ý nốt tròn (whole note — 4 phách) ở ô 16 kết thúc câu trọn vẹn.",
+          "common_traps_and_fixes": "Bẫy 1 (Nhấc tay khỏi nốt tròn ở ô 16 sau 2 phách vì sốt ruột): Cách sửa: Giữ phím đếm to '1 - 2 - 3 - 4' cùng máy đếm nhịp, đồng thời kiểm tra xem vai có đang giữ chặt không — thả lỏng cổ tay trong lúc giữ phím."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 72,
+          "hs_before_ht": "Tập phần chuyển giao giữa tay trái (khóa Fa) và tay phải (khóa Sol) ở ô 9–12; giữ cả hai tay đặt sẵn trên thế 5 ngón Đô để không mất thời gian tìm phím khi chuyển giao.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị khựng nhịp nửa phách ngay điểm chuyển từ khuông khóa Fa lên khuông khóa Sol): Cách sửa: Mắt đọc trước 1 ô nhịp trước khi tay đến chỗ chuyển; tay chuẩn bị đánh đặt sẵn hờ trên phím trong lúc tay kia đang ngân."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "5-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 72,
+          "hs_before_ht": "Tập riêng khóa Fa rồi khóa Sol ở ô 5–8; chú ý sự xuất hiện của nốt Fa và Sol ở khóa Fa (ngón 2 và ngón 1 tay trái) rất dễ bị đọc nhầm tên theo khóa Sol.",
+          "common_traps_and_fixes": "Bẫy 3 (Đọc nhầm nốt ở khóa Fa theo quy tắc của khóa Sol): Cách sửa: Luôn xác định vị trí hai chấm của khóa Fa kẹp lấy dòng kẻ thứ 4 (nốt Fa3 — ngón 2 tay trái) làm mốc trước khi đọc ô 5–8."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-4",
+          "practice_order": 4,
+          "bpm_start": 56,
+          "bpm_target": 72,
+          "hs_before_ht": "Tập ô 1–4 ở nhịp độ chậm 56 BPM để kiểm soát lực Arm Weight đều nhau giữa hai tay (tránh tay phải mạnh hơn tay trái quá nhiều), rồi nối liền C4 -> C3 -> C2 -> C1 đạt 72 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 4 (Ngón út tay trái — ngón 5 bấm C3 — bị sập khớp và phát ra tiếng yếu): Cách sửa: Xoay nhẹ cẳng tay trái về bên trái (hướng ngón 5) và cho điểm tựa chạm phím nằm ở cạnh ngoài đầu ngón 5 chắc chắn."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Khựng nhịp khi chuyển mắt từ khuông khóa Fa lên khuông khóa Sol: khắc phục bằng cách đặt cả 2 tay sẵn trong C Position và nhìn trước nửa ô nhịp.",
+        "Đọc nhầm nốt khóa Fa thành nốt khóa Sol: khắc phục bằng việc neo mắt vào dòng thứ 4 (nốt Fa3) mỗi khi chuyển sang khuông dưới.",
+        "Đếm thiếu trường độ nốt tròn 4 phách ở cuối câu: khắc phục bằng đếm miệng to '1-2-3-4' không ngắt."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Faber Adult Piano Adventures Book 1 (Unit 1–2 Reading drills) & Alfred's Basic Adult All-in-One Course Book 1 (p. 12–20)",
+    "level_note": "Ở GĐ 0 khởi điểm, bài thị tấu được thiết kế tối giản ở mức 1 tay trong thế 5 ngón (chỉ dùng nốt đen và nốt trắng trên nhịp 4/4 hoặc 3/4).",
+    "daily_protocol": "Mỗi ngày đọc 2 đoạn mới dài 4 ô nhịp (chưa từng nhìn trước). Dành 20 giây quét mắt xác định nốt đầu tiên, số ngón xuất phát và hướng đi lên/xuống (không chạm đàn). Sau đó bật metronome ở 56–60 BPM và đánh liền mạch 4 ô nhịp, tuyệt đối KHÔNG dừng lại sửa nếu lỡ sai nốt.",
+    "target_metrics": {
+      "bpm": "56-60 BPM",
+      "max_errors": "<= 1 lỗi/4 ô nhịp",
+      "reading_speed_limit": "<= 3 giây/nốt trong giai đoạn đầu"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "52-60",
+            "task": "Thực hiện Checklist tư thế 30 giây, căn chỉnh chiều cao ghế để cẳng tay song song mặt phím. Tập thả rơi tự nhiên toàn bộ trọng lượng cánh tay (Arm Weight) bằng ngón 2 và ngón 3 lên nắp đàn đóng rồi lên cụm 2 phím đen (tay phải trước, tay trái sau) ở 52 BPM. Không nhấc cao ngón đập xuống, không nhún vai. Áp dụng Luật 3 lần đúng liên tiếp để tăng từ 52 lên 60 BPM (+5 BPM khi đúng 3 lần liên tiếp, lùi -5 BPM nếu vấp 2 lần liên tiếp). Nghỉ 2 phút nếu thấy mỏi vai."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Làm quen bản đồ phím trắng quanh cụm 2 phím đen (Đô-Rê-Mi / C-D-E) và cụm 3 phím đen (Fa-Sol-La-Si / F-G-A-B) theo Faber Adult Piano Adventures Book 1 (Unit 1) hoặc Alfred's Basic Adult All-in-One Course Book 1 (p. 4-8). Đọc ký hiệu số ngón tay (1 = ngón cái đến 5 = ngón út) và nhận diện chiều nốt đi lên (cao hơn về bên phải) hay đi xuống (thấp hơn về bên trái) ở tốc độ chậm 52 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập các tiểu phẩm khởi động trên cụm 2 phím đen và 3 phím đen trong Faber Book 1 (Unit 1) hoặc Alfred Book 1 (p. 6-10). Áp dụng Reverse Chunking: chia bài thành Cụm 2 (4 ô nhịp cuối) và Cụm 1 (4 ô nhịp đầu). Tập riêng từng tay (HS) Cụm 2 từ 52 BPM lên 60 BPM theo Luật 3 lần đúng liên tiếp, tiếp theo tập HS Cụm 1 rồi nối cụm từ cuối lên đầu. Sau khi cả hai tay thuần thục riêng lẻ mới ghép hai tay chơi luân phiên (HT) ở 56 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm nhanh vị trí nốt Đô giữa (Middle C — phím trắng ngay bên trái cụm 2 phím đen ở giữa đàn) và gọi đúng tên 7 phím trắng C-D-E-F-G-A-B trong 3 giây. Tập nghe phân biệt vùng âm cao (nửa phải đàn) và vùng âm trầm (nửa trái đàn), kết hợp vỗ tay đếm to '1-2-3-4' cho nhịp 4/4 cùng Metronome ở 56 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Khởi tạo chu kỳ Spaced Repetition (vì M01 Ngày 1 chưa có tác phẩm hoàn chỉnh từ module trước): nhắm mắt sờ cụm 2 phím đen để định vị Middle C chính xác 5 lần liên tiếp và kiểm tra trước gương góc cẳng tay song song mặt phím, cổ tay thả lỏng sau khi gõ nhẹ 8 phách."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "54-62",
+            "task": "Tập tạo vòm bàn tay tự nhiên ('ôm nhẹ quả bóng nhỏ') ở vị trí 5 ngón Đô trưởng (C-D-E-F-G). Thực hành hạ từng ngón 1-2-3-4-5 bằng Trọng lượng Cánh tay (Arm Weight) và kết hợp xoay nhẹ cẳng tay (Forearm Rotation) quanh trục khuỷu tay khi chuyển trọng tâm giữa ngón 1 và ngón 5. Tập riêng từng tay theo Metronome 54-62 BPM với Luật 3x (+5/-5 BPM); dừng nghỉ 2 phút ngay nếu thấy căng cổ tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc sơ đồ tiền khuông nhạc (pre-staff notation) gồm nốt đen (1 phách) và nốt trắng (2 phách) trong Faber Book 1 (Unit 1-2) hoặc Alfred Book 1 (p. 10-14). Vừa nhìn hướng đi lên/xuống của hình nốt vừa đếm miệng đều đặn '1-2-3-4' trong nhịp 4/4 ở 56 BPM trước khi chạm phím."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ tiểu phẩm đầu tiên trên phím trắng C-D-E và C 5 ngón trong Faber Book 1 (Unit 2) hoặc Alfred Book 1 (p. 11-14). Áp dụng Reverse Chunking: tách Cụm 2 (4 ô cuối) và Cụm 1 (4 ô đầu). Tập HS tay phải Cụm 2 từ 54 lên 62 BPM (đúng 3 lần liên tiếp mới +5 BPM), tập HS tay trái Cụm 2, chuyển lùi về Cụm 1 từng tay, rồi mới ghép HT ở 58 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân biệt độ dài trường độ nốt đen (1 phách), nốt trắng (2 phách) và nốt tròn (4 phách) ngay trên phím Đô giữa. Thực hành nghe và vỗ tay nhại lại 2 mẫu tiết tấu nhịp 4/4 kết hợp nốt đen và nốt trắng ở 56 BPM, nhấn rõ phách 1 mạnh và các phách 2, 3, 4 nhẹ hơn."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập chuẩn bị mốc Ngày 3 cho bài cụm phím đen của Ngày 1: chơi lại hoàn chỉnh tiểu phẩm Ngày 1 ở 58 BPM, kiểm tra vai không nhún lên và đầu ngón cong đứng vững trên phím không bị sụp đốt."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "56-66",
+            "task": "Luyện kiểm soát sắc thái forte (f — vang mạnh bằng cách thả trọng lượng cánh tay dứt khoát hơn) và piano (p — êm nhẹ bằng cách hạ cánh tay chậm có kiểm soát) trên ngón 2, 3, 4 mà tuyệt đối không gồng cứng cổ tay. Xoay cẳng tay nhẹ giữa các ngón ở 56-66 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi cẳng tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Tập đọc các chuỗi nốt đi liền bậc (step) trong nhịp 3/4 từ Faber Book 1 (Unit 2) hoặc Alfred Book 1 (p. 15-18). Rèn thói quen mắt đọc trước 1 ô nhịp so với tay đang bấm ở 56 BPM, vừa đọc vừa đếm '1-2-3' đều đặn."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành tiểu phẩm nhịp 3/4 (tay phải và tay trái luân phiên giữ phách) trong Faber Book 1 (Unit 2-3) hoặc Alfred Book 1 (p. 15-18). Dùng Reverse Chunking: tập HS tay phải 4 ô cuối (56->66 BPM, Luật 3x), tập HS tay trái 4 ô cuối, ghép HT phần chuyển tiếp từ ô 4 sang ô 5 trước, sau đó nối Cụm 1 (ô 1-4) thành trọn vẹn bài ở 60 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nắm vững số chỉ nhịp 3/4 (mỗi ô nhịp gồm 3 phách đen: Phách 1 mạnh - Phách 2 nhẹ - Phách 3 nhẹ). Tập nghe 4 đoạn đếm/chơi mẫu để tai nhận biết nhanh đoạn nào là nhịp 4/4 và đoạn nào là nhịp 3/4; kết hợp đố nhanh tìm phím F, G, A, B khắp bàn phím trong dưới 3 giây."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho bài phím trắng Ngày 1-2: chơi một mạch ở 60 BPM. Nếu đạt <= 1 lỗi nhỏ thì thăng hạng lên Mốc Ngày 7; nếu vấp >= 2 vị trí thì đặt lại về Mốc Ngày 1 và tách riêng cụm vấp để tập chậm lại."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "58-68",
+            "task": "Chạy chuỗi 5 ngón lên xuống C-D-E-F-G-F-E-D-C cho từng tay riêng biệt. Khi bấm đến ngón út (ngón 5), hơi xoay nhẹ trọng tâm cẳng tay sang phía ngón 5 (Forearm Rotation) để ngón út đứng vững mà không bị sập cổ tay. Tập từ 58 lên 68 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Làm quen Khuông nhạc kép (Grand Staff gồm Khóa Sol cho tay phải và Khóa Fa cho tay trái) trong Faber Book 1 (Unit 3) hoặc Alfred Book 1 (p. 19-21). Tập nhận diện nhanh 3 nốt mốc: Middle C (Đô giữa), Treble G (Sol dòng 2 Khóa Sol) và Bass F (Fa dòng 4 Khóa Fa) đạt <= 3 giây/nốt."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập bài nhịp 2/4 và bài làm quen 3 nốt quanh Middle C (C-D-E tay phải, C-B-A tay trái) trong Faber Book 1 (Unit 3) hoặc Alfred Book 1 (p. 19-22). Áp dụng Reverse Chunking: tập HS cụm 4 ô cuối trước (58->68 BPM, Luật 3x), tập HS cụm 4 ô đầu, rồi ghép HT đoạn nối giữa hai cụm ở 60 BPM trước khi chạy trọn bài."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu số chỉ nhịp 2/4 (2 phách mỗi ô: Mạnh - Nhẹ) và quy tắc thị giác: nốt đi lên trên khuông nhạc tương ứng dịch sang bên phải trên phím đàn. Bấm thử 3 cặp 2 nốt liên tiếp trong cụm 5 ngón (nhắm mắt khi nghe) để tai tự phân biệt nốt sau cao hơn (đi lên) hay thấp hơn (đi xuống)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại tiểu phẩm nhịp 3/4 của Ngày 3 ở tốc độ chậm 58 BPM, tập trung vào động tác thả nhẹ cổ tay ở phách 3 để sang phách 1 ô tiếp theo được mềm mại."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-70",
+            "task": "Tập mẫu nhảy quãng 3 liên tiếp 1-3-5 và 5-3-1 (C-E-G-E-C) bằng từng tay với chuyển động xoay cẳng tay (Forearm Rotation) liên tục quanh trục khuỷu tay, không căng giãn hay khóa cứng cổ tay. Chạy Metronome 60-70 BPM theo Luật 3x (+5/-5 BPM). Dừng nghỉ 2 phút nếu cảm thấy căng mu bàn tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu các đoạn ngắn 4 ô nhịp trên Khuông nhạc kép chỉ dùng nhóm nốt C-D-E (Khóa Sol) và C-B-A (Khóa Fa) trong Faber Book 1 (Unit 3) hoặc Alfred Book 1 (p. 21-23). Mắt nhìn bản nhạc không cúi nhìn xuống phím đàn, vừa đọc vừa đếm phách ở 60 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ tiểu phẩm có đủ nốt trên cả Khóa Sol và Khóa Fa trong Faber Book 1 (Unit 3) hoặc Alfred Book 1 (p. 22-24). Chia 3 cụm theo Reverse Chunking (Cụm 3 cuối -> Cụm 2 giữa -> Cụm 1 đầu): tập HS Cụm 3 từ 58 lên 70 BPM (Luật 3x), nối HS Cụm 2+3, nối HS cả 3 cụm, rồi ghép HT các ô có hai tay chạm phím cùng lúc ở 60-66 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nhận diện dấu lặng đen (1 phách im lặng) và dấu lặng trắng (2 phách im lặng); thực hành nhấc nhẹ cả cẳng tay khỏi phím đúng thời điểm dấu lặng để ngắt âm sạch sẽ. Vỗ tay tiết tấu 4/4 có dấu lặng ở phách 2 và phách 4 cùng Metronome ở 62 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Kiểm tra nhanh 7 tên phím trắng cùng 3 nốt mốc trên Khuông nhạc (Middle C, Treble G, Bass F) và đánh lại 1 lượt tiểu phẩm Ngày 2-3 ở 62 BPM để giữ độ nhạy phím."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-72",
+            "task": "Tập hai tay đi song song đồng bộ 5 ngón (C-D-E-F-G cách nhau 1 quãng 8 — octave: khoảng cách giữa hai nốt cùng tên liền kề): tay phải ngón 1-2-3-4-5, tay trái ngón 5-4-3-2-1. Tập từ 60 lên 72 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM), giữ hai cổ tay ngang bằng và rơi trọng lượng cùng một thời điểm."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Luyện đọc và bấm tức thì 15 nốt quanh Middle C (phạm vi Bass F đến Treble G) trên trang ôn tập Faber Book 1 (Unit 3) hoặc Alfred Book 1 (p. 23-25), đạt tốc độ phản xạ <= 2.5 giây/nốt trong khi đếm nhịp chậm 60 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện tiểu phẩm tổng hợp cuối M01 trong Faber Book 1 (Unit 3) hoặc Alfred Book 1 (p. 24-25). Áp dụng Reverse Chunking (Cụm 3 -> Cụm 2 -> Cụm 1): tập HS riêng những chỗ chuyển giao tay phải/tay trái hoặc nốt ngân giữ 2-4 phách đạt 60-72 BPM (3 lần đúng liên tiếp), sau đó ghép HT toàn bài từ 60 lên 70 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hệ thống hóa kiến thức M01: 7 tên phím, 3 số chỉ nhịp (4/4, 3/4, 2/4), trường độ tròn/trắng/đen và dấu lặng tương ứng. Thực hành nghe và phân biệt độ ngân dài của nốt đen (1 phách) so với nốt trắng (2 phách) trên nền Metronome 64 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 7 cho các bài tập và tiểu phẩm Ngày 1-2; dùng phần thời gian còn lại rà soát riêng cụm 2 ô nhịp khó nhất của bài Ngày 4-5 ở 60 BPM."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "62-72",
+            "task": "Khởi động tổ hợp 5 ngón vị trí C trưởng (đi liền bậc và nhảy quãng 3 C-E-G) cho từng tay rồi hai tay song song ở 62-72 BPM theo Luật 3x (+5/-5 BPM), kiểm soát tuyệt đối việc thả lỏng vai và giữ cổ tay mềm mại."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử đọc thị tấu 2 đoạn nhạc mới dài 4 ô nhịp trích từ bài tập ôn cuối Faber Book 1 (Unit 3) hoặc Alfred Book 1 (p. 25) ở mức dễ quanh Middle C, giữ khung nhịp 60 BPM liên tục không dừng lại dù có bấm nhầm 1 nốt."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy thử trình diễn trọn vẹn 2 tiểu phẩm tiêu biểu của M01 ở mức 68-72 BPM (mục tiêu <= 2 lỗi nhỏ). Nếu vấp ở vị trí nào, dừng đánh lại từ đầu bài; lập tức áp dụng Reverse Chunking cắt riêng cụm 2 ô nhịp bị vấp để sửa bằng HS ở 60 BPM (đúng 3 lần liên tiếp) rồi nối lại HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự kiểm tra nhanh 10 nốt ngẫu nhiên quanh Middle C trên cả 2 khóa kết hợp vỗ tay 3 mẫu tiết tấu hỗn hợp (4/4, 3/4, 2/4) với Metronome 64 BPM, tự chấm điểm theo mục tiêu đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video góc ngang 30 giây khi chơi tiểu phẩm M01 ở 68 BPM để tự kiểm chứng tư thế (vai không nhún, cẳng tay song song mặt phím, cổ tay mềm). Nạp 2 tiểu phẩm đạt chuẩn của M01 vào Repertoire Vault để bắt đầu lịch Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ ngày chẵn/lẻ); REVIEW 5 phút gộp vào ngày cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Rút gọn còn 1 mẫu trọng tâm (thả rơi Trọng lượng Cánh tay hoặc chạy 5 ngón ở 56-68 BPM, áp dụng Luật 3x +5/-5 BPM).",
+        "READ": "5 phút: Đọc 8-10 nốt mốc quanh Middle C trên Faber Unit 1-3 / Alfred p. 1-25 và vỗ nhịp trước khi đặt tay.",
+        "REP": "15 phút: Tập trung đúng 1 cụm 4 ô nhịp theo Reverse Chunking (8 phút tập HS từng tay + 7 phút ghép HT chậm ở 56-68 BPM).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 học Nhạc lý trên phím (tên phím, nhịp 4/4-3/4-2/4, Grand Staff); Ngày 2, 4, 6 tập Cảm âm & Tiết tấu (vỗ tay đếm phách, nghe cao-thấp)."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động 5 ngón vị trí Đô trưởng ở 62-72 BPM.",
+        "READ": "5 phút: Kiểm tra đọc nhanh 10 nốt quanh Middle C.",
+        "REP": "10 phút: Chạy kiểm tra 1 tiểu phẩm hoàn chỉnh của M01 ở 68-72 BPM (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Tự test nhanh 1 bài nghe phân biệt nhịp 4/4 và 3/4.",
+        "REVIEW": "5 phút: Ôn lại các bài tập đầu tuần và quay video góc ngang 30 giây kiểm tra tư thế vai/cổ tay."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Bổ sung thêm bài tập thả rơi Trọng lượng Cánh tay cho từng ngón 1 đến 5 riêng biệt ở cả hai tay (bpm_range mở rộng 52-74 BPM theo Luật 3x), bắt buộc chèn 2 phút nghỉ thả lỏng sau phút thứ 10.",
+        "READ": "10 phút: Đọc trọn vẹn các bài tập định vị phím trắng, tiền khuông nhạc và Khuông nhạc kép trong Faber Unit 1-3 / Alfred p. 1-25 với Metronome 56-62 BPM.",
+        "REP": "40 phút: Tập sâu cùng lúc cả sách Faber (Unit 1-3) và đối chiếu thêm bài tương đương trong Alfred (p. 1-25) bằng Reverse Chunking (20 phút tập HS kỹ từng cụm 2-4 ô nhịp + 20 phút ghép HT kiểm soát cổ tay mềm), có 2 phút nghỉ giữa giờ.",
+        "THEORY_EAR": "15 phút: Vừa tập tìm 7 phím trắng nhắm mắt, vừa vỗ tay đầy đủ cả 3 mẫu nhịp 4/4, 3/4, 2/4 và tự ghi âm giọng đếm để kiểm tra độ đều nhịp.",
+        "REVIEW": "10 phút: Thực hành kỹ quy trình Spaced Repetition cho toàn bộ các tiểu phẩm đầu tuần, dành thêm 3 phút soi gương/quay video tự sửa dáng vòm bàn tay và cổ tay."
+      }
+    }
+  },
+  "beginner_execution_notes": {
+    "target_learner": "Người trưởng thành tự học tại nhà, chưa từng chạm vào phím đàn piano trước đây.",
+    "setup_before_day_1": [
+      "Đặt đàn Piano điện 88 phím có độ nặng búa (Weighted Hammer Action — phím nặng gần giống đàn cơ) hoặc đàn Piano cơ ở nơi thoáng, đủ ánh sáng.",
+      "Chỉnh chiều cao ghế sao cho khi ngồi thẳng lưng và đặt ngón tay lên phím trắng, khuỷu tay ngang bằng hoặc cao hơn mặt phím một chút, cẳng tay song song với mặt đất.",
+      "Ngồi ở nửa trước của ghế (không tựa lưng ngả ra sau), hai bàn chân đặt vững trên sàn để giữ thăng bằng cho thân trên.",
+      "Cài sẵn một ứng dụng Metronome (máy đếm nhịp) miễn phí trên điện thoại và bật chế độ nhấn phách 1 to hơn các phách còn lại (ví dụ nhịp 4/4: Tíc - tặc - tặc - tặc)."
+    ],
+    "how_to_use_daily_plan": [
+      "Luôn dành 30 giây đầu mỗi buổi để rà soát Checklist chống chấn thương trước khi bấm nốt đầu tiên.",
+      "Không bao giờ tập quá 10 phút liên tục cho cùng một động tác lặp lại mà không dừng thả lỏng; nếu thấy mỏi vai, căng mu bàn tay hoặc tê bì, nghỉ ngay 2 phút.",
+      "Khi tập phần REP (Tác phẩm), luôn chia cụm 2–4 ô nhịp theo Reverse Chunking và tập riêng từng tay (HS) trước khi ghép hai tay (HT).",
+      "Mỗi lần tăng tốc độ trên Metronome phải tuân thủ Luật 3 lần đúng liên tiếp (+5 BPM nếu đúng cả 3 lần, -5 BPM ngay nếu vấp 2 lần liên tiếp ở mức mới).",
+      "Nếu bận rộn chỉ có 30 phút/ngày, dùng đúng khung plan_30_min_adaptation; nếu có 90 phút/ngày, dùng đúng khung plan_90_min_adaptation."
+    ]
+  },
+  "glossary_first_use_vietnamese": {
+    "Pre-Grade 1": "Trình độ tiền cấp 1, dành cho người hoàn toàn chưa từng chạm phím đàn.",
+    "BPM (Beats Per Minute)": "Số phách trong một phút; ví dụ 60 BPM tương đương mỗi giây có 1 tiếng gõ đều.",
+    "Metronome": "Máy đếm nhịp (cơ học hoặc ứng dụng điện thoại) phát tiếng gõ đều đặn để giữ tốc độ chuẩn.",
+    "Arm Weight (Trọng lượng Cánh tay)": "Dùng sức nặng tự nhiên của cả cánh tay thả xuống phím đàn, ngón tay cong tự nhiên làm trụ đỡ thay vì gõ mạnh bằng sức ngón.",
+    "Forearm Rotation (Xoay Cẳng tay Taubman)": "Xoay nhẹ cẳng tay quanh trục khuỷu tay như động tác vặn nắm đấm cửa khi di chuyển giữa các ngón, tuyệt đối không khóa cứng cổ tay.",
+    "Hands Separate (HS)": "Tập riêng từng tay: tập thuần thục tay phải hoặc tay trái riêng lẻ trước khi ghép hai tay.",
+    "Hands Together (HT)": "Ghép hai tay chơi cùng lúc sau khi từng tay đã đạt chuẩn về nốt, nhịp và thế ngón.",
+    "Reverse Chunking (Chia nhỏ & Tập ngược)": "Chia tác phẩm thành từng cụm 2–4 ô nhịp và tập từ đoạn khó nhất hoặc cụm cuối bài lùi dần lên đầu bài thay vì đánh từ đầu đến cuối.",
+    "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)": "Chỉ tăng +5 BPM khi đánh đúng hoàn toàn nốt, nhịp, số ngón và thả lỏng 3 lần liên tiếp; nếu ở tốc độ mới vấp 2 lần liên tiếp thì lùi ngay -5 BPM.",
+    "Spaced Repetition (Ôn tập ngắt quãng)": "Ôn lại bài đã qua kiểm duyệt theo chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30; đạt <= 1 lỗi nhỏ thì thăng hạng mốc kế tiếp, vấp >= 2 vị trí thì đặt lại Ngày 1.",
+    "Repertoire Vault (Kho Bảo trì)": "Danh sách các tác phẩm đã đạt chuẩn được đưa vào lịch ôn tập ngắt quãng để không bị quên.",
+    "Middle C (Đô giữa)": "Phím trắng nằm ngay bên trái cụm 2 phím đen ở vùng trung tâm bàn phím đàn 88 phím (ký hiệu C4).",
+    "Treble Clef (Khóa Sol)": "Khóa nhạc thường dùng cho tay phải, xác định nốt Sol (G4) nằm trên dòng kẻ thứ 2 từ dưới lên.",
+    "Bass Clef (Khóa Fa)": "Khóa nhạc thường dùng cho tay trái, xác định nốt Fa (F3) nằm trên dòng kẻ thứ 4 từ dưới lên.",
+    "Legato (Nối liền tiếng)": "Kỹ thuật chuyển trọng lượng cánh tay từ ngón này sang ngón kế tiếp sao cho nốt trước tắt đúng lúc nốt sau vang lên, âm thanh mượt liền mạch.",
+    "Staccato (Ngắt nảy gọn)": "Kỹ thuật chạm phím nhanh gọn rồi thả lỏng cổ tay nảy nhẹ lên, tạo khoảng ngắt rõ ràng giữa các nốt.",
+    "Forte (f) / Piano (p)": "Forte (f) là đánh vang mạnh bằng trọng lượng cánh tay thả xuống; Piano (p) là đánh nhẹ êm bằng cách kiểm soát tốc độ hạ tay chậm lại."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Tốc độ & Độ chính xác tác phẩm",
+      "threshold": "Chơi trọn vẹn Ode to Joy (thế 5 ngón) và Aura Lee cùng metronome ở 72-76 BPM với <= 2 lỗi và đúng trường độ nốt trắng/nốt tròn."
+    },
+    {
+      "metric": "Nhận diện bàn phím & Đọc nốt sơ khởi",
+      "threshold": "Gọi tên và bấm đúng 15/15 phím trắng bất kỳ quanh Đô giữa và các nốt thế 5 ngón trên 2 khóa với tốc độ <= 3 giây/nốt."
+    },
+    {
+      "metric": "Tư thế & Cơ học Arm Weight",
+      "threshold": "Quay video góc ngang 20 giây: cẳng tay song song mặt phím, vai thả lỏng không nhún lên, cổ tay thẳng mềm mại."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và cơ học Giai đoạn 0."
+  }
+}

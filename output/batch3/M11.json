@@ -1,0 +1,572 @@
+{
+  "module_id": "M11",
+  "stage_id": "STAGE_2",
+  "title": "Hòa âm Công năng & Đệm hát Thực chiến",
+  "abrsm_equivalent": "Grade 3-5",
+  "estimated_weeks": 16,
+  "canonical_sources": [
+    {
+      "book_title": "Mark Harrison – The Pop Piano Book",
+      "section": "Phần cơ bản đến trung cấp (Section 1: Chapters 1–10 & Section 2: Pop Ballad / Pop-Rock)"
+    },
+    {
+      "book_title": "ABRSM Music Theory Grade 3–5",
+      "section": "Hòa âm công năng I–IV–V–vi, đảo hợp âm (inversions), dẫn bè (voice leading) và ký hiệu hợp âm"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 25,
+    "read": 15,
+    "theory": 15,
+    "ear": 10,
+    "rep": 35
+  },
+  "learning_outcomes": {
+    "tech": "Thực hiện mượt mà các thế đảo hợp âm (chord inversions — đảo 1 và đảo 2) bằng hai tay sao cho quãng đường di chuyển bàn tay trên phím tối thiểu (minimal hand movement — các nốt chung giữ nguyên, các nốt khác chỉ nhích 1–2 phím); làm chủ tối thiểu 3 mẫu tiết tấu tay trái Pop/Ballad thực chiến (Broken-chord 8th-note arpeggio, Syncopated Pop Ballad groove, Pop-Rock 8th-note driving pulse) kết hợp đạp pedal trễ cực sạch.",
+    "read": "Xây dựng cầu nối hoàn chỉnh từ đọc bản nhạc cổ điển hai khuông (full notation) sang đọc Lead sheet (bản nhạc ghi 1 dòng giai điệu chính kèm ký hiệu tên hợp âm phía trên như C, Am, F, G, Dm7, G/B) và tự do chuyển soạn phần đệm theo thời gian thực.",
+    "theory": "Nắm vững công năng hòa âm cốt lõi bậc I – IV – V – vi (và ii – iii) theo chuẩn ABRSM Music Theory Grade 3–5 và Mark Harrison Section 1; thành thạo quy tắc đảo hợp âm (root position, 1st inversion, 2nd inversion) và dẫn bè mượt (voice leading), hợp âm màu nhẹ (sus4, add9) và hợp âm gãy bass (slash chords như C/E, G/B).",
+    "ear": "Nghe và nhận biết ngay bằng tai vòng hòa âm Pop kinh điển (I–V–vi–IV, I–vi–IV–V, vi–IV–I–V) trong các bài hát thực tế, bắt được nhịp đổi hợp âm và tự lựa chọn mẫu đệm tay trái phù hợp với tốc độ/cảm xúc bài hát.",
+    "rep": "Chuyển đổi trôi chảy từ Lead sheet sang đệm hoàn chỉnh tối thiểu 2 bài hát Pop/Ballad hoàn chỉnh (ở giọng Đô trưởng và Sol trưởng/Fa trưởng) với ít nhất 2–3 mẫu tiết tấu tay trái khác nhau (hoặc vừa đệm vừa chơi giai điệu/hát theo), đạt trọn vẹn chuẩn thi GATE_2."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–4",
+      "theme": "Cầu nối Từ Cổ điển Sang Lead Sheet & Đảo Hợp âm (Voice Leading)",
+      "focus_by_pillar": {
+        "TECH": "Luyện bấm nhanh 3 thế của mỗi hợp âm trưởng/thứ (Thế gốc: 1-3-5; Đảo 1: 3-5-1; Đảo 2: 5-1-3) bằng Arm Weight gọn; tập nối vòng I–IV–V–vi (C - F - G - Am) sao cho bàn tay phải di chuyển tối thiểu (ví dụ: C [C-E-G] -> F đảo 2 [C-F-A] -> G đảo 1 [B-D-G] -> Am [C-E-A]).",
+        "READ": "Giải mã Lead sheet (học cách đọc 1 dòng giai điệu + ký hiệu chữ cái hợp âm C, G/B, Am, F phía trên thay vì đọc hàng trăm nốt viết sẵn ở tay trái như nhạc Cổ điển).",
+        "THEORY": "Học Mark Harrison Chapters 1–4 & ABRSM Theory Grade 3–4: công năng hòa âm bậc I (Chủ âm - ổn định), IV (Hạ át - mở rộng), V (Át - căng thẳng đòi giải quyết), vi (Thứ song song - trữ tình) và quy luật Voice Leading.",
+        "EAR": "Nghe vòng hòa âm I–IV–V–I và I–V–vi–IV chơi theo thế gốc nhảy cóc (rời rạc) so với chơi bằng đảo hợp âm nối mượt (liền mạch sang trọng).",
+        "REP": "Thực hành chuyển đổi 1 tiểu phẩm/giai điệu quen thuộc (như giai điệu dân ca/Pop đơn giản) từ dạng Lead sheet chỉ có nốt giai điệu + chữ hợp âm thành bản đệm hai tay hoàn chỉnh ở 68–76 BPM."
+      },
+      "week_milestone": "Nối mượt vòng I–IV–V–vi trên cả hai tay ở 3 giọng (C, G, F trưởng) bằng thế đảo sao cho tay phải chỉ di chuyển tối đa 1–2 phím."
+    },
+    {
+      "week_range": "Tuần 5–8",
+      "theme": "Mẫu Tiết tấu Tay Trái #1 & #2 cho Pop Ballad (Mark Harrison Chapter 11)",
+      "focus_by_pillar": {
+        "TECH": "Làm chủ 2 mẫu tiết tấu tay trái kinh điển cho Pop Ballad: (1) Mẫu Rải Arpeggio 8th-note mở rộng 1–5–8–9–10 (hoặc 1–5–8–5) dùng Forearm Rotation lướt êm; (2) Mẫu Nhịp dậm Ballad (1-2-và-3-4-và: bass giữ nửa đầu, hợp âm/quãng 5 nảy nhẹ ở phách 2-và và 4) kết hợp đạp pedal trễ đổi sạch ở mỗi hợp âm mới.",
+        "READ": "Đọc Lead sheet các bài Pop Ballad nhịp 4/4 (chú ý vị trí hợp âm đổi giữa ô nhịp — 2 hợp âm trong 1 ô nhịp ở phách 1 và phách 3).",
+        "THEORY": "Học Mark Harrison Chapters 5–7 & ABRSM Grade 4–5: cách viết và đọc Hợp âm Bass Đảo / Slash Chords (như C/E = hợp âm Đô trên bass Mi; G/B = hợp âm Sol trên bass Si) để tạo đường bass đi liền bậc mượt mà (C -> G/B -> Am -> Am/G -> F).",
+        "EAR": "Nghe nhận diện đường bass đi liền bậc xuống (descending bassline) và phát hiện ngay chỗ đạp pedal trễ chưa sạch khi chuyển hợp âm.",
+        "REP": "Áp dụng Mẫu #1 (đoạn phiên khúc nhẹ nhàng — Verse) và Mẫu #2 (đoạn điệp khúc cao trào — Chorus) để đệm trọn vẹn Bài hát Pop số 1 trên Lead sheet ở 72–80 BPM."
+      },
+      "week_milestone": "Đệm mượt 1 bài Pop Ballad từ Lead sheet sử dụng linh hoạt 2 mẫu tiết tấu tay trái khác nhau giữa Verse và Chorus."
+    },
+    {
+      "week_range": "Tuần 9–12",
+      "theme": "Hợp âm Màu sắc (sus4, add9) & Mẫu Tiết tấu Pop-Rock #3 (Chapters 8–9 & 12)",
+      "focus_by_pillar": {
+        "TECH": "Tập Mẫu Tiết tấu #3 (Pop-Rock Driving 8th-note / Syncopated groove — tay phải dập hợp âm đảo theo phách đảo, tay trái giữ bass chắc nhịp có quãng 8 nhẹ hoặc quãng 5); tập bấm và giải quyết hợp âm sus4 (Csus4 -> C) và add9 (Cadd9) bằng cổ tay mềm.",
+        "READ": "Đọc các ký hiệu Lead sheet trung cấp: Csus4, Cadd9, Dm7, G7sus4, Fmaj7 và ký hiệu lặp lại cấu trúc bài hát Pop (Intro, Verse, Pre-Chorus, Chorus, Bridge, Outro).",
+        "THEORY": "Học Mark Harrison Chapters 8–9: cách thêm bậc 9 (add9) tạo màu long lanh và dùng bậc 4 treo (sus4) thay cho bậc 3 để tạo sức căng giải quyết về hợp âm trưởng.",
+        "EAR": "Nghe phân biệt hợp âm trưởng thường (C) với hợp âm màu (Cadd9, Csus4) và tập dò bằng tai vòng hợp âm của một bài Pop bất kỳ.",
+        "REP": "Áp dụng Mẫu #2 và #3 cùng các hợp âm màu add9/sus4 để đệm trọn vẹn Bài hát Pop/Pop-Rock số 2 từ Lead sheet (ở giọng Sol trưởng hoặc Fa trưởng)."
+      },
+      "week_milestone": "Sử dụng thành thạo hợp âm add9, sus4 và 3 mẫu tiết tấu tay trái khác nhau khi đọc trực tiếp từ Lead sheet."
+    },
+    {
+      "week_range": "Tuần 13–16",
+      "theme": "Tự Do Sáng Tạo Đệm Hát & Tổng Duyệt Chuẩn GATE_2",
+      "focus_by_pillar": {
+        "TECH": "Chuyển tiếp mượt mà giữa chế độ 'Độc tấu từ Lead sheet' (tay phải chơi giai điệu + nốt hòa âm lót, tay trái rải đệm) và chế độ 'Đệm hát' (hai tay cùng tạo bè đệm dày dặn trong khi hát hoặc ca sĩ hát); giữ pedal sạch 100%.",
+        "READ": "Thị tấu Lead sheet trực tiếp (Sight-comping): nhìn một Lead sheet Pop mới tinh trong 30 giây và đệm ngay được ngay lần đầu không vấp nhịp.",
+        "THEORY": "Tổng ôn ABRSM Music Theory Grade 3–5 (hòa âm công năng, chuyển thể hợp âm, dấu hóa, tiết tấu đảo phách) và tự chấm đạt >= 85%.",
+        "EAR": "Thu âm phần tự đệm Lead sheet bài hát thi GATE_2, nghe kiểm tra sự cân bằng nhịp điệu (groove), hợp âm nối mượt (voice leading) và sạch pedal.",
+        "REP": "Hoàn thiện Bài hát Pop thi GATE_2 từ Lead sheet: chơi trôi chảy từ Intro đến Outro với tối thiểu 2 mẫu tiết tấu tay trái đối lập nhau rõ ràng."
+      },
+      "week_milestone": "Vượt qua toàn bộ tiêu chí thực chiến Lead sheet của M11 và chuẩn bị 100% cho kỳ thi tổng hợp GATE_2."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Chuyển Đảo Hợp âm Tối thiểu Chuyển động (Minimal-Motion Voice Leading): Người mới chuyển từ Cổ điển sang Đệm hát hay nhảy cả cánh tay từ thế gốc này sang thế gốc khác (C -> F -> G), vừa tốn sức vừa dễ bấm nhầm và làm âm thanh nghe cục mịch. Hãy áp dụng thế đảo để ngón tay giữ nguyên nốt chung (anchor finger) và các ngón còn lại chỉ nhích 1 phím bằng Arm Weight thả nhẹ từ trên xuống. 2) Cơ học Mẫu Rải Tay Trái Rộng (1-5-8-9-10 Arpeggio Pattern): Trong đệm Pop Ballad, tay trái thường phải rải từ nốt gốc (ngón 5) lên bậc 5 (ngón 2) rồi lên quãng 8/9/10 (ngón 1). Tuyệt đối KHÔNG cố banh ngón 5 và ngón 1 giữ căng hình quãng 10 (vượt quá tầm tay trung bình và dễ chấn thương!). Hãy đánh nốt gốc bằng ngón 5 rồi lập tức buông ngón 5 để toàn bộ cẳng tay lướt xoay hình vòng cung (Taubman Forearm Rotation) đưa ngón 2 và ngón 1 tới các nốt cao phía trên, sau đó giữ tiếng vang bằng đạp pedal trễ (syncopated pedaling).",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Tuyệt đối KHÔNG bao giờ yêu cầu người học cố vươn bàn tay giữ cùng lúc quãng 9 hoặc quãng 10 trong mẫu đệm Pop Ballad; luôn dùng kỹ thuật xoay buông cánh tay kết hợp pedal vang để đạt hiệu ứng âm thanh rộng mà bàn tay vẫn hoàn toàn thư giãn trong phạm vi <= quãng 8. BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập mẫu rải quãng rộng tay trái và dừng ngay nếu đau cổ tay.",
+    "posture_checklist": [
+      "Giữ vai thấp và thả lỏng nhịp nhàng theo groove tiết tấu Pop (đặc biệt khi đánh các nốt đảo phách tay phải).",
+      "Trong mẫu rải tay trái rộng 1-5-8-9-10, ngón 5 buông lỏng ngay sau khi chạm phím để cánh tay lướt ngang tự do.",
+      "Chân phải giữ gót cố định trên sàn khi thực hiện đạp pedal trễ sạch sẽ theo từng điểm đổi hợp âm.",
+      "Hai tay luôn nằm ở vùng trung tâm bàn phím (từ C3 đến C5) khi đệm hát để tránh âm thanh quá ù đục hoặc quá chói."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và lặp lại ngay trước mỗi lượt chạy Hanon, hợp âm rải 2 quãng tám hoặc Czerny Op. 849.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai hoàn toàn tự nhiên; không nhún vai khi kéo cánh tay sang hai đầu bàn phím trong gam 2 quãng tám hoặc hợp âm rải."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay di chuyển tự do theo chiều ngang của đàn để dẫn bàn tay luôn nằm thẳng hàng với phím đang bấm; dùng Xoay Cẳng tay (Forearm Rotation) thay cho lực ngón."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay mềm dẻo, không khóa cứng khi đánh Alberti bass hay Hanon; giữ thẳng trục cẳng tay – mu bàn tay khi luồn ngón cái qua hợp âm rải."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Giữ vòm bàn tay cong tự nhiên, không ép thẳng căng ngón tay hoặc nhấc ngón cao hết cỡ rồi đập xuống phím."
+        },
+        {
+          "body_part": "Cảnh báo Viêm gân & Nghỉ 2 phút (Tendinitis Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập Hanon, Czerny Op. 849 hoặc hợp âm rải; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Cây cầu từ Nhạc Cổ điển sang Đệm hát Lead Sheet (Classical-to-Lead-Sheet Bridge)**: Từ `M01` đến `M10`, bạn đọc bản nhạc viết sẵn từng nốt cho cả hai tay. Nhưng khi chơi nhạc Pop/Ballad thực tế hoặc đệm cho bạn bè hát, người ta thường chỉ dùng một tờ **Lead sheet** — chỉ ghi **1 dòng giai điệu hát** kèm **Ký hiệu hợp âm (Chord symbols)** phía trên (ví dụ `C`, `Am`, `F`, `G7`, `Dm7`, `G/B`). Nhiệm vụ của bạn ở `M11` là giải mã ngay các ký hiệu đó thành hợp âm tay phải và tiết tấu tay trái mượt mà!\n2) **Hòa âm Công năng `I – IV – V – vi` (Functional Harmony — '4 Vai trò Cốt lõi' trong mọi bài hát)**: Thay vì học từng bài hát rời rạc, hãy nhìn hợp âm theo số La Mã (**Bậc hòa âm — Roman numerals**; chữ IN HOA là Trưởng, chữ thường là Thứ):\n   - **`I` (Tonic — Chủ âm, ví dụ `C` trong Đô trưởng):** 'Ngôi nhà bình yên' — điểm xuất phát và điểm kết thúc ổn định.\n   - **`IV` (Subdominant — Hạ át, ví dụ `F`):** 'Bước chân rời nhà' — mang lại cảm giác mở rộng, ấm áp, nâng cảm xúc lên.\n   - **`V` hoặc `V7` (Dominant — Át âm, ví dụ `G` hoặc `G7 = G-B-D-F`):** 'Lực kéo quay về nhà' — chứa âm dẫn (`B`) và quãng căng (`B–F`) khiến tai khao khát được giải tỏa về `I` (`C`).\n   - **`vi` (Relative Minor — Bậc 6 thứ, ví dụ `Am`):** 'Góc lắng cảm xúc' — tạo màu sắc sâu lắng, da diết. Đây chính là lý do vòng 4 hợp âm **`I - V - vi - IV`** (`C - G - Am - F` ở Đô trưởng, hoặc `G - D - Em - C` ở Sol trưởng) xuất hiện trong hàng nghìn bản Pop/Ballad!\n3) **Đảo hợp âm để tay di chuyển tối thiểu (Chord Inversions & Voice Leading)**: Nếu gặp vòng `C -> F -> G -> C` mà bạn cứ nhảy nguyên cả bàn tay từ `C-E-G` lên `F-A-C` rồi `G-B-D`, tay sẽ bị vấp và tiếng đàn nghe nhảy cóc thô cứng. Hãy dùng **Thế đảo hợp âm (Inversions)**:\n   - **Thế gốc (Root position):** nốt gốc ở dưới cùng (`C - E - G`).\n   - **Đảo 1 (1st inversion — ký hiệu `C/E`):** chuyển nốt gốc `C` lên đỉnh thành `E - G - C` (nốt `E` làm đáy).\n   - **Đảo 2 (2nd inversion — ký hiệu `C/G`):** chuyển thêm `E` lên trên thành `G - C - E` (nốt `G` làm đáy).\n   **Nguyên tắc vàng Voice Leading:** Giữ lại nốt chung và chỉ dịch các ngón còn lại 1–2 phím gần nhất! Ví dụ: Tay phải giữ `C` (`C-E-G`), sang `F` chỉ nhích 2 ngón lên thành `F/C` (`C-F-A`), sang `G` dịch sang `B-D-G` (`G/B`), rồi về `C` (`C-E-G`). Cả bàn tay hầu như không phải nhảy xa!\n4) **Đọc Ký hiệu Hợp âm Gạch chéo (Slash Chords — ví dụ `G/B`, `C/E`, `F/C`) & 2+ Mẫu đệm Tay trái (*Mark Harrison – The Pop Piano Book*):** Với ký hiệu `X/Y`, **`X` là hợp âm tay phải bấm**, còn **`Y` là nốt Bass đơn/quãng tám tay trái bấm ở quãng trầm** (ví dụ `G/B`: tay phải bấm hợp âm `G`, tay trái bấm nốt trầm `B`). Để đệm một bài Pop hoàn chỉnh qua `GATE_2`, bạn cần làm chủ ít nhất 2 mẫu tiết tấu tay trái khác nhau: **Mẫu 1 (Ballad Rải nhẹ `1 - 5 - 8` hoặc `1 - 5 - 8 - 9 - 10`)** cho đoạn mở đầu êm ái, và **Mẫu 2 (Pop Syncopated Pulse / Broken Octave Groove)** giàu nhịp điệu cho đoạn điệp khúc cao trào.",
+    "why_it_matters": "Đây là học phần biến kiến thức nhạc lý (`ABRSM Grade 3–5`) và kỹ thuật ngón Cổ điển thành kỹ năng âm nhạc ứng dụng thực tế nhất: cầm bất kỳ tờ Lead sheet bài Pop/Ballad nào lên là bạn có thể tự đệm hát mượt mà không cần bản nhạc chép sẵn từng nốt, chuyển giọng bài hát cho hợp giọng ca sĩ trong 30 giây nhờ tư duy số La Mã `I - IV - V - vi`, và đủ chuẩn vượt qua bài thi thực hành Lead sheet của `GATE_2`.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Chuyển hợp âm không nhảy tay + 2 Mẫu đệm tay trái):\n- Phút 1 (Thực hành 3 thế bấm của 1 hợp âm): Dùng tay phải bấm lặp đi lặp lại 3 thế của hợp âm Đô trưởng ở 60 BPM: Thế gốc `C-E-G` (`1-3-5`) -> Đảo 1 `E-G-C` (`1-2-5`) -> Đảo 2 `G-C-E` (`1-3-5`). Sau đó chuyển sang 3 thế của Fa trưởng (`F-A-C`, `A-C-F`, `C-F-A`) và Sol trưởng (`G-B-D`, `B-D-G`, `D-G-B`).\n- Phút 2 (Voice Leading — Vòng `I - IV - V7 - I` không nhảy tay): Tay trái bấm nốt gốc trầm (`C3 -> F2 -> G2 -> C3`). Tay phải nối mượt bằng các thế đảo gần nhất: `C (C4-E4-G4)` -> `F (C4-F4-A4)` -> `G7 bỏ bậc 5 (B3-F4-G4)` -> `C (C4-E4-G4)`. Mắt nhìn thấy ngón tay chỉ nhích cực nhỏ!\n- Phút 3 (Vòng Pop kinh điển `I - V - vi - IV` trong Đô trưởng: `C - G - Am - F`): Tay phải dùng thế đảo mượt (`C: E4-G4-C5` -> `G: D4-G4-B4` -> `Am: C4-E4-A4` -> `F: C4-F4-A4`); tay trái bấm nốt gốc đơn (`C3 -> G2 -> A2 -> F2`). Lặp lại 4 vòng ở 72 BPM kèm pedal trễ (*syncopated pedaling* sạch theo mỗi ô nhịp!).\n- Phút 4 (Mẫu đệm Tay trái 1 — Ballad Rải `1 - 5 - 8` bằng Xoay cẳng tay): Trên vòng `C - G - Am - F`, tay trái rải nhẹ theo từng cặp móc đơn `1 - và - 2 - và - 3 - và - 4 - và`: `C3 - G3 - C4 - G3 - C4 - G3 - C4 - G3` (chú ý xoay cẳng tay mềm mại, không khóa cổ tay với khoảng rộng `1-5-8`), tay phải nhấn giữ hợp âm đảo mượt ở phách 1.\n- Phút 5 (Mẫu đệm Tay trái 2 — Pop Pulse có nhấn phách & đồng bộ 2 tay): Đổi sang phong cách điệp khúc sôi nổi hơn ở 80 BPM: Tay trái đánh nốt trầm chắc gọn ở phách 1, phách `2-và` (nghịch phách nhẹ) và phách 3 (`Bùm... bùm-bùm...`), trong khi tay phải gõ nhịp hợp âm đều 4 phách (`1 - 2 - 3 - 4`).",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu Đệm hát 2 mẫu tay trái): Chuyển đổi mượt giữa Ballad Rải (1-5-8) và Pop Groove trên Lead sheet",
+        "instructions": "Bật metronome 76 BPM nhịp 4/4 và tập trên vòng 4 ô nhịp `C | G | Am | F` (mỗi hợp âm 1 ô nhịp):\n- **Lượt 1–2 (Mẫu 1 — Ballad Êm dịu cho Phiên khúc / Verse):**\n  + Tay trái rải 8 nốt móc đơn đều (`1 - và - 2 - và - 3 - và - 4 - và`) theo mẫu `Gốc - Bậc 5 - Quãng 8 - Bậc 5 - Bậc 9/10 - Bậc 5 - Quãng 8 - Bậc 5` (hoặc mẫu đơn giản `C3 - G3 - C4 - G3 - C4 - G3 - C4 - G3`).\n  + Tay phải đánh hợp âm đảo nhẹ ở phách 1 và ngân cùng pedal trễ (thay pedal sạch đầu mỗi ô nhịp).\n- **Lượt 3–4 (Mẫu 2 — Pop Nhịp phách cho Điệp khúc / Chorus — chuyển thẳng không dừng metronome!):**\n  + Tay phải gõ đều 4 phách nốt đen theo thế đảo mượt (`1 - 2 - 3 - 4`).\n  + Tay trái gõ nốt gốc (hoặc quãng 8 nhẹ) vào đúng phách `1`, phách `2-và` (móc đơn rơi vào giữa 2 và 3), và phách `3` (hoặc mẫu `1 - (2) - và - 3 - 4`).\nMiệng hát nhẩm một giai điệu Pop bất kỳ (hoặc đếm to '1-và-2-và-3-và-4-và') trong lúc chuyển từ Mẫu 1 sang Mẫu 2.",
+        "self_check_answer": "Cách tự chấm: Ghi âm 4 lượt liền mạch (2 lượt Mẫu 1 + 2 lượt Mẫu 2) cùng metronome 76 BPM. Khi nghe lại: (1) Ở khoảnh khắc chuyển từ cuối ô `F` của Lượt 2 sang đầu ô `C` của Lượt 3, nhịp đập không được phép khựng lại hoặc lệch khỏi tiếng metronome; (2) Mẫu 1 nghe mềm mại liên tục với pedal sạch từng ô nhịp; (3) Mẫu 2 nghe rõ điểm nhấn nghịch phách `2-và` ở tay trái tạo động lực nhảy cho điệp khúc mà không bị nhòe pedal."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Công năng Hòa âm & Đảo hợp âm): Nghe nhận diện I, IV, V7, vi và Vòng hợp âm Pop",
+        "instructions": "Phần A — Nghe phân biệt 4 công năng `I`, `IV`, `V7`, `vi` (lấy Đô trưởng `C` làm chuẩn):\nBấm hợp âm `C` (`I`) đầu tiên để 'đóng đinh' tai vào ngôi nhà Đô trưởng. Sau đó nhắm mắt nghe (tự bấm hoặc nhờ bạn bấm) 6 câu chuyển 2 hợp âm và đoán đúng hợp âm đích là `IV` (`F`), `V7` (`G7`) hay `vi` (`Am`):\n1) `C -> F` | 2) `C -> G7` | 3) `C -> Am` | 4) `F -> G7 -> C` | 5) `C -> Am -> F -> G7` | 6) `C -> G -> Am -> F`.\nPhần B — Nghe Bassline đi liền bậc nhờ **Slash Chords (Hợp âm gạch chéo)** — bí quyết khiến nhạc Pop nghe sang trọng như bản thu âm chuyên nghiệp:\nChơi 4 ô nhịp: `C` (`Bass C3`) -> `G/B` (`Bass B2`) -> `Am` (`Bass A2`) -> `F` (`Bass F2`) (hoặc tiếp `C/G` Bass G2 -> `G`). Nhắm mắt nghe đường đi xuống mượt mà như cầu thang của tay trái (`C - B - A - G - F`) so với cách đánh nhảy cóc không dùng đảo bass (`C - G - A - F`).",
+        "self_check_answer": "Đáp án chuẩn:\n- Phần A:\n  1) `C -> F` (`I -> IV`): Ấm mở, nâng nhẹ.\n  2) `C -> G7` (`I -> V7`): Căng thẳng, có nốt `F` và `B` đòi quay ngay về `C`.\n  3) `C -> Am` (`I -> vi`): Chuyển sang màu trầm lắng cảm xúc.\n  4) `F -> G7 -> C` (`IV -> V7 -> I`): Vòng kết chuẩn hoàn chỉnh (Authentic Cadence).\n  5) `C -> Am -> F -> G7` (`I - vi - IV - V7`): Vòng Ballad cổ điển thập niên 50–90.\n  6) `C -> G -> Am -> F` (`I - V - vi - IV`): Vòng 4 hợp âm Pop hiện đại phổ biến nhất.\n- Phần B: Khi dùng `G/B` và `C/G`, tai nghe thấy đường âm trầm đi xuống liền bậc từng bước (`C -> B -> A -> G -> F`) cực kỳ mượt mà và giàu chất trữ tình.\nNgưỡng đạt: Nhận diện đúng >= 5/6 câu Phần A bằng tai (không nhìn phím)."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M11 & chuẩn bị GATE_2): Giải mã Lead Sheet, Số La Mã & Voice Leading",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không mở sách):\n1. Trong giọng **Sol trưởng (G Major)**, hãy viết tên 4 hợp âm tương ứng với vòng **`I - V - vi - IV`**.\n2. Trong giọng **Fa trưởng (F Major)**, hãy viết tên 4 hợp âm tương ứng với vòng **`I - vi - IV - V7`**.\n3. Giải mã ký hiệu Lead sheet **`F/A`**: Tay phải bấm hợp âm gì, và tay trái bấm nốt trầm nào?\n4. Giải mã ký hiệu Lead sheet **`Dm7`**: Gồm 4 nốt nào (từ thấp lên cao)?\n5. Tay phải đang bấm Đô trưởng thế gốc (`C4 - E4 - G4`). Muốn chuyển sang hợp âm **La thứ (`Am`)** với số ngón di chuyển ít nhất (Voice Leading), bạn chỉ cần nhích mấy ngón và lên nốt nào?\n6. Tay phải đang bấm Đô trưởng đảo 2 (`G3 - C4 - E4`). Muốn chuyển sang hợp âm **Sol trưởng (`G`)** gần nhất, bạn giữ nốt nào làm trục và dịch hai nốt còn lại thành thế bấm nào?\n7. Khi đọc một bản Lead sheet Pop/Ballad trên đàn piano, tại sao không được giữ chặt một kiểu pedal vang suốt 2 hợp âm khác nhau (ví dụ từ `Am` sang `F`)?\n8. Nêu 2 điểm khác biệt lớn nhất về vai trò của tay phải giữa chơi bản nhạc Cổ điển (*Clementi Sonatina*) và chơi đệm hát từ Lead sheet.\n9. Yêu cầu đối với bài thi Lead sheet tại Cổng kiểm duyệt **`GATE_2`** là gì?\n10. Thực hành kiểm chứng thực tế: Tự chọn một vòng `I - V - vi - IV` ở giọng **G Major** (`G - D - Em - C`, hoặc thêm `D/F#` thay cho `D` để bass đi xuống `G -> F# -> E -> C`) và đệm liên tục 8 ô nhịp ở 76 BPM với tay phải dùng thế đảo di chuyển tối thiểu và thay đổi giữa 2 mẫu tiết tấu tay trái.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 3, 5, 6, 10 là năng lực cốt lõi để qua `GATE_2`):\n1. **`G - D - Em - C`** (Bậc I = G, Bậc V = D, Bậc vi = Em, Bậc IV = C).\n2. **`F - Dm - Bb - C7`** (Bậc I = F, Bậc vi = Dm, Bậc IV = Bb, Bậc V7 = C7).\n3. **Tay phải** bấm hợp âm **Fa trưởng (`F - A - C`)**; **tay trái** bấm nốt trầm **La (`A`)** (đây là hợp âm F ở thế đảo 1).\n4. **`D - F - A - C`** (hợp âm Rê thứ `D-F-A` cộng thêm nốt bậc 7 thứ `C`).\n5. Chỉ cần nhích **1 ngón duy nhất**: giữ nguyên `C4` và `E4`, dịch ngón 5 từ `G4` lên `A4` để thành **`C4 - E4 - A4`** (`Am` đảo 1).\n6. Giữ nguyên nốt **`G3`** làm trục; hạ `C4` xuống `B3` và hạ `E4` xuống `D4` để thành **`G3 - B3 - D4`** (`G` thế gốc).\n7. Vì các hợp âm khác nhau có nốt lệch nhau (`E` của Am va chạm với `F` của F); phải dùng **Syncopated pedaling** nhả và đạp sạch ngay tại đầu mỗi hợp âm mới.\n8. Trong Cổ điển, tay phải đánh từng nốt giai điệu được viết sẵn chi tiết; trong Đệm hát từ Lead sheet, ca sĩ (hoặc chính bạn hát) giữ giai điệu chính nên tay phải chuyển sang đánh **hợp âm đảo nhịp điệu** lấp đầy hòa âm (hoặc đánh xen kẽ câu lót *fill-in*) mà không đánh đè lên lời hát.\n9. Nhìn Lead sheet tự đệm trôi chảy **1 bài hát Pop hoàn chỉnh** với **ít nhất 2 mẫu tiết tấu tay trái khác nhau**.\n10. Đạt câu 10 khi ghi âm 8 ô nhịp trong giọng G Major nghe rõ đường bass mượt mà (`G -> F# -> E -> C`), tay phải chuyển hợp âm êm không nhảy quãng rộng, và chuyển đổi giữa 2 mẫu tay trái đúng nhịp 76 BPM."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Cầu nối Cổ điển – Lead Sheet: Hệ thống Đảo Hợp âm & Voice Leading (Mark Harrison Chapters 3–5)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Thực hành chuyển đổi trên vòng I–V–vi–IV và I–vi–IV–V ở 3 giọng chuẩn (C, G, F Major)",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) nối mượt 3 thế đảo của vòng hợp âm I–V–vi–IV sao cho không có bước nhảy > 2 phím; tập riêng tay trái (HS) giữ nốt bass (kể cả slash chords như G/B) ổn định; sau đó mới ghép hai tay HT cùng nhịp metronome ở 64 -> 84 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Ô 13-16 (Vòng nối có Slash Chords: C -> G/B -> Am -> Am/G -> F -> G -> C)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập ngược từ chuỗi bass đi xuống nối về kết bài: tay trái bước đi mượt C-B-A-G-F-G-C trong khi tay phải giữ hợp âm đảo mượt mà trên cao.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh nhầm hợp âm G/B thành hợp âm Si trưởng hoặc đánh cả nốt G ở dưới đáy làm mất hiệu ứng bass liền bậc): Cách sửa: Ghi nhớ quy tắc bất di bất dịch của ký hiệu X/Y — chữ bên trái (G) là hợp âm tay phải đánh, chữ bên phải (B) là 1 nốt bass duy nhất tay trái bấm."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Ô 7-12 (Nối I–V–vi–IV bắt đầu từ Đảo 1 và Đảo 2)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT khởi đầu vòng hòa âm từ 3 vị trí khác nhau (gốc, đảo 1, đảo 2) để bàn tay không bị phụ thuộc vào một thế bấm duy nhất. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị đơ tay mất 2 giây suy nghĩ mỗi khi chuyển từ hợp âm này sang hợp âm tiếp theo): Cách sửa: Tập theo 'Quy tắc Nốt chung' — tìm nốt giữ nguyên giữa hai hợp âm (ví dụ giữa C [C-E-G] và Am [C-E-A] có 2 nốt chung C-E, chỉ cần nhích ngón 5 từ G lên A)."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Ô 1-6 (Chuyển đổi từ bản nhạc 2 khuông Cổ điển sang Lead Sheet)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập bài chuyển hóa: nhìn một đoạn giai điệu Cổ điển đã biết (như Melody Op. 68 No. 1), che đi khuông khóa Fa và chỉ nhìn ký hiệu hợp âm C - G7 - C viết phía trên để tự xếp hợp âm tay trái, sau đó nối toàn chuỗi C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Quá quen mắt đọc nốt viết sẵn ở khóa Fa nên bị 'hoảng' khi thấy khoảng trống trên Lead sheet): Cách sửa: Xác định trước bậc hòa âm của từng ô nhịp (I, IV, V hay vi) và tin tưởng vào thế đảo tay đã thuộc."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhảy cóc hợp âm thế gốc rời rạc gây giật cục âm thanh và mất thời gian tìm phím: khắc phục bằng nguyên tắc giữ nốt chung và dùng thế đảo 1–2.",
+        "Hiểu sai ký hiệu Slash Chord (ví dụ G/B): khắc phục bằng luật 'Trái là Hợp âm — Phải là Bass'.",
+        "Tâm lý phụ thuộc vào nốt viết sẵn của nhạc Cổ điển: khắc phục bằng luyện che khuông khóa Fa trên các bài đơn giản để tập tự đệm theo ký hiệu."
+      ]
+    },
+    {
+      "piece_name": "Đệm hát Pop Ballad Thực chiến từ Lead Sheet (Mark Harrison Chapter 11 — Áp dụng cho GATE_2)",
+      "total_measures": 32,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) hoặc Sol trưởng (G Major) — cấu trúc đầy đủ Verse (16 ô) + Chorus (16 ô)",
+      "hs_before_ht_protocol": "Tập riêng tay trái (HS) nhuần nhuyễn cả 2 mẫu tiết tấu (Mẫu 1 rải nhẹ cho Verse; Mẫu 2 nhịp dậm có lực cho Chorus) kết hợp đạp pedal trễ đúng phách chuyển hợp âm; tập riêng tay phải (HS) bấm hợp âm đảo/nốt lót hoặc giữ giai điệu; ghép HT theo Reverse Chunking từ Chorus (đoạn cao trào) lùi về Verse ở 64 -> 76 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "17-32 (Chorus — Cao trào với Mẫu Tiết tấu Tay trái #2 & Hợp âm Đầy)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập ngược từ đoạn Điệp khúc (Chorus): tay trái đánh mẫu Bass (phách 1) – Quãng 5/8 giữ nhịp chắc chắn, tay phải dập hợp âm đảo theo phách đều hoặc đảo phách nhẹ (1 – 2 – và – 3 – 4 – và) tạo sức bật đầy năng lượng.",
+          "common_traps_and_fixes": "Bẫy 1 (Đoạn Chorus bị đánh giống hệt đoạn Verse làm bài hát phẳng lì thiếu cao trào): Cách sửa: Chuyển hẳn sang Mẫu tiết tấu #2 có độ nảy nhịp rõ hơn ở tay trái và mở rộng âm vực tay phải lên cao hơn 1 thế đảo."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "15-16 (Điểm chuyển giao Pre-Chorus -> Chorus)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập riêng 2 ô chuyển tiếp (thường dừng ở hợp âm V hoặc Vsus4 -> V7 trước khi bùng vào Chorus): thực hiện động tác tăng âm lượng (crescendo) dẫn vào phách 1 Chorus và đổi chân pedal thật sạch. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị khựng nhịp đúng giây chuyển từ mẫu rải của Verse sang mẫu dậm của Chorus): Cách sửa: Tập nối đúng 2 ô nhịp 16 -> 17 liên tiếp 5 lần với metronome, đảm bảo nốt cuối của ô 16 buông đúng nhịp để chuẩn bị thế tay cho ô 17."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-14 (Verse — Phiên khúc trữ tình với Mẫu Tiết tấu Tay trái #1)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT đoạn Verse: tay trái rải 1-5-8-5 (hoặc 1-5-8-9-10 bằng xoay cẳng tay thả lỏng, không giữ căng bàn tay) ở mức âm lượng p/mp, tay phải giữ giai điệu hoặc hợp âm lót nhẹ nhàng. Ghép toàn bài C3 -> C2 -> C1 đạt 72–76 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Đạp pedal bị ù đục khi ô nhịp có 2 hợp âm đổi nhanh ở phách 1 và phách 3): Cách sửa: Lắng nghe thật kỹ và thực hiện đạp pedal trễ (đổi chân ngay sau phách 3) cho những ô có 2 hợp âm."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đệm toàn bộ bài hát từ đầu đến cuối chỉ bằng 1 mẫu tay trái gây nhàm chán: khắc phục bằng tách rõ Mẫu #1 (rải êm Verse) và Mẫu #2 (dậm nhịp Chorus).",
+        "Bị ù đục pedal khi đổi 2 hợp âm trong 1 ô nhịp: khắc phục bằng tập riêng động tác đổi pedal trễ tại phách 1 và phách 3.",
+        "Cố với giữ phím khi rải mẫu tay trái 1-5-8-10 gây căng cổ tay: khắc phục bằng buông ngón 5 và lướt xoay cẳng tay (Forearm Rotation)."
+      ]
+    },
+    {
+      "piece_name": "Đệm Pop-Rock & Hợp âm Màu sắc (sus4, add9) từ Lead Sheet (Mark Harrison Chapters 8–9 & 12)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Sol trưởng (G Major — ứng dụng Gadd9, Dsus4 -> D, Em7, Cadd9)",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) các bước giải quyết sus4 -> 3 và cách xếp add9 gọn trong 1 thế tay; tập riêng tay trái (HS) Mẫu #3 Pop-Rock 8th-note đều nhịp (đánh 8 nốt móc đơn đều chắc trên nốt gốc/quãng 5 bằng xoay cẳng tay nhẹ); ghép HT ở 76 -> 92 BPM theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "9-16 (Cầu nối Bridge với Hợp âm Màu sắc & Đảo phách)",
+          "practice_order": 1,
+          "bpm_start": 72,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập ngược từ đoạn Bridge: phối hợp hợp âm nhấn trước phách 1 (đảo phách nửa nhịp — anticipation ở phách 4-và) của tay phải với bass chắc nhịp ở tay trái.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh hụt hoặc lệch nhịp khi tay phải bấm hợp âm sớm ở phách '4-và' trước vạch nhịp): Cách sửa: Vỗ tay đếm to '1-và 2-và 3-và 4-VÀ' và nhấn vào chữ 'VÀ' cuối cùng trước khi ghép hai tay."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "1-8 (Điệp khúc Pop-Rock Mẫu #3 & Dsus4 -> D)",
+          "practice_order": 2,
+          "bpm_start": 72,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập HS -> HT cụm 1–8: giữ tay trái đánh đều 8 móc đơn gọn chắc (ít pedal hoặc không pedal ở các ô chạy bass nhanh để giữ groove sạch), tay phải chơi Cadd9 - G - Dsus4 - D mượt mà. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị sụp độ sắc nét Pop-Rock do giữ pedal quá dài làm nhòe chuỗi móc đơn tay trái): Cách sửa: Bỏ hoàn toàn pedal trong mẫu Pop-Rock 8th-note hoặc chỉ chấm cực ngắn ngay phách 1 để tiếng bass rõ từng nhịp trống."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Mất nhịp ở các hợp âm đảo phách '4-và' đặc trưng của nhạc Pop: khắc phục bằng vỗ tay đếm chia nhỏ 8 móc đơn.",
+        "Lạm dụng pedal của Pop Ballad áp vào Pop-Rock làm đục groove: khắc phục bằng nhấc hẳn chân khỏi pedal khi chạy bass móc đơn.",
+        "Không biết cách giải quyết hợp âm treo sus4: khắc phục bằng tập riêng tay phải hạ bậc 4 xuống bậc 3 trong cùng một khung tay."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tài liệu Lead sheet thực chiến cấp độ cơ bản–trung cấp (Mark Harrison Chapters 3–12 & bài đọc mới Grade 3)",
+    "level_note": "Kết hợp đọc Lead sheet mới (1 dòng giai điệu + ký hiệu hợp âm I–IV–V–vi/slash chords) và đọc bản nhạc 2 khuông Grade 2–3 để duy trì song song cả hai kỹ năng.",
+    "daily_protocol": "Mỗi ngày chọn 1 Lead sheet mới (8–16 ô nhịp): 30 giây đọc nhanh giọng bài hát và kiểm tra xem có slash chord/sus4 nào lạ không. Bật metronome 72–76 BPM và tự đệm trôi chảy ngay từ lượt đầu tiên không dừng.",
+    "target_metrics": {
+      "bpm": "72-76 BPM",
+      "max_errors": "0 lần dừng nhịp; chọn đúng hợp âm & đảo mượt >= 90%",
+      "reading_speed_limit": "Phản xạ hợp âm ngay trong nhịp"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Thực hiện Checklist tư thế 30 giây. Chạy 4 gam & hợp âm rải theo Vòng bậc 5 (C, G, F, D trưởng) ở 80-96 BPM (hợp âm rải 80 BPM) để giữ độ nhạy phím cho GATE_2, sau đó tập chuyển nhanh 3 thế bấm Đảo hợp âm (Chord Inversions: Thế gốc C-E-G -> Đảo 1 E-G-C -> Đảo 2 G-C-E) bằng Trọng lượng Cánh tay thả đồng đều 3 ngón không khóa cứng cổ tay ở 68-80 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Cầu nối từ Bản nhạc Cổ điển sang Lead Sheet (Reading-to-Lead-Sheet Bridge): tập đọc nhanh 8 ô nhịp giai điệu đơn âm kèm ký hiệu hợp âm chữ cái phía trên (C, F, G, Am) trong Mark Harrison – The Pop Piano Book (phần cơ bản) ở 68 BPM, tay trái chỉ bấm nốt gốc đơn giản để mắt làm quen nhìn 2 lớp thông tin mới."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành bài đệm đầu tiên trên vòng hòa âm kinh điển I - V - vi - IV (C - G - Am - F) trong Mark Harrison – The Pop Piano Book. Áp dụng Reverse Chunking: chia vòng 4 hợp âm thành 2 cụm chuyển tiếp (vi -> IV -> I trước, rồi I -> V -> vi). Tập riêng tay phải (HS) tìm thế đảo hợp âm gần nhất (ví dụ C: C-E-G -> G đảo 1: B-D-G -> Am đảo 1: C-E-A -> F đảo 2: C-F-A) sao cho ngón tay di chuyển tối thiểu ở 68-80 BPM (3x đúng), tập HS tay trái đánh nốt gốc/quãng 5 ổn định nhịp, rồi ghép HT mẫu đệm Ballad cơ bản (Mẫu 1: bấm hợp âm đều phách 1-2-3-4) ở 68-78 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học bản chất Hòa âm Công năng (Functional Harmony: Bậc I ổn định, Bậc IV mở rộng, Bậc V căng dẫn về I, Bậc vi thứ trữ tình) theo ABRSM Music Theory Grade 3-5. Nghe vòng hợp âm I - IV - V - I và I - V - vi - IV tự bấm trên đàn để tai ghi nhớ màu sắc cảm xúc của từng bậc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Clementi Sonatina Op. 36 (M10) ở 96-104 BPM: <= 1 lỗi nhỏ -> thăng Mốc Ngày 14; >= 2 vấp -> quay về Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Chạy 4 gam & hợp âm rải tiếp theo (A, E, Bb, Eb trưởng) ở 80-96 BPM + tập nối tiếp hợp âm bằng thế đảo mượt mà (Smooth Voice Leading) trên các giọng Sol trưởng (G-D-Em-C) và Fa trưởng (F-C-Dm-Bb) từ 70 lên 84 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi mu bàn tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc Lead sheet một bài Pop/Ballad mẫu mức cơ bản trong Mark Harrison – The Pop Piano Book (có cả ký hiệu hợp âm gạch chéo Slash chord đơn giản như G/B hoặc C/E) ở 70 BPM, gọi tên nhanh nốt bass (chữ sau dấu gạch) và hợp âm tay phải."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chuyển đổi từ đánh hợp âm tĩnh sang Mẫu tiết tấu tay trái số 1 (Pop Ballad Arpeggio — rải 1-5-8 hoặc 1-5-8-9-10 nhẹ nhàng bằng Xoay Cẳng tay) kết hợp tay phải vừa chơi hợp âm đảo vừa đánh giai điệu trong Mark Harrison – The Pop Piano Book. Dùng Reverse Chunking tập đoạn Điệp khúc (Chorus) trước bằng HS ở 70-82 BPM (3x đúng), nối về đoạn Phiên khúc (Verse), rồi ghép HT ở 70-80 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Giải thích quy tắc Dẫn bè tối thiểu (Voice Leading trong ABRSM Music Theory Grade 3-5): giữ nguyên các nốt chung giữa hai hợp âm và chỉ dịch chuyển các nốt khác đi quãng 2 hoặc quãng 3 gần nhất. Nghe 4 cặp chuyển hợp âm và đoán đúng cặp nào đang đi từ IV -> I hay V -> I."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập vòng hòa âm I - V - vi - IV ở giọng Đô trưởng và Sol trưởng từ Ngày 1 ở 76 BPM, kiểm tra tay phải chuyển đảo hợp âm không bị nhảy cao."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Chạy 4 gam & hợp âm rải còn lại (B, F#, Db, Ab trưởng) ở 80-96 BPM + tập Mẫu tiết tấu tay trái số 2 (Pop Syncopated Pulse — nhấn phách 1, phách '2-và' hoặc mô phỏng trống Kick-Snare trên phím đàn) với cổ tay đàn hồi ở 72-86 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc Lead sheet một ca khúc Pop/Ballad ở trình độ trung cấp trong Mark Harrison – The Pop Piano Book (bao gồm các hợp âm 7 như G7, Dm7, Cmaj7 cơ bản) ở 72 BPM, mắt đọc trước hợp âm của ô nhịp kế tiếp 1 phách."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Xây dựng bài đệm Pop hoàn chỉnh từ Lead sheet với ít nhất 2 mẫu tiết tấu tay trái khác nhau (Phiên khúc dùng Mẫu 1 rải Ballad êm ái; Điệp khúc chuyển sang Mẫu 2 đệm nhịp Pop dồn dập hơn) theo Mark Harrison – The Pop Piano Book. Áp dụng Reverse Chunking: tập HS phần chuyển đoạn từ Phiên khúc sang Điệp khúc và phần Điệp khúc trước ở 72-84 BPM (3x đúng), rồi ghép HT toàn bài ở 72-82 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu công dụng của hợp âm át 7 (V7 — như G7 thêm nốt F vào G-B-D) tạo lực hút cực mạnh quay về hợp âm I (C) trong ABRSM Music Theory Grade 4-5. Nghe phân biệt sự khác nhau giữa hợp âm 3 nốt G và hợp âm át G7, rồi thử tự dò hợp âm đệm cho một câu hát quen thuộc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Kuhlau Op. 55 / Czerny Op. 849 Bài 30 (M10) và Mốc Ngày 14 cho Bach Invention No. 1 (BWV 772 — M09)."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "82-96",
+            "task": "Tập chuyển đổi tức thì hai mẫu đệm tay trái (4 ô Mẫu 1 rải Ballad bằng Xoay Cẳng tay chuyển sang 4 ô Mẫu 2 đệm nhịp Pop có nốt lướt/syncopation) trong khi giữ vai thả lỏng ở 74-88 BPM + ôn nhanh 6 gam trưởng ở 96 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi cổ tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Lead sheet trực tiếp ở một giọng có 1-2 dấu hóa (Sol trưởng hoặc Rê trưởng) từ Mark Harrison – The Pop Piano Book tại 72 BPM: vừa đọc giai điệu vừa nhìn ký hiệu hợp âm chuyển thế đảo."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện kỹ năng tự đệm hát từ Lead sheet (gồm 2 phiên bản: (A) Tay phải đánh giai điệu + tay trái rải/đệm nhịp, (B) Hai tay chia nhau đệm toàn phần để người khác hoặc bản thân tự hát theo) trên 1 bài Pop trọn vẹn chuẩn bị cho GATE_2. Dùng Reverse Chunking tập kỹ đoạn Outro (kết bài) và Cầu nối (Bridge) bằng HS rồi HT ở 74-84 BPM (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành dịch giọng nhanh (Transposition — kỹ năng cốt lõi khi đệm hát ngoài đời): chuyển một vòng hợp âm I - V - vi - IV từ Đô trưởng (C-G-Am-F) sang Sol trưởng (G-D-Em-C) và Fa trưởng (F-C-Dm-Bb) ngay trên phím đàn. Nghe và dò lại nốt giai điệu mở đầu ở giọng mới."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho bài Lead sheet Pop ngày hôm qua ở 78 BPM, tập trung giữ pedal trễ sạch sẽ mỗi khi hợp âm đổi."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Chạy kiểm tra toàn bộ 12 gam trưởng 2 tay 2 quãng tám ở đúng 96 BPM và 12 hợp âm rải 2 tay 2 quãng tám ở đúng 80 BPM (tiêu chuẩn kỹ thuật GATE_2) theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thử thách thị tấu chuyển tiếp Cổ điển -> Hiện đại: 5 phút đọc thị tấu 1 đoạn nhạc Cổ điển ngắn mức Grade 3, rồi 5 phút đọc thị tấu ngay 1 Lead sheet 8 ô nhịp mới từ Mark Harrison – The Pop Piano Book ở 74 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tổng duyệt đồng thời cả 3 phần tác phẩm của GATE_2: (1) Đánh bóng 1 bản Bach Two-Part Invention (BWV 772/775/779); (2) Đánh bóng 1 chương Clementi Sonatina Op. 36; (3) Chạy hoàn chỉnh bài đệm Pop từ Lead sheet với 2 mẫu tiết tấu tay trái khác nhau. Áp dụng Reverse Chunking sửa bất kỳ đoạn nào bị ngập ngừng bằng HS rồi HT ở tốc độ chuẩn."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tổng ôn ABRSM Music Theory Grade 3-5 (hòa âm I-IV-V-vi, đảo hợp âm, dẫn bè, V7 -> I) và làm bài tập nghe: nghe một đoạn Pop 4 ô nhịp bất kỳ và đoán đúng vòng hợp âm đang dùng (I-IV-V-I hay I-V-vi-IV)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho Clementi Sonatina Op. 36 (M10) và Mốc Ngày 7 cho bài đệm Pop đầu tuần."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Chạy tổng duyệt 12 gam trưởng (96 BPM) và 12 hợp âm rải (80 BPM) 2 tay 2 quãng tám + 3 phút khởi động chuyển đảo hợp âm Pop/Ballad trơn tru với cổ tay mềm theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Kiểm tra lại tốc độ đọc Lead sheet 16 ô nhịp (nhìn ký hiệu hợp âm bấm ngay thế đảo tối ưu không khựng nhịp) ở 76 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy thử trọn vẹn chương trình thi GATE_2 (không dừng lại sửa giữa bài): Bach Two-Part Invention + Clementi Sonatina Op. 36 + 1 bài đệm hát Pop hoàn chỉnh từ Lead sheet với >= 2 mẫu tiết tấu tay trái khác nhau. Nếu phát hiện lỗi > 2 chỗ ở tác phẩm nào, lập tức dùng Reverse Chunking sửa riêng cụm 2-4 ô nhịp đó bằng HS rồi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thu âm bài tự đệm Lead sheet vừa chơi và nghe lại để kiểm tra: (1) có rõ sự chuyển đổi sắc thái & tiết tấu giữa Phiên khúc (nhẹ, rải) và Điệp khúc (đầy đặn, có nhịp rõ) không; (2) pedal có sạch ở từng hợp âm không; (3) trả lời 5 câu hỏi nhanh ABRSM Grade 3-5."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 30 cho Bach Invention No. 8 (BWV 779) và rà soát lại phần Outro của bài đệm Pop ở 78 BPM."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Thi thử GATE_2 phần Kỹ thuật: chạy trọn bộ 12 gam trưởng 2 tay 2 quãng tám ở đúng 96 BPM và 12 hợp âm rải 2 tay 2 quãng tám ở đúng 80 BPM, tròn tiếng, Xoay Cẳng tay mượt mà, áp dụng Luật 3x (+5/-5 BPM) cho bất kỳ giọng nào cần củng cố."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử GATE_2 phần Đọc Lead sheet & Thị tấu: đọc và đệm trôi chảy một đoạn Lead sheet Pop mới 8-12 ô nhịp có các hợp âm I-IV-V-vi ngay trong lần nhìn đầu tiên ở 74 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thi thử chính thức GATE_2 phần Biểu diễn (quay video/thu âm one-take): (1) 1 bản Bach Two-Part Invention đúng tốc độ và tách rõ 2 bè; (2) 1 chương Clementi Sonatina Op. 36 đúng tốc độ và sắc thái Jeu perlé; (3) Nhìn Lead sheet tự đệm trôi chảy 1 bài hát Pop hoàn chỉnh với ít nhất 2 mẫu tiết tấu tay trái khác nhau. Nếu bất kỳ đoạn nào vấp, áp dụng Reverse Chunking sửa cụm bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Bài kiểm tra tổng hợp cuối Giai đoạn 2: gọi tên công năng I-IV-V-vi và đảo hợp âm của bài Pop vừa đệm + nghe nhận diện 4 vòng hòa âm thực tế đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Xem lại video thi thử GATE_2 (kiểm tra vai/cổ tay hoàn toàn thả lỏng ở cả Bach, Clementi và đệm Pop). Đưa bài đệm Pop hoàn chỉnh vào Repertoire Vault với chu kỳ Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập chuyển đảo hợp âm I-IV-V-vi gần nhất + chạy 3 gam trưởng (96 BPM) & hợp âm rải (80 BPM).",
+        "READ": "5 phút: Đọc nhanh ký hiệu hợp âm trên Lead sheet trong Mark Harrison – The Pop Piano Book ở 70 BPM.",
+        "REP": "15 phút: Áp dụng Reverse Chunking tập đoạn Phiên khúc hoặc Điệp khúc bài Pop (8 phút HS luyện 2 mẫu tiết tấu tay trái & đảo hợp âm tay phải + 7 phút ghép HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 thực hành dịch giọng và quy tắc Voice Leading ABRSM Grade 3-5; Ngày 2, 4, 6 nghe nhận diện vòng hợp âm I-IV-V-vi."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Thi thử tốc độ 12 gam trưởng (96 BPM) hoặc 12 hợp âm rải (80 BPM).",
+        "READ": "5 phút: Đọc và đệm nhanh 8 ô nhịp Lead sheet mới.",
+        "REP": "10 phút: Chạy trọn vẹn bài hát Pop từ Lead sheet với >= 2 mẫu tiết tấu tay trái khác nhau.",
+        "THEORY_EAR": "5 phút: Tự kiểm tra 4 câu nghe nhận diện vòng hòa âm.",
+        "REVIEW": "5 phút: Ôn tổng duyệt Bach Invention (M09) và Clementi Sonatina (M10) chuẩn bị cho GATE_2."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Chạy trọn 12 gam trưởng (96 BPM) & 12 hợp âm rải (80 BPM) (7 phút) + tập thuần thục đảo hợp âm I-IV-V-vi ở 4 giọng khác nhau cùng 2 mẫu tiết tấu tay trái (6 phút) + 2 phút nghỉ thả lỏng.",
+        "READ": "10 phút: Thị tấu đối chiếu từ bản nhạc 2 khuông sang Lead sheet trong Mark Harrison – The Pop Piano Book ở 72-76 BPM.",
+        "REP": "40 phút: Tập sâu bài đệm Pop từ Lead sheet (20 phút Reverse Chunking cho verse/chorus/bridge với >= 2 mẫu tay trái) + 20 phút tổng dượt lại Bach Invention và Clementi Sonatina Op. 36 cho GATE_2, nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Làm bài tập ABRSM Music Theory Grade 3-5 về công năng hòa âm và luyện dịch giọng trực tiếp trên đàn ở 3 giọng C, G, F.",
+        "REVIEW": "10 phút: Vận hành đầy đủ Spaced Repetition cho toàn bộ kho bài GATE_2 (Bach M09, Clementi M10 và bài Pop M11)."
+      }
+    }
+  },
+  "stage_2_execution_notes": {
+    "biomechanics_and_tendinitis_lock": [
+      "Trong Giai đoạn 2, người học tiếp xúc với Hanon (1-10), Czerny Op. 849 (1-30), hợp âm rải 2 quãng tám và các câu chạy tốc độ trung bình-nhanh của Clementi/Kuhlau. Nguy cơ lớn nhất là căng gân (Tendinitis) do cố nhấc cao ngón hoặc banh rộng bàn tay.",
+      "TUYỆT ĐỐI tuân thủ Luật Xoay Cẳng tay (Forearm Rotation — trường phái Taubman) cho mọi bài Hanon, Alberti bass và hợp âm rải 2 quãng tám; không khóa cứng cổ tay rồi rướn ngón.",
+      "Bắt buộc nghỉ giải lao tối thiểu 2 phút sau mỗi 10 phút tập Hanon, Czerny hoặc hợp âm rải tốc độ; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì cẳng tay.",
+      "Với Bach Two-Part Inventions (M09), tập tách riêng từng bè và thường xuyên thực hành bài tập hát 1 bè trong khi đánh bè còn lại để não bộ nghe được hai tuyến độc lập mà không dồn lực cơ học.",
+      "Với M11 (Đệm hát Lead sheet), dùng kỹ thuật đảo hợp âm (Chord Inversions) để tay trái hoặc tay phải giữ vùng phím gọn gàng, tránh nhảy xa đột ngột gây gồng vai."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm đã đạt chuẩn từ Giai đoạn 1 (GATE_1: Minuet in G Major BWV Anh. 114 và Burgmüller Op. 100 No. 2 Arabesque) được duy trì ở Mốc Ngày 14 và Ngày 30 trong Repertoire Vault song song với việc nạp liên tục các tác phẩm đạt chuẩn của M08, M09, M10, M11 theo chuỗi Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30."
+  },
+  "glossary_first_use_vietnamese": {
+    "Circle of Fifths (Vòng bậc 5)": "Sơ đồ sắp xếp 12 giọng âm nhạc theo chiều tăng dần quãng 5 đúng (C -> G -> D -> A -> E -> B -> F#...), giúp ghi nhớ số lượng dấu thăng/giáng của mọi gam.",
+    "Arpeggio (Hợp âm rải)": "Đánh lần lượt từng nốt của một hợp âm đi lên và đi xuống qua 2 quãng tám, bắt buộc dùng Xoay Cẳng tay (Forearm Rotation) và dịch cánh tay ngang thay vì kéo căng banh ngón.",
+    "Rhythmic Variations (Biến tấu tiết tấu)": "Cách chia nhóm các nốt đều nhau trong bài Hanon/Czerny thành nhịp Dài-Ngắn, Ngắn-Dài hoặc nhóm 4 nốt dừng nghỉ ở nốt đầu để não và ngón tay đạt độ đều chính xác mà không gồng cứng.",
+    "Tendinitis (Viêm gân cẳng tay/cổ tay)": "Chấn thương do lặp lại động tác gồng cứng quá lâu hoặc banh ngón quá mức; phòng ngừa bằng cách tập chậm, xoay cẳng tay và nghỉ bắt buộc 2 phút sau mỗi 10 phút.",
+    "Two-Part Counterpoint (Phức điệu 2 bè)": "Phong cách viết nhạc trong đó hai tay chơi hai đường giai điệu độc lập ngang hàng nhau, đối thoại qua lại thay vì một tay giai điệu – một tay đệm.",
+    "Subject / Motif (Chủ đề / Mô-típ)": "Câu nhạc ngắn đặc trưng mở đầu bản Bach Invention, sau đó lặp lại luân phiên ở tay trái, tay phải và các giọng khác nhau.",
+    "Jeu perlé (Tiếng đàn tròn như ngọc trai)": "Kỹ thuật đánh các câu chạy nhanh sao cho từng nốt vang tròn, sáng rõ, tách bạch và đều đặn như những hạt ngọc xếp cạnh nhau nhờ đầu ngón chắc và cổ tay thả lỏng.",
+    "Sonatina Form (Hình thức Sonatina)": "Cấu trúc 3 phần chuẩn của nhạc Cổ điển: Exposition (Trình bày 2 chủ đề), Development (Phát triển biến tấu ngắn), và Recapitulation (Tái hiện đưa chủ đề 2 về giọng chính).",
+    "Alberti Bass (Đệm rải Alberti)": "Mẫu đệm tay trái cổ điển đánh rải hợp âm theo thứ tự Thấp - Cao - Giữa - Cao (ví dụ C - G - E - G), phải thực hiện bằng Xoay Cẳng tay quanh trục khuỷu tay.",
+    "Functional Harmony (Hòa âm Công năng I-IV-V-vi)": "Hệ thống vai trò của các hợp âm trong giọng: I (chủ âm ổn định), IV (hạ át mở rộng), V (át tạo lực hút về I), vi (thứ song song tạo màu trữ tình).",
+    "Chord Inversions (Đảo hợp âm)": "Thay đổi thứ tự nốt dưới cùng của hợp âm (thế gốc C-E-G, đảo 1 E-G-C, đảo 2 G-C-E) để chuyển giữa các hợp âm I-IV-V-vi với quãng di chuyển bàn tay ngắn nhất.",
+    "Lead Sheet (Bản nhạc Ký hiệu hợp âm)": "Bản nhạc hiện đại chỉ ghi 1 dòng giai điệu chính kèm tên hợp âm viết phía trên (như C, Am, F, G7), đòi hỏi người chơi tự sáng tạo mẫu đệm tay trái."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Đệm hát Pop từ Lead sheet (GATE_2 core)",
+      "threshold": "Nhìn Lead sheet tự đệm trôi chảy 1 bài hát Pop hoàn chỉnh (Verse + Chorus) với ít nhất 2 mẫu tiết tấu tay trái khác nhau, sử dụng thế đảo hợp âm nối mượt và sạch pedal."
+    },
+    {
+      "metric": "Cầu nối Hòa âm Công năng & Inversions",
+      "threshold": "Đánh liền mạch vòng hòa âm I–IV–V–vi (kèm slash chords như I/3 hoặc V/7) ở 3 giọng bất kỳ với chuyển động bàn tay tối thiểu."
+    },
+    {
+      "metric": "Nhạc lý Grade 3–5",
+      "threshold": "Đạt >= 85% bài kiểm tra đọc ký hiệu hợp âm (triads, inversions, sus4, add9, slash chords) và kiến thức ABRSM Music Theory Grade 3–5."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 3 (Hanon xoay cẳng tay & chống viêm gân M08; tách bè & hát bè còn lại M09; Jeu perlé & Hình thức Sonatina M10; cầu nối Cổ điển sang Lead sheet M11)."
+  }
+}

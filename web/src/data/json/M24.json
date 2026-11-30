@@ -1,0 +1,532 @@
+{
+  "module_id": "M24",
+  "stage_id": "STAGE_5",
+  "title": "Đồ án Tốt nghiệp Chuyên nghiệp (Capstone)",
+  "abrsm_equivalent": "Concert / Pro (Graduation Capstone)",
+  "estimated_weeks": 24,
+  "canonical_sources": [
+    {
+      "book_title": "Đồ án Tốt nghiệp Chuyên nghiệp (Capstone — Theo Đặc tả GĐ 5 M24)",
+      "section": "Lựa chọn A: Buổi Độc tấu 60 Phút Công khai (60-Minute Public Solo Recital) HOẶC Lựa chọn B: Hoàn thiện & Phát hành Album / Dự án Âm nhạc Đạt Tiêu chuẩn Chuyên nghiệp"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 15,
+    "read": 5,
+    "theory": 10,
+    "ear": 10,
+    "rep": 60
+  },
+  "learning_outcomes": {
+    "tech": "Làm chủ đỉnh cao thể lực, tâm lý và cơ học không chấn thương xuyên suốt quá trình chuẩn bị và thực hiện Đồ án Tốt nghiệp quy mô lớn (chơi một mạch 60 phút công khai trước khán giả/hội đồng hoặc hoàn tất hàng chục giờ thu âm/sản xuất ở chất lượng nghệ sĩ chuyên nghiệp).",
+    "read": "Kiểm soát toàn diện mọi tài liệu biểu diễn/sản xuất (Program Notes, tổng phổ gốc Urtext hoàn chỉnh, hoặc toàn bộ bản tổng phổ phối khí & track sheet của dự án album).",
+    "theory": "Bảo vệ thành công luận điểm nghệ thuật, cấu trúc âm nhạc và lựa chọn hòa âm/diễn giải cá nhân trước hội đồng nghệ sĩ/giảng viên hoặc khán giả chuyên môn.",
+    "ear": "Đạt độ tinh xảo tối đa trong lắng nghe không gian biểu diễn thực tế (live acoustic feedback) hoặc thẩm định master audio trước khi phát hành chính thức.",
+    "rep": "Hoàn thành và nghiệm thu thành công ĐỒ ÁN TỐT NGHIỆP M24: thực hiện trọn vẹn 1 buổi Độc tấu 60 phút công khai hoàn toàn từ trí nhớ (Lựa chọn A) HOẶC hoàn thiện và phát hành công khai 1 Album / Dự án Âm nhạc chuyên nghiệp (Lựa chọn B), vượt qua Cổng kiểm duyệt cuối cùng GATE_5."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–6",
+      "theme": "Chốt Đề cương Capstone, Lập Tiến độ Ngược & Chuẩn bị Nền tảng",
+      "focus_by_pillar": {
+        "TECH": "Với Lựa chọn A (Recital 60 phút): hoàn thiện kỹ thuật cho toàn bộ 60 phút tác phẩm đa thời kỳ (Baroque WTC -> Beethoven Sonata -> Debussy/Chopin -> Liszt/Rachmaninoff); Với Lựa chọn B (Album/Dự án âm nhạc): tinh chỉnh kỹ thuật phòng thu cho toàn bộ danh sách 6–10 track nhạc.",
+        "READ": "Hoàn thiện 100% văn bản tổng phổ sạch (hoặc bản phối chi tiết cho toàn album) kèm đầy đủ Điểm neo phục hồi.",
+        "THEORY": "Xây dựng cấu trúc câu chuyện xuyên suốt cho cả buổi diễn 60 phút hoặc concept thống nhất cho cả Album.",
+        "EAR": "Nghe lại toàn bộ các tác phẩm dưới góc độ bức tranh tổng thể 60 phút (độ tương phản giọng, nhịp điệu và màu âm).",
+        "REP": "Áp dụng Reverse Chunking vá sạch 100% các đoạn yếu còn sót lại trong danh mục Capstone."
+      },
+      "week_milestone": "Hoàn thiện kỹ thuật từng tác phẩm/track riêng lẻ của Đồ án Capstone M24."
+    },
+    {
+      "week_range": "Tuần 7–12",
+      "theme": "Diễn thử Công khai Quy mô Nhỏ / Thu âm Master Tracking",
+      "focus_by_pillar": {
+        "TECH": "Với Lựa chọn A: chạy liên hoàn nửa chương trình (30 phút x 2 hiệp) trước nhóm khán giả thử nghiệm hoặc buổi kiểm tra nội bộ; Với Lựa chọn B: tiến hành thu âm chính thức (Final Studio Tracking) đạt độ tinh sạch chuẩn phát hành.",
+        "READ": "Kiểm tra đối chiếu từng ô nhịp bản thu nháp với tổng phổ để loại bỏ hoàn toàn các lỗi nhỏ tinh vi.",
+        "THEORY": "Hoàn thành bản nháp Program Notes (Lời giới thiệu chương trình) hoặc Liner Notes / Concept giới thiệu Album.",
+        "EAR": "Áp dụng Bảng Tự Thẩm định 5 Lớp (M19) chấm điểm từng tiết mục/track, yêu cầu tối thiểu >= 90/100.",
+        "REP": "Hoàn thành 2 buổi chạy thử toàn phần 60 phút (Lựa chọn A) hoặc hoàn tất 100% phần thu âm thô toàn bộ Album (Lựa chọn B)."
+      },
+      "week_milestone": "Hoàn thành chạy thử 60 phút đạt >= 90/100 hoặc hoàn tất thu âm sạch toàn bộ dự án Album."
+    },
+    {
+      "week_range": "Tuần 13–18",
+      "theme": "Tổng duyệt Trên Đàn Chính thức / Hậu kỳ & Mastering Dự án",
+      "focus_by_pillar": {
+        "TECH": "Với Lựa chọn A: thực hiện Giao thức Thích nghi Đàn Lạ 15 Phút (M22) ngay tại khán phòng biểu diễn công khai thật để calib âm học; Với Lựa chọn B: giám sát quá trình Mixing & Mastering giữ nguyên độ động tự nhiên và màu âm chân thực của piano.",
+        "READ": "Rà soát khâu in ấn/phát hành Program Notes, danh mục tác phẩm và bản quyền hợp chuẩn.",
+        "THEORY": "Chuẩn bị phần trả lời phỏng vấn/bảo vệ đồ án trước hội đồng nghệ sĩ/giảng viên (giải thích lựa chọn nghệ thuật, cấu trúc và hòa âm).",
+        "EAR": "Kiểm định âm thanh cuối cùng (Soundcheck trong khán phòng thật cho Lựa chọn A; hoặc Reference Listening trên nhiều hệ thống loa/tai nghe cho Lựa chọn B).",
+        "REP": "Chạy tổng duyệt Dress Rehearsal cuối cùng tại khán phòng hoặc hoàn tất bản Master cuối cùng của Album."
+      },
+      "week_milestone": "Sẵn sàng 100% về mặt nghệ thuật, kỹ thuật, âm học và hậu cần cho ngày Công diễn / Phát hành chính thức."
+    },
+    {
+      "week_range": "Tuần 19–24",
+      "theme": "CÔNG DIỄN / PHÁT HÀNH CHÍNH THỨC & NGHIỆM THU GATE_5",
+      "focus_by_pillar": {
+        "TECH": "Giữ trạng thái tay tươi mới, áp dụng Box Breathing và 4 Luật Cơ học để đạt phong độ đỉnh cao trong buổi Độc tấu Công khai 60 phút hoặc buổi Ra mắt Dự án Âm nhạc.",
+        "READ": "Ghi hình & lưu trữ toàn bộ tư liệu công diễn / phát hành làm hồ sơ tốt nghiệp chính thức.",
+        "THEORY": "Trình bày và bảo vệ thành công Đồ án Tốt nghiệp trước Hội đồng nghệ sĩ/giảng viên hoặc nghiệm thu phản hồi thương mại thực tế.",
+        "EAR": "Lắng nghe trọn vẹn thành quả công diễn/phát hành và tổng kết bài học nghệ thuật suốt chặng đường Zero-to-Pro.",
+        "REP": "HOÀN THÀNH ĐỒ ÁN TỐT NGHIỆP M24 (60-Minute Public Solo Recital HOẶC Professional Album Release) và chinh phục Cổng kiểm duyệt cuối cùng GATE_5!"
+      },
+      "week_milestone": "Tốt nghiệp toàn trình Piano Zero-to-Pro (GATE_5 APPROVED) — Đạt đẳng cấp Nghệ sĩ/Chuyên gia Piano Chuyên nghiệp."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Quản lý Đỉnh Phong độ (Peak Performance Tapering) cho Buổi Công diễn 60 Phút / Phát hành: Trong 7 ngày cuối trước buổi Độc tấu Công khai 60 phút, tuyệt đối KHÔNG chạy toàn bộ chương trình ở tốc độ 100% nhiều lần mỗi ngày (gây kiệt quệ thể lực và chai sạn cảm xúc). Hãy áp dụng kỹ thuật 'Tapering' (Giảm tải thông minh): 5 ngày trước diễn chỉ tập ở 60% tốc độ kết hợp Mental Practice (tập thầm bằng 4 Kênh M15); 2 ngày trước diễn chỉ kiểm tra các Điểm neo và làm ấm ngón nhẹ nhàng 30 phút để đôi tay bước lên sân khấu trong trạng thái hưng phấn, tươi mới và sung sức nhất. 2) Duy trì Hơi thở Sân khấu 60 Phút: Áp dụng đầy đủ Giao thức Mock Recital (M19) và Giao thức Thích nghi Đàn Lạ 15 Phút (M22) ngay tại hội trường biểu diễn, tận dụng thời gian nghỉ giữa hiệp (10–15 phút) để lau khô tay, thả lỏng vai và uống nước ấm.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Áp lực hoàn thành Đồ án Tốt nghiệp 60 phút hoặc deadline phát hành Album dễ dẫn đến tình trạng tập luyện quá tải (over-practicing > 4–5 giờ/ngày không nghỉ). Tuyệt đối duy trì chu kỳ nghỉ 2 phút sau mỗi 10 phút tập đoạn kỹ thuật nặng, nghỉ giải lao 15 phút sau mỗi 60 phút tập và ngủ đủ giấc để bảo vệ hệ thần kinh lẫn gân cơ.",
+    "posture_checklist": [
+      "Áp dụng quy trình Tapering 7 ngày cuối trước giờ G để giữ đôi tay sung sức, không mệt mỏi.",
+      "Kiểm tra ghế, khoảng cách đàn và điểm ăn pedal ngay trong 15 phút Soundcheck tại hội trường công diễn.",
+      "Trong suốt 60 phút biểu diễn công khai, giữ hơi thở đều, vai hạ thấp và tận dụng micro-releases giữa các câu cao trào.",
+      "Tuyệt đối không đánh cố ép tay nếu cảm thấy mỏi ở tuần tập cuối; ưu tiên tập thầm 4 Kênh."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập, trước mỗi lần thử một cây đàn hòa nhạc lạ, và trước khi chạy chương trình 60 phút.",
+      "items": [
+        {
+          "body_part": "Vai & Lưng trên (Shoulders & Upper Back)",
+          "check": "Thả rơi vai tự do; lực đánh các hợp âm lớn của Rachmaninoff/Liszt truyền từ lưng trên và thân người qua cánh tay xuống phím, tuyệt đối không gồng cứng cơ cầu vai."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) trong mọi chuỗi rải rộng, hợp âm vỡ và quãng nhảy kép; khuỷu tay dẫn hướng linh hoạt sát mặt phím."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi linh hoạt như bộ giảm xóc tự nhiên, hạ nhẹ để hấp thụ lực khi chạm hợp âm dày và lập tức trở về trạng thái trung tính thư giãn."
+        },
+        {
+          "body_part": "Ngón tay & Vòm bàn tay (Fingers & Arch)",
+          "check": "Khớp gốc bàn tay vững vàng chịu được trọng lượng lớn mà không sụp vòm; thả lỏng nhanh các ngón giữa mỗi bước nhảy rộng để tránh căng cơ liên cốt."
+        },
+        {
+          "body_part": "Quy tắc Bảo toàn Gân khớp Hòa nhạc (Pro Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao Liszt/Rachmaninoff; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Kiến trúc Âm thanh & Giọng điệu của Một Chương trình 60 Phút (*Full-Program Tonal & Energy Architecture*)**: Đồ án Tốt nghiệp (`M24` & `GATE_5`) yêu cầu bạn thực hiện trọn vẹn **một buổi độc tấu công khai dài 60 phút** HOẶC **hoàn thiện và phát hành một album/dự án âm nhạc đạt chuẩn chuyên nghiệp**. Ở quy mô 60 phút (hoặc một album 8–12 tracks), đôi tai bạn không còn chấm từng ô nhịp lẻ mà phải quản lý **Kiến trúc Vĩ mô**:\n   - **Mạch Giọng điệu (*Key Continuity*):** Giữa Tác phẩm 1 kết thúc ở Đô trưởng (`C Major`) và Tác phẩm 2 mở đầu ở La thứ (`A minor`) hay Mi giáng trưởng (`Eb Major`), sự chuyển giao qua khoảng im lặng 5 giây trên sân khấu tạo ra cảm giác nối tiếp rất tự nhiên cho đôi tai khán giả.\n   - **Đường cong Năng lượng 60 Phút:** Mở đầu thu hút, xây cao trào cuối Hiệp 1, phần giữa có điểm lắng sâu *Cantabile* cho tai khán giả nghỉ ngơi, và kết thúc Hiệp 2 bằng tác phẩm quy mô lớn rực rỡ nhất (khiến khán giả nhớ mãi).\n2) **Tổng kiểm tra Âm thanh Lần cuối (*Pre-Recital / Pre-Release Master Listening Check*):** Trước khi bước ra ánh đèn sân khấu `GATE_5` hoặc bấm nút phát hành album chính thức, bạn thực hiện một lượt chạy thử **nguyên vẹn 60 phút không dừng** (*Dress Rehearsal* / *Master Reference Check*), nghe lại toàn bộ để xác nhận không có vết gợn nào về cân bằng âm lượng, độ đồng nhất *tempo*, độ trong của pedal/bản phối và sức bền âm thanh ở phút thứ 50–60.",
+    "why_it_matters": "Đây là bài kiểm tra cuối cùng khép lại hành trình từ Zero đến Pro (`M01` đến `M24`). Làm chủ được kiến trúc vĩ mô 60 phút và hoàn thành *Master Listening Check* giúp đồ án tốt nghiệp của bạn thuyết phục hoàn toàn Hội đồng nghệ sĩ/giảng viên hoặc đáp ứng tiêu chuẩn nghiệm thu thương mại thực tế của `GATE_5`.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn ('Chuyển tiếp Chương trình 60 Phút' — *Transition & Key-Continuity Drill*):\n- Phút 1 (Chuyển tiếp Bài 1 -> Bài 2): Chơi **8 ô nhịp kết** của Tác phẩm/Track 1 -> giữ nốt cuối tan hết vào không gian -> đếm thầm **5 giây tĩnh lặng trên sân khấu** (tay thu về đùi, thở đều) -> nghe thầm hợp âm mở đầu của Tác phẩm/Track 2 trong đầu -> đặt tay chơi **8 ô nhịp đầu** của Tác phẩm/Track 2.\n- Phút 2 (Chuyển tiếp Bài 2 -> Bài 3): Chơi 8 ô nhịp kết của Bài 2 -> thu tay nghỉ thở 5 giây -> nghe thầm nhịp chậm trong đầu rồi vào 8 ô nhịp đầu của Bài 3 (chuyển từ phong cách nhanh/rộn ràng sang phong cách chậm/trữ tình), kiểm tra xem nhịp tim và ngón tay có kịp hạ tốc độ mượt mà không bị vội hay không.\n- Phút 3 (Kiểm tra Sức bền Phút thứ 55): Chơi ngay **8 ô nhịp cao trào cuối cùng** của Tác phẩm/Track kết chương trình (*Finale*) khi cơ thể không còn lấy đà từ đầu — rà soát *Arm Weight* và sự thả lỏng vai để đảm bảo nốt cuối cùng của buổi diễn vẫn vang ấm và uy lực.\n- Phút 4–5 (Nghe kiểm tra Chuyển giọng Nối tiếp): Đánh nối riêng các **Hợp âm Kết của bài trước -> Hợp âm Mở đầu của bài sau** cho toàn bộ chương trình 4–6 tác phẩm/tracks của bạn, lắng nghe xem màu sắc chuyển giao giữa các bài có hài hòa và kịch tính hay không.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Kiểm định Sức bền & Nhịp độ 60 Phút): Theo dõi Độ ổn định Tempo ở Phút 15, 35 và 55",
+        "instructions": "Trong buổi chạy thử toàn bộ chương trình 60 phút (*Full Dress Rehearsal* hoặc kiểm tra toàn bộ tracklist của dự án album), dùng đồng hồ bấm giờ và máy đo nhịp (chỉ ghi âm, không bật tiếng metronome khi diễn) để kiểm tra **3 cột mốc thể lực**:\n- **Cột mốc 1 (Phút 10–15):** Kiểm tra xem đoạn mở đầu buổi diễn có bị hưng phấn đánh nhanh quá mức không.\n- **Cột mốc 2 (Phút 30–35 — Giữa chương trình):** Kiểm tra xem lúc tập trung chuyển sang phần trữ tình hoặc phức tạp có bị sụt năng lượng/lỏng nhịp không.\n- **Cột mốc 3 (Phút 50–60 — Đoạn kết Finale):** So sánh tốc độ và độ đều ngón ở 5 phút cuối với lúc tập tươi tỉnh ban đầu để phát hiện mọi dấu hiệu mỏi mệt ngấm ngầm.",
+        "self_check_answer": "Cách tự chấm: Sau buổi chạy thử 60 phút, mở lại file thu âm ở đúng 3 cột mốc `15'`, `35'`, `55'` và đo lại bằng metronome. Đạt chuẩn tốt nghiệp `M24` khi sai lệch tốc độ ở cả 3 cột mốc không vượt quá **`+/- 4%`** so với ý đồ nghệ thuật ban đầu, và chất lượng tiếng đàn ở phút 55 vẫn giữ nguyên độ tròn tiếng, kiểm soát cổ tay mềm mại như phút thứ 5."
+      },
+      {
+        "drill_name": "Bài tập 2 (Thẩm định Master Album / Tổng duyệt Sân khấu): Đánh giá Độ đồng nhất Âm thanh toàn Dự án",
+        "instructions": "Nghe liên tục từ đầu đến cuối bản thu tổng duyệt buổi độc tấu 60 phút (hoặc nghe liền một mạch toàn bộ file Master của dự án Album/Sản xuất âm nhạc) trong trạng thái như một khán giả/hội đồng giám khảo khó tính:\n1. **Kiểm tra Độ đồng nhất Âm lượng (*Dynamic Headroom & Consistency*):** Giữa các tác phẩm hoặc các track trong album, mức âm lượng đỉnh và mức êm dịu có cân đối không, hay có một bài bị quá nhỏ/quá rè gắt bất thường?\n2. **Kiểm tra Độ trong suốt & Không gian (*Acoustic / Mix Clarity*):** Có bài nào bị thừa pedal vang hoặc dư tần số trầm `100–250 Hz` làm tai bị mệt sau 30 phút nghe liên tục không?\n3. **Kiểm tra Câu chuyện Cảm xúc (*Overall Program Arc*):** Sau 60 phút nghe liên tục, điểm cao trào nào đọng lại sâu nhất trong trí nhớ, và có khoảng nào giữa chương trình bị 'chùng/nhàm chán' cần đổi thứ tự bài hay không?",
+        "self_check_answer": "Đáp án & Tiêu chuẩn nghiệm thu Master: Lập bảng kiểm 100% các tác phẩm/tracks trong dự án. Đạt chuẩn `M24` khi toàn bộ chương trình không có bất kỳ lỗi vỡ cấu trúc hay rè tiếng nào, dải âm thanh trong suốt không gây mệt tai khi nghe liên tục 60 phút, và các chuyển tiếp giọng điệu/tâm lý giữa mọi tác phẩm đều có chủ đích rõ rệt."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M24 & Tổng kết GATE_5): Sẵn sàng Tốt nghiệp Chuyên nghiệp",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra cuối cùng trước khi bước vào Cổng kiểm duyệt **`GATE_5`**:\n1. Hai hình thức hoàn thành Đồ án Tốt nghiệp **`M24`** được quy định trong Đặc tả lõi là gì?\n2. Điều kiện nghiệm thu để vượt qua Cổng kiểm duyệt **`GATE_5`** là gì?\n3. Khi thiết kế thứ tự biểu diễn cho một buổi độc tấu dài 60 phút, tại sao không nên xếp tất cả các tác phẩm nhanh/khó nhất vào đầu chương trình?\n4. **Khoảng im lặng chuyển bài** giữa hai tác phẩm trên sân khấu (hoặc *gap silence* giữa hai track trong album) cần được tính toán bằng tai như thế nào?\n5. Trong bản thu tổng duyệt *Dress Rehearsal* 60 phút, nếu ở phút thứ 48 bạn nhận thấy cẳng tay bắt đầu căng cứng ở các đoạn hợp âm dày, cách xử lý trước ngày diễn chính thức là gì?\n6. Nếu bạn thực hiện dự án Phát hành Album/Sản xuất âm nhạc thương mại cho `M24`, 3 tiêu chuẩn kỹ thuật âm thanh nào bắt buộc phải kiểm tra trước khi xuất bản chính thức (*Release*)?\n7. Khi đứng trước Hội đồng nghệ sĩ/giảng viên trong buổi thi `GATE_5`, nếu lỡ gặp một sự cố nhỏ về trí nhớ ở phút thứ 35, hệ thống nào từ `M15` bảo vệ bạn không bị dừng bài?\n8. Hệ thống **Spaced Repetition Engine (`Ngày 1 -> 3 -> 7 -> 14 -> 30`)** tiếp tục đóng vai trò gì sau khi bạn đã tốt nghiệp `GATE_5`?\n9. Nhìn lại toàn bộ 4 Luật Cơ học gốc (`Arm Weight`, `Forearm Rotation`, `Reverse Chunking`, `Metronome 3x Rule`): giải thích ngắn gọn cách 4 luật này phối hợp bảo vệ một nghệ sĩ chuyên nghiệp suốt sự nghiệp.\n10. Kiểm chứng thực hành tối hậu: Hoàn thành **1 buổi Tổng duyệt Hoàn chỉnh 60 phút (*Full Dress Rehearsal*)** (hoặc phiên nghe thẩm định Master toàn bộ Album) không ngắt quãng, đạt tự chấm `>= 9/10` về bản lĩnh sân khấu, chất lượng âm thanh và cảm xúc nghệ thuật.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 2, 7, 10 là điều kiện bắt buộc để bước vào `GATE_5`):\n1. Thực hiện trọn vẹn **một buổi độc tấu 60 phút công khai**, HOẶC **hoàn thiện và phát hành một album/dự án âm nhạc đạt chuẩn chuyên nghiệp**.\n2. Hoàn thành `M24` đạt **đánh giá chuyên môn từ hội đồng nghệ sĩ/giảng viên** HOẶC **nghiệm thu thương mại thực tế**.\n3. Vì khán giả cần thời gian làm quen với không gian âm thanh và sẽ kiệt sức thính giác nếu bị dội cao trào liên tục ngay đầu giờ, đồng thời người chơi cần tiết kiệm thể lực đỉnh cao cho tác phẩm kết thúc hoành tráng.\n4. Khoảng im lặng cần đủ dài để dư âm/cảm xúc của bài trước lắng xuống hoàn toàn (thường `4–6 giây` hoặc `2–4 giây` giữa các track album) nhưng đủ chặt để không làm đứt dòng tập trung của người nghe trước khi vào giọng mới.\n5. Rà soát lại **điểm thả lỏng cổ tay và vùng thở phục hồi** ngay trong các đoạn đệm êm của bài trước đó, kiểm tra chiều cao ghế và chia cụm tập chậm lại riêng 8 ô nhịp bị mỏi bằng *Arm Weight*.\n6. **(1) Độ sạch dải tần trầm không đục mờ; (2) Độ đồng nhất âm lượng (*Loudness/Headroom*) không bị rè vỡ đỉnh; (3) Độ chính xác nhịp *pocket* và chất lượng cân bằng hòa âm/mix xuyên suốt toàn bộ tracklist**.\n7. **Hệ thống Ghi nhớ 4 Kênh** và các **Điểm neo Phục hồi (*Memory Anchors*)** đã được cài đặt dày dặn trong tác phẩm.\n8. Giúp giữ toàn bộ vốn tiết mục biểu diễn trong **Kho Bảo trì (Repertoire Vault)** luôn ở trạng thái sẵn sàng sân khấu chỉ với 5–10 phút bảo trì mỗi ngày, đặt lại về Ngày 1 ngay nếu phát hiện `>= 2` điểm vấp.\n9. *Arm Weight* & *Forearm Rotation* giữ đôi tay hoàn toàn không chấn thương suốt nhiều thập kỷ; *Reverse Chunking* & *Metronome 3x Rule* giúp chinh phục mọi tác phẩm phức tạp nhanh, chính xác và bền vững nhất.\n10. Đạt câu 10 khi buổi tổng duyệt 60 phút / master album hoàn thành trọn vẹn một mạch không gãy cấu trúc và sẵn sàng bước vào nghiệm thu `GATE_5`."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Lựa chọn A: Lộ trình Độc tấu Công khai 60 Phút (60-Minute Public Solo Recital Capstone)",
+      "total_measures": 32,
+      "time_signature": "Chương trình 60 Phút chia 2 Hiệp (Hiệp 1: 30p -> Giải lao 10p -> Hiệp 2: 30p)",
+      "key_or_position": "Bao quát đỉnh cao lịch sử Piano: Baroque (Bach WTC) -> Cổ điển (Beethoven Sonata) -> Lãng mạn/Ấn tượng (Debussy/Chopin) -> Virtuoso (Liszt/Rachmaninoff)",
+      "hs_before_ht_protocol": "Mỗi tác phẩm trong chương trình 60 phút đều đã hoàn thành quy trình Reverse Chunking + HS trước HT + 4 Kênh Ghi nhớ (M15). Ở giai đoạn Capstone M24, áp dụng quy trình 'Chạy thử Hai Hiệp -> Soundcheck Đàn Lạ -> Tapering 7 ngày cuối -> Công diễn Chính thức'.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Hiệp 2 (30 Phút cuối — Debussy/Chopin + Liszt/Rachmaninoff & Encore)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 120,
+          "hs_before_ht": "Tập ngược từ Hiệp 2 trước để rèn tâm lý sung sức cho nửa sau đêm diễn (nơi chứa các tác phẩm tiêu tốn nhiều năng lượng nhất như Liszt Concert Etude và Rachmaninoff Prelude/Etude-Tableau).",
+          "common_traps_and_fixes": "Bẫy 1 (Đuối sức và trượt nốt ở 15 phút cuối Hiệp 2 do dồn hết sức vào Hiệp 1 hoặc hồi hộp): Cách sửa: Tập chạy riêng Hiệp 2 ngay khi cơ thể hơi mỏi nhẹ vào cuối buổi tập, kết hợp kiểm soát hơi thở và uống nước nghỉ 10 phút giữa hai hiệp."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Hiệp 1 (30 Phút đầu — Bach WTC Prelude & Fugue + Trọn bộ Beethoven Sonata)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 120,
+          "hs_before_ht": "Tập chạy mượt mà Hiệp 1: dùng Bach WTC để ổn định nhịp tim và làm ấm đôi tay trên sân khấu trong 6–8 phút đầu, sau đó mở ra kiến trúc 15–20 phút của Beethoven Sonata. Nối Hiệp 1 -> Giải lao -> Hiệp 2.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị lạnh tay hoặc vào bài đầu tiên quá nhanh trước khán giả thật): Cách sửa: Thực hiện Box Breathing 10 giây khi ngồi vào ghế, nghe trước 2 ô nhịp đầu Bach WTC trong đầu và thả Arm Weight êm ái."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Tổng duyệt Soundcheck Hội trường & Bảo vệ Nghệ thuật trước Hội đồng",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Thực hiện Giao thức Thích nghi Đàn Lạ 15 Phút tại hội trường thật (M22) và chuẩn bị phần trả lời câu hỏi chuyên môn từ Hội đồng nghệ sĩ/giảng viên sau đêm diễn. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Quá lo lắng về câu hỏi hội đồng hoặc ánh đèn sân khấu làm mất tập trung khi đang đánh): Cách sửa: Tách bạch hoàn toàn hai khung giờ — lúc ngồi trên ghế đàn chỉ sống 100% trong Hình tượng Nghệ thuật của tác phẩm."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Tập kiệt sức trong tuần cuối trước đêm công diễn: khắc phục bằng quy trình Tapering 7 ngày cuối (giảm tải + Mental Practice).",
+        "Đuối sức ở Hiệp 2 sau khi đã dồn hết năng lượng ở Hiệp 1: khắc phục bằng tập chạy Hiệp 2 trước và nghỉ ngơi chuẩn giữa hiệp.",
+        "Không thích nghi kịp độ vang khán phòng thật: khắc phục bằng Soundcheck 15 phút theo giao thức M22."
+      ]
+    },
+    {
+      "piece_name": "Lựa chọn B: Lộ trình Sản xuất & Phát hành Album / Dự án Âm nhạc Chuyên nghiệp (Commercial Album Release Capstone)",
+      "total_measures": 32,
+      "time_signature": "Dự án Album hoàn chỉnh (6–10 tác phẩm/bản phối đồng nhất chất lượng phòng thu)",
+      "key_or_position": "Bao gồm sáng tác gốc, chuyển soạn đa phong cách hoặc thu âm tuyển tập biểu diễn đạt chuẩn phát hành thương mại",
+      "hs_before_ht_protocol": "Áp dụng quy trình Reverse Production Pipeline: Định chuẩn Master Sound -> Mixing & Cân bằng tần số -> Tracking sạch từng track -> Pre-production & Soạn thảo tổng phổ hoàn chỉnh.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Giai đoạn 3: Mastering, Nghiệm thu Thương mại & Phát hành Chính thức",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Kiểm tra bản Master trên tối thiểu 3 hệ thống nghe (loa kiểm âm phòng thu, tai nghe cao cấp, loa điện thoại/xe hơi) để đảm bảo độ trong trẻo, không bị vỡ tiếng (clipping) và đạt độ đồng nhất âm lượng toàn album trước khi xuất bản.",
+          "common_traps_and_fixes": "Bẫy 1 (Đẩy âm lượng Mastering quá to nén chặt khiến tiếng piano mất hết sắc thái p–f tự nhiên): Cách sửa: Giữ dải động (Dynamic Range) thoáng đạt phù hợp với nhạc cụ acoustic/piano thay vì nén ép quá mức."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Giai đoạn 2: Studio Tracking Hoàn chỉnh & Editing Tinh xảo",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Thu âm liên tiếp từng bài đạt chất lượng biểu diễn tự nhiên nhất (ưu tiên chọn những take liền mạch giàu cảm xúc thay vì cắt dán từng ô nhịp rời rạc làm mất hồn âm nhạc). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Lạm dụng chỉnh sửa máy móc lượng tử hóa nhịp — quantize — khiến bản thu piano mất hết hơi thở rubato con người): Cách sửa: Thu âm trực tiếp không chỉnh quantize cứng, giữ nguyên sự co giãn tinh tế của nghệ sĩ."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Giai đoạn 1: Pre-Production, Hòa âm & Diễn tập Sạch",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Hoàn thiện phần tập luyện ngón và cấu trúc toàn bộ các track trên đàn thật đạt chuẩn 95/100 TRƯỚC KHI bước vào phòng thu để tiết kiệm thời gian và đạt âm sắc đẹp nhất ngay từ nguồn. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Kỳ vọng kỹ thuật phòng thu sẽ 'chữa lỗi' cho phần đánh thô chưa sạch từ đầu): Cách sửa: Tuân thủ nguyên tắc 'Garbage in, garbage out' — giải quyết 100% vấn đề Voicing, pedal và nhịp độ trên phím đàn trước ngày vào phòng thu."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Vào phòng thu khi ngón tay và pedal chưa sạch rồi trông chờ chỉnh sửa hậu kỳ: khắc phục bằng tập hoàn thiện 95/100 trước ngày thu.",
+        "Lạm dụng quantize/nén âm làm mất độ động tự nhiên của piano: khắc phục bằng thu liền mạch và giữ Dynamic Range thoáng.",
+        "Thiếu thống nhất âm sắc giữa các bài trong cùng một Album: khắc phục bằng kiểm tra tham chiếu Mastering trên nhiều thiết bị."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tổng phổ Biểu diễn & Tài liệu Đối chiếu Master (Final Score Audit & Commercial Master Checklist)",
+    "level_note": "Rà soát chi tiết cấp độ chuyên gia đối chiếu văn bản gốc với sản phẩm công diễn/album cuối cùng.",
+    "daily_protocol": "Trong giai đoạn chuẩn bị Capstone, mỗi ngày dành 10 phút đọc đối chiếu tổng phổ hoặc nghe kiểm tra chi tiết từng track để phát hiện các sai lệch tinh vi về âm sắc và cấu trúc.",
+    "target_metrics": {
+      "bpm": "Đúng chuẩn tốc độ biểu diễn từng tác phẩm",
+      "max_errors": "<= 1 lỗi nhỏ/tác phẩm; 0 lỗi cấu trúc",
+      "reading_speed_limit": "Kiểm định chuẩn xác 100% bản thu và tổng phổ"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-108",
+            "task": "Thực hiện Checklist tư thế 30 giây. Khởi động chiến lược tuần Capstone (Phương án A: Độc tấu 60 phút công khai; hoặc Phương án B: Phát hành Album/Dự án âm nhạc): thực hành bài làm ấm khớp vai, Xoay Cẳng tay không tải 3 phút và kiểm tra tất cả các điểm khởi đầu của 4-6 tác phẩm/track trong Đồ án ở 68-108 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Rà soát bản đồ tổng thể của Đồ án M24 (Phương án A: Sơ đồ 60 phút gồm thứ tự các tác phẩm, giọng điệu và toàn bộ Điểm neo phục hồi; Phương án B: Bản tổng phổ/Session sheet của toàn bộ danh sách track trong Album/Dự án)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập trung Nửa 1 của Đồ án Tốt nghiệp M24 (30 phút đầu của buổi Độc tấu 60 phút HOẶC các track chủ chốt 1-3 của Album/Dự án). Áp dụng Reverse Chunking cho các đoạn chuyển giao và cao trào cuối mỗi tác phẩm/track: rà sạch bằng HS chậm 75% (3x đúng) rồi ghép HT đạt chuẩn biểu diễn/phòng thu."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Kiểm tra tính nhất quán âm học và mạch kể chuyện nghệ thuật (Program Arc / Album Sequencing) của Nửa 1: nghe lại bản thu để đánh giá mạch chuyển giữa các tác phẩm/track có tạo cảm giác liền lạc và dẫn dắt người nghe tự nhiên không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition kiểm tra ngẫu nhiên 6 Điểm neo phục hồi ở Nửa 2 của Đồ án M24 (đảm bảo không bị quên phần sau trong khi tập phần đầu)."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Luyện sức bền thể lực tập trung cho Nửa 2 Đồ án (nơi các tác phẩm nặng nhất như Liszt/Rachmaninoff/Beethoven hoặc các bản phối phức tạp nhất thường nằm cuối chương trình) ở 72-112 BPM theo Luật 3x (+5/-5 BPM), chú trọng thả vai ở mọi khoảng nghỉ. Nghỉ bắt buộc 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Mở bản nhạc gốc kiểm tra chéo 100% nốt, sắc thái và pedal của Nửa 2 Đồ án (hoặc kiểm tra ghi chú chỉnh sửa mix/master cho các track Nửa 2 của Album) để loại bỏ mọi sai sót tích tụ."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập trung Nửa 2 của Đồ án Tốt nghiệp M24 (30 phút cuối của buổi Độc tấu 60 phút HOẶC các track còn lại của Album/Dự án). Áp dụng Reverse Chunking tập từ tác phẩm/track cuối cùng ngược lên: tập HS những đoạn thể lực nặng nhất hoặc phức tạp nhất rồi ghép HT (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe đánh giá bản thu Nửa 2 Đồ án theo tiêu chuẩn hội đồng nghệ sĩ / tiêu chuẩn phát hành thương mại: kiểm tra sự tươi mới của âm sắc khi đã chơi liên tục gần 1 giờ (hoặc tính đồng nhất âm thanh xuyên suốt Album)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Spaced Repetition Mốc Ngày 3 cho các điểm nhạy cảm của Nửa 1 Đồ án từ Ngày 1."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-104",
+            "task": "Thực hành bài tập 'Kiểm soát Tâm lý & Nhịp tim cho Buổi diễn 60 phút / Phiên thu âm Master': chạy bước nhỏ 45 giây -> thở 4-6 -> thực hiện ngay quy trình hiệu chỉnh đàn lạ 5 phút + đánh sạch mở đầu của tác phẩm khó nhất ở 68-104 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Chuẩn bị phần Giới thiệu Chương trình (Program Notes / Artist Bio & Track Notes): đọc lại lời dẫn ngắn gọn, giàu chiều sâu nghệ thuật để giao lưu với khán giả công khai hoặc viết mô tả phát hành dự án."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy liên hoàn Phần 1 (30 phút liên tiếp thuộc lòng không dừng cho Phương án A, hoặc thu âm Master Take cho Track 1-3 của Phương án B) với sự hiện diện của khán giả thử nghiệm/cố vấn hoặc hệ thống máy quay/thu âm chuyên nghiệp. Dành vài phút cuối dùng Reverse Chunking ghi chú và sửa HS/HT chỗ nào chưa ưng ý."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thẩm định chi tiết bản thu Phần 1: kiểm tra độ cân bằng phòng thu/khán phòng, không có tạp âm pedal, các đoạn đối âm rõ nét và các cao trào đạt đúng biên độ cảm xúc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập toàn bộ các Điểm neo chuyển tiếp giữa Phần 1 và Phần 2 (khoảng nghỉ giải lao 5-10 phút giữa buổi độc tấu hoặc khoảng lặng giữa các track Album)."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Khởi động nhẹ nhàng duy trì sự linh hoạt cổ tay và đầu ngón cho Phần 2 của buổi chạy thử lớn ở 72-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thầm (Mental Practice) toàn bộ Điểm neo của Phần 2 Đồ án và kiểm tra lại mọi thông số kỹ thuật sân khấu / phòng thu."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy liên hoàn Phần 2 (30 phút cuối của buổi Độc tấu 60 phút không dừng cho Phương án A, hoặc thu âm Master Take các track còn lại của Phương án B). Sau khi hoàn tất, dùng Reverse Chunking sửa chậm HS rồi HT bất kỳ đoạn nào bị sụt thể lực."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thẩm định chi tiết bản thu Phần 2 và ghép nghe đối chiếu giữa Phần 1 với Phần 2 để bảo đảm toàn bộ Đồ án 60 phút / Album đạt một đường dây nghệ thuật thống nhất từ đầu đến cuối."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho những chỗ vừa chỉnh sửa của Phần 1."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-100",
+            "task": "Tập 'Bảo dưỡng Chậm Sâu' (Deep Slow Polishing ở 70% tốc độ) cho các đoạn đòi hỏi độ chính xác tuyệt đối của Đồ án ở 64-100 BPM theo Luật 3x (+5/-5 BPM), tập trung nghe độ ngân của từng nốt và giữ cổ tay hoàn toàn thư giãn."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Rà soát lại lần cuối toàn bộ hồ sơ Đồ án M24 (bản nhạc dự phòng, danh sách tiết mục in ấn, kịch bản ánh sáng/âm thanh cho buổi công diễn HOẶC file xuất chuẩn WAV/24-bit, metadata, kế hoạch phát hành cho Album)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Đánh bóng các tiết mục Encore (tác phẩm ngắn tặng thêm sau buổi độc tấu công khai) hoặc Bonus/Intro Track cho Album, cùng việc rà lại các đoạn kết bài quan trọng nhất bằng Reverse Chunking (HS rồi HT, 3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe kiểm tra bản thu cuối (Pre-Release / Pre-Recital Master Listening Check) trên ít nhất 2 hệ thống loa/tai nghe khác nhau (hoặc tại vị trí ghế khán giả cuối phòng) để chắc chắn tiếng đàn rõ và đẹp ở mọi vị trí."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition cho toàn bộ các điểm khởi đầu và kết thúc của mọi tác phẩm trong Đồ án."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-92",
+            "task": "Ngày giữ sức trước sự kiện Chính thức GATE_5: chỉ khởi động nhẹ nhàng Trọng lượng Cánh tay, Xoay Cẳng tay và đánh lướt êm 20% biên độ lực ở 60-92 BPM theo Luật 3x (+5/-5 BPM) để đôi tay đạt trạng thái sung sức nhất."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lướt nhẹ toàn bộ sơ đồ cấu trúc và lời dẫn chương trình / thông cáo phát hành dự án (không nhồi nhét đọc nốt gây rối trí)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hiệu chỉnh Âm học Tại chỗ 15 phút trên cây đàn sân khấu chính thức (nếu biểu diễn công khai) HOẶC kiểm tra phiên bản phát hành cuối cùng (Final Master Check); dùng 10 phút còn lại tập chậm nhẹ bằng Reverse Chunking (HS rồi HT) đúng 2-3 đoạn mở đầu và chuyển tiếp để tạo cảm giác tự tin tuyệt đối."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Lắng nghe độ vang của khán phòng chính thức (hoặc kiểm tra bản master cuối trên hệ thống âm thanh chuẩn) để chốt phương án đạp pedal tối ưu."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Thư giãn toàn thân 5 phút, kiểm tra trang phục/thiết bị và nghỉ ngơi đầy đủ trước ngày nghiệm thu GATE_5."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-96",
+            "task": "Khởi động ngắn gọn 10 phút trước giờ G của GATE_5: Checklist tư thế 30 giây, hít thở sâu điều hòa nhịp tim 4-6, đánh ấm ngón nhẹ nhàng ở 64-96 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Tĩnh tâm nghe thầm trong đầu 4 ô mở đầu của tiết mục đầu tiên (hoặc rà soát checklist xuất bản trước khi nhấn nút phát hành dự án)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "THỰC HIỆN ĐỒ ÁN TỐT NGHIỆP M24 & NGHIỆM THU GATE_5 (lưu ý mở rộng thời lượng buổi lễ thành 60 phút liên tục cho Buổi Độc tấu Công khai trọn vẹn — Phương án A, hoặc buổi Công bố & Phát hành chính thức Album/Dự án âm nhạc chuyên nghiệp — Phương án B): trình diễn trọn vẹn với bản sắc nghệ thuật vững vàng trước hội đồng nghệ sĩ/giảng viên hoặc khán giả/khách hàng thực tế; ghi nhận góp ý để tinh chỉnh bằng Reverse Chunking HS/HT cho chặng đường nghề nghiệp sau tốt nghiệp."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tiếp nhận đánh giá chuyên môn từ hội đồng nghệ sĩ/giảng viên (cho Buổi Độc tấu 60 phút) HOẶC tổng hợp phản hồi nghiệm thu thương mại/chuyên môn thực tế (cho Album/Dự án phát hành)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Hoàn tất chứng nhận tốt nghiệp GATE_5 (Zero-to-Pro Piano Graduate) và đưa toàn bộ chương trình Đồ án M24 vào Kho Bảo trì Repertoire Vault để tiếp tục biểu diễn suốt đời."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động bảo toàn thể lực & kiểm tra nhanh 2 điểm đầu tác phẩm trong Đồ án M24 (64-104 BPM).",
+        "READ": "5 phút: Kiểm tra memory drift trên bản nhạc hoặc rà soát session/kịch bản dự án.",
+        "REP": "15 phút: Áp dụng Reverse Chunking bảo trì từng cụm cao trào và chuyển đoạn của chương trình 60 phút / các track Album (8 phút HS + 7 phút HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 kiểm tra Program Arc / Track Sequencing; Ngày 2, 4, 6 nghe lại bản thu đánh giá chất lượng sân khấu/master."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Làm ấm tay & thở 4-6 trước buổi nghiệm thu GATE_5.",
+        "READ": "5 phút: Rà soát checklist chương trình / phát hành.",
+        "REP": "10 phút: Trích đoạn kiểm tra cuối (sau đó mở rộng đủ 60 phút cho buổi độc tấu công khai hoặc phát hành dự án chính thức GATE_5).",
+        "THEORY_EAR": "5 phút: Tổng hợp nhận xét từ hội đồng hoặc phản hồi nghiệm thu thực tế.",
+        "REVIEW": "5 phút: Lưu trữ hồ sơ tốt nghiệp và cập nhật Repertoire Vault."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Bài tập làm ấm hòa nhạc, bài kiểm soát tâm lý dưới nhịp tim cao và thử đàn nhanh 10 phút (64-112 BPM) + 2 phút thả lỏng.",
+        "READ": "10 phút: Đối chiếu bản nhạc gốc toàn chương trình 60 phút / Session sheet Album để triệt tiêu mọi lỗi nhớ sai.",
+        "REP": "40 phút: Chạy liên hoàn toàn bộ Nửa 1 hoặc Nửa 2 (30 phút không dừng) + 10 phút Reverse Chunking HS/HT dọn sạch các điểm yếu lộ ra trong lúc chạy dài, nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Nghe thẩm định chất lượng bản thu trên nhiều loa/không gian và chuẩn bị phần thuyết minh Program Notes.",
+        "REVIEW": "10 phút: Kiểm tra ngẫu nhiên mọi Điểm neo phục hồi của toàn bộ 60 phút chương trình trong Repertoire Vault."
+      }
+    }
+  },
+  "stage_5_execution_notes": {
+    "pro_biomechanics_and_sustainability": [
+      "Ở Giai đoạn 5 (M20-M24), cường độ cơ học của Liszt Transcendental Etudes và Rachmaninoff Etudes-Tableaux/Preludes rất lớn. Tuyệt đối không dùng lực cổ tay khóa cứng để đánh hợp âm dày; phải huy động Trọng lượng Cánh tay kết hợp lực đẩy vững từ cơ lưng trên (latissimus/core) và giải phóng cơ tức thì ngay sau khi phím chạm đáy.",
+      "Với M20, bắt buộc giữ quy tắc nghỉ 2 phút sau mỗi 10 phút tập đoạn kỹ thuật cường độ cao; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì ở cẳng tay.",
+      "Với M21 (Hòa tấu / Chuyển soạn), rèn kỹ năng vừa chơi vừa ngẩng mắt nhìn điểm vào bè của đối tác (hoặc nghe track nền khi thu âm/chuyển soạn) mà không bị khựng tay.",
+      "Với M22 (Heinrich Neuhaus – The Art of Piano Playing), tập trung điều chỉnh tốc độ hạ phím (key-descent speed) và độ sâu pedal để tạo ra tiếng đàn 'hát' (singing tone) trên mọi loại đàn lạ.",
+      "Với M23-M24, phân bổ thời gian luyện tập như một nghệ sĩ/chuyên gia thực thụ: cân bằng giữa chuẩn bị chương trình 60 phút (hoặc dự án album) với bảo trì sức khỏe cơ xương khớp dài hạn."
+    ],
+    "spaced_repetition_vault_flow": "Toàn bộ kho tác phẩm trọng điểm từ GATE_0 đến GATE_4 được quản lý tập trung trong Repertoire Vault với chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30, đồng thời nạp toàn bộ danh mục 60 phút của M20-M24 để duy trì trạng thái sẵn sàng biểu diễn bất kỳ lúc nào."
+  },
+  "glossary_first_use_vietnamese": {
+    "Concert Virtuosity (Kỹ thuật Hòa nhạc Đỉnh cao)": "Năng lực xử lý các bài toán cơ học khắc nghiệt nhất của Liszt và Rachmaninoff (hợp âm dày nhiều tầng, quãng nhảy cực rộng, chuỗi liên ba/liên sáu tốc độ cao) gắn liền với biểu đạt cảm xúc mãnh liệt mà vẫn an toàn tuyệt đối cho gân khớp.",
+    "Orchestral Reduction (Tổng phổ rút gọn Dàn nhạc)": "Bản chuyển soạn phần đệm của cả dàn nhạc giao hưởng lên 2 khuông đàn piano để nghệ sĩ đọc hiểu đường dây nhạc cụ và tập hòa tấu Concerto.",
+    "Ensemble Cueing (Bắt tín hiệu Hòa tấu)": "Kỹ năng giao tiếp bằng hơi thở, chuyển động vai/đầu nhẹ và lắng nghe chéo để khớp nhịp chính xác với dàn nhạc dây, nhạc cụ độc tấu khác hoặc nhạc trưởng.",
+    "Acoustic Calibration (Hiệu chỉnh Âm học Tại chỗ)": "Quy trình thử đàn 10–15 phút trên một cây đàn cơ/hòa nhạc hoàn toàn lạ để đánh giá độ nặng búa (action weight), độ nảy phím, độ sâu của pedal và độ vang dội âm học (reverberation) của khán phòng.",
+    "Overtones / Acoustic Resonance (Hòa âm bội / Cộng hưởng Âm học)": "Những tầng âm sắc tinh tế ngân vang tự nhiên của dây đàn theo nguyên lý Heinrich Neuhaus – The Art of Piano Playing giúp tiếng đàn có chiều sâu và độ ngân như giọng hát.",
+    "Interpretive Signature (Bản sắc Nghệ thuật Cá nhân)": "Cách xử lý nhịp thở, phân tầng âm thanh và màu sắc riêng biệt nhưng vẫn tôn trọng tuyệt đối văn bản của tác giả.",
+    "Diagnostic Pedagogy (Sư phạm Chẩn đoán Cơ học)": "Kỹ năng quan sát nhanh tư thế vai, cổ tay, góc khuỷu tay và lắng nghe âm sắc của học viên để chỉ ra gốc rễ lỗi kỹ thuật thay vì sửa lỗi ngọn.",
+    "Capstone Project (Đồ án Tốt nghiệp Chuyên nghiệp)": "Dự án nghệ thuật quy mô lớn cuối khóa (một buổi độc tấu công khai 60 phút hoặc một album/dự án âm nhạc phát hành đạt chuẩn thương mại) do hội đồng nghệ sĩ hoặc thị trường nghiệm thu."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Hoàn thành Đồ án Tốt nghiệp Capstone M24",
+      "threshold": "Thực hiện trọn vẹn buổi Độc tấu Công khai 60 phút từ trí nhớ (Lựa chọn A) HOẶC hoàn thiện và phát hành công khai Album/Dự án Âm nhạc chuyên nghiệp (Lựa chọn B)."
+    },
+    {
+      "metric": "Nghiệm thu Chuyên môn / Thương mại (GATE_5)",
+      "threshold": "Đạt đánh giá chuyên môn ĐẠT (Pass/Distinction) từ Hội đồng nghệ sĩ/giảng viên cho buổi công diễn 60 phút HOẶC nghiệm thu thương mại thực tế đạt chuẩn phát hành."
+    },
+    {
+      "metric": "Di sản Cơ học An toàn",
+      "threshold": "Hoàn tất toàn bộ lộ trình Zero-to-Pro (M01–M24) với đôi tay hoàn toàn khỏe mạnh, không chấn thương."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 6 (Liszt/Rachmaninoff an toàn cơ học M20; Concerto/Chamber & chuyển soạn đa phong cách M21; triết lý âm thanh Neuhaus & hiệu chuẩn đại dương cầm M22; 3 nhánh nghề nghiệp M23; Capstone 60 phút / Album M24)."
+  }
+}

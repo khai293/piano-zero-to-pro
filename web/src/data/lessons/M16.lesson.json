@@ -1,0 +1,583 @@
+{
+  "module_id": "M16",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn bước vào Giai đoạn 4 — Kỹ thuật Siêu việt! Ở chặng này, mình sẽ cùng bạn chinh phục quãng tám cổ tay dẻo, quãng đôi liền tiếng, bước nhảy rộng và những bản Etude bước đệm tuyệt đẹp của Chopin và Czerny Op. 740 một cách an toàn tuyệt đối cho đôi tay.",
+  "estimated_minutes": 90,
+  "lessons": [
+    {
+      "lesson_id": "M16_L01",
+      "week": 1,
+      "title": "Quãng tám Cổ tay Dẻo & Bước nhảy Rộng An toàn",
+      "goal": "Làm chủ kỹ thuật bật cổ tay đàn hồi (Wrist Octaves) không khóa khớp và quy tắc Bay nhanh – Hạ cánh nhẹ cho các bước nhảy rộng.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M16_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ mở khóa kỹ thuật Quãng tám Cổ tay Dẻo (Wrist Octaves — đánh chuỗi quãng 8 liên tiếp bằng độ nảy đàn hồi từ cổ tay mềm) và Bước nhảy rộng (Wide Leaps) từ sách Alfred Cortot Chương IV–V và Czerny Op. 740. Bí quyết lớn nhất là tuyệt đối không khóa cứng cổ tay thành 'càng cua'!",
+          "illustration": "stage-4"
+        },
+        {
+          "id": "M16_L01_S02",
+          "type": "posture_check",
+          "text": "Trước khi chạm phím tốc độ cao của Giai đoạn 4, mình cùng kiểm tra 30 giây tư thế chống chấn thương nhé:",
+          "checks": [
+            "Thả rơi hai vai hoàn toàn, không nhún vai khi tay mở rộng quãng tám.",
+            "Cổ tay giữ mềm dẻo như lò xo, buông xả lực ngay sau khi chạm đáy phím.",
+            "Chuẩn bị đồng hồ nghỉ bắt buộc 2 phút sau mỗi 10 phút tập quãng tám/nhảy rộng; dừng ngay nếu thấy đau nhói hoặc tê bì."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M16_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Để chạy quãng tám an toàn, bạn dùng Luật Trọng lượng Cánh tay (Arm Weight — thả sức nặng tự nhiên của cả cánh tay xuống phím) cho quãng tám đầu tiên trong cụm 4 nốt, rồi để cổ tay nảy nhẹ cho 3 nốt sau. Khoảnh khắc rời phím giữa không trung, hãy hơi thu bàn tay vào 10% để gân mu bàn tay được thở. Đặc biệt, trên phím đen (như Eb, Ab, Bb), hãy dùng ngón 1–4 thay cho 1–5 để giữ cổ tay thẳng!",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M16_L01_S04",
+          "type": "show_keys",
+          "text": "Bạn quan sát thế ngón luân phiên chuẩn trên phím trắng (1–5) và phím đen (1–4) qua mẫu quãng tám rải chậm sau:",
+          "keys": ["C4", "C5", "D4", "D5", "Eb4", "Eb5", "F4", "F5"],
+          "fingers": [1, 5, 1, 5, 1, 4, 1, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M16_L01_S05",
+          "type": "listen_demo",
+          "text": "Hãy nghe mẫu nhịp xung lực 4 nốt (Impulse Grouping — gom 4 nốt vào một nhịp thở cánh tay rồi dừng thả lỏng trên nốt thứ 5) để cảm nhận độ bật nhẹ:",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "E4", "beats": 2, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M16_L01_S06",
+          "type": "play_notes",
+          "text": "Mình cùng thử nhé! Bạn đánh chậm mẫu quãng tám rải lên đi qua phím đen Eb (nhớ dùng ngón 1–4 trên Eb để cổ tay không bị vặn) và thả mềm cổ tay sau mỗi cặp:",
+          "expected": ["C4", "C5", "D4", "D5", "Eb4", "Eb5", "F4", "F5"],
+          "hand": "R",
+          "fingers": [1, 5, 1, 5, 1, 4, 1, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý nốt thứ 5–6 là phím đen Eb4 và Eb5, đặt ngón 1–4 thật gọn rồi buông thả cổ tay nhẹ nhàng nhé.",
+          "praise": "Rất mượt! Bạn chuyển từ 1–5 sang 1–4 trên phím đen rất thẳng cổ tay."
+        },
+        {
+          "id": "M16_L01_S07",
+          "type": "say",
+          "mood": "demo",
+          "text": "Bây giờ sang kỹ thuật Bước nhảy rộng (Wide Leaps) trong Czerny Op. 740 và Cortot Chương IV: áp dụng quy tắc 'Nhắm trước khi rơi' (Aim-Before-Drop). Cánh tay bay thật nhanh theo đường vòng cung thấp sát mặt phím tới hợp âm đích, chạm hờ mặt phím một tích tắc để định vị rồi mới thả Arm Weight xuống!",
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M16_L01_S08",
+          "type": "play_chord",
+          "text": "Hãy thử cú hạ cánh Aim-Before-Drop lên hợp âm Đô trưởng (C–E–G): chạm hờ định vị cả 3 phím rồi thả trọng lượng rơi êm cùng một lúc:",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bạn bấm đồng thời 3 nốt C, E, G nhé — nhớ kiểm tra cổ tay mềm sau khi thả trọng lượng.",
+          "praise": "Chuẩn xác! Tiếng hợp âm rơi gọn và đầy đặn, không hề bị đập cứng."
+        },
+        {
+          "id": "M16_L01_S09",
+          "type": "rhythm_tap",
+          "text": "Hãy gõ nhịp bài tập xung lực Cortot: 4 nốt đều nhanh (mỗi nốt 0.5 phách) rồi dừng xả cơ hoàn toàn 2 phách trên nốt thứ 5:",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 2],
+          "bpm": 72,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M16_L01_S10",
+          "type": "quiz",
+          "question": "Khi chạy chuỗi quãng tám liên tiếp có đi qua các phím đen (như Gb, Ab, Bb), cách xử lý thế ngón và nghỉ ngơi nào là an toàn nhất?",
+          "options": [
+            "Giữ cứng ngón 1–5 thành hình càng cua suốt cả đoạn và tập liên tục 30 phút không nghỉ",
+            "Luân phiên dùng ngón 1–4 trên phím đen, thu nhẹ bàn tay giữa không trung và nghỉ bắt buộc 2 phút sau mỗi 10 phút",
+            "Nhấc cổ tay thật cao rồi đập mạnh thẳng từ trên xuống"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Dùng 1–4 trên phím đen giúp cổ tay thẳng trục, thu nhẹ tay 10% giúp gân được nghỉ tức thì, và nghỉ 2 phút mỗi 10 phút là lá chắn chống viêm gân."
+        },
+        {
+          "id": "M16_L01_S11",
+          "type": "timer_practice",
+          "text": "Bây giờ bạn mở Cortot Chương IV–V và bài Czerny Op. 740 về Wrist Octaves & Wide Leaps. Chia cụm 2–4 ô nhịp theo Luật Reverse Chunking (tập ngược từ cuối bài lên) và tập riêng từng tay (HS) trước khi ghép hai tay (HT).",
+          "minutes": 15,
+          "bpmStart": 64,
+          "bpmTarget": 108,
+          "reminder": "Áp dụng Luật Metronome 3x: chỉ tăng +5 BPM khi đánh đúng và thả lỏng 3 lần liên tiếp; vấp 2 lần lùi ngay -5 BPM. BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập!"
+        },
+        {
+          "id": "M16_L01_S12",
+          "type": "reflect",
+          "prompt": "Sau 15 phút tập với đồng hồ nghỉ 10 phút/2 phút, cổ tay và bả vai bạn có giữ được cảm giác mềm dẻo khi chuyển sang quãng tám phím đen 1–4 và cú đáp Aim-Before-Drop không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M16_L02",
+      "week": 6,
+      "title": "Quãng 3 Đôi & Quãng 6 Đôi Liền tiếng (Cortot Ch. III)",
+      "goal": "Tạo ảo giác hai bè quãng đôi mượt mà không căng cơ bằng kỹ thuật ưu tiên legato bè trên và Xoay cẳng tay Taubman.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M16_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn trở lại! Tuần 6–10 mình sẽ chinh phục Quãng 3 đôi và Quãng 6 đôi liền tiếng (Legato Double Thirds/Sixths — đánh hai nốt song song liên tục ở một bàn tay) từ Cortot Chương III và Czerny Op. 740. Đừng cố ép cả hai bè cùng nối dính máy móc vì sẽ gây căng cứng bàn tay ngay lập tức!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M16_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế bàn tay trước khi tập quãng đôi:",
+          "checks": [
+            "Cẳng tay hơi nghiêng nhẹ sang phía bè trên (ngón 3–4–5) theo Luật Xoay Cẳng tay (Forearm Rotation).",
+            "Ngón dưới (1–2) thả nhẹ tự do, được phép nhấc sớm nửa phần nhịp để giải phóng lòng bàn tay.",
+            "Hẹn giờ nghỉ 2 phút sau mỗi 10 phút tập quãng đôi."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M16_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí quyết của Cortot cho quãng 3 đôi (như cặp C–E, D–F, E–G, F–A) là: đôi tai con người nghe giai điệu theo nốt cao nhất (bè Soprano). Vì vậy bạn chỉ cần nối liền tiếng (legato) thật mượt cho bè trên bằng ngón 3–4–5, còn bè dưới bằng ngón 1–2 chạm nhẹ như 'nốt ma' (ghosting) và chuyển nhanh mà không gồng.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M16_L02_S04",
+          "type": "show_staff",
+          "text": "Nhìn đường giai điệu bè trên (E4–F4–G4–A4) trong chuỗi quãng 3 đôi Đô trưởng — đây chính là sợi chỉ hát liền tiếng mà tai bạn cần ưu tiên lắng nghe:",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "E4", "duration": "q", "finger": 3 },
+            { "pitch": "F4", "duration": "q", "finger": 4 },
+            { "pitch": "G4", "duration": "q", "finger": 5 },
+            { "pitch": "A4", "duration": "q", "finger": 4 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M16_L02_S05",
+          "type": "show_keys",
+          "text": "Thử đặt thế ngón chuẩn cho 3 cặp quãng 3 đôi đầu tiên của Đô trưởng: C4–E4 (1–3), D4–F4 (2–4), E4–G4 (3–5).",
+          "keys": ["C4", "E4", "D4", "F4", "E4", "G4"],
+          "fingers": [1, 3, 2, 4, 3, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M16_L02_S06",
+          "type": "listen_demo",
+          "text": "Nghe mẫu tách bè để kiểm tra độ mượt bè trên (E4–F4–G4–A4) trước khi ghép hai nốt đồng thời:",
+          "sequence": [
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "A4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "F4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 2, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M16_L02_S07",
+          "type": "play_notes",
+          "text": "Bạn chơi riêng đường bè trên thật nối liền tiếng (legato) nào — tưởng tượng trọng lượng cánh tay dồn nhẹ về phía cạnh ngoài bàn tay (ngón 3–4–5):",
+          "expected": ["E4", "F4", "G4", "A4", "G4", "F4", "E4"],
+          "hand": "R",
+          "fingers": [3, 4, 5, 4, 5, 4, 3],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý luồn nhẹ từ ngón 5 xuống 4 ở A4 (xoay nhẹ cổ tay để ngón 4 lướt qua êm ái nhé).",
+          "praise": "Tuyệt vời! Đường bè trên hát cực kỳ mượt mà, không hề có khoảng hở."
+        },
+        {
+          "id": "M16_L02_S08",
+          "type": "play_chord",
+          "text": "Bây giờ kiểm tra độ rơi đồng thời (không bị 'tạch-tạch' lệch hai nốt) trên cặp quãng 3 đôi D–F và hợp âm chuyển tiếp G7 (G–B–D–F):",
+          "expectedPitchClasses": ["G", "B", "D", "F"],
+          "hintOnFail": "Bạn bấm đủ 4 nốt G, B, D, F — tập trung nghe tất cả các nốt chạm đáy phím cùng một tích tắc.",
+          "praise": "Sạch và đồng thanh lắm! Không hề bị rải lệch giữa các ngón."
+        },
+        {
+          "id": "M16_L02_S09",
+          "type": "rhythm_tap",
+          "text": "Tập biến tấu tiết tấu Cortot (Dài–Ngắn) ở 66 BPM để phát hiện cặp ngón yếu trong chuỗi quãng 3 đôi:",
+          "pattern": [0.75, 0.25, 0.75, 0.25, 0.75, 0.25, 1],
+          "bpm": 66,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M16_L02_S10",
+          "type": "quiz",
+          "question": "Tại sao khi chơi chuỗi Quãng 3 đôi hoặc Quãng 6 đôi liền tiếng, ta lại ưu tiên nối legato hoàn toàn ở bè trên mà không ép cả hai bè?",
+          "options": [
+            "Vì bè dưới không quan trọng trong hòa âm",
+            "Vì tai người nghe định hướng giai điệu theo đường cao nhất, và nhấc nhẹ bè dưới giúp giải phóng lòng bàn tay khỏi căng cơ",
+            "Vì ngón cái và ngón trỏ không đánh được legato"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đúng rồi! Bè trên hát liền mạch sẽ tạo cảm giác cả hai bè cùng legato, trong khi việc buông nhẹ bè dưới giúp bàn tay hoàn toàn thư giãn."
+        },
+        {
+          "id": "M16_L02_S11",
+          "type": "timer_practice",
+          "text": "Thực hành Cortot Chương III (Double Notes) và 1 bài Czerny Op. 740 về quãng đôi: tập tách riêng bè trên (3–4–5) -> tách bè dưới -> bấm chập kiểm tra rơi đồng thời (56 BPM) -> ghép đều theo Reverse Chunking.",
+          "minutes": 15,
+          "bpmStart": 64,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng HS trước HT và Luật 3x (+5 BPM sau 3 lần đúng liên tiếp, vấp 2 lần lùi -5 BPM). Bắt buộc nghỉ 2 phút sau 10 phút tập!"
+        },
+        {
+          "id": "M16_L02_S12",
+          "type": "reflect",
+          "prompt": "Khi nghe lại đoạn thu âm nhỏ của bạn, bè trên của quãng 3 đôi/quãng 6 đôi đã nổi hơn bè dưới khoảng 20–30% và rơi đồng thời chưa bị rải lệch chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M16_L03",
+      "week": 11,
+      "title": "Chopin Op. 10 No. 3 — Voicing 2 Tầng & Đoạn B Kịch tính",
+      "goal": "Làm chủ Voicing 2 tầng trong cùng bàn tay phải ở giọng Mi trưởng và giải quyết đoạn cao trào nhảy quãng 6 đôi / giảm 7.",
+      "illustration": "romantic-expression",
+      "steps": [
+        {
+          "id": "M16_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 11–15 mình bước vào kiệt tác Chopin Etude Op. 10 No. 3 ('Tristesse') ở giọng Mi trưởng (E Major — 4 dấu thăng: F#, C#, G#, D#). Bài này có hai thử thách lớn: hát giai điệu ngọt ngào bằng ngón 4–5 trên nền móc kép ngón 1–2 ở đoạn A, và bùng nổ quãng 6 đôi + hợp âm giảm 7 nhảy chéo ở đoạn giữa (con bravura — ô 38–54).",
+          "illustration": "romantic-expression"
+        },
+        {
+          "id": "M16_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế trước khi bước vào Op. 10 No. 3:",
+          "checks": [
+            "Vai hạ thấp hoàn toàn, truyền trọng lượng Arm Weight vào cạnh ngoài bàn tay (ngón 4–5) chứ không gồng cổ tay.",
+            "Các ngón 1–2 giữ nhẹ sát mặt phím khi đánh phần đệm móc kép.",
+            "Nhớ quy tắc nghỉ 2 phút sau mỗi 10 phút tập đoạn nhảy chéo ô 38–54."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M16_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Để tách 2 tầng âm thanh trong cùng một bàn tay phải (Voicing 2 tầng — làm nổi giai điệu chính trên nền đệm chung bàn tay), mẹo hiệu quả nhất là bài tập 'Đánh ma' (Ghosting): ngón 4–5 đánh vang sâu ở mức f, còn ngón 1–2 chỉ chạm mặt phím không phát tiếng trong 3 lượt trước khi cho kêu cực êm pp.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M16_L03_S04",
+          "type": "show_keys",
+          "text": "Trước hết, mình làm nóng tay và tai trên thang âm Mi trưởng (4 dấu thăng: F#, C#, G#, D#) thật tròn tiếng:",
+          "keys": ["E4", "F#4", "G#4", "A4", "B4", "C#5", "D#5", "E5"],
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M16_L03_S05",
+          "type": "play_notes",
+          "text": "Bạn chạy chậm thang âm Mi trưởng 1 quãng tám bằng ngón 1–2–3–1–2–3–4–5, chú ý luồn ngón cái dưới ngón 3 sang A4 thật êm không giật cổ tay:",
+          "expected": ["E4", "F#4", "G#4", "A4", "B4", "C#5", "D#5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Kiểm tra đủ 4 dấu thăng F#, C#, G#, D# và chuẩn bị ngón cái sớm dưới lòng bàn tay khi tới G#4 nhé.",
+          "praise": "Rất sáng và đều tiếng! Đôi tay đã định vị rất tốt trên bản đồ 4 dấu thăng của Mi trưởng."
+        },
+        {
+          "id": "M16_L03_S06",
+          "type": "listen_demo",
+          "text": "Bây giờ nghe câu mô-típ hát bè trên bằng ngón 4–5 ở vùng Mi trưởng để cảm nhận đường truyền trọng lượng mượt mà giữa các ngón ngoài:",
+          "sequence": [
+            { "pitch": "G#4", "beats": 1.5, "finger": 4, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "B4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "C#5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "B4", "beats": 2, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 56
+        },
+        {
+          "id": "M16_L03_S07",
+          "type": "say",
+          "mood": "caution",
+          "text": "Sang đoạn giữa kịch tính (ô 38–54), Chopin dùng chuỗi hợp âm bảy giảm (Diminished 7th — 4 nốt xếp chồng toàn quãng 3 thứ tạo độ căng kịch tính cực cao) nhảy chéo liên tục giữa hai tay. Hãy tập 'Blocking' (bấm chập thành hợp âm khối) kết hợp Aim-Before-Drop trước khi tách đánh nhanh!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M16_L03_S08",
+          "type": "play_chord",
+          "text": "Hãy bấm khối hợp âm G#dim7 (G#–B–D–F) — một trong những màu sắc căng thẳng đặc trưng của đoạn cao trào Op. 10 No. 3:",
+          "expectedPitchClasses": ["G#", "B", "D", "F"],
+          "hintOnFail": "Bạn kiểm tra lại 4 nốt tạo thành các quãng 3 thứ chồng nhau: G#, B, D, và F nhé.",
+          "praise": "Tuyệt đối chuẩn xác! Nghe rõ độ căng kịch tính đặc trưng của hợp âm giảm 7 rồi đấy."
+        },
+        {
+          "id": "M16_L03_S09",
+          "type": "quiz",
+          "question": "Ở đoạn A trữ tình của Chopin Op. 10 No. 3, nếu tiếng đệm móc kép ở ngón 1–2 tay phải lấn át câu hát của ngón 4–5, cách sửa hiệu quả nhất là gì?",
+          "options": [
+            "Đánh mạnh hơn nữa bằng cách đập cả cổ tay xuống ngón 4–5",
+            "Tập riêng tay phải: ngón 4–5 chơi vang rõ (f) trong khi ngón 1–2 chỉ chạm phím ma không phát tiếng (ghosting) 3 lượt trước khi đánh pp",
+            "Giữ chặt pedal vang suốt 4 ô nhịp để che tiếng đệm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đúng! Tập ghosting giúp não và cơ tách biệt hoàn toàn hai tầng lực trong cùng một bàn tay."
+        },
+        {
+          "id": "M16_L03_S10",
+          "type": "timer_practice",
+          "text": "Mở Chopin Etude Op. 10 No. 3 (77 ô nhịp) và tập theo đúng thứ tự Reverse Chunking: Cụm C1 (ô 62–77 lắng đọng cuối bài) -> Cụm C2 (ô 38–54 đoạn B nhảy quãng 6 đôi & giảm 7) -> Cụm C3 (ô 1–37 đoạn A Voicing). Tập HS từng cụm trước khi ghép HT.",
+          "minutes": 20,
+          "bpmStart": 44,
+          "bpmTarget": 58,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Với đoạn B ô 38–54 (mục tiêu 48 -> 76 BPM), luôn dùng Aim-Before-Drop và nghỉ 2 phút sau mỗi 10 phút tập!"
+        },
+        {
+          "id": "M16_L03_S11",
+          "type": "reflect",
+          "prompt": "Bạn cảm nhận thế nào khi chuyển từ cao trào đoạn B (ô 54) qua hơi thở nhẹ ở ô 61 để bước vào đoạn tái hiện A' (ô 62)? Tay bạn có kịp xả hết lực căng không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M16_L04",
+      "week": 16,
+      "title": "Chopin Op. 25 No. 1 ('Aeolian Harp') — Rút gọn Hòa âm",
+      "goal": "Giải mã chùm 6 nốt dập dìu ở giọng La giáng trưởng bằng Rút gọn Hòa âm (Harmonic Reduction) và Xoay Cẳng tay không giãn căng ngón.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M16_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 16–20 mình khám phá Chopin Etude Op. 25 No. 1 ('Aeolian Harp' — Đàn hạc trong gió) ở giọng La giáng trưởng (Ab Major — 4 dấu giáng: Bb, Eb, Ab, Db). Đừng để hàng trăm nốt rải chùm 6 làm bạn choáng ngợp: theo Alfred Cortot, bên dưới làn sương đó chỉ là một chuỗi hợp âm 4 bè di chuyển rất chậm!",
+          "illustration": "romantic-expression"
+        },
+        {
+          "id": "M16_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra cơ học chống căng kẽ ngón trước khi tập sóng hợp âm rải rộng 10–11 bậc:",
+          "checks": [
+            "TUYỆT ĐỐI không giữ chặt phím cũ để cố kéo căng bàn tay bao trùm hợp âm rộng.",
+            "Dùng Xoay Cẳng tay (Forearm Rotation) vẽ vòng cung mềm đưa tay từ đáy sóng lên đỉnh ngón 5 rồi lướt về.",
+            "Nghỉ 2 phút sau mỗi 10 phút tập đoạn rải rộng."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M16_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Phương pháp Rút gọn Hòa âm (Harmonic Reduction) rất đơn giản: gộp cả 6 nốt rải trong mỗi phách thành một hợp âm khối thẳng đứng để tai nghe rõ đường chuyển màu hòa âm và ngón 5 hát nổi giai điệu trên đỉnh, trong khi các ngón 1–2–3 lướt cực nhẹ pp như gió thoảng.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M16_L04_S04",
+          "type": "play_chord",
+          "text": "Thử bước 1 của Harmonic Reduction: bấm nhẹ hợp âm La giáng trưởng (Ab–C–Eb) và nghe nốt đỉnh sáng hơn các nốt dưới:",
+          "expectedPitchClasses": ["Ab", "C", "Eb"],
+          "hintOnFail": "Bấm cùng lúc 3 nốt Ab, C, Eb nhé — giữ các ngón thật cong mềm và thả vai.",
+          "praise": "Rất ấm áp! Khung hợp âm Ab trưởng là điểm tựa của cả 46 ô nhịp bài này."
+        },
+        {
+          "id": "M16_L04_S05",
+          "type": "play_chord",
+          "text": "Tiếp tục bước 2: chuyển sang hợp âm át bậc V7 của Ab trưởng là Eb7 (Eb–G–Bb–Db) để tai cảm nhận lực hút quay về chủ âm:",
+          "expectedPitchClasses": ["Eb", "G", "Bb", "Db"],
+          "hintOnFail": "Kiểm tra lại 4 nốt của Eb7: Eb, G (nốt dẫn), Bb, và Db nhé.",
+          "praise": "Tuyệt vời! Bạn đã nắm được hai cột mốc hòa âm quan trọng nhất của bản nhạc."
+        },
+        {
+          "id": "M16_L04_S06",
+          "type": "listen_demo",
+          "text": "Nghe mẫu sóng hợp âm rải Ab trưởng đi lên tới đỉnh Ab5 rồi lướt nhẹ trở về — chú ý vòng xoay mượt không hề khựng ở ngón cái:",
+          "sequence": [
+            { "pitch": "Ab3", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "C4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Ab3", "beats": 1, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 66
+        },
+        {
+          "id": "M16_L04_S07",
+          "type": "play_notes",
+          "text": "Mình cùng tập làn sóng Ab trưởng gọn trong 1 quãng tám trước: xoay nhẹ cẳng tay từ Ab3 lên Ab4 (buông phím cũ ngay khi chuyển sang phím mới!) và hát rõ nốt đỉnh Ab4:",
+          "expected": ["Ab3", "C4", "Eb4", "Ab4", "Eb4", "C4", "Ab3"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5, 3, 2, 1],
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ đúng 2 dấu giáng Ab3–Ab4 và Eb4; thả nhẹ ngón cái khi quay về Ab3 để không bị 'lồi tiếng' nhé.",
+          "praise": "Mượt như làn gió thổi qua dây đàn hạc! Không hề lộ tiếng ngón cái khi quay đầu."
+        },
+        {
+          "id": "M16_L04_S08",
+          "type": "rhythm_tap",
+          "text": "Thực hành biến tấu Cortot Stop-and-Relax: đánh nhanh 6 nốt chùm (mỗi nốt 0.5 phách) rồi dừng xả toàn bộ vai–cổ tay 1 phách trên điểm đỉnh:",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 1],
+          "bpm": 66,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M16_L04_S09",
+          "type": "quiz",
+          "question": "Trong Chopin Op. 25 No. 1, làm thế nào để đánh chuỗi hợp âm rải rộng 10–11 bậc liên tục mà không bị căng đau kẽ ngón tay?",
+          "options": [
+            "Giữ chặt nốt ngón cái ở dưới cho tới khi ngón 5 chạm đỉnh mới nhấc lên",
+            "Buông ngay phím vừa bấm và dùng chuyển động xoay vòng cung của cẳng tay (Forearm Rotation) lướt theo sóng",
+            "Đạp thật mạnh ngón 1 để lấy đà ném ngón 5"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Buông phím cũ kết hợp xoay cẳng tay vẽ vòng cung giúp bàn tay luôn ở kích thước tự nhiên, tuyệt đối không bị căng giãn quá tầm."
+        },
+        {
+          "id": "M16_L04_S10",
+          "type": "timer_practice",
+          "text": "Mở Chopin Op. 25 No. 1 (46 ô nhịp): tập ngược từ C1 (ô 25–46 cao trào & Coda tan biến về ppp) -> C2 (ô 1–24 mở đầu). Trước mỗi đoạn, chơi 1 lượt bản rút gọn khối hợp âm (Harmonic Reduction) để tai thuộc đường Bass và giọng hát ngón 5.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng HS trước HT và Luật 3x (+5/-5 BPM). Giữ ngón 1–2–3 ở mức pp 'đệm ma' và nghỉ 2 phút sau mỗi 10 phút tập!"
+        },
+        {
+          "id": "M16_L04_S11",
+          "type": "reflect",
+          "prompt": "Khi nghe lại đoạn bạn vừa chơi, người nghe có chỉ nghe thấy một đường giai điệu bay cao phía trên làn sóng mờ ảo mà không bị lộ tiếng lồi lõm ở ngón cái không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M16_L05",
+      "week": 19,
+      "title": "Chopin Op. 25 No. 2 ('The Bees') & Tổng kết Siêu việt",
+      "goal": "Làm chủ vận tốc siêu nhẹ leggiero bằng Xoay Cẳng tay vi mô và cảm nhận đa tiết tấu 3:2/6:4 mượt mà trong F Minor.",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M16_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn đến với bài học cuối của M16! Hôm nay mình khám phá Chopin Etude Op. 25 No. 2 ('The Bees' — 80 ô nhịp, giọng Fa thứ — F Minor, 4 dấu giáng) và tổng kết toàn bộ kỹ thuật siêu việt. Chìa khóa của Op. 25 No. 2 là chơi nhẹ như lụa (leggiero — đánh nhẹ lướt êm sát mặt phím) ở nhịp 2/2 nhanh!",
+          "illustration": "stage-4"
+        },
+        {
+          "id": "M16_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế lần cuối trước bài tập tốc độ siêu nhẹ:",
+          "checks": [
+            "Đầu ngón tay giữ sát mặt phím; biên độ Xoay Cẳng tay vi mô cực nhỏ và linh hoạt.",
+            "Hạ toàn bộ âm lượng xuống p/pp khi tập tốc độ để không bị kẹt cứng ngón.",
+            "Tuân thủ nghỉ 2 phút sau mỗi 10 phút tập tốc độ cao."
+          ],
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M16_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Op. 25 No. 2 viết ở nhịp 2/2: tay phải chạy 2 nhóm chùm 3 mỗi phách (tổng 6 nốt/phách), trong khi tay trái đánh các chùm liên ba nốt đen lắc nhẹ tạo cảm giác 3:2 / 6:4 bồng bềnh. Tuyệt đối không gõ từng nốt bằng ngón tay — hãy gom thành Impulse Grouping 6 nốt xoay cổ tay nhẹ như sợi tơ!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M16_L05_S04",
+          "type": "show_keys",
+          "text": "Làm quen bản đồ phím giọng Fa thứ hòa thanh (F Minor harmonic: F, G, Ab, Bb, C, Db, E, F) — chú ý quãng tăng từ Db lên E bình:",
+          "keys": ["F4", "G4", "Ab4", "Bb4", "C5", "Db5", "E5", "F5"],
+          "fingers": [1, 2, 3, 4, 1, 2, 3, 4],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M16_L05_S05",
+          "type": "listen_demo",
+          "text": "Nghe mẫu đường chạy Fa thứ hòa thanh thật mượt ở tốc độ nhẹ nhàng:",
+          "sequence": [
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Db5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F5", "beats": 1.5, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 80
+        },
+        {
+          "id": "M16_L05_S06",
+          "type": "play_notes",
+          "text": "Mình cùng chạy thang âm Fa thứ hòa thanh 1 quãng tám thật nhẹ p/pp sát mặt phím (chú ý thế ngón 1–2–3–4–1–2–3–4 để khớp quãng 4 phím ở F–G–Ab–Bb):",
+          "expected": ["F4", "G4", "Ab4", "Bb4", "C5", "Db5", "E5", "F5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 1, 2, 3, 4],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ 3 dấu giáng Ab, Bb, Db và nốt E bình (E5) dẫn về F5 nhé.",
+          "praise": "Rất mượt mà và êm ái! Chỗ chuyển ngón 4 sang 1 qua C5 cực kỳ tự nhiên."
+        },
+        {
+          "id": "M16_L05_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh hợp âm chủ Fa thứ (F–Ab–C) — điểm hạ cánh của toàn bộ khung hòa âm Op. 25 No. 2:",
+          "expectedPitchClasses": ["F", "Ab", "C"],
+          "hintOnFail": "Bấm đồng thời F, Ab và C — giữ bàn tay mềm mại không gồng nhé.",
+          "praise": "Chuẩn xác! Tiếng hợp âm Fa thứ vang rất sâu và gọn."
+        },
+        {
+          "id": "M16_L05_S08",
+          "type": "rhythm_tap",
+          "text": "Gõ cảm nhận khung chùm 6 nốt nhẹ đều trong một nhịp lớn của Op. 25 No. 2:",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5],
+          "bpm": 84,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M16_L05_S09",
+          "type": "quiz",
+          "question": "Nếu khi chạy tốc độ cao trong Chopin Op. 25 No. 2 tay phải bỗng bị kẹt cứng và đánh nặng ở một ngón, bạn cần xử lý ngay như thế nào?",
+          "options": [
+            "Tăng lực gõ ngón mạnh hơn và đánh to ff để vượt qua chỗ kẹt",
+            "Giảm ngay âm lượng tập xuống p/pp, lùi -5 đến -10 BPM, dùng Xoay Cẳng tay vi mô theo Impulse Grouping 6 nốt và nghỉ 2 phút nếu đã tập 10 phút",
+            "Đổi sang đánh staccato thật cao ngón"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tuyệt vời! Chơi nhẹ sát phím kết hợp xoay cẳng tay vi mô và quy tắc lùi BPM là cách an toàn nhất để phá điểm nghẽn tốc độ."
+        },
+        {
+          "id": "M16_L05_S10",
+          "type": "timer_practice",
+          "text": "Thực hành Chopin Op. 25 No. 2 (ô 1–80): áp dụng Reverse Chunking từ cuối bài lên (ô 65–80 -> 37–64 -> 1–36). Tập HS tay phải theo Impulse Grouping 6 nốt thật nhẹ, tập HS tay trái chùm liên ba đều, rồi ghép HT với độ nhẹ leggiero.",
+          "minutes": 20,
+          "bpmStart": 76,
+          "bpmTarget": 112,
+          "reminder": "Tuân thủ Luật 3x (+5/-5 BPM) và BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập tốc độ cao!"
+        },
+        {
+          "id": "M16_L05_S11",
+          "type": "reflect",
+          "prompt": "Hoàn thành M16! Nhìn lại 4 kỹ thuật lớn (Wrist Octaves, Double Thirds/Sixths, Wide Leaps và Chopin Etudes bước đệm), kỹ thuật nào bạn thấy tay mình tiến bộ rõ rệt và thả lỏng nhất?"
+        }
+      ]
+    }
+  ]
+}

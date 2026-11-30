@@ -1,0 +1,668 @@
+{
+  "module_id": "M12",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với Giai đoạn 3 (Grade 6–7) cùng học phần M12! Ở đây mình sẽ hướng dẫn bạn phá vỡ giới hạn tốc độ bằng kỹ thuật Chia cụm xung lực (Impulse Grouping) của Seymour Fink, chinh phục Czerny Op. 299 và đánh mượt 4 loại nốt hoa mỹ mà cổ tay luôn mềm như lụa.",
+  "estimated_minutes": 180,
+  "lessons": [
+    {
+      "lesson_id": "M12_L01",
+      "week": 1,
+      "title": "Phá vỡ Điểm nghẽn Tốc độ với Chia cụm Xung lực (Impulse Grouping)",
+      "goal": "Hiểu cơ chế thần kinh của 'speed plateaus' và thực hành gộp cụm 4–8 nốt có điểm dừng xả cơ (Seymour Fink) lên Czerny Op. 299 Bài 1.",
+      "illustration": "arm-weight",
+      "steps": [
+        {
+          "id": "M12_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn bước sang Giai đoạn 3! Ở M12 (Czerny Op. 299 School of Velocity & Seymour Fink – Mastering Piano Technique), chúng ta sẽ giải quyết một vấn đề ai cũng gặp: tại sao cứ tăng dần từng nấc BPM lại bị kẹt cứng quanh ~100–110 BPM? Câu trả lời nằm ở Chia cụm xung lực (Impulse Grouping)!",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M12_L01_S02",
+          "type": "posture_check",
+          "text": "CẢNH BÁO AN TOÀN TỐC ĐỘ CAO — Kiểm tra 30 giây trước khi bắt đầu mọi bài tập Czerny Op. 299:",
+          "checks": [
+            "Cánh tay trên và vai dẫn đường đưa bàn tay đi ngang, tuyệt đối không nhún vai.",
+            "Cổ tay đàn hồi tự do, không khóa cứng khi chạy nhóm nốt nhanh.",
+            "BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập tốc độ; dừng ngay lập tức nếu thấy nóng rát, đau nhói hoặc tê đầu ngón tay."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M12_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Nếu não cố ra lệnh cho từng ngón tay đơn lẻ ở tốc độ cao, hai nhóm cơ đối lập sẽ co cùng lúc gây kẹt khớp. Bí quyết Impulse Grouping gồm 3 bước: chơi 5 nốt ở tốc độ nhanh trong MỘT hơi thở lướt cánh tay duy nhất -> DỪNG hẳn 2 giây trên nốt thứ 5 để xả cơ mềm như bún -> sau đó mới nối thành cụm 9 nốt!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M12_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu xung lực 5 nốt (C4-D4-E4-F4 -> đáp và giữ xả cơ trên G4) để cảm nhận 4 nốt chạy lướt và 1 nốt đích nghỉ êm nhé.",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.25, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 3.0, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M12_L01_S05",
+          "type": "play_notes",
+          "text": "Thử đánh cụm xung lực 5 nốt Đô trưởng (C4-D4-E4-F4-G4) bằng tay phải: phóng gọn 4 nốt đầu trong 1 cử động lướt và dừng nghỉ thả lỏng vai-cổ tay trên G4!",
+          "expected": ["C4", "D4", "E4", "F4", "G4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1–5 lên C4–G4, đừng nhấc cao ngón; phóng một hơi nhẹ tới G4 rồi thả lỏng cổ tay ngay trên G4.",
+          "praise": "Rất gọn! Bạn vừa thấy cảm giác xả cơ hoàn toàn ở nốt thứ 5 dễ chịu hơn hẳn việc gồng chạy liên tục."
+        },
+        {
+          "id": "M12_L01_S06",
+          "type": "play_notes",
+          "text": "Bây giờ nhân đôi thành cụm xung lực 9 nốt (C4 lên C5 rồi bước xuống B4): C4-D4-E4-F4-G4-A4-B4-C5 -> dừng xả trên D5 (hoặc đi ngược lại C5-B4-A4-G4-F4-E4-D4-C4)! Hãy thử chạy 1 quãng tám lên C4–C5 thật mượt nhé.",
+          "expected": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "Trượt ngang cả cánh tay từ E4 sang F4 bằng ngón 1, dừng thả lỏng vai trên nốt C5.",
+          "praise": "Cụm 8 nốt sáng đều như một nét cọ mượt!"
+        },
+        {
+          "id": "M12_L01_S07",
+          "type": "rhythm_tap",
+          "text": "Gõ tiết tấu bài tập Impulse Burst trên mặt bàn ở 68 BPM: 4 nốt nhanh gọn hướng vào phách 2 rồi giữ nghỉ suốt phách 2-3-4 ('1-e-&-a-HAI-thở-ba-bốn').",
+          "pattern": [0.25, 0.25, 0.25, 0.25, 3],
+          "bpm": 68,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M12_L01_S08",
+          "type": "quiz",
+          "question": "Theo phương pháp Seymour Fink, vai trò bắt buộc của 'điểm dừng nghỉ 2 giây' ở cuối mỗi cụm xung lực 5 hoặc 9 nốt là gì?",
+          "options": [
+            "Để có thời gian nhìn xuống đếm lại tên phím.",
+            "Để cơ vai, cẳng tay và cổ tay xả toàn bộ lực căng tích tụ về trạng thái mềm dẻo trước khi phóng cụm tiếp theo.",
+            "Để tập giữ ngón tay đè thật mạnh xuống đáy phím.",
+            "Để giảm tốc độ bài nhạc xuống một nửa."
+          ],
+          "correctIndex": 1,
+          "explanation": "Điểm dừng xả cơ (release tension) là chìa khóa giúp tốc độ không bị tích tụ căng cứng và giải phóng các bó chuyển động nhanh."
+        },
+        {
+          "id": "M12_L01_S09",
+          "type": "timer_practice",
+          "text": "Áp dụng Impulse Grouping (cụm 5 nốt -> cụm 9 nốt -> nối câu) và Reverse Chunking (ô 25–32 -> 13–24 -> 1–12) cho Czerny Op. 299 Bài 1 (HS trước HT).",
+          "minutes": 10,
+          "bpmStart": 76,
+          "bpmTarget": 112,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). ĐỒNG HỒ BÁO NGHỈ: Nghỉ bắt buộc 2 phút ngay sau 10 phút tập tốc độ này!"
+        },
+        {
+          "id": "M12_L01_S10",
+          "type": "reflect",
+          "prompt": "Sau hiệp tập Impulse Grouping 10 phút và nghỉ 2 phút, bạn có thấy cụm 9 nốt ở tốc độ cao chạy trơn hơn mà cổ tay vẫn mềm không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M12_L02",
+      "week": 3,
+      "title": "Trượt Cánh tay qua Điểm Luồn Ngón Cái (Czerny Op. 299 Bài 1)",
+      "goal": "Xóa bỏ điểm khựng khi luồn ngón cái ở tốc độ cao bằng kỹ thuật trượt ngang toàn cánh tay (Seymour Fink hand tracking).",
+      "illustration": "thumb-under",
+      "steps": [
+        {
+          "id": "M12_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Khi chạy thang âm Czerny Op. 299 Bài 1 qua 3–4 quãng tám với tốc độ cao, điểm dễ vấp nhất chính là chỗ luồn ngón cái. Hôm nay mình sẽ cùng bạn thay thế động tác 'bẻ cổ tay luồn ngón cái' bằng chuyển động trượt ngang toàn cánh tay!",
+          "illustration": "thumb-under"
+        },
+        {
+          "id": "M12_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế vận chuyển cánh tay (Whole-arm transport) trước khi chạy thang âm dài:",
+          "checks": [
+            "Thân người hơi nghiêng nhẹ sang phải theo cánh tay khi chạy lên quãng cao C5–C6.",
+            "Cánh tay trượt ngang liên tục song song mặt phím, không bẻ gập cổ tay sang một bên.",
+            "Cứ 10 phút tập tốc độ nghỉ 2 phút hoàn toàn."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M12_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Ở tốc độ chậm, bạn có thể luồn ngón cái sâu dưới lòng bàn tay. Nhưng ở tốc độ 112–120 BPM của Czerny Op. 299, nếu cố vặn ngón cái gập sâu sẽ bị sững ngay! Thay vào đó, theo Seymour Fink, cả cánh tay trượt ngang liên tục như tàu lướt trên đường ray, còn ngón cái chỉ chạm nhẹ mặt phím đúng lúc vị trí tới nơi.",
+          "illustration": "thumb-under"
+        },
+        {
+          "id": "M12_L02_S04",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi chạy 2 quãng tám C4–C6 đều tăm tắp không hề nghe thấy 'nốt bị nấc cục' tại điểm luồn ngón cái F4, C5, F5 nhé.",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "A4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "B4", "beats": 0.25, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 92
+        },
+        {
+          "id": "M12_L02_S05",
+          "type": "play_notes",
+          "text": "Tập tách riêng đúng 4 nốt quanh điểm chuyển vị trí E4-F4-G4-A4 và B4-C5-D5-E5: đánh thật trơn 4 nốt E4-F4-G4-A4 với ngón 3-1-2-3 bằng trượt ngang cánh tay nhé!",
+          "expected": ["E4", "F4", "G4", "A4"],
+          "hand": "R",
+          "fingers": [3, 1, 2, 3],
+          "bpm": 88,
+          "tolerance": "strict",
+          "hintOnFail": "Đừng bẻ gập cổ tay khi chuyển từ ngón 3 (E4) sang ngón 1 (F4); hãy trượt nhẹ cả cẳng tay sang phải.",
+          "praise": "Cú chuyển E4-F4 cực kỳ êm ái, không hề bị khựng!"
+        },
+        {
+          "id": "M12_L02_S06",
+          "type": "play_notes",
+          "text": "Giờ thử nối từ bậc 4 sang quãng tám mới: B4-C5-D5-E5-F5-G5 với ngón 4-1-2-3-1-2, giữ cánh tay trượt ngang nhẹ theo đường thẳng nhé.",
+          "expected": ["B4", "C5", "D5", "E5", "F5", "G5"],
+          "hand": "R",
+          "fingers": [4, 1, 2, 3, 1, 2],
+          "bpm": 88,
+          "tolerance": "strict",
+          "hintOnFail": "Chuyển từ ngón 4 (B4) sang ngón 1 (C5), rồi ngón 3 (E5) sang ngón 1 (F5).",
+          "praise": "Quá mượt! Hai điểm chuyển ngón cái nối liền không nghe thấy vết ghép."
+        },
+        {
+          "id": "M12_L02_S07",
+          "type": "play_notes",
+          "text": "Cân bằng cho tay trái: chạy chiều đi xuống 1 quãng tám từ C4 xuống C3 (C4-B3-A3-G3-F3-E3-D3-C3) với ngón 1-2-3-1-2-3-4-5, trượt ngang tay trái sang trái thật đều.",
+          "expected": ["C4", "B3", "A3", "G3", "F3", "E3", "D3", "C3"],
+          "hand": "L",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái đi xuống từ ngón 1 ở C4: 1-2-3 (C-B-A) rồi luồn ngón 1 sang G3 đi 1-2-3-4-5 xuống C3.",
+          "praise": "Tay trái chạy mượt không kém gì tay phải!"
+        },
+        {
+          "id": "M12_L02_S08",
+          "type": "quiz",
+          "question": "Khi đánh Czerny Op. 299 Bài 1 lên vùng phím cao (C5–C6), nếu tay trái đệm hợp âm quá nặng nề thì tay phải sẽ có xu hướng phản xạ thế nào?",
+          "options": [
+            "Tay phải sẽ tự động nhẹ hơn.",
+            "Tay phải vô thức gồng cứng lên gõ mạnh theo tay trái; nên cần giữ tay trái cực gọn nhẹ (p) để tay phải lướt thoải mái.",
+            "Tay phải sẽ tự động chạy nhanh hơn.",
+            "Không có ảnh hưởng gì giữa hai tay."
+          ],
+          "correctIndex": 1,
+          "explanation": "Hai bán cầu não có xu hướng đồng bộ lực; giữ hợp âm tay trái gọn nhẹ (p) là bí quyết giải phóng tốc độ cho tay phải."
+        },
+        {
+          "id": "M12_L02_S09",
+          "type": "timer_practice",
+          "text": "Luyện Czerny Op. 299 Bài 1 toàn bài theo Reverse Chunking (ô 25–32 -> 13–24 -> 1–12), kết hợp Impulse Grouping 8–9 nốt qua các điểm luồn ngón cái (HS trước HT).",
+          "minutes": 10,
+          "bpmStart": 84,
+          "bpmTarget": 120,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Sau đúng 10 phút tập tốc độ, BẮT BUỘC nghỉ 2 phút thả lỏng cánh tay."
+        },
+        {
+          "id": "M12_L02_S10",
+          "type": "reflect",
+          "prompt": "Khi để thân người hơi nghiêng nhẹ và cho cả cánh tay trượt ngang qua điểm luồn ngón cái, bạn thấy đoạn chạy vút lên C6 còn bị vấp như trước không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M12_L03",
+      "week": 5,
+      "title": "Nốt Dựa Nhanh (Grace Notes: Acciaccatura & Appoggiatura)",
+      "goal": "Phân biệt chuẩn xác Acciaccatura (lướt có gạch chéo) với Appoggiatura (tựa không gạch chéo) và đánh mượt bằng một cú xoay cẳng tay duy nhất.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M12_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần này mình bước vào thế giới của 4 loại nốt hoa mỹ (Ornaments) — những 'gia vị lấp lánh' xuất hiện dày đặc trong Czerny Op. 299, Mozart và Chopin. Đầu tiên là hai anh em sinh đôi dễ nhầm: Acciaccatura và Appoggiatura!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M12_L03_S02",
+          "type": "posture_check",
+          "text": "Cơ học Seymour Fink cho nốt hoa mỹ chống co giật ngón tay:",
+          "checks": [
+            "Tuyệt đối không nhấc cao ngón đánh nốt nhỏ rồi đập xuống phím.",
+            "Thực hiện nốt tựa và nốt chính trong MỘT cú xoay cẳng tay chéo duy nhất kết hợp nhích cổ tay nhẹ lên trước.",
+            "Vai, cổ và hàm răng hoàn toàn thả lỏng."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M12_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Cách phân biệt dễ nhớ: (1) Acciaccatura (nốt nhỏ CÓ GẠCH CHÉO): lướt 'xẹt nhẹ' cực nhanh vào nốt chính như tia chớp, không lấy độ dài đáng kể và không làm trễ phách; (2) Appoggiatura (nốt nhỏ KHÔNG CÓ GẠCH CHÉO): nhấn tựa êm ái ngay trên phách mạnh và lấy một nửa độ dài của nốt chính trước khi giải tỏa!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M12_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe sự khác biệt rõ rệt: Mẫu 1 là Acciaccatura lướt nhanh D#5 -> E5; Mẫu 2 là Appoggiatura giữ F#4 (1 phách) giải tỏa sang G4 (1 phách).",
+          "sequence": [
+            { "pitch": "D#5", "beats": 0.15, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 1.85, "finger": 3, "hand": "R" },
+            { "pitch": "F#4", "beats": 1.0, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M12_L03_S05",
+          "type": "show_staff",
+          "text": "Hình dung Appoggiatura khi viết thành nốt thực tế: nốt nhỏ F#4 lấy đúng một nửa giá trị của nốt trắng G4 phía sau (thành 2 nốt đen F#4 - G4).",
+          "clef": "treble",
+          "timeSignature": "4/4",
+          "notes": [
+            { "pitch": "F#4", "duration": "q", "finger": 2 },
+            { "pitch": "G4", "duration": "q", "finger": 3 },
+            { "pitch": "E4", "duration": "h", "finger": 1 }
+          ]
+        },
+        {
+          "id": "M12_L03_S06",
+          "type": "play_notes",
+          "text": "Thực hành cú xoay cẳng tay cho Acciaccatura (D#5 -> E5 -> C5): thả ngón 2 khỏi D#5 ngay khoảnh khắc cẳng tay xoay sang ngón 3 (E5) để hai nốt không bị dính chát vào nhau nhé!",
+          "expected": ["D#5", "E5", "C5"],
+          "hand": "R",
+          "fingers": [2, 3, 1],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Đánh D#5 (ngón 2) thật nhẹ lướt nhanh vào E5 (ngón 3) rồi hạ xuống C5 (ngón 1).",
+          "praise": "Rất thanh thoát! Tiếng nốt dựa nhẹ như gió thoảng mà không bị dính âm."
+        },
+        {
+          "id": "M12_L03_S07",
+          "type": "play_notes",
+          "text": "Giờ thử Appoggiatura đầy biểu cảm (F#4 giữ chắc giải tỏa sang G4, rồi D#4 sang E4): dùng Trọng lượng cánh tay rơi vào F#4 và nhẹ dần về G4 nhé!",
+          "expected": ["F#4", "G4", "D#4", "E4"],
+          "hand": "R",
+          "fingers": [2, 3, 2, 3],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Nhấn ấm vào F#4 rồi nhả mềm sang G4; tương tự D#4 sang E4.",
+          "praise": "Rất biết hát! Bạn đã làm rõ được sức căng – giải tỏa của Appoggiatura."
+        },
+        {
+          "id": "M12_L03_S08",
+          "type": "quiz",
+          "question": "Lỗi kỹ thuật phổ biến nhất khi đánh nốt tựa nhanh (Acciaccatura) khiến âm thanh bị chát đục là gì và cách sửa là gì?",
+          "options": [
+            "Đánh nốt tựa quá nhẹ; cách sửa là đập mạnh nốt tựa hơn nốt chính.",
+            "Giữ dính cả nốt tựa và nốt chính đè xuống cùng lúc; cách sửa là xoay cẳng tay dứt khoát nhả nốt tựa ngay khoảnh khắc chạm nốt chính.",
+            "Dùng cùng 1 ngón cho cả hai nốt.",
+            "Đạp chặt pedal vang qua 3 ô nhịp."
+          ],
+          "correctIndex": 1,
+          "explanation": "Giữ dính hai nốt cách nhau nửa cung/1 cung tạo nghịch âm bẩn; xoay cẳng tay dứt khoát (Forearm Rotation) giúp ngón đầu bật nhả sạch sẽ ngay khi ngón sau đáp xuống."
+        },
+        {
+          "id": "M12_L03_S09",
+          "type": "timer_practice",
+          "text": "Tập bài luyện Grace notes Seymour Fink (HS rồi HT trên nền tay trái đơn giản) và áp dụng vào Czerny Op. 299 Bài 3 & Bài 5 theo Reverse Chunking.",
+          "minutes": 10,
+          "bpmStart": 64,
+          "bpmTarget": 96,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Sau 10 phút tập tốc độ và hoa mỹ, BẮT BUỘC nghỉ 2 phút thả lỏng cổ tay."
+        },
+        {
+          "id": "M12_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi đánh cặp D#5 -> E5 bằng một cử động xoay cẳng tay duy nhất thay vì giật 2 ngón riêng lẻ, độ sạch và tốc độ khác trước thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M12_L04",
+      "week": 8,
+      "title": "Láy Đơn (Mordent) & Láy Lượn (Turn) bằng Xoay Cẳng tay",
+      "goal": "Thực hiện chính xác Upper/Lower Mordent (3 nốt) và Turn (4–5 nốt) với vòng xoay cổ tay nhỏ, không làm lệch nhịp nền.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M12_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình giải mã hai ký hiệu hoa mỹ tiếp theo: Mordent (Láy ngắn 3 nốt) và Turn / Gruppetto (Láy lượn hình chữ S 4 nốt). Chỉ cần xoay cổ tay vẽ một vòng tròn nhỏ là mọi nốt lướt chạy cực mượt!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M12_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh trước khi xoay cổ tay vẽ vòng tròn hoa mỹ:",
+          "checks": [
+            "Đầu ngón tay giữ sát bề mặt phím để quãng đường di chuyển cực ngắn.",
+            "Cẳng tay xoay nhẹ quanh trục giữa bàn tay, không gồng cứng bắp tay.",
+            "Tay trái giữ nhịp nền thật vững vàng, không bị khựng lại đợi tay phải."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M12_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Nhớ quy tắc hình vẽ cực dễ: (1) Upper Mordent (gợn sóng KHÔNG gạch dọc): đi Chính -> Trên -> Chính (như D4-E4-D4); (2) Lower Mordent (gợn sóng CÓ gạch dọc): đi Chính -> Dưới -> Chính (như D4-C#4-D4); (3) Turn (chữ S nằm ngang ~): đi vòng 4 nốt Trên -> Chính -> Dưới -> Chính (như A4-G4-F#4-G4).",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M12_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe lần lượt 3 mẫu hoa mỹ trên nốt chuẩn: Upper Mordent (D4-E4-D4), Lower Mordent (D4-C#4-D4) và Turn quanh G4 (A4-G4-F#4-G4).",
+          "sequence": [
+            { "pitch": "D4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "D4", "beats": 1.5, "finger": 2, "hand": "R" },
+            { "pitch": "D4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "C#4", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 1.5, "finger": 2, "hand": "R" },
+            { "pitch": "A4", "beats": 0.25, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "F#4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1.25, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M12_L04_S05",
+          "type": "play_notes",
+          "text": "Thử đánh Upper Mordent (D4-E4-D4) rồi Lower Mordent (D4-C#4-D4) bằng tay phải: đặt Arm Weight đáp êm vào nốt thứ 3 của mỗi cụm nhé!",
+          "expected": ["D4", "E4", "D4", "D4", "C#4", "D4"],
+          "hand": "R",
+          "fingers": [2, 3, 2, 2, 1, 2],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Cụm 1 là D4-E4-D4 (2-3-2); cụm 2 là D4-C#4-D4 (2-1-2) nhớ phím đen C#4.",
+          "praise": "Rất sắc nét và duyên dáng!"
+        },
+        {
+          "id": "M12_L04_S06",
+          "type": "play_notes",
+          "text": "Bây giờ thực hành Turn 4 nốt quanh G4 (A4-G4-F#4-G4) với ngón 4-3-2-3: tưởng tượng cổ tay vẽ một vòng tròn siêu nhỏ mượt mà nhé.",
+          "expected": ["A4", "G4", "F#4", "G4"],
+          "hand": "R",
+          "fingers": [4, 3, 2, 3],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Bắt đầu từ nốt trên A4 (ngón 4) -> G4 (3) -> phím đen F#4 (2) -> quay về G4 (3).",
+          "praise": "Vòng lượn Turn nghe thật tròn và mềm mại!"
+        },
+        {
+          "id": "M12_L04_S07",
+          "type": "rhythm_tap",
+          "text": "Luyện giữ nhịp Turn sau nốt trắng G4 ở 60 BPM: giữ nốt trắng phách 1–2, rồi chia đều 4 nốt vòng Turn vào phách 3 ('3-e-&-a') để đáp đúng phách 4 hoặc đầu ô sau.",
+          "pattern": [2, 0.25, 0.25, 0.25, 0.25, 1],
+          "bpm": 60,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M12_L04_S08",
+          "type": "quiz",
+          "question": "Một ký hiệu Turn (~) nằm ngang đặt trên nốt C5 trong giọng Đô trưởng gồm 4 nốt theo thứ tự nào?",
+          "options": [
+            "B4 - C5 - D5 - C5",
+            "C5 - D5 - C5 - B4",
+            "D5 - C5 - B4 - C5 (Trên -> Chính -> Dưới -> Chính)",
+            "C5 - B4 - C5 - D5"
+          ],
+          "correctIndex": 2,
+          "explanation": "Turn tiêu chuẩn luôn đi từ nốt phụ phía trên (D5) -> nốt chính (C5) -> nốt phụ phía dưới (B4) -> quay về nốt chính (C5)."
+        },
+        {
+          "id": "M12_L04_S09",
+          "type": "timer_practice",
+          "text": "Luyện tổ hợp Mordent & Turn (Seymour Fink) và Czerny Op. 299 Bài 3/Bài 5 (HS trước HT theo Reverse Chunking).",
+          "minutes": 10,
+          "bpmStart": 60,
+          "bpmTarget": 88,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Sau đúng 10 phút tập luyện hoa mỹ, BẮT BUỘC nghỉ 2 phút để cơ cẳng tay hồi phục."
+        },
+        {
+          "id": "M12_L04_S10",
+          "type": "reflect",
+          "prompt": "Khi dùng động tác xoay cổ tay thành vòng tròn nhỏ cho Turn và Mordent, bạn có giữ được phách tay trái không bị khựng lại đợi tay phải không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M12_L05",
+      "week": 10,
+      "title": "Trill Đổi Ngón Chia Tải & Hợp âm Rải Rộng (Czerny Op. 299 Bài 6)",
+      "goal": "Luyện trill dài ổn định bằng đổi ngón chia tải (1-3-2-3) và dùng Blocking Chords + Whole-arm transport cho hợp âm rải rộng Czerny Op. 299 Bài 6.",
+      "illustration": "rest-break",
+      "steps": [
+        {
+          "id": "M12_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình cùng giải quyết hai kỹ thuật tiêu hao sức bền lớn nhất ở M12: Trill kéo dài nhiều phách không kẹt ngón và chạy Hợp âm rải rộng 3–4 quãng tám trong Czerny Op. 299 Bài 6!",
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M12_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế chống mỏi gân trước khi tập trill dài và hợp âm rải rộng:",
+          "checks": [
+            "Tuyệt đối KHÔNG banh căng ngón tay giữ nốt gốc của hợp âm rải; buông nốt cũ ngay khi chạm nốt mới.",
+            "Cánh tay dẫn bàn tay tới phía trên phím đỉnh trước (Whole-arm transport), không vặn cổ tay với tới.",
+            "Nhớ quy định: nghỉ 2 phút sau mỗi 10 phút tập Czerny Op. 299 Bài 6 hoặc trill."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M12_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Mẹo vàng cho Trill dài: Nếu dùng mãi cặp ngón 3–4 sẽ rất nhanh đứng máy. Hãy ưu tiên cặp cân bằng 2–3, 1–3, hoặc kỹ thuật đổi ngón luân phiên 1-3-2-3 để chia tải cho cơ! Còn với hợp âm rải rộng ở Czerny Op. 299 Bài 6, hãy tập chập khối hợp âm (Blocking Chords) trước để tay nhớ khuôn rồi mới chạy rải.",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M12_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu đo nhịp chuẩn cho Trill từ chậm tới nhanh có đuôi kết (Termination): D5-C5-D5-C5-D5-C5-B4-C5 thật sáng đều nhé.",
+          "sequence": [
+            { "pitch": "D5", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "D5", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "D5", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "C5", "beats": 1.25, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M12_L05_S05",
+          "type": "play_notes",
+          "text": "Thực hành Trill đổi ngón chia tải (1-3-2-3) trên cặp C5-D5 kèm đuôi kết B4-C5: đánh chuỗi C5(1)-D5(3)-C5(2)-D5(3)-C5(2)-B4(1)-C5(2) thật nhẹ bằng Forearm Rotation!",
+          "expected": ["C5", "D5", "C5", "D5", "C5", "B4", "C5"],
+          "hand": "R",
+          "fingers": [1, 3, 2, 3, 2, 1, 2],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Thử đặt ngón 1 rồi ngón 2 luân phiên ở C5 trong khi ngón 3 giữ D5 — cổ tay sẽ xoay rất cân bằng.",
+          "praise": "Rất đều và bền! Kiểu đổi ngón 1-3-2-3 giúp bạn đánh trill dài không hề mỏi."
+        },
+        {
+          "id": "M12_L05_S06",
+          "type": "play_chord",
+          "text": "Thực hành Blocking Chords cho Czerny Op. 299 Bài 6: bấm chập khối hợp âm Đô trưởng (C - E - G) để định hình thế tay trước khi rải rộng.",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm cùng lúc C, E, G gọn gàng và nhún xả cổ tay.",
+          "praise": "Gọn gàng!"
+        },
+        {
+          "id": "M12_L05_S07",
+          "type": "play_notes",
+          "text": "Bây giờ mở khối hợp âm đó thành chuỗi rải 2 quãng tám C4-E4-G4-C5-E5-G5-C6 (ngón 1-2-3-1-2-3-5): buông nốt cũ ngay khi ngón sau chạm phím và dẫn cánh tay ngang lên tới C6 nhé!",
+          "expected": ["C4", "E4", "G4", "C5", "E5", "G5", "C6"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 5],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "Dùng 1-2-3 cho C4-E4-G4, thu gọn tay đưa cánh tay tới C5 (1-2-3) rồi vươn nhẹ vào cạnh ngoài ngón 5 ở C6.",
+          "praise": "Tuyệt vời! Bạn không bị sập ngón út ở C6 mà cũng không hề banh căng bàn tay."
+        },
+        {
+          "id": "M12_L05_S08",
+          "type": "quiz",
+          "question": "Khi chạy hợp âm rải rộng xuống nhanh trong Czerny Op. 299 Bài 6, lỗi hay gặp làm bài nghe lướt ẩu là 'nuốt mất các nốt giữa'. Cách sửa thông minh nhất là gì?",
+          "options": [
+            "Banh căng tất cả 5 ngón cùng lúc suốt từ đầu đến cuối.",
+            "Tập chậm với biến tấu nhịp nhấn nhẹ có kiểm soát vào các nốt ngón 2–3 ở giữa, đồng thời thu gọn tay theo whole-arm transport.",
+            "Cố gõ thật mạnh tất cả các nốt ở tốc độ tối đa ngay lập tức.",
+            "Giữ chặt pedal vang suốt 8 ô nhịp."
+          ],
+          "correctIndex": 1,
+          "explanation": "Biến tấu nhịp khi tập chậm giúp kiểm soát độ rõ của các nốt ngón 2–3 ở giữa, kết hợp thu gọn tay và vận chuyển cánh tay giúp chạy mượt an toàn."
+        },
+        {
+          "id": "M12_L05_S09",
+          "type": "timer_practice",
+          "text": "Tập Blocking Chords -> Impulse Grouping -> ghép HT Czerny Op. 299 Bài 6 theo Reverse Chunking (ô 25–32 -> 13–24 -> 1–12).",
+          "minutes": 10,
+          "bpmStart": 72,
+          "bpmTarget": 112,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Đúng 10 phút PHẢI nghỉ 2 phút thả lỏng cổ tay; dừng ngay nếu đau nhói cẳng tay."
+        },
+        {
+          "id": "M12_L05_S10",
+          "type": "reflect",
+          "prompt": "So sánh giữa việc giữ tay banh rộng và việc thu gọn tay kết hợp vận chuyển toàn cánh tay ở Bài 6, bạn thấy tay nào nhẹ và chính xác hơn?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M12_L06",
+      "week": 14,
+      "title": "Nối Cụm Xung lực Dài & Tổng duyệt Chuẩn M12",
+      "goal": "Nối 2–3 cụm xung lực thành đường chạy dài 16–32 nốt liên tục không căng cơ và tổng duyệt 2 bài Czerny Op. 299 đạt 108–120 BPM.",
+      "illustration": "recording-review",
+      "steps": [
+        {
+          "id": "M12_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi tới tuần tổng kết của M12! Hôm nay mình sẽ cùng bạn ghép các cụm xung lực nhỏ thành những câu chạy dài 16–32 nốt tuôn chảy như suối và kiểm tra độ sáng đều của Czerny Op. 299 qua bản thu âm.",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M12_L06_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra Checklist 30 giây Seymour Fink trước lượt tổng duyệt:",
+          "checks": [
+            "Vai thả lỏng hoàn toàn, không nghiến răng hay nín thở khi chạy đoạn dài.",
+            "Cổ tay có những nhịp thở đàn hồi siêu nhỏ ở đầu mỗi phách mạnh dù đang chạy liên tục.",
+            "Nghỉ 2 phút sau mỗi 10 phút luyện tốc độ cao."
+          ],
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M12_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khi nối 2–3 cụm xung lực thành một đường chạy dài 16–32 nốt, bí mật là bạn KHÔNG biến cổ tay thành thanh sắt cứng: vẫn giữ cảm giác 'điểm thở siêu nhỏ' (mini-release) ở mỗi đầu phách 4 nốt để năng lượng luôn được làm mới liên tục.",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M12_L06_S04",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi chạy đi lên rồi đi xuống 16 nốt liên tục ở Đô trưởng (C4 lên C5 rồi hạ về C4) — chú ý độ đều tăm tắp từng nốt và điểm thở nhẹ tại C5.",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "A4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "B4", "beats": 0.25, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 0.25, "finger": 5, "hand": "R" },
+            { "pitch": "B4", "beats": 0.25, "finger": 4, "hand": "R" },
+            { "pitch": "A4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "F4", "beats": 0.25, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "D4", "beats": 0.25, "finger": 2, "hand": "R" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 100
+        },
+        {
+          "id": "M12_L06_S05",
+          "type": "play_notes",
+          "text": "Thử chạy nối liền mạch câu 15 nốt lên xuống Đô trưởng (C4 -> C5 -> C4) bằng tay phải trong một hơi thở cánh tay mềm mại!",
+          "expected": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5", "B4", "A4", "G4", "F4", "E4", "D4", "C4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5, 4, 3, 2, 1, 3, 2, 1],
+          "bpm": 96,
+          "tolerance": "strict",
+          "hintOnFail": "Đi lên 1-2-3-1-2-3-4-5, chạm nhẹ C5 rồi quay xuống 4-3-2-1-3-2-1 thật êm.",
+          "praise": "Rất mượt! Từ tốc độ này bạn đã sẵn sàng vượt ngưỡng 112–120 BPM của Czerny Op. 299 rồi."
+        },
+        {
+          "id": "M12_L06_S06",
+          "type": "rhythm_tap",
+          "text": "Gõ giữ khung nhịp 4/4 chắc chắn ở 112 BPM — tốc độ chuẩn tổng duyệt cho các bài Czerny Op. 299.",
+          "pattern": [1, 1, 1, 1, 1, 1, 1, 1],
+          "bpm": 112,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M12_L06_S07",
+          "type": "play_chord",
+          "text": "Chốt lại một bài kiểm tra thị tấu nhanh: bấm ngay hợp âm kết Sol trưởng 7 (G7: G - B - D - F) giải tỏa căng thẳng bàn tay.",
+          "expectedPitchClasses": ["G", "B", "D", "F"],
+          "hintOnFail": "Bấm 4 phím trắng G, B, D, F.",
+          "praise": "Chuẩn xác!"
+        },
+        {
+          "id": "M12_L06_S08",
+          "type": "quiz",
+          "question": "Điều kiện để vượt qua bài kiểm tra cuối M12 là gì?",
+          "options": [
+            "Đánh 1 bài Czerny Op. 299 thật nhanh bất chấp bị mỏi tay và sai 6–7 nốt.",
+            "Chơi hoàn chỉnh tối thiểu 2 bài Czerny Op. 299 (Bài 1 & Bài 6/10) ở 108–120 BPM với <= 2 lỗi, thực hiện thanh thoát 4 loại hoa mỹ và 0 dấu hiệu nhún vai/căng cổ tay.",
+            "Chỉ làm lý thuyết phân biệt Acciaccatura và Appoggiatura.",
+            "Chơi ở tốc độ 50 BPM mà không áp dụng Impulse Grouping."
+          ],
+          "correctIndex": 1,
+          "explanation": "M12 đánh giá đồng thời cả tốc độ mượt mà (108–120 BPM, <= 2 lỗi), sự tinh tế của 4 loại nốt hoa mỹ và an toàn cơ học (không gồng vai/cổ tay)."
+        },
+        {
+          "id": "M12_L06_S09",
+          "type": "timer_practice",
+          "text": "Chạy tổng duyệt 2 bài Czerny Op. 299 (Bài 1 & Bài 6/10) và quay video góc ngang 30 giây kiểm chứng vai–cổ tay thả lỏng.",
+          "minutes": 10,
+          "bpmStart": 96,
+          "bpmTarget": 120,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Kết thúc 10 phút BẮT BUỘC nghỉ 2 phút; xem lại video kiểm chứng độ mềm của cổ tay."
+        },
+        {
+          "id": "M12_L06_S10",
+          "type": "reflect",
+          "prompt": "Khi xem lại video góc ngang 30 giây tổng duyệt Czerny Op. 299, vai và cổ tay của bạn có hoàn toàn thả lỏng ở tốc độ 112–120 BPM không?"
+        }
+      ]
+    }
+  ]
+}

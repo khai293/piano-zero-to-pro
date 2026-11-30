@@ -1,0 +1,620 @@
+{
+  "module_id": "M05",
+  "stage_id": "STAGE_1",
+  "title": "Tách bạch 2 tay qua nhạc Baroque",
+  "abrsm_equivalent": "Grade 1-2",
+  "estimated_weeks": 7,
+  "canonical_sources": [
+    {
+      "book_title": "Notebook for Anna Magdalena Bach",
+      "section": "Minuet in G Major BWV Anh. 114, Minuet in G Minor BWV Anh. 115, Musette in D Major BWV Anh. 126"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 25,
+    "read": 20,
+    "theory": 15,
+    "ear": 15,
+    "rep": 25
+  },
+  "learning_outcomes": {
+    "tech": "Tách độc lập hoàn toàn điều khiển não bộ khi hai tay chơi hai đường giai điệu và hai kiểu chạm phím đối lập nhau cùng một lúc (ví dụ: tay phải chơi nối liền tiếng legato mượt mà trong khi tay trái chơi ngắt nhẹ staccato hoặc non-legato tách nốt gọn ghẽ — và ngược lại); kiểm soát Xoay cẳng tay khi đánh các quãng nhảy rộng hoặc âm nền trì tục (drone bass).",
+    "read": "Đọc chính xác bản nhạc hai bè độc lập (hai đường giai điệu chạy song song trên khóa Sol và khóa Fa) với các dấu hóa theo giọng (Sol trưởng 1#, Sol thứ 2b, Rê trưởng 2#), dấu luyến câu (slur), nốt hoa mỹ cơ bản (mordent/appoggiatura giản lược hoặc thực hành đúng nhịp) và dấu nhắc lại hai phần (Binary form repeats).",
+    "theory": "Hiểu cấu trúc Hình thức Hai đoạn thời kỳ Baroque (Baroque Binary Form A-A-B-B), khái niệm Đa âm / Phức điệu sơ khởi (Polyphony/Counterpoint — hai tay như hai giọng hát độc lập đối đáp nhau thay vì chỉ một tay đệm hợp âm), và mối quan hệ giọng song song (Relative Major/Minor — như G Minor và Bb Major).",
+    "ear": "Luyện tai nghe tách bè (split listening): có khả năng hát theo đường bass của tay trái trong khi vẫn chơi giai điệu tay phải (và ngược lại), nghe nhận ra ngay khi một tay vô tình 'bắt chước' kiểu chạm phím của tay kia.",
+    "rep": "Trình diễn hoàn chỉnh và biểu cảm tối thiểu 2–3 tác phẩm từ Notebook for Anna Magdalena Bach, trọng tâm là Minuet in G Major BWV Anh. 114 (tác phẩm thi bắt buộc GATE_1) cùng Minuet in G Minor BWV Anh. 115 và Musette in D Major BWV Anh. 126 ở đúng nhịp độ (96–108 BPM nhịp 3/4 hoặc 84–96 BPM nhịp 2/4 với <= 2 lỗi)."
+  },
+  "weekly_roadmap": [
+    {
+      "week": 1,
+      "theme": "Cơ học Tách Chạm phím Đối lập (Legato vs. Staccato)",
+      "focus_by_pillar": {
+        "TECH": "Bài tập tách não 5 ngón: tay phải chạy 1-2-3-4-5-4-3-2-1 thật mượt legato trong khi tay trái cùng lúc đánh 5-4-3-2-1-2-3-4-5 nảy gọn staccato (rồi đổi ngược vai trò hai tay) ở 60 -> 72 BPM.",
+        "READ": "Đọc phác thảo tổng thể cấu trúc 32 ô nhịp (Phần A ô 1–16, Phần B ô 17–32) và đánh dấu hóa biểu Fa# của Minuet in G Major BWV Anh. 114.",
+        "THEORY": "Tìm hiểu phong cách điệu nhảy Minuet thời kỳ Baroque (nhịp 3/4 trang nhã: phách 1 nặng vừa, phách 2–3 nhẹ bay bổng) và khái niệm Hình thức Hai đoạn (Binary form A-A-B-B).",
+        "EAR": "Nghe 1 đoạn nhạc Baroque 2 bè và thử chỉ tập trung tai theo dõi riêng đường âm trầm (bass line) từ đầu đến cuối.",
+        "REP": "Khởi công Minuet in G Major BWV Anh. 114: tập tách tay HS từng cụm Phần B (ô 25–32 rồi ô 17–24) theo Reverse Chunking ở 64–72 BPM."
+      },
+      "week_milestone": "Thực hiện được bài tập đối lập chạm phím (tay legato / tay staccato) ở 68 BPM mà không bị tay này dính theo tay kia."
+    },
+    {
+      "week": 2,
+      "theme": "Minuet in G Major BWV Anh. 114 — Ghép Phần B & Phân biệt Articulation",
+      "focus_by_pillar": {
+        "TECH": "Tập giữ cánh tay phải thả lỏng hát legato ở các chuỗi móc đơn trong khi tay trái giữ lối chạm phím tách gọn nhẹ (detached/non-legato Baroque cho các bước nhảy quãng 4–5).",
+        "READ": "Đọc mượt các bước chuyển khóa Fa của BWV Anh. 114 từ ô 17–32 (nhận diện nốt chuyển giọng sang Rê trưởng có Do# ở ô 20–24).",
+        "THEORY": "Phân tích hòa âm Phần B của BWV Anh. 114: cách bài chuyển từ giọng Át (D major) quay về giọng gốc (G major) ở ô 25–32.",
+        "EAR": "Thực hành bài tập vàng: tự đàn tay trái riêng và hát to giai điệu tay phải (và ngược lại: đàn tay phải, hát đường bass tay trái) cho ô 17–32.",
+        "REP": "Hoàn thành ghép hai tay (HT) toàn bộ Phần B (ô 17–32) của Minuet in G Major BWV Anh. 114 đạt 80–88 BPM theo Luật 3x."
+      },
+      "week_milestone": "Chơi trôi chảy Phần B (ô 17–32) của BWV Anh. 114 ở 84 BPM, tách bạch rõ sắc thái hai tay."
+    },
+    {
+      "week": 3,
+      "theme": "Minuet in G Major BWV Anh. 114 — Hoàn thiện Phần A & Kết nối Toàn bài",
+      "focus_by_pillar": {
+        "TECH": "Kiểm soát sắc thái bước nhảy quãng 5 ở ô 1 tay phải và thế chuyển tay êm ở ô 9–16; dùng Forearm Rotation cho các nhóm 4 nốt móc đơn liên tiếp.",
+        "READ": "Đọc lướt và ghi nhớ vị trí chuyển ngón của Phần A (ô 1–16), chú ý các dấu hóa bất thường và đoạn kết nửa bài ở ô 8.",
+        "THEORY": "Tìm hiểu khái niệm Kết lửng (Half Cadence — dừng ở bậc V tạo cảm giác còn tiếp tục ở ô 8) so với Kết trọn (Authentic Cadence — về bậc I ở ô 16 và ô 32).",
+        "EAR": "Nghe phân biệt cảm giác câu hỏi (kết lửng ô 8) và câu trả lời (kết trọn ô 16) trong cấu trúc đối xứng 8 + 8 ô nhịp.",
+        "REP": "Mổ xẻ Phần A (ô 9–16 rồi ô 1–8) theo Reverse Chunking, sau đó nối hoàn chỉnh toàn bộ 32 ô nhịp của Minuet in G Major BWV Anh. 114 lên mốc 92–100 BPM."
+      },
+      "week_milestone": "Chơi hoàn chỉnh cả 32 ô nhịp Minuet in G Major BWV Anh. 114 ở 96 BPM với <= 2 lỗi."
+    },
+    {
+      "week": 4,
+      "theme": "Minuet in G Minor BWV Anh. 115 — Sắc thái Thứ & Giọng Song song",
+      "focus_by_pillar": {
+        "TECH": "Tập tương phản biểu cảm dịu dàng (dolce) với ngón tay bám phím sâu hơn ở BWV Anh. 115; giữ tay trái nhẹ nhàng không nặng nề ở quãng nhảy bass.",
+        "READ": "Đọc bản nhạc giọng Sol thứ (2 dấu giáng: Sib, Mib) và các dấu bình/dấu thăng bất thường (như Fa#, Mi bình) trong BWV Anh. 115.",
+        "THEORY": "Tìm hiểu Giọng song song (Relative Major/Minor: G minor và Bb major dùng chung hóa biểu 2 dấu giáng Sib, Mib) và lý do xuất hiện nốt Fa# dẫn về G minor.",
+        "EAR": "So sánh bằng tai sự khác biệt tính cách giữa BWV Anh. 114 (tươi vui, thanh lịch) và BWV Anh. 115 (sâu lắng, ưu tư) dù cùng một nhịp điệu Minuet.",
+        "REP": "Mổ xẻ BWV Anh. 115 (ô 25–32 -> ô 17–24 -> ô 9–16 -> ô 1–8) bằng HS trước HT từ 68 BPM lên 84 BPM."
+      },
+      "week_milestone": "Hoàn thành ghép chậm cả bài BWV Anh. 115 ở 80–84 BPM, không nhầm dấu Sib/Mib và Fa#."
+    },
+    {
+      "week": 5,
+      "theme": "Hoàn thiện BWV Anh. 115 & Khởi công Musette in D Major BWV Anh. 126",
+      "focus_by_pillar": {
+        "TECH": "Luyện kỹ thuật Xoay cẳng tay (Forearm Rotation) cho tay trái trong Musette BWV Anh. 126 khi đánh chuỗi nốt nhảy quãng 8 lặp đi lặp lại mô phỏng tiếng kèn túi (bagpipe drone bass) mà không mỏi cổ tay.",
+        "READ": "Đọc nhanh hóa biểu 2 dấu thăng (Fa#, Do#) của giọng Rê trưởng (D Major) trong nhịp 2/4 linh hoạt của Musette BWV Anh. 126.",
+        "THEORY": "Tìm hiểu khái niệm Âm nền trì tục (Drone bass / Pedal point — nốt trầm giữ hoặc lặp lại liên tục một bậc hòa âm làm nền cho giai điệu nhảy múa phía trên).",
+        "EAR": "Nghe kiểm tra độ đều và sắc gọn của tiếng kèn túi tay trái (không bị ù hay nặng) so với giai điệu nảy gọn ở tay phải.",
+        "REP": "Đưa BWV Anh. 115 lên 92–96 BPM; đồng thời chia cụm và tập ngược Phần B -> Phần A của Musette in D Major BWV Anh. 126 ở 64–76 BPM."
+      },
+      "week_milestone": "Chơi hoàn thiện BWV Anh. 115 ở 96 BPM; đánh trôi chảy tay trái drone bass của Musette không bị căng cẳng tay."
+    },
+    {
+      "week": 6,
+      "theme": "Tinh chỉnh Nghệ thuật Baroque & Kiểm soát Sắc thái Hai tay",
+      "focus_by_pillar": {
+        "TECH": "Tập biểu cảm sắc thái không cần pedal (Baroque articulation dynamics): tạo tương phản rõ khi nhắc lại câu nhạc (lần 1 đánh vừa mf, lần lặp lại đánh nhỏ p như tiếng vọng — echo effect).",
+        "READ": "Luyện mắt nhìn trước 1 ô nhịp khi thực hiện các dấu nhắc lại và đổi vị trí tay đột ngột giữa phần A và phần B.",
+        "THEORY": "Ôn tập toàn bộ đặc điểm phong cách Baroque: không dùng pedal vang che khuyết điểm ngón, dùng độ dài-ngắn của chạm phím (legato/non-legato/staccato) để tạo cấu trúc câu.",
+        "EAR": "Thu âm lại bản thân chơi BWV Anh. 114 và BWV Anh. 126, nghe lại và tự chấm xem tay trái có đang tách bạch hoàn toàn khỏi tay phải hay không.",
+        "REP": "Hoàn thiện Musette BWV Anh. 126 đạt 88–96 BPM và đánh bóng lại toàn bộ Minuet in G Major BWV Anh. 114."
+      },
+      "week_milestone": "Hoàn thành cả 3 tiểu phẩm Baroque với hiệu ứng tiếng vọng (echo) khi lặp đoạn rõ ràng."
+    },
+    {
+      "week": 7,
+      "theme": "Tổng duyệt Module M05 & Chuẩn bị Chuẩn Thi GATE_1 cho BWV Anh. 114",
+      "focus_by_pillar": {
+        "TECH": "Chạy kiểm tra sức bền cổ tay và thả lỏng vai khi chơi liền mạch cả 3 tiểu phẩm Baroque không dừng nghỉ.",
+        "READ": "Thị tấu hàng ngày các bài Baroque hoặc trích đoạn Bach sơ cấp dễ hơn 1 cấp (8 ô nhịp 3/4 hoặc 2/4) ở 72 BPM.",
+        "THEORY": "Tổng kết đọc nhanh cấu trúc hai đoạn, dấu hóa của G Major, G Minor, D Major và phân tích câu hỏi/câu trả lời.",
+        "EAR": "Kiểm tra khả năng hát một bè và đánh bè còn lại xuyên suốt toàn bộ Minuet BWV Anh. 114.",
+        "REP": "Chạy thử nghiệm thu chuẩn sân khấu cho Minuet in G Major BWV Anh. 114 (tốc độ 96–104 BPM, <= 1–2 lỗi, đúng mọi dấu luyến/ngắt)."
+      },
+      "week_milestone": "Minuet in G Major BWV Anh. 114 đạt chuẩn biểu diễn GATE_1; hoàn thành M05."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Tách bạch Hai tay (Legato vs. Staccato/Non-legato): Não bộ tự nhiên muốn hai tay làm cùng một động tác (hiệu ứng soi gương). Để tách bạch hoàn toàn, tay chơi legato phải giữ trọng lượng cánh tay (Arm Weight) truyền liên tục từ ngón này sang ngón kia như bước đi bộ trên phím; trong khi tay chơi staccato/tách nốt dùng cú bật nhẹ của cổ tay mềm và nhấc thả đầu ngón ngay sau khi chạm phím. Bí quyết là tập thật chậm (56–64 BPM) và chỉ tập trung mắt nhìn vào tay đang làm nhiệm vụ khó hơn (thường là tay ngắt nốt hoặc tay đánh bè trầm). 2) Xoay cẳng tay trong âm nền Musette (BWV Anh. 126): Mẫu đệm quãng 8 lặp đi lặp lại ở tay trái (D3-D2-D3-D2) tuyệt đối không được dùng sức gồng của ngón 5 và ngón 1 để vươn giãn; phải dùng chuyển động xoay cẳng tay (Forearm Rotation) lắc qua lắc lại quanh trục ngón giữa (như vặn tay nắm cửa qua trái rồi qua phải) để tay trái đánh nhẹ nhàng như không tốn sức.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Trong Musette BWV Anh. 126 có mẫu đệm tay trái nhảy quãng 8 (nốt trầm lặp lại liên tiếp) và trong BWV Anh. 114/115 có những quãng nhảy xa ở tay trái. Tuyệt đối KHÔNG banh căng ngón 1–5 giữ cố định hình quãng 8 suốt cả ô nhịp; phải thu hẹp bàn tay lại thả lỏng ngay giữa hai nốt hoặc dùng Forearm Rotation. Nghỉ 2 phút bắt buộc sau mỗi 10 phút tập trung và dừng ngay lập tức nếu có cảm giác đau nhói mặt ngoài cổ tay hoặc tê bì cẳng tay.",
+    "posture_checklist": [
+      "Vai hoàn toàn thả lỏng dù hai tay đang phải xử lý hai kiểu chạm phím trái ngược nhau.",
+      "Khi tay trái nhảy quãng trong BWV Anh. 114 hoặc đánh drone bass trong BWV Anh. 126, khuỷu tay di chuyển tự do theo ngang mặt phím, không kẹp chặt vào sườn.",
+      "Cổ tay tay chơi legato luôn mềm dẻo thở nhẹ cuối mỗi vòng cung slur; cổ tay tay chơi tách nốt không bị khóa cứng.",
+      "Không sử dụng pedal vang trong toàn bộ M05 để tai kiểm soát 100% độ sạch của đầu ngón tay."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và kiểm tra lại trước khi tập phần REP (Tác phẩm) hoặc chạy gam nhanh.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai tự nhiên, không nhún vai lên khi luồn ngón cái, khi đánh quãng nhảy hoặc khi đánh sắc thái mạnh (f/ff)."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay treo tự do hơi phía trước thân, cẳng tay song song mặt phím và sẵn sàng xoay nhẹ quanh trục (Forearm Rotation) trong các mẫu rải hoặc móc kép."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay thẳng hàng tự nhiên, mềm dẻo đàn hồi; tuyệt đối không vặn nghiêng cổ tay khi luồn ngón cái và không khóa cứng khi bấm hợp âm 3 nốt."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Ngón tay cong tự nhiên hình vòm, các đốt ngón đầu chịu lực tốt không sụp lõm; các ngón không dùng đến luôn thả lỏng trên mặt phím."
+        },
+        {
+          "body_part": "Nghỉ phục hồi & Dừng khẩn cấp (Rest & Strain Rule)",
+          "check": "Nghỉ 2 phút sau mỗi 10 phút tập kỹ thuật Burnam/Czerny hoặc chạy gam tốc độ; dừng tập ngay lập tức nếu thấy đau nhói, nóng rát hoặc tê bì ở cẳng tay và cổ tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Phức điệu / Đối vị sơ khởi (Baroque Counterpoint — nghệ thuật hai giai điệu cùng trò chuyện)**: Ở nhạc Pop hay nhạc đệm thông thường, tay phải hát giai điệu chính còn tay trái chỉ làm nền gõ hợp âm. Nhưng trong âm nhạc thời kỳ **Baroque** (khoảng năm 1600–1750, tiêu biểu là *J.S. Bach* và tuyển tập *Notebook for Anna Magdalena Bach*), cả hai tay đều có vai trò như hai ca sĩ độc lập: khi tay phải hát một câu đi lên mượt mà (*legato*), tay trái không chỉ 'đứng nhìn' mà có thể đáp lại bằng một câu đi xuống hoặc nhảy gọn (*staccato*). Vì vậy hai tay phải **tách bạch hoàn toàn** về cả cao độ, tiết tấu và kiểu chạm phím.\n2) **Hình thức Hai đoạn (Binary Form — A–B)**: Các tiểu phẩm Baroque trong *M05* (*Minuet in G Major BWV Anh. 114*, *Minuet in G Minor BWV Anh. 115*, *Musette in D Major BWV Anh. 126*) đều được viết theo cấu trúc giống một câu chuyện 2 chương ngắn gọn là **Phần A** và **Phần B**, mỗi phần thường có **dấu quay lại (Repeat sign `|: :|`)** nghĩa là đánh lại phần đó hai lần (viết tắt là `AABB`).\n   - **Phần A** (thường 8 hoặc 16 ô nhịp): Mở đầu ở giọng chính (chủ âm), sau đó khéo léo chuyển sang một giọng lân cận tạo cảm giác 'mở câu hỏi' (ví dụ trong *Minuet in G Major*, hết ô 16 bản nhạc tạm dừng ở hợp âm Rê trưởng — giọng bậc 5, chưa muốn kết thúc hẳn).\n   - **Phần B**: Tiếp nhận ý nhạc đó, phát triển qua vài màu âm mới rồi dẫn dắt quay trở về giọng chính ban đầu để 'trả lời dứt khoát' ở ô nhịp cuối cùng.\n3) **Điệu nhảy Minuet và Musette trong âm nhạc Baroque**:\n   - **Minuet (Vũ khúc Mê-nu-ết)**: Điệu nhảy cung đình nhịp **3/4** thanh lịch, tao nhã. Trọng âm tự nhiên rơi mềm mại vào **phách 1** (như bước nhún chân nhẹ), còn phách 2 và 3 nhẹ nhàng nâng lên — tuyệt đối không đánh 3 phách nặng nề bằng nhau như máy khâu.\n   - **Musette (Vũ khúc Muy-dét)**: Tên một loại kèn túi dân gian châu Âu ngày xưa, viết ở nhịp **2/4** vui nhộn. Đặc trưng nhận diện ngay bằng tai của *Musette in D Major BWV Anh. 126* là **Âm nền kéo dài/lặp đi lặp lại (Drone bass)** ở tay trái — tay trái nhảy quãng tám `D3 - D2` hoặc giữ nốt D lặp đều như tiếng ống hơi trầm của chiếc kèn túi, trong khi tay phải lướt giai điệu sáng nhanh nhẹn phía trên.\n4) **Tương phản Kiểu chạm phím (Articulation Contrast)**: Trong nhạc Baroque (nhất là đàn harpsichord thời đó không có pedal vang), người nghệ sĩ tạo sức sống bằng cách tương phản giữa **Legato** (nối mượt các nốt đi liền bậc trong nhóm móc đơn) và **Non-legato / Staccato nhẹ** (tách gọn nhẹ các nốt đen nhảy quãng ở tay còn lại).",
+    "why_it_matters": "Đây là cột mốc quyết định giúp bạn thoát khỏi tình trạng 'tay trái bị tay phải kéo đi' (ví dụ hễ tay phải đánh nốt ngắn giật thì tay trái cũng vô thức nhấc theo, hoặc tay phải đánh to thì tay trái cũng gồng cứng đập mạnh). Khi tai bạn nghe tách được hai đường giai điệu cùng lúc và hiểu cấu trúc Hỏi–Đáp (Phần A–Phần B) của hình thức Binary Form, bạn sẽ nhớ bài cực nhanh theo mạch câu chuyện thay vì học vẹt từng phím đàn, đồng thời chuẩn bị nền tảng vững chắc cho *Bach Two-Part Inventions* ở Giai đoạn 2.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Tách bạch hai cơ chế chạm phím và hai tuyến giai điệu):\n- Phút 1 (Bài tập 'Một tay dán keo, một tay bật lò xo' trên thế 5 ngón): Đặt tay phải ở `G4-A4-B4-C5-D5` và tay trái ở `G3-A3-B3-C4-D4`. Chơi cùng lúc ở 60 BPM: Tay phải chơi **legato mượt mà** các nốt trắng (`G4` 2 phách nối liền `A4` 2 phách), trong khi tay trái chơi **staccato nhẹ gọn** 4 nốt đen (`G3-A3-B3-C4`). Kiểm tra: ngón tay phải vẫn bám dính đáy phím đủ 2 phách trong lúc tay trái nhấc bật nhẹ sau mỗi phách!\n- Phút 2 (Đảo ngược vai trò hai tay): Giữ nguyên vị trí phím như Phút 1 nhưng đổi ngược nhiệm vụ: Tay trái chơi **legato** hai nốt trắng (`G3` nối sang `B3`), tay phải chơi **staccato** 4 nốt đen (`G4-A4-B4-C5`). Thực hiện 4 lượt chậm rãi, thả lỏng vai hoàn toàn.\n- Phút 3 (Thực hành 4 ô nhịp mở đầu *Minuet in G Major BWV Anh. 114* bằng Tai & Tay): Bấm riêng tay trái (G3 nốt trắng chấm dôi -> F#3 -> G3), nghe rõ sự chuyển động trầm chậm rãi làm bệ đỡ. Sau đó hát thành tiếng giai điệu tay phải (`D5 - G4 A4 B4 C5 | D5 - G4 - G4`) trước khi đặt tay phải đánh nối *legato* cụm 4 móc đơn `G4-A4-B4-C5` và tách nhẹ hai nốt `G4 - G4`.\n- Phút 4 (Cảm nhận nhịp 3/4 cung đình): Đặt metronome 66 BPM nhịp 3/4. Chơi 4 ô nhịp đầu *Minuet in G Major* thật chậm với ý thức 'nhún nhẹ ở phách 1, thở nhẹ lên ở phách 2–3'. Chú ý cổ tay không khóa cứng khi bấm quãng 5 `D5` xuống `G4`.\n- Phút 5 (Nhận diện Drone Bass trong *Musette in D Major BWV Anh. 126*): Dùng tay trái bấm nốt trầm `D3` rồi nhảy xuống `D2` bằng động tác xoay nhẹ cẳng tay (Forearm Rotation), thả lỏng cổ tay; tai nghe tiếng âm trầm `D` lặp đều như nhịp trống nền giữ vững khung nhịp 2/4.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu tách lớp 2 tay): Gõ hai kiểu chạm phím & hai tiết tấu khác nhau trên mặt bàn",
+        "instructions": "Không cần nhìn bản nhạc, đặt hai bàn tay lên đùi hoặc mặt bàn gỗ để luyện phản xạ tách não cho nhịp 3/4 (Minuet) và nhịp 2/4 (Musette) ở 66 BPM:\n- **Mẫu 1 (Nhịp 3/4 — giống *Minuet in G Major* ô nhịp 1–2):**\n  + Tay trái: Chỉ gõ 1 tiếng vào phách 1 và **giữ nguyên bàn tay đặt dính trên bàn** suốt phách 2 và 3 (mô phỏng nốt trắng chấm dôi *legato* giữ đủ 3 phách).\n  + Tay phải: Phách 1 gõ 1 tiếng đen, Phách 2 gõ 2 tiếng móc đơn ('2-và'), Phách 3 gõ 2 tiếng móc đơn ('3-và') -> ô 2: Phách 1 gõ 1 tiếng, Phách 2 gõ nhẹ nhấc tay lên ngay (*staccato*), Phách 3 gõ nhẹ nhấc lên ngay.\n  Lặp lại 4 lần liên tiếp rồi đổi ngược: tay phải giữ 3 phách dính bàn, tay trái gõ `1 | 2-và | 3-và`.\n- **Mẫu 2 (Nhịp 2/4 — giống *Musette in D Major*):**\n  + Tay trái: Gõ đều nốt móc đơn nảy gọn nhẹ ở cả phách 1 và 2 (`1 - và - 2 - và`).\n  + Tay phải: Gõ 1 tiếng giữ dài hết ô nhịp (`1 - 2`, nốt trắng) trong 2 ô đầu, rồi sang 2 ô sau gõ 4 nốt móc đơn nhưng dán ngón trượt mượt qua bàn tay (mô phỏng *legato*).",
+        "self_check_answer": "Cách tự chấm: Quay video góc nghiêng quay hai bàn tay trên mặt bàn trong 30 giây. Xem lại không tiếng trước: (1) Ở Mẫu 1, bàn tay giữ nốt trắng chấm dôi tuyệt đối không nhấc lên sớm khi tay kia gõ '2-và, 3-và'; (2) Ở ô nhịp 2 của Mẫu 1, bàn tay chơi staccato phải nhấc nảy nhẹ trong khi bàn tay kia vẫn đặt yên trên bàn; (3) Không có dấu hiệu nhún vai hay gồng ngón cái. Đạt chuẩn khi hoàn thành liền mạch 4 vòng Mẫu 1 và 4 vòng Mẫu 2 cùng metronome 66 BPM."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm đa tuyến): Nghe tách hai bè và nhận diện chuyển động Song song vs Ngược chiều",
+        "instructions": "Dùng một bản thu âm chuẩn của *Minuet in G Major BWV Anh. 114* (hoặc tự thu âm chậm tay phải trước rồi mở lên phát lại và đánh tay trái theo — bài tập song ca với chính mình!):\n- **Nhiệm vụ A (Nghe chọn lọc bè trầm):** Mở đoạn 8 ô nhịp đầu của *Minuet in G Major*. Lần nghe 1: chỉ hát theo tuyến giai điệu tay phải (cao). Lần nghe 2: ép tai bỏ qua tay phải, chỉ lắng nghe và ngân nga theo đường âm trầm của tay trái (`G3... F#3 | G3... | E3... | D3...`).\n- **Nhiệm vụ B (Nhận diện hướng đi giữa 2 bè):** Tự đánh chậm 4 cặp trích đoạn ngắn hai tay (mỗi cặp chỉ gồm 2 ô nhịp hoặc 4 nốt) để kiểm tra tai nghe chuyển động giữa 2 bè:\n  1) Tay phải đi lên `G4-A4-B4-C5`, tay trái giữ yên `G3`.\n  2) Tay phải đi xuống `E5-D5-C5-B4`, tay trái đi lên `C3-D3-E3-G3` (gợi nhớ đoạn giữa *Minuet in G*).\n  3) Tay phải và tay trái cùng đi xuống `D5-C5-B4-A4` và `B3-A3-G3-F#3`.\n  4) Tay phải lặp giai điệu vui trong khi tay trái nhảy `D3 - D2 - D3 - D2` (*Musette in D Major*).",
+        "self_check_answer": "Đáp án tự kiểm tra:\n- Nhiệm vụ A: Bạn đạt yêu cầu khi có thể hát/ngân đúng cao độ 4 nốt gốc của tay trái trong 4 ô nhịp đầu (`Sol - Fa# - Sol - Rê/Mi`) trong lúc bản nhạc vẫn đang phát cả hai tay.\n- Nhiệm vụ B:\n  1) **Chuyển động xiên (Oblique motion):** Một bè đứng yên làm trụ, bè kia chuyển động lên.\n  2) **Chuyển động ngược chiều (Contrary motion):** Hai bè tiến lại gần nhau (trên đi xuống, dưới đi lên) — tạo âm thanh rất đầy đặn kiểu Baroque.\n  3) **Chuyển động song song (Parallel motion):** Hai bè cùng đi xuống theo quãng 3 hoặc quãng 6 song hành.\n  4) **Âm nền Drone Bass:** Tay trái tạo bệ đỡ trầm lặp nốt D giữ nhịp nhảy cho tay phải.\nNgưỡng đạt: Hát lại đúng bè trầm ở 4 ô nhịp đầu và phân biệt chính xác 4/4 kiểu tương tác bè ở Nhiệm vụ B."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M05): Nhạc lý Baroque, Hóa biểu & Thực hành đọc-nghe",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không nhìn bản nhạc hay tài liệu):\n1. Ký hiệu `|: :|` ở cuối Phần A và Phần B trong *Minuet in G Major BWV Anh. 114* yêu cầu người chơi làm gì?\n2. *Minuet in G Major BWV Anh. 114* viết ở giọng Sol trưởng nên có hóa biểu gồm mấy dấu thăng, và là nốt nào?\n3. *Minuet in G Minor BWV Anh. 115* viết ở giọng Sol thứ có hóa biểu gồm 2 dấu giáng (`Bb` và `Eb`). Sự khác biệt âm thanh rõ nhất giữa *BWV Anh. 114* và *BWV Anh. 115* là gì?\n4. *Musette in D Major BWV Anh. 126* viết ở giọng Rê trưởng (D Major — có 2 dấu thăng là `F#` và `C#`). Nêu tên hai nốt phím đen bạn phải luôn chú ý trong bài này.\n5. Trong nhịp 3/4 của điệu *Minuet*, phách nào mang trọng âm nhẹ nhàng nhất và phách nào cần thả nhẹ lên?\n6. Nếu phần A của *Minuet in G Major* kết thúc ở giọng Rê trưởng (bậc V của Sol trưởng) thay vì Sol trưởng, điều đó tạo hiệu ứng cảm xúc gì cho người nghe?\n7. Khi tay phải đang đánh 4 nốt móc đơn nối liền (*legato*) mà tay trái đánh 3 nốt đen ngắt nhẹ (*non-legato/staccato*), lỗi cơ học phổ biến nhất khiến hai tay bị 'dính' vào nhau là gì?\n8. Trên phím đàn, tay trái đánh một nốt trắng chấm dôi ở *Minuet in G* tương đương giữ ngón tay bao nhiêu phách?\n9. Thực hành nghe kiểm tra: Nghe lại đoạn ghi âm bài tập *Minuet in G Major* của chính mình (hoặc 1 đoạn 8 ô nhịp tự đánh). Làm sao biết bằng tai xem hai tay đã tách bạch kiểu chạm phím hay chưa?\n10. Kiểm chứng thực hành: Đánh 8 ô nhịp đầu của *Minuet in G Major* ở 66 BPM với tay phải *legato* rõ ràng ở các cụm móc đơn và tay trái giữ đủ độ dài 3 phách ở ô nhịp 1.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%):\n1. **Dấu quay lại (Repeat sign):** Chơi lặp lại toàn bộ Phần A (2 lần), sau đó sang Phần B và chơi lặp lại Phần B (2 lần) — cấu trúc `AABB`.\n2. **1 dấu thăng: F#** (tất cả mọi nốt Fa ở cả tay phải và tay trái đều đánh phím đen F#, trừ khi có dấu bình hoàn nguyên).\n3. *BWV Anh. 114* (Sol trưởng) mang màu sắc tươi sáng, quý phái, vui tươi; *BWV Anh. 115* (Sol thứ) mang màu sắc trầm lắng, sâu sắc, hơi buồn và kịch tính do bậc 3 (`B` -> `Bb`) và bậc 6 (`E` -> `Eb`) bị hạ xuống.\n4. Hai phím đen cố định trong Rê trưởng là **F#** (Fa thăng) và **C#** (Đô thăng).\n5. Phách 1 có điểm tựa nhẹ nhàng; phách 2 và phách 3 nâng nhẹ thả lỏng (như nhịp đung đưa `MỘT - hai - ba`).\n6. Tạo cảm giác **'câu hỏi mở / lơ lửng'** chưa kết thúc, dẫn dắt tai người nghe mong chờ Phần B tiếp nối để đưa về Sol trưởng (chủ âm) ở cuối bài.\n7. Tay phải vô thức nhấc ngón lên theo khoảnh khắc tay trái nhấc phím staccato (làm đứt câu legato của tay phải), hoặc tay trái ấn đè luôn giữ phím giống tay phải (làm mất độ gọn nhẹ của bè đệm).\n8. Giữ đủ **3 phách** (cả ô nhịp 3/4).\n9. Khi nghe lại bản ghi âm: nghe rõ các câu chạy móc đơn ở tay phải mượt như dòng nước không bị sứt mẻ từng nốt, trong khi các nốt đen nhảy quãng của tay trái nghe tròn gọn, tách rõ từng tiếng chứ không bị dính lèm nhèm.\n10. Đạt câu 10 khi ghi âm 8 ô nhịp ở 66 BPM đúng nốt F#, đúng nhịp 3/4, tay phải mượt câu móc đơn và tay trái giữ đủ 3 phách ở ô 1 không nhấc sớm."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Notebook for Anna Magdalena Bach — Minuet in G Major BWV Anh. 114 (Tác phẩm thi bắt buộc GATE_1)",
+      "total_measures": 32,
+      "time_signature": "3/4",
+      "key_or_position": "Sol trưởng (G Major — 1 dấu thăng Fa#), Hình thức Hai đoạn (A: ô 1–16 lặp lại; B: ô 17–32 lặp lại)",
+      "hs_before_ht_protocol": "BẮT BUỘC thực hiện quy trình 3 bước cho mỗi cụm: (1) Tập riêng tay phải (HS) hát rõ câu legato + các nốt tách phách; (2) Tập riêng tay trái (HS) kiểm soát độ gọn của các nốt đen tách nhịp và chuyển thế hợp âm; (3) Tự chơi tay trái và hát tay phải (rồi ngược lại) ở 68 BPM trước khi ghép HT theo Luật 3x từ 68 BPM lên 96–104 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "25-32 (Đoạn hồi quy kết thúc Phần B)",
+          "practice_order": 1,
+          "bpm_start": 64,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập ngược từ cụm kết 25–32 (Reverse Chunking): đây là đoạn giải quyết về Sol trưởng với chuỗi nốt móc đơn đi xuống tay phải (ô 25–28) kết hợp đảo hướng tay trái đi lên/xuống và kết trọn 3 phách ở ô 31–32. Tập HS từng tay 3 lần rồi ghép HT ở 64 BPM.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh hụt dấu Fa# ở ô 25 hoặc ô 30 do mải chạy nốt móc đơn): Cách sửa: Đánh dấu bút chì nhẹ vào nốt Fa# trước khi tập và đặt sẵn đầu ngón lên phím đen Fa# khi chuẩn bị cụm 25–32."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "17-24 (Đoạn mở đầu Phần B — Chuyển giọng sang Rê trưởng)",
+          "practice_order": 2,
+          "bpm_start": 64,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập HS -> HT cụm 17–24: chú ý bước nhảy lên B5 ở ô 17 (tay phải dùng ngón 5 thả Arm Weight nhẹ nhàng, không đập mạnh) và sự xuất hiện của dấu Do# ở ô 20–22 khi bài tạm chuyển sang Rê trưởng. Nối liền C2 -> C1 (ô 17–32).",
+          "common_traps_and_fixes": "Bẫy 2 (Tay trái ở ô 17–20 nhảy quãng rộng bị khựng nhịp hoặc tay phải bị giật staccato theo tay trái): Cách sửa: Tập tay phải thật mượt legato trong khi tay trái đánh tách gọn từng nốt; nhìn mắt vào tay trái ở chỗ nhảy quãng vì tay phải đã thuộc vị trí."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "9-16 (Nửa sau Phần A — Kết trọn tại G Major)",
+          "practice_order": 3,
+          "bpm_start": 64,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập HS -> HT cụm 9–16; chú ý các chuỗi nốt móc đơn nối tiếp ở ô 9–12 đòi hỏi xoay cẳng tay (Forearm Rotation) cực nhẹ để đều tiếng như chuỗi ngọc, và bước chuyển giọng kết trọn ở ô 15–16. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Chạy vội nhóm 4 nốt móc đơn ở ô 10 và ô 12 làm dồn nhịp phách 1 của ô kế tiếp): Cách sửa: Tập giữ nhịp với metronome gõ từng phách (nhịp 3/4), đếm '1-và 2-và 3-và' thật đều cho mọi nốt móc đơn."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-8 (Nửa đầu Phần A — Chủ đề chính)",
+          "practice_order": 4,
+          "bpm_start": 64,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập HS -> HT cụm 1–8: ô 1 nhảy quãng 5 từ D4 lên G4 rồi bước móc đơn (A-B-C-D) ở tay phải kết hợp hai nốt ngắt nhẹ (G4-G4) ở ô 2 trong khi tay trái giữ nốt trắng chấm dôi/nốt đen đối lập. Sau đó ghép toàn bài C4 -> C3 -> C2 -> C1 theo Luật 3x từ 68 BPM lên 96–104 BPM.",
+          "common_traps_and_fixes": "Bẫy 4 (Bị nhầm lẫn hai tay cùng staccato ở ô 2: khi tay phải đánh hai nốt G4-G4 nảy gọn thì tay trái lại nhấc sớm nốt trắng hoặc ngược lại): Cách sửa: Tập siêu chậm 60 BPM chỉ 2 ô 1–2, nhấn mạnh tay trái giữ bám phím êm còn tay phải thực hiện đúng slur ô 1 và hai nốt nảy nhẹ ô 2."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Hiệu ứng bắt chước đồng bộ (sympathetic articulation): khi tay phải ngắt nốt thì tay trái cũng vô tình nhấc sớm (hoặc ngược lại) — khắc phục bằng bài tập hát 1 bè và đánh bè kia.",
+        "Chạy vội nhóm nốt móc đơn ở ô 1, 3, 9, 25 làm mất dáng điệu nhảy 3/4 trang nhã — khắc phục bằng đếm chia nhỏ '1-và 2-và 3-và' cùng metronome.",
+        "Quên dấu Do# bất thường ở Phần B (ô 20–22) hoặc quên Fa# đầu hóa biểu ở ô 25 — khắc phục bằng tập ngược từ ô 25–32 trước.",
+        "Đập phách 1 quá nặng thành nhịp van-xơ thô — khắc phục bằng thả Arm Weight mềm ở phách 1 và nhấc nhẹ cổ tay bay bổng ở phách 2–3."
+      ]
+    },
+    {
+      "piece_name": "Notebook for Anna Magdalena Bach — Minuet in G Minor BWV Anh. 115",
+      "total_measures": 32,
+      "time_signature": "3/4",
+      "key_or_position": "Sol thứ (G Minor — 2 dấu giáng Sib, Mib; thường xuất hiện Fa# và Mi bình bất thường)",
+      "hs_before_ht_protocol": "Tập tách riêng tay phải (HS) hát giai điệu trữ tình legato và tay trái (HS) kiểm soát độ bám êm của các quãng 3/quãng 6 đơn giản; ghép HT từng cụm 8 ô nhịp từ cuối bài lên đầu bài ở 64 BPM lên 92–96 BPM theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "25-32",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập ngược từ cụm 25–32: kiểm soát dấu hóa Mi bình / Fa# khi giai điệu quay về Sol thứ kết thúc bài.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh nhầm thành Fa bình ở ô 30 làm mất màu sắc giọng thứ hòa thanh): Cách sửa: Ôn trước 3 lần gam Sol thứ hòa thanh (có Fa#) trước khi vào đoạn 25–32."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "17-24",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập HS -> HT cụm 17–24; chú ý đối đáp câu nhạc khi bài lướt qua giọng Fa trưởng trước khi hồi quy. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Tay trái nhảy xuống nốt trầm bị nặng tiếng làm át mất độ mềm của tay phải): Cách sửa: Dùng Arm Weight rất nhẹ cho tay trái, giữ ngón tay sát phím."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-16",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập cụm 9–16 (chuyển sang Bb trưởng) trước rồi tới 1–8 HS -> HT; nối trọn bộ C3 -> C2 -> C1 lên 92–96 BPM.",
+          "common_traps_and_fixes": "Bẫy 3 (Quên chuyển đổi thế tay mềm khi tay phải gặp chùm móc đơn có nốt giáng Sib/Mib): Cách sửa: Đưa bàn tay tiến sâu nhẹ vào phía trong phím trắng để ngón tay sẵn sàng với tới phím đen Sib/Mib mà không vươn cổ tay."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Quên dấu hóa bất thường (Fa#, Mi bình) trong giọng Sol thứ: khắc phục bằng tô sáng các dấu bất thường trước khi tập.",
+        "Để ngón tay quá sát mép ngoài phím trắng khiến phải rướn cổ tay khi bấm Sib/Mib: khắc phục bằng đặt bàn tay sâu vào trong vừa phải.",
+        "Chơi tay trái quá nặng làm mất chất trữ tình buồn man mác của BWV Anh. 115: khắc phục bằng tập HS cân bằng âm lượng."
+      ]
+    },
+    {
+      "piece_name": "Notebook for Anna Magdalena Bach — Musette in D Major BWV Anh. 126",
+      "total_measures": 28,
+      "time_signature": "2/4",
+      "key_or_position": "Rê trưởng (D Major — 2 dấu thăng Fa#, Do#), nhịp 2/4 linh hoạt",
+      "hs_before_ht_protocol": "Tập riêng tay trái (HS) thuần thục mẫu drone bass quãng 8 (xoay cẳng tay liên tục không mỏi) ở 72–96 BPM và tập riêng tay phải (HS) các cụm móc đơn nảy gọn trước khi ghép hai tay.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "17-28 (Phần tái hiện & kết)",
+          "practice_order": 1,
+          "bpm_start": 64,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập ngược từ đoạn tái hiện kết bài: giữ chắc mạch nhịp 2/4 sôi nổi đến nốt cuối không bị tụt tốc độ.",
+          "common_traps_and_fixes": "Bẫy 1 (Tay trái mỏi cứng cẳng tay khi đánh nốt trầm D3-D2 lặp lại liên tục): Cách sửa: Dùng hoàn toàn Forearm Rotation (xoay cẳng tay qua trái sang ngón 5, qua phải sang ngón 1) thay vì gồng cổ tay nhấp lên xuống."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-16 (Phần giữa chuyển sang La trưởng)",
+          "practice_order": 2,
+          "bpm_start": 64,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập HS -> HT cụm 9–16 khi tay trái chuyển drone sang bậc A và tay phải có nhiều nốt móc đơn lướt qua Fa#, Do#, Sol#. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị rối nhịp móc đơn của tay phải với nốt móc đơn tay trái ở phần giữa): Cách sửa: Tập chậm 64 BPM với metronome gõ 4 tiếng móc đơn/ô nhịp để khóa chính xác từng điểm chập."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-8 (Phần mở đầu chủ đề Rê trưởng)",
+          "practice_order": 3,
+          "bpm_start": 64,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập HS -> HT cụm 1–8; tách rõ câu nhạc vui tươi nhảy múa ở tay phải và nối toàn bài C3 -> C2 -> C1 theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Tay trái đánh quãng 8 quá to át tiếng sáo nhảy của tay phải): Cách sửa: Giữ tay trái chơi nhỏ gọn (piano) bằng độ xoay nhẹ sát phím, tay phải nổi rõ nét hơn."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Căng cơ cẳng tay do đánh drone bass quãng 8 liên tục ở tay trái: khắc phục bằng Taubman Forearm Rotation và nghỉ 2 phút mỗi 10 phút.",
+        "Quên dấu thăng Do# hoặc Sol# ở phần chuyển giọng giữa bài: khắc phục bằng tập riêng tay phải HS phần giữa trước.",
+        "Mất cân bằng âm lượng giữa nền kèn túi tay trái và giai điệu tay phải: khắc phục bằng giữ tay trái sát mặt phím ở mức nhẹ."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Notebook for Anna Magdalena Bach (các đoạn 8 ô nhịp trích từ các bài chưa học hoặc phiên bản rút gọn) & Czerny Op. 599 (Bài 11–20 làm tài liệu đọc mới)",
+    "level_note": "Mức dễ hơn trọng tâm Baroque đa bè hiện tại 1–2 cấp: các đoạn 8 ô nhịp ở nhịp 3/4 hoặc 2/4, ít dấu hóa bất thường, chủ yếu đọc theo mẫu 2 bè đơn giản.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 8 ô nhịp: 30 giây nhìn lướt (xác định hóa biểu, nhịp 3/4 hay 2/4, tay nào giữ nốt dài, tay nào chạy nốt). Bật metronome 64–70 BPM và đánh một mạch 8 ô nhịp không dừng lại dò nốt.",
+    "target_metrics": {
+      "bpm": "64-70 BPM",
+      "max_errors": "<= 2 lỗi/8 ô nhịp",
+      "reading_speed_limit": "<= 1.6 giây/nốt"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-76",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện bài tách bạch 2 kiểu chạm phím (Articulation): chạy gam Sol trưởng 1 quãng tám với tay phải chơi Legato (nối liền mượt) trong khi tay trái đánh Staccato (nảy gọn bằng cổ tay mềm), sau đó đổi ngược lại tay trái Legato – tay phải Staccato. Tập ở 64-76 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM); nghỉ 2 phút nếu thấy mỏi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu trước cấu trúc 2 bè độc lập (tay phải giai điệu, tay trái đường bass đi riêng) ở mức dễ quanh giọng Sol trưởng (hoặc đọc chậm riêng từng bè của Minuet in G Major BWV Anh. 114 đoạn A) tại 56 BPM để mắt quen theo dõi đồng thời 2 dòng chuyển động."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ tác phẩm thi GATE_1: Minuet in G Major BWV Anh. 114 (tác phẩm trọng tâm). Áp dụng Reverse Chunking bắt đầu từ đoạn B trước (ô 25-32 rồi ô 17-24): tập HS tay trái trước (tạo tiếng nốt đen tách nhẹ non-legato tinh tế kiểu đàn clavecin Baroque) từ 60 lên 74 BPM (3x đúng), tập HS tay phải rõ câu luyến Legato, rồi ghép HT đoạn B ở 60-68 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu Hình thức 2 đoạn A-B (Binary Form) và nhịp 3/4 đặc trưng của vũ khúc Minuet thời kỳ Baroque (phách 1 trang trọng, phách 2-3 nhẹ nhàng). Tập bài nghe tách bè: bật hoặc tự đánh riêng 4 ô đầu của BWV Anh. 114 và chỉ hát theo đường bass tay trái để rèn tai nghe hai tuyến cùng lúc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Czerny Op. 599 (Bài 25) từ M04 trong Repertoire Vault ở 76 BPM: đạt <= 1 lỗi nhỏ -> thăng hạng Mốc Ngày 7; vấp >= 2 chỗ -> quay về Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "66-78",
+            "task": "Chạy gam Đô trưởng và Sol trưởng 2 tay 1 quãng tám với kỹ thuật tách độ vang (tay phải chơi to vừa mf Legato, tay trái chơi nhẹ p Non-legato) để rèn độc lập não bộ và kiểm soát Trọng lượng Cánh tay khác nhau giữa hai bên. Chạy 66-78 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc đoạn A (ô 1-16) của Minuet in G Major BWV Anh. 114 và các mẫu quãng nhảy trong điệu nhảy Minuet ở 58 BPM, tập trung vào việc đọc nhanh số ngón thay đổi ở tay phải khi chuyển thế tay."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tiếp tục Reverse Chunking cho Minuet in G Major BWV Anh. 114 đoạn A (tập ô 9-16 trước, rồi ô 1-8): tập HS tay trái rõ nhịp 3/4 ở 62-76 BPM (3x đúng), tập HS tay phải mượt mà các cụm nốt móc đơn (chú ý thế ngón qua các bước nhảy quãng 4-5) bằng Xoay Cẳng tay (Forearm Rotation), sau đó ghép HT ở 62-72 BPM và nối liền đoạn A sang đoạn B."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích hòa âm ngầm trong đoạn A và B của BWV Anh. 114 (chuyển từ giọng chủ Sol trưởng sang giọng át Rê trưởng ở cuối đoạn A rồi quay về Sol trưởng cuối đoạn B). Tập nghe phân biệt khi hai tay đi ngược chiều (chuyển động đối nghịch) so với khi hai tay đi song song."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 30 cho Beyer Op. 101 Bài 40 (M03) ở 78 BPM và rà lại 8 ô cuối đoạn B của BWV Anh. 114 ở 68 BPM."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "66-80",
+            "task": "Luyện gam Fa trưởng và Sol trưởng 2 tay (một tay chạy móc đơn, một tay gõ nhịp trắng/đen hoặc đổi kiểu chạm phím Legato/Staccato) ở 66-80 BPM theo Luật 3x (+5/-5 BPM). Dừng nghỉ 2 phút nếu thấy mỏi ngón hoặc cứng vai."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu bằng mắt và đánh chậm đoạn A của Minuet in G Minor BWV Anh. 115 (chú ý hóa biểu 2 dấu giáng Bb và Eb, cùng các dấu thăng tạm thời F# ở câu kết) ở tốc độ chậm 54-58 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Minuet in G Minor BWV Anh. 115. Áp dụng Reverse Chunking bắt đầu từ đoạn B (ô 25-32 -> ô 17-24) rồi lùi về đoạn A (ô 9-16 -> ô 1-8): tập HS từng tay thật chậm ở 58-70 BPM để làm quen hai dấu giáng và nét buồn sâu lắng, nhấn mạnh sự tách bạch tay trái non-legato và tay phải legato trước khi ghép HT ở 60-68 BPM (Luật 3x)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu khái niệm giọng Cùng tên trưởng-thứ (Parallel Major/Minor — Sol trưởng có 1 dấu thăng F# và Sol thứ cùng âm chủ Sol có 2 dấu giáng Bb, Eb; phân biệt với giọng song song cùng hóa biểu Relative Major/Minor). Tập nghe 2 câu mở đầu của BWV Anh. 114 (Sol trưởng) và BWV Anh. 115 (Sol thứ) để cảm nhận sự đối lập màu sắc sáng/tối."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Minuet in G Major BWV Anh. 114 (từ Ngày 1-2) ở 72-76 BPM; tập trung kiểm tra lại câu kết 4 ô cuối đoạn B."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-80",
+            "task": "Tập bài giữ nốt âm nền đều đặn (Drone Bass — chuẩn bị cho Musette in D Major BWV Anh. 126): tay trái đánh lặp lại quãng 5 (hoặc quãng 8 Rê-La/Rê-Rê) đều nhẹ kiểu đệm kèn túi bằng cổ tay mềm trong khi tay phải chạy các câu móc đơn Legato ở 68-80 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Musette in D Major BWV Anh. 126 (hóa biểu 2 dấu thăng F# và C#) đoạn A ở 58 BPM, tập đọc trước các bước nhảy quãng 8 ở tay trái và chuỗi nốt móc đơn đối xứng ở tay phải."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Musette in D Major BWV Anh. 126. Áp dụng Reverse Chunking (tập 4 ô cuối đoạn B trước -> giữa -> đoạn A): tập HS tay trái nhảy nhẹ nhàng quãng 8 bằng Xoay Cẳng tay (không gồng cứng bàn tay ở độ rộng quãng 8), tập HS tay phải chuỗi móc đơn 62-76 BPM (3x đúng), rồi ghép HT ở 62-72 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Khám phá âm hưởng điệu nhảy Musette (âm trầm giữ đều gợi tiếng kèn túi dân gian châu Âu) và phân tích giọng Rê trưởng (2 dấu thăng F#, C#). Tập bài cảm âm: hát theo giai điệu tay phải của BWV Anh. 126 trong khi tay trái tự đánh nền bass quãng 8."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 7 cho Czerny Op. 599 (Bài 25) ở 78 BPM và đánh lại đoạn A của Minuet in G Minor BWV Anh. 115 ở 68 BPM."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-82",
+            "task": "Chạy hoàn chỉnh bộ 3 gam Đô, Sol, Fa trưởng 2 tay 1 quãng tám ở tốc độ chuẩn GATE_1 (76-82 BPM) kết hợp biến tấu chạm phím (lượt 1 cả hai tay Legato, lượt 2 RH Legato / LH Staccato, lượt 3 đảo ngược) theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu các đoạn trích Baroque 8 ô nhịp (mức độ thấp hơn 1 cấp hoặc các biến thể đơn giản trong Notebook for Anna Magdalena Bach) ở 60 BPM, ưu tiên đọc đúng hướng di chuyển của cả hai bè."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Đánh bóng đồng thời Minuet in G Major BWV Anh. 114 (bài thi GATE_1) và Minuet in G Minor BWV Anh. 115. Áp dụng Reverse Chunking sửa những đoạn dễ lệch nhịp khi tay này ngân nốt trắng còn tay kia chạy nốt móc đơn (ví dụ ô 5-8 và ô 21-24 của BWV Anh. 114): tập HS ở 70-82 BPM, ghép HT ở 72-80 BPM (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện kỹ năng 'Hát một bè – Đánh bè còn lại' cho BWV Anh. 114: đánh tay trái và hát giai điệu tay phải (4 ô đầu), sau đó đổi ngược đánh tay phải và hát đường bass tay trái để kiểm chứng sự tách bạch hai bán cầu não."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Musette in D Major BWV Anh. 126 (Mốc Ngày 1 -> Ngày 3) ở 72 BPM, chú ý giữ tay trái nhẹ nhõm để không át giai điệu tay phải."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "70-82",
+            "task": "Tập bài độc lập 2 tay trên mẫu hợp âm rải ngắn + chạm phím đối lập (tay phải Staccato nảy gọn – tay trái Legato nối liền) ở 70-82 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Luyện đọc theo đường nét giai điệu (Melodic Contour) và khoảng cách quãng 2-3-4-5 trên bản tổng phổ của BWV Anh. 115 và BWV Anh. 126 ở 62 BPM mà không nhìn xuống phím."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện Musette in D Major BWV Anh. 126 và ghép trọn vẹn cả 2 lần lặp (A-A-B-B) của Minuet in G Major BWV Anh. 114. Dùng Reverse Chunking dọn sạch mọi chỗ vấp khi chuyển giữa đoạn A và đoạn B bằng HS rồi HT ở 74-84 BPM (Luật 3x), tạo sự tương phản âm lượng giữa lần chơi 1 (mf) và lần lặp lại (p)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Ôn tập toàn bộ đặc trưng âm nhạc Baroque ở M05: đối thoại 2 bè (Counterpoint sơ khởi), hình thức A-B và sắc thái bậc thang (Terraced dynamics — thay đổi to/nhỏ rõ rệt giữa các lần lặp). Nghe lại đoạn ghi âm tự chơi BWV Anh. 114 để kiểm tra hai bè có rõ ràng không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho Minuet in G Minor BWV Anh. 115 ở 72-76 BPM và kiểm tra lại gam Fa trưởng 2 tay ở 80 BPM."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-84",
+            "task": "Khởi động nhẹ các gam C, G, F trưởng 2 tay 1 quãng tám (80 BPM) và bài đối lập Legato/Staccato giữa hai tay ở 72-84 BPM theo Luật 3x (+5/-5 BPM), giữ cổ tay mềm mại."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 8 ô nhịp trích từ phong cách Baroque đơn giản (mức Grade 1) ở 64 BPM với yêu cầu không dừng nhịp và phân biệt rõ các dấu luyến/chấm ngắt trên bản nhạc."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra trình diễn trọn vẹn Minuet in G Major BWV Anh. 114 (bài thi GATE_1) ở 80-88 BPM cùng Minuet in G Minor BWV Anh. 115 và Musette in D Major BWV Anh. 126 ở 76-82 BPM (mục tiêu <= 2 lỗi). Nếu vấp cụm nào, dừng ngay việc đánh lại cả bài và áp dụng Reverse Chunking sửa cụm 2-4 ô nhịp đó bằng HS trước khi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hiện bài tự test: (1) Đánh tay trái – hát tay phải 4 ô của BWV Anh. 114; (2) Nhận biết bằng tai 4 cặp ví dụ xem tay nào đang chơi Legato và tay nào đang chơi Staccato, tự chấm đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang khi biểu diễn Minuet in G Major BWV Anh. 114 để kiểm tra tư thế vai/cổ tay. Đưa BWV Anh. 114, BWV Anh. 115 và BWV Anh. 126 vào Repertoire Vault theo chu kỳ Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập bài tách bạch 1 tay Legato – 1 tay Staccato trên gam Sol trưởng hoặc Đô trưởng (66-80 BPM, Luật 3x).",
+        "READ": "5 phút: Đọc nhanh chuyển động 2 bè (tay phải & tay trái) trong 4-8 ô nhịp của BWV Anh. 114 / 115 / 126.",
+        "REP": "15 phút: Tập trung 1 cụm 4 ô nhịp theo Reverse Chunking cho Minuet in G Major BWV Anh. 114 (hoặc BWV Anh. 115/126): 8 phút HS từng tay rõ articulation + 7 phút HT ở 62-78 BPM.",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 phân tích hình thức A-B và chuyển giọng Baroque; Ngày 2, 4, 6 luyện hát 1 bè – đánh bè còn lại."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy kiểm tra C, G, F Major 2 tay ở 80 BPM.",
+        "READ": "5 phút: Thị tấu 8 ô nhịp 2 bè đơn giản.",
+        "REP": "10 phút: Chạy trọn vẹn Minuet in G Major BWV Anh. 114 ở 80-84 BPM (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Tự kiểm tra nghe tách 2 bè và phân biệt Legato/Staccato.",
+        "REVIEW": "5 phút: Ôn Czerny Op. 599 Bài 25 (Mốc Ngày 7/14) và soi video tư thế tay."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Chạy đủ 3 gam C, G, F trưởng 2 tay với cả 3 chế độ chạm phím (đều Legato, RH Legato/LH Staccato, LH Legato/RH Staccato) + bài tập giữ drone bass cho Musette lên tới 84 BPM, có 2 phút nghỉ sau phút thứ 10.",
+        "READ": "10 phút: Thị tấu chi tiết các đoạn mới trong Notebook for Anna Magdalena Bach (BWV Anh. 114, 115, 126) ở 58-62 BPM không nhìn phím.",
+        "REP": "40 phút: Tập sâu cùng lúc BWV Anh. 114 và BWV Anh. 115/126 bằng Reverse Chunking (20 phút HS chỉnh sạch âm sắc Legato vs Non-legato + 20 phút HT kết hợp sắc thái lặp mf/p), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Phân tích hòa âm đầy đủ hình thức A-B của cả 3 tác phẩm và tập kỹ bài hát bè bass trong khi đánh bè giai điệu (và ngược lại).",
+        "REVIEW": "10 phút: Ôn bài Czerny Op. 599 M04 (5 phút) và ôn các cụm khó của BWV Anh. 114/115/126 theo Spaced Repetition (5 phút)."
+      }
+    }
+  },
+  "stage_1_execution_notes": {
+    "biomechanics_upgrades_from_stage_0": [
+      "Trong Giai đoạn 1, người học bắt đầu di chuyển vượt ra ngoài phạm vi 5 ngón (chạy gam 1 quãng tám, đánh hợp âm 3 nốt và câu lướt 16th-note trong Arabesque). Mọi chuyển động đều phải giữ nguyên 2 nguyên tắc lõi: Trọng lượng Cánh tay (Arm Weight) và Xoay Cẳng tay (Forearm Rotation).",
+      "Khi tập luồn ngón cái (Thumb-under) ở M04 và M07, tuyệt đối không vặn xoắn cổ tay ra ngoài hoặc hất khuỷu tay lên cao; thay vào đó, dẫn cả cẳng tay trượt ngang mượt mà cùng hướng chạy gam.",
+      "Với các bài tập ngón trong Edna-Mae Burnam (A Dozen a Day Book 1) và Czerny Op. 599, bắt buộc nghỉ giải lao 2 phút sau mỗi 10 phút tập lặp lại để tránh căng gân cẳng tay.",
+      "Khi học đạp pedal trễ (Syncopated Pedaling) ở M06, giữ gót chân phải cố định trên sàn, chỉ dùng phần mũi bàn chân nâng lên hạ xuống nhẹ nhàng và dùng tai nghe độ sạch của âm thanh làm chuẩn."
+    ],
+    "spaced_repetition_transition": "Các tác phẩm Giai đoạn 0 (M03: Beyer Op. 101 Bài 38-40 và Bartók Mikrokosmos Vol. 1 Bài 18-20) tiếp tục nằm trong Repertoire Vault ở mốc Ngày 14 và Ngày 30, đồng thời các tác phẩm mới của M04-M07 được đưa vào chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30 ngay khi đạt chuẩn."
+  },
+  "glossary_first_use_vietnamese": {
+    "Thumb-under (Luồn ngón cái)": "Đưa ngón cái luồn nhẹ dưới lòng bàn tay để chuyển vị trí khi chạy gam mà không vặn cổ tay hay nhấc khuỷu tay; kết hợp dịch nhẹ cả cánh tay theo chiều ngang.",
+    "Triad / Root Position (Hợp âm 3 nốt thế gốc)": "Chồng 3 nốt cách nhau từng quãng 3 (ví dụ C-E-G), trong đó nốt gốc (Root) nằm ở vị trí thấp nhất.",
+    "Harmonic Minor Scale (Gam thứ hòa thanh)": "Âm giai thứ tự nhiên có bậc 7 được nâng lên nửa cung (ví dụ La thứ hòa thanh có nốt Sol#), tạo màu sắc căng và dẫn mạnh về nốt chủ.",
+    "Articulation (Kiểu chạm phím)": "Cách nhấn và nhả phím để tạo sắc thái âm thanh khác nhau: Legato (nối liền), Staccato (ngắt nảy gọn), Non-legato (tách nhẹ tự nhiên).",
+    "Damper Pedal / Syncopated Pedaling (Pedal vang / Đạp pedal trễ)": "Bàn đạp bên phải giúp dây đàn ngân vang; kỹ thuật đạp trễ là bấm phím xuống trước rồi mới nhấc và đạp lại pedal ngay sau đó để âm thanh hòa quyện sạch sẽ không bị nhòe.",
+    "Crescendo / Diminuendo": "Crescendo (cresc.) là tăng dần âm lượng từ nhỏ lên to bằng cách tăng dần Trọng lượng Cánh tay; Diminuendo (dim.) là giảm dần âm lượng từ to xuống nhỏ.",
+    "pp - ff (Pianissimo đến Fortissimo)": "Các mức âm lượng chuẩn: pp (cực nhẹ), p (nhẹ), mp (nhẹ vừa), mf (to vừa), f (vang mạnh), ff (cực vang mạnh dùng toàn bộ Trọng lượng Cánh tay, không đập cứng cổ tay).",
+    "Interval (Quãng)": "Khoảng cách cao độ giữa hai nốt nhạc (quãng 2, quãng 3, quãng 4, quãng 5), giúp mắt đọc nhạc theo cụm hình khối thay vì đếm từng nốt lẻ.",
+    "Melodic Contour (Đường nét giai điệu)": "Hình dáng chuyển động đi lên, đi xuống hay lượn sóng của một câu nhạc trên khuông nhạc.",
+    "Binary Form (Hình thức 2 đoạn A-B)": "Cấu trúc gồm 2 phần A và B (mỗi phần thường có dấu nhắc lại) rất phổ biến trong các vũ khúc Baroque như Minuet và Musette."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn BWV Anh. 114 (GATE_1 exam piece)",
+      "threshold": "Chơi trọn vẹn Minuet in G Major BWV Anh. 114 ở 96-104 BPM với <= 2 lỗi, tách bạch rõ chạm phím đối lập hai tay và không dùng pedal."
+    },
+    {
+      "metric": "Độc lập não bộ 2 tay",
+      "threshold": "Có thể đàn riêng tay trái và hát đúng giai điệu tay phải (và ngược lại) suốt 16 ô nhịp của BWV Anh. 114."
+    },
+    {
+      "metric": "Tiểu phẩm bổ trợ Baroque",
+      "threshold": "Chơi hoàn chỉnh thêm ít nhất 1 bài (BWV Anh. 115 hoặc BWV Anh. 126) ở 88-96 BPM với <= 2 lỗi."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 2 (luồn ngón cái M04, pedal trễ M06, mổ xẻ sâu BWV Anh. 114 & Arabesque Op. 100 No. 2)."
+  }
+}

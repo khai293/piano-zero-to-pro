@@ -1,0 +1,589 @@
+{
+  "module_id": "M02",
+  "stage_id": "STAGE_0",
+  "title": "Bản đồ 2 Khóa nhạc & Cụm 5 ngón độc lập",
+  "abrsm_equivalent": "Pre-Grade 1",
+  "estimated_weeks": 3,
+  "canonical_sources": [
+    {
+      "book_title": "Beyer Op. 101",
+      "section": "Bài 1-20"
+    },
+    {
+      "book_title": "Bartók Mikrokosmos Vol. 1",
+      "section": "Bài 1-10"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 30,
+    "read": 25,
+    "theory": 15,
+    "ear": 15,
+    "rep": 15
+  },
+  "learning_outcomes": {
+    "tech": "Kiểm soát từng ngón tay độc lập (ngón 1 đến ngón 5) trong phạm vi 5 phím liền kề mà không làm các ngón còn lại nhổng lên cứng đơ; ứng dụng Arm Weight (Trọng lượng cánh tay) và Forearm Rotation (Xoay cẳng tay) để đánh liền mạch và cân bằng lực giữa ngón yếu (ngón 4, 5) với ngón khỏe (ngón 1, 2, 3).",
+    "read": "Đọc thông thạo toàn bộ các nốt quanh Đô giữa (Middle C — từ Fa3 đến Sol4 và mở rộng lên Đô5/xuống Đô3 theo bài học) trên cả khóa Sol (Treble clef) và khóa Fa (Bass clef) với tốc độ <= 2.5 giây/nốt, nhận ra mẫu đi liền bậc (step) và lặp nốt (repetition).",
+    "theory": "Hiểu khái niệm Đồng âm/Cùng chiều đồng điệu (unison — hai tay cùng đánh chung một giai điệu cách nhau 1 hoặc 2 quãng tám), nhịp có dấu chấm dôi (dotted notes — nốt có dấu chấm bên phải tăng thêm một nửa giá trị trường độ của nó) và đảo phách đơn giản (syncopation sơ khởi trong Bartók No. 9).",
+    "ear": "Nghe và nhận biết giai điệu đồng âm (unison) so với giai điệu lệch cao độ; vỗ tay chính xác nhịp có nốt trắng chấm dôi (3 phách) và nốt đen chấm dôi (1.5 phách — hoặc hiểu cảm giác ngân kéo dài qua phách kế tiếp) cùng máy đếm nhịp.",
+    "rep": "Chơi hoàn chỉnh tối thiểu 2 bài chọn lọc từ Beyer Op. 101 (Bài 12 và Bài 15) và 2 tiểu phẩm từ Bartók Mikrokosmos Vol. 1 (Bài 1 và Bài 10) đúng thế ngón, đều nhịp ở 72–78 BPM với <= 2 lỗi."
+  },
+  "weekly_roadmap": [
+    {
+      "week": 1,
+      "theme": "Độc lập Ngón tay Từng bên & Bản đồ Nốt Khóa Sol – Khóa Fa",
+      "focus_by_pillar": {
+        "TECH": "Tập bài độc lập 5 ngón nhẹ nhàng (Beyer Op. 101 Bài 1–7): thả Trọng lượng cánh tay vào từng ngón từ 1 đến 5, đặc biệt dùng Xoay cẳng tay nhẹ (Forearm Rotation) khi chuyển qua ngón 4 và ngón 5 để ngón không đánh vẫn chạm phím thả lỏng.",
+        "READ": "Luyện đọc bản đồ nốt neo (Landmark notes: Sol2 trên khóa Sol, Đô giữa ở dòng phụ giữa 2 khóa, Fa3 trên khóa Fa) và đọc thẳng vào Beyer Op. 101 Bài 1–10.",
+        "THEORY": "Ôn chắc trường độ nốt tròn, trắng, đen; tìm hiểu cấu trúc quãng 2 (step — hai nốt kề nhau) và quãng 3 (skip — cách 1 nốt) trực tiếp trên khuông nhạc.",
+        "EAR": "Nghe 2 nốt vang lên liên tiếp và đoán xem âm đi lên, đi xuống hay đứng yên (lặp nốt); hát thầm theo giai điệu 5 nốt đơn giản.",
+        "REP": "Mổ xẻ và hoàn thiện Beyer Op. 101 Bài 12 (8 ô nhịp — tay phải nốt đen, tay trái nốt tròn giữ nền) theo trình tự HS -> HT với Reverse Chunking ở 60 -> 72 BPM."
+      },
+      "week_milestone": "Hoàn thành Beyer Bài 1–12; ngón 4 và ngón 5 không còn kéo theo các ngón khác nhổng lên khi bấm phím."
+    },
+    {
+      "week": 2,
+      "theme": "Đồng âm 2 tay & Kiểm soát Nhịp Nốt Chấm dôi",
+      "focus_by_pillar": {
+        "TECH": "Luyện đánh đồng âm 2 tay (cách nhau 1 hoặc 2 quãng tám) trong Bartók Mikrokosmos Vol. 1 Bài 1–6: sử dụng đồng thời chuyển động xoay cẳng tay đối xứng nhẹ giữa hai tay để đạt âm thanh gọn và đều lực giữa hai tay.",
+        "READ": "Đọc cùng lúc hai khuông nhạc trong Bartók Mikrokosmos Vol. 1 Bài 1–7 (nhận diện nhanh cả khóa Sol lẫn khóa Fa dù hai tay đi cùng giai điệu).",
+        "THEORY": "Tìm hiểu quy tắc Dấu chấm dôi (Dotted notes — dấu chấm bên phải nốt làm tăng thêm 50% trường độ nốt đó, ví dụ nốt trắng chấm dôi = 2 + 1 = 3 phách) và khái niệm Đồng âm (Unison).",
+        "EAR": "Vỗ tay và đếm '1-2-3-4' với các câu tiết tấu chứa nốt trắng chấm dôi và nốt đen lặp lại (theo Bartók Bài 7 'Dotted Notes' và Bài 8 'Repetition').",
+        "REP": "Tập hoàn chỉnh Bartók Mikrokosmos Vol. 1 Bài 1 ('Six Unison Melodies No. 1') và Beyer Op. 101 Bài 15 (16 ô nhịp) từ 60 BPM lên 76 BPM."
+      },
+      "week_milestone": "Đọc mượt các bài đồng âm 2 khóa; chơi trôi chảy Bartók Bài 1 và Beyer Bài 15 ở 72–76 BPM đạt Luật 3x."
+    },
+    {
+      "week": 3,
+      "theme": "Chuyển giao Tay Luân phiên & Cân bằng Lực 5 Ngón",
+      "focus_by_pillar": {
+        "TECH": "Tập chuyển giao trọng lượng liên tục giữa tay trái và tay phải trong Beyer Op. 101 Bài 16–20 và Bartók Bài 10 ('With Alternate Hands') mà không bị khựng cổ tay ở chỗ đổi tay.",
+        "READ": "Đọc trôi chảy bất kỳ 20 nốt ngẫu nhiên quanh Đô giữa trên 2 khóa (từ Đồ3 đến Sol4) đạt ngưỡng tốc độ <= 2.5 giây/nốt.",
+        "THEORY": "Làm quen khái niệm nối nốt bằng dây cung (tie — hai nốt cùng cao độ nối với nhau cộng dồn trường độ, không đánh lại nốt thứ hai) và đảo phách cơ bản trong Bartók Bài 9 ('Syncopation').",
+        "EAR": "Nghe và đếm nhẩm chính xác các nốt bị giữ nối qua vạch nhịp (tie) không đánh mất phách mạnh đầu ô nhịp.",
+        "REP": "Hoàn thiện Bartók Bài 10 ('With Alternate Hands') và ôn ghép trọn bộ các bài trọng tâm của M02 ở 72–78 BPM với sắc thái ổn định."
+      },
+      "week_milestone": "Đạt toàn bộ ngưỡng đầu ra của M02: đọc 20 nốt <= 2.5 giây/nốt, chơi Beyer Bài 15 và Bartók Bài 10 ở 76 BPM với <= 2 lỗi."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Chống nhổng ngón bằng Arm Weight & Forearm Rotation: Khi bạn đánh một nốt bằng ngón 3 rồi muốn chuyển sang ngón 4, đừng cố gồng ngón 4 nhấc cao lên rồi gõ xuống (điều này kích hoạt nhóm cơ đối kháng khiến ngón 3 và ngón 5 bật cứng lên trời). Thay vào đó, giữ đầu tất cả 5 ngón chạm nhẹ trên bề mặt phím, xoay nhẹ cẳng tay quanh trục khuỷu tay khoảng 5–10 độ về phía ngón 4 (Forearm Rotation), đồng thời chuyển trọng lượng cánh tay (Arm Weight) sang đầu ngón 4. Khi ngón 4 nhận lực, các ngón còn lại chỉ nghỉ tự nhiên trên phím. 2) Giải phóng ngón cái (ngón 1): Ngón cái phải chạm phím bằng cạnh bên ngoài đốt đầu tiên, không nằm bẹt cả thân ngón lên phím và không kéo gập vào lòng bàn tay.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Trong Beyer Op. 101 Bài 1–20 có nhiều bài tập lặp ngón 4–5 liên tiếp. Tuyệt đối KHÔNG ép ngón 4–5 đánh mạnh bằng cơ ngón; phải dùng xoay cẳng tay hỗ trợ. Nghỉ 2 phút bắt buộc sau mỗi 10 phút tập trung tập ngón; dừng ngay lập tức nếu thấy đau nhói ở mu bàn tay, cổ tay hoặc tê bì cẳng tay.",
+    "posture_checklist": [
+      "Vai giữ thấp hoàn toàn, đặc biệt kiểm tra vai phải/trái không nhún lên khi tay kia phải giữ nốt dài (như nốt tròn ở tay trái trong Beyer Bài 12).",
+      "Cổ tay giữ phẳng ngang, linh hoạt theo nhịp thở, không sụp thấp hơn mặt phím trắng.",
+      "Các ngón không đánh luôn thả lỏng nghỉ hờ trên mặt phím, tuyệt đối không vểnh ngược hoặc co quắp vào lòng bàn tay.",
+      "Khi đánh ngón 4 và ngón 5, cẳng tay nghiêng/xoay nhẹ theo trục tự nhiên để lực truyền thẳng qua xương ngón tay xuống phím."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện trước mỗi buổi tập và kiểm tra lại mỗi khi chuyển sang phần REP (Tác phẩm).",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Hít sâu rồi thở ra để hai vai rơi xuống tự nhiên; kiểm tra vai không bị nhún lên về phía tai khi chuẩn bị đánh đoạn khó."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay mở tự nhiên hơi chếch phía trước thân người (không ép sát sườn, không dang ngang quá rộng); cẳng tay song song với mặt phím đàn."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay ngang bằng với mu bàn tay và cẳng tay, mềm dẻo có thể nhún nhẹ theo nhịp thở; không gãy gập sâu xuống dưới mặt phím hoặc bẻ cong cứng lên trên."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Năm ngón tay cong tự nhiên như đang ôm nhẹ một quả bóng tennis nhỏ; phần thịt gần đầu ngón tiếp xúc chắc chắn trên phím, các đốt ngón đầu không bị sụp lõm vào trong."
+        },
+        {
+          "body_part": "Quy tắc nghỉ phục hồi (Rest & Strain Rule)",
+          "check": "Áp dụng Trọng lượng Cánh tay (Arm Weight) thay vì gõ mạnh bằng ngón; nghỉ tối thiểu 2 phút sau mỗi 10 phút tập trung kỹ thuật và dừng tập ngay lập tức nếu thấy căng mỏi, đau nhói hoặc tê bì ở vai, cổ tay, cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Khuông nhạc kép (Grand Staff)**: Đàn piano có tầm âm rộng gấp nhiều lần giọng hát, nên một khuông nhạc 5 dòng không chứa hết. Vì vậy bản nhạc piano ghép hai khuông nhạc lại bằng một dấu ngoặc móc ở bên trái gọi là **Khuông nhạc kép**: khuông trên mang **Khóa Sol (Treble Clef)** thường dành cho tay phải (từ C4 trở lên), khuông dưới mang **Khóa Fa (Bass Clef)** thường dành cho tay trái (từ C4 trở xuống).\n2) **Phương pháp Đọc theo Nốt mốc (Landmark System)**: Thay vì đếm từng dòng kẻ từ dưới lên như học thuộc vẹt, hãy nhớ 3 'cột mốc giao thông' sau:\n   - **Đô giữa (Middle C — C4)**: Nằm trên dòng kẻ phụ nằm GIỮA hai khuông (dưới khuông Sol 1 dòng phụ, hoặc trên khuông Fa 1 dòng phụ).\n   - **Sol khóa Sol (Treble G — G4)**: Nằm ngay trên **Dòng 2** của khuông khóa Sol (chỗ vòng xoắn của khóa Sol ôm lấy).\n   - **Fa khóa Fa (Bass F — F3)**: Nằm ngay trên **Dòng 4** của khuông khóa Fa (chỗ hai dấu chấm kẹp ở giữa).\n   Khi thấy bất kỳ nốt nào trên bản nhạc, bạn chỉ cần so nó nằm cao hơn hay thấp hơn 1 trong 3 nốt mốc này bao nhiêu bước.\n3) **Đọc theo Bước đi (Steps) và Bước nhảy (Skips)**:\n   - **Đi liền bậc (Step — Quãng 2 / Interval of a 2nd)**: Trên phím đàn là đi sang phím trắng kế bên ngay sát (ví dụ C -> D). Trên khuông nhạc, nốt chuyển từ **Dòng sang Khe kế tiếp** hoặc từ **Khe sang Dòng kế tiếp**.\n   - **Nhảy cách 1 phím (Skip — Quãng 3 / Interval of a 3rd)**: Trên phím đàn là bỏ qua 1 phím trắng ở giữa (ví dụ C -> E). Trên khuông nhạc, nốt nhảy từ **Dòng sang Dòng kế tiếp** hoặc từ **Khe sang Khe kế tiếp**.\n4) **Thế 5 ngón tay (5-Finger Position)**: Là tư thế đặt sẵn 5 ngón tay lên 5 phím trắng liền kề nhau (ví dụ ở giọng Đô: ngón 1-2-3-4-5 tay phải đặt trên C4-D4-E4-F4-G4; tay trái đặt ngón 5-4-3-2-1 từ C3-D3-E3-F3-G3, hoặc **Thế Đô giữa — Middle C Position** nơi hai ngón cái cùng chia sẻ phím C4). Mỗi ngón chịu trách nhiệm đúng phím của mình, thả xuống bằng trọng lượng cánh tay mà không nhổng các ngón còn lại lên trời.",
+    "why_it_matters": "90% người tự học bị 'nghẽn cổ chai' ở tháng thứ 2 vì mỗi lần gặp nốt mới lại nhẩm câu thần chú 'E-G-B-D-F' từ dưới lên — quá chậm để tay kịp bấm theo nhịp. Khi kết hợp 3 nốt mốc (C4, G4, F3) với tư duy nhìn hình dáng Đi liền bậc (Step) hay Nhảy cách 1 phím (Skip), mắt bạn sẽ đọc được cả cụm 3–5 nốt cùng lúc giống như đọc từng từ tiếng Việt thay vì đánh vần từng chữ cái. Đồng thời, thế 5 ngón giúp tay trái và tay phải ổn định khung vòm bàn tay trước khi học bất kỳ bài chạy ngón nào ở Giai đoạn 1.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Đọc mốc + Cảm nhận Step/Skip trên Thế 5 ngón):\n- Phút 1 (Khóa mốc): Bấm 3 nốt mốc bằng ngón 1 tay phải vào C4, ngón 5 tay phải vào G4, ngón 2 tay trái vào F3. Vừa bấm vừa nhìn vào vị trí hình dung của chúng trên khuông nhạc kép (giữa hai khuông / dòng 2 khóa Sol / dòng 4 khóa Fa). Lặp lại 5 lần, thả lỏng cổ tay sau mỗi lần.\n- Phút 2 (Thế 5 ngón tay phải — Steps vs. Skips): Đặt 5 ngón tay phải vào C4-D4-E4-F4-G4. Đánh chậm 60 BPM chuỗi đi liền bậc: C-D-E-F-G-F-E-D-C (ngón 1-2-3-4-5-4-3-2-1). Sau đó đánh chuỗi nhảy cách 1 phím (Skip): C-E-G-E-C (ngón 1-3-5-3-1) và D-F-D (ngón 2-4-2). Quan sát mu bàn tay: các ngón không bấm vẫn đặt chạm nhẹ trên phím, tuyệt đối không nhổng ngón út hay ngón áp út lên cao.\n- Phút 3 (Thế 5 ngón tay trái): Đặt ngón 5-4-3-2-1 tay trái lên C3-D3-E3-F3-G3 (chú ý ngón 5 nằm trên C3, ngón 1 nằm trên G3). Đánh chậm đi liền bậc C3-D3-E3-F3-G3-F3-E3-D3-C3, rồi đánh Skip C3-E3-G3-E3-C3.\n- Phút 4 (Đọc xuôi – ngược từ nốt mốc F3 và G4): Dùng tay trái bấm F3 (ngón 2) rồi tự gọi tên nốt đi lên 1 bậc (G3 - ngón 1) và đi xuống 1 bậc (E3 - ngón 3), rồi nhảy xuống 1 phím (D3 - ngón 4). Áp dụng cách đọc bước từ nốt mốc với tay phải: bấm G4 (ngón 5), đi xuống 1 bậc bấm F4 (ngón 4), rồi nhảy xuống 1 phím bấm D4 (ngón 2).\n- Phút 5 (Chuyển động đối xứng thế Đô giữa): Đặt hai ngón cái (ngón 1) cạnh nhau ở C4 (lúc tập bấm luân phiên nhường chỗ nhẹ nhàng trên phím C4). Tay phải đi lên C4-D4-E4-F4-G4 (ngón 1->5), tay trái đi xuống C4-B3-A3-G3-F3 (ngón 1->5) — cảm nhận hai bàn tay chuyển động đối xứng như soi gương.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Cảm âm quãng): Phân biệt Bước đi liền bậc (Step / Quãng 2) và Bước nhảy cách phím (Skip / Quãng 3)",
+        "instructions": "Bước 1 — Gắn âm thanh vào giai điệu quen thuộc:\n- **Bước đi liền bậc (Step — Quãng 2):** Âm thanh nghe sát cạnh nhau, mượt như bước cầu thang từng bậc một. Ví dụ: 3 nốt đầu bài 'Kìa con bướm vàng' (Đô-Rê-Mi) hoặc đoạn mở đầu của *Beyer Op. 101* Bài 1–5 (chủ yếu đi từng bước một).\n- **Bước nhảy cách phím (Skip — Quãng 3):** Âm thanh nghe rộng hơn, sáng và có khoảng trống nhỏ ở giữa, giống 2 nốt đầu của hồi kèn gọi thức dậy hoặc 2 nốt cuối câu 'Oh when the SAINTS go MARCH-ing in' (Đô - Mi - Fa - Sol: từ Đô lên Mi là bước nhảy Quãng 3; hoặc câu 'Kìa con bướm vàng' lúc chuyển 'ngủ dậy đi' từ Mi lên Sol).\nBước 2 — Thực hành tự kiểm tra: Đặt tay phải vào thế C4-D4-E4-F4-G4. Nhắm mắt, tự bấm hoặc nhờ người bạn bấm 8 cặp nốt ngắn sau đây theo thứ tự và đọc to ngay lập tức 'Step' (đi liền bậc) hay 'Skip' (nhảy bậc):\n1) C4 -> D4 | 2) C4 -> E4 | 3) E4 -> F4 | 4) D4 -> F4 | 5) G4 -> E4 | 6) F4 -> E4 | 7) E4 -> G4 | 8) G4 -> F4.",
+        "self_check_answer": "Đáp án chuẩn 8 cặp nốt:\n1) C4 -> D4: Step (đi liền bậc lên, quãng 2).\n2) C4 -> E4: Skip (nhảy cách D4, quãng 3 đi lên).\n3) E4 -> F4: Step (đi liền bậc lên, quãng 2).\n4) D4 -> F4: Skip (nhảy cách E4, quãng 3 đi lên).\n5) G4 -> E4: Skip (nhảy cách F4, quãng 3 đi xuống).\n6) F4 -> E4: Step (đi liền bậc xuống, quãng 2).\n7) E4 -> G4: Skip (nhảy cách F4, quãng 3 đi lên).\n8) G4 -> F4: Step (đi liền bậc xuống, quãng 2).\nNgưỡng đạt: Đúng >= 7/8 cặp (>= 87.5%). Mẹo tự kiểm tra nếu nhầm: hát thử âm ở giữa hai nốt; nếu nhét thêm được đúng 1 âm thanh vào giữa thì đó là Skip (quãng 3), còn không nhét thêm phím trắng nào ở giữa được thì là Step (quãng 2)."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm nội tâm & vị trí ngón): Hát xướng âm và nhận diện nốt trong Thế 5 ngón",
+        "instructions": "Đặt tay phải lên thế 5 ngón C4-D4-E4-F4-G4. Bấm C4 giữ nhẹ để tai nghe rõ âm gốc ('Đô' — nốt nhà / Home note). Hát to theo thang 5 âm đi lên rồi đi xuống: 'Đô - Rê - Mi - Fa - Sol - Fa - Mi - Rê - Đô'.\nSau đó làm bài luyện trí nhớ tai gồm 6 mẫu 3 nốt (tất cả đều xuất phát từ C4). Với mỗi mẫu: nhắm mắt, bấm phím C4 làm chuẩn, sau đó TƯỞNG TƯỢNG trong đầu âm thanh rồi mới bấm kiểm chứng trên đàn; hoặc nhờ người bạn bấm mẫu 3 nốt và bạn đoán xem nốt cuối cùng là ngón số mấy (1=C, 2=D, 3=E, 4=F, 5=G):\n- Mẫu A: C4 - D4 - E4\n- Mẫu B: C4 - E4 - G4\n- Mẫu C: C4 - F4 - E4\n- Mẫu D: C4 - G4 - C4\n- Mẫu E: C4 - D4 - C4\n- Mẫu F: C4 - E4 - D4.",
+        "self_check_answer": "Đáp án nhận diện nốt cuối (tính theo số ngón tay phải ở thế C4):\n- Mẫu A (C-D-E): Nốt cuối là E4 (ngón 3) — đi liền bậc lên 2 bước.\n- Mẫu B (C-E-G): Nốt cuối là G4 (ngón 5) — nhảy hai lần quãng 3 tạo cảm giác hợp âm sáng rất vang.\n- Mẫu C (C-F-E): Nốt cuối là E4 (ngón 3) — nhảy lên cao tới F rồi bước xuống 1 bậc về E.\n- Mẫu D (C-G-C): Nốt cuối là C4 (ngón 1) — nhảy xa nhất trong thế 5 ngón lên G (quãng 5, giống hai nốt đầu nhạc phim 'Star Wars' hoặc 'Twinkle Twinkle') rồi quay về nhà C.\n- Mẫu E (C-D-C): Nốt cuối là C4 (ngón 1) — nhích lên 1 bậc rồi về nhà ngay.\n- Mẫu F (C-E-D): Nốt cuối là D4 (ngón 2) — nhảy qua D lên E rồi bước lùi xuống D.\nNgưỡng đạt: Hát đúng cao độ thang 5 âm (không bị chệch tông khi kiểm tra lại từng phím trên đàn) và nhận diện đúng tối thiểu 5/6 mẫu (>= 83%)."
+      },
+      {
+        "drill_name": "Bài tập 3 (Tiết tấu & Đọc nốt kép): Bài test tự kiểm tra tổng hợp M02",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (kết hợp đọc khuông nhạc kép bằng nốt mốc + nhận diện Step/Skip + giữ nhịp):\n- Phần A (Đọc vị trí trên Khuông nhạc kép — 6 câu): Chỉ dùng 3 nốt mốc (C4, G4, F3) và quy tắc Step/Skip để gọi tên nốt + chỉ rõ tay nào chơi:\n  1. Khóa Sol: nốt nằm ngay trên khe dưới Dòng 2 (Khe 1) — nằm ngay dưới nốt mốc G4 1 bước.\n  2. Khóa Sol: nốt nằm ở Dòng 3 — nằm ngay trên nốt mốc G4 một bước nhảy (cách G4 một khe).\n  3. Khóa Sol: nốt nằm trên Dòng 1 — nằm ngay dưới nốt mốc G4 một bước nhảy (cách G4 một khe).\n  4. Khóa Fa: nốt nằm ở Khe 4 — nằm ngay trên nốt mốc F3 một bước đi liền bậc.\n  5. Khóa Fa: nốt nằm ở Dòng 3 — nằm ngay dưới nốt mốc F3 một bước nhảy (cách F3 một khe).\n  6. Khóa Fa: nốt nằm ở Khe 2 — nằm ngay dưới Dòng 3 một bước đi liền bậc.\n- Phần B (Tiết tấu đọc mắt nhìn trước — Eye-ahead clap — 4 câu ở 66 BPM):\n  Vỗ tay 4 ô nhịp nhịp 4/4 sau đây mà KHÔNG dừng lại giữa các ô:\n  - Câu 7 (Ô nhịp 1): 4 nốt đen (1 - 2 - 3 - 4)\n  - Câu 8 (Ô nhịp 2): 1 nốt trắng + 2 nốt đen (1-2 | 3 | 4)\n  - Câu 9 (Ô nhịp 3): 2 nốt đen + 1 nốt trắng (1 | 2 | 3-4)\n  - Câu 10 (Ô nhịp 4): 1 nốt tròn (1-2-3-4).",
+        "self_check_answer": "Đáp án chuẩn & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%):\n- Câu 1: F4 (Fa 4 — tay phải, ngón 4 trong thế Đô), vì nằm dưới G4 một bước đi liền bậc (Dòng 2 xuống Khe 1).\n- Câu 2: B4 (Si 4 — tay phải), vì từ Dòng 2 (G4) nhảy lên Dòng 3 (Skip, bỏ qua khe A4).\n- Câu 3: E4 (Mi 4 — tay phải, ngón 3 trong thế Đô), vì từ Dòng 2 (G4) nhảy xuống Dòng 1 (Skip, bỏ qua khe F4).\n- Câu 4: G3 (Sol 3 — tay trái, ngón 1 trong thế C3), vì từ Dòng 4 (F3) đi lên Khe 4 là một bước đi liền bậc.\n- Câu 5: D3 (Rê 3 — tay trái, ngón 4 trong thế C3), vì từ Dòng 4 (F3) nhảy xuống Dòng 3 (Skip, bỏ qua khe E3).\n- Câu 6: C3 (Đô 3 — tay trái, ngón 5 trong thế C3), vì từ Dòng 3 (D3) bước xuống Khe 2 là một bước đi liền bậc.\n- Câu 7–10 (Phần B): Khi vỗ liên tục cả 4 ô nhịp (tổng cộng 16 phách) cùng metronome 66 BPM, mỗi ô nhịp được tính 1 điểm nếu không vấp sang ô kế tiếp: Ô 1 vỗ 4 tiếng đều; Ô 2 vỗ ở phách 1 (giữ qua 2), 3, 4; Ô 3 vỗ ở phách 1, 2, 3 (giữ qua 4); Ô 4 vỗ ở phách 1 và giữ yên suốt 2-3-4."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Beyer Op. 101 — Bài 12 (Exercise No. 12)",
+      "total_measures": 8,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — thế 5 ngón chuẩn (tay phải: C4–G4, tay trái: C3–G3)",
+      "hs_before_ht_protocol": "Bắt buộc tập riêng tay trái (HS — chỉ giữ các nốt tròn 4 phách đổi bậc đều đặn) và tập riêng tay phải (HS — chạy giai điệu nốt đen đều đặn). Khi mỗi tay đạt 3 lần đúng liên tiếp ở 72 BPM mới ghép hai tay (HT) từng cụm 2 ô nhịp.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "7-8",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập từ 2 ô nhịp cuối 7–8 (Reverse Chunking): tay trái giữ nốt tròn trong lúc tay phải đi xuống kết về Đô (C4). Đánh riêng HS 3 lần rồi ghép HT ở 56 BPM.",
+          "common_traps_and_fixes": "Bẫy 1 (Tay trái vô tình nhấc lên sớm theo nhịp kết của tay phải ở phách 3 ô 8): Cách sửa: Đếm to '1-2-3-4' ở ô 8, dán cảm giác trọng lượng nhẹ lên phím tay trái để giữ đến hết phách 4."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "5-6",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập cụm 5–6 HS trước rồi HT; chú ý điểm chuyển nốt tròn ở tay trái ngay phách 1 của ô 5 và ô 6 khớp chính xác với phách 1 của tay phải. Nối C2 sang C1 (ô 5–8).",
+          "common_traps_and_fixes": "Bẫy 2 (Hai tay đánh không khớp phách 1 khi tay trái đổi nốt — tay trái bấm trễ nửa nhịp): Cách sửa: Chuyển nhẹ trọng lượng cả hai cánh tay cùng lúc ở phách 4.5 (chuẩn bị hơi thở) để rơi đồng thời xuống phách 1."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-4",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập cụm mở đầu 1–4 HS rồi HT: tay phải đi nốt đen mượt mà bằng Forearm Rotation, tay trái giữ nốt tròn ổn định không ấn dí cứng phím. Nối trọn vẹn C3 -> C2 -> C1 đạt 76 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Tay trái giữ phím nốt tròn nhưng gồng cứng cả cổ tay trong 4 giây): Cách sửa: Sau khi phím tay trái chìm xuống ở phách 1, thả lỏng cổ tay và vai ngay lập tức, chỉ giữ đầu ngón nặng vừa đủ để phím không nảy lên."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Tay trái nhấc sớm khỏi nốt tròn trước khi hết phách 4: khắc phục bằng đếm to 4 phách và giữ trọng lượng thư giãn.",
+        "Lệch đồng bộ hai tay ngay phách 1 khi tay trái chuyển sang nốt tròn mới: khắc phục bằng tập dừng 1 giây trước phách 1 để kiểm tra rơi đồng thời.",
+        "Gồng cứng tay trái trong suốt 4 phách giữ nốt: khắc phục bằng kiểm tra cổ tay mềm dẻo ở phách 2 và 3."
+      ]
+    },
+    {
+      "piece_name": "Beyer Op. 101 — Bài 15 (Exercise No. 15)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Thế 5 ngón Đô (C Major) — kết hợp chuyển động song song (parallel motion) và ngược chiều (contrary motion)",
+      "hs_before_ht_protocol": "Chia bài thành 4 cụm 4 ô nhịp. Tập riêng tay phải (HS) và tay trái (HS) từng cụm trước ở 56–60 BPM. Khi ghép hai tay (HT), đi thật chậm để não xử lý đúng hướng đi (lúc cùng chiều, lúc ngược chiều) và chỉ tăng +5 BPM sau 3 lần đúng liên tiếp.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập ngược từ cụm kết 13–16: đánh riêng từng tay (HS) rồi ghép hai tay (HT), chú ý sự phối hợp nốt đen và nốt trắng/tròn kết thúc đồng thời ở ô 16.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh lệch ngón khi hai tay chuyển từ hướng song song sang ngược chiều ở đoạn kết): Cách sửa: Nói to số ngón của riêng tay trái (ví dụ '5-4-3-2-1') trong lúc đánh chậm 56 BPM để não không bị tay phải dẫn sai."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 9–12, chú ý thay đổi sắc thái to-nhỏ (dynamics) tự nhiên khi câu nhạc đi lên và đi xuống; sau khi vững thì nối C2 sang C1 (ô 9–16).",
+          "common_traps_and_fixes": "Bẫy 2 (Âm lượng nốt cao/thấp không đều do dùng lực đập ngón 1 và ngón 5 khác nhau): Cách sửa: Dùng Forearm Rotation cân bằng góc xoay cho cả ngón 1 và ngón 5."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "5-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 5–8; kiểm soát chuyển động đối xứng hai tay (một tay đi lên, một tay đi xuống dùng cùng số ngón giống nhau — ví dụ cùng bấm ngón 1, 2, 3, 4, 5). Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Não bị rối khi hai tay đi cùng số ngón nhưng khác tên nốt — ví dụ cùng ngón 2 nhưng tay phải là D, tay trái là F): Cách sửa: Tập đọc theo khoảng cách bước đi (lên/xuống) trên khuông nhạc và tách từng tay thật chắc trước khi ghép."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-4",
+          "practice_order": 4,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 1–4 với hai tay di chuyển song song (parallel motion — cùng đi lên/xuống). Sau đó ghép toàn bài C4 -> C3 -> C2 -> C1, tăng dần mỗi nấc +5 BPM theo Luật 3x tới 76 BPM.",
+          "common_traps_and_fixes": "Bẫy 4 (Khi đi song song, hai tay dùng hai ngón nghịch nhau như ngón 1 tay phải ghép ngón 5 tay trái khiến tay yếu bị trễ nhịp): Cách sửa: Đánh thật chậm 56 BPM, chú ý thả Arm Weight đồng thời cho hai ngón nghịch nhau rơi xuống mặt phím cùng một tích tắc."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhầm lẫn giữa đoạn đi song song (parallel — cùng tên nốt, khác số ngón) và đoạn đi ngược chiều (contrary — cùng số ngón, khác tên nốt): khắc phục bằng tách tập HS kỹ từng cụm 4 ô nhịp.",
+        "Ngón 5 tay trái (ở vùng trầm) bị yếu và trễ hơn ngón 1 tay phải khi đánh song song: khắc phục bằng Forearm Rotation nhẹ về phía ngón 5.",
+        "Tăng tốc độ quá nhanh khi mới ghép HT dẫn đến vấp nhịp ở ô 9–12: khắc phục bằng tuân thủ nghiêm ngặt Luật 3x (+5/-5 BPM)."
+      ]
+    },
+    {
+      "piece_name": "Bartók Mikrokosmos Vol. 1 — Bài 10 (With Alternate Hands — Luân phiên hai tay)",
+      "total_measures": 18,
+      "time_signature": "4/4 (chuyển phách đều giữa hai tay)",
+      "key_or_position": "Vị trí 5 ngón ổn định theo thế đối đáp giữa khóa Sol và khóa Fa",
+      "hs_before_ht_protocol": "Dù hai tay không bấm chồng cùng một lúc mà đối đáp luân phiên nhau, BẮT BUỘC đọc và tập riêng phần tay phải (HS) và phần tay trái (HS) kèm đếm đủ số phách nghỉ (dấu lặng — rest), sau đó ghép luân phiên hai tay từ chậm (56 BPM) lên 72–76 BPM theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-18",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập ngược từ cụm kết 13–18: đếm chính xác dấu lặng của tay đang nghỉ để câu đối đáp cuối cùng liền mạch như một đường giai điệu duy nhất do 1 người hát.",
+          "common_traps_and_fixes": "Bẫy 1 (Âm thanh bị đứt quãng hoặc khựng nhẹ ở chỗ bàn giao từ tay phải sang tay trái): Cách sửa: Tưởng tượng âm thanh chuyền bóng từ tay phải sang tay trái; khi ngón tay phải nhấc lên đúng lúc thì đầu ngón tay trái rơi xuống bằng Arm Weight ngay phách tiếp theo."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "7-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS rồi ghép luân phiên cụm 7–12; chú ý cân bằng âm lượng để tay trái không đánh quá to lấn át tay phải. Nối liền C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bỏ quên dấu lặng, đánh tay kia vào sớm 1 phách): Cách sửa: Vỗ tay đếm to cả phần nốt lẫn phần dấu lặng trước khi đặt tay lên đàn."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-6",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập cụm mở đầu 1–6 HS rồi ghép luân phiên, sau đó nối trọn vẹn C3 -> C2 -> C1 từ 60 BPM tăng dần +5 BPM tới 76 BPM đạt Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Rút tay đang nghỉ ra khỏi phím quá xa khiến lúc quay lại tìm nhầm phím): Cách sửa: Giữ tay đang nghỉ thư giãn ngay trên vị trí 5 ngón của nó ở mặt phím."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Khựng nhịp tại điểm chuyển giao giữa hai tay: khắc phục bằng đặt sẵn cả hai tay trên thế 5 ngón và tập nối qua vạch nhịp.",
+        "Đếm sót dấu lặng khi tách tay: khắc phục bằng đọc to 'lặng' hoặc đếm số phách ở mọi ô nghỉ khi tập HS.",
+        "Âm lượng tay trái nặng nề hơn tay phải: khắc phục bằng điều chỉnh độ cao thả Arm Weight của hai tay cân bằng nhau."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Beyer Op. 101 (Bài 1–10 trích đoạn 4–8 ô nhịp) & Bartók Mikrokosmos Vol. 1 (Bài 1–6 làm tài liệu đọc mới từng câu ngắn)",
+    "level_note": "Thị tấu ở mức dễ hơn trọng tâm hiện tại 1 bước: bài 4–8 ô nhịp chỉ dùng nốt đen, nốt trắng trong thế 5 ngón quanh Đô giữa, 1 tay hoặc 2 tay đồng âm.",
+    "daily_protocol": "Mỗi buổi tập chọn 1 đoạn 4–8 ô nhịp mới tinh. Quét mắt 30 giây nhận diện nốt neo (Đô giữa, Sol4, Fa3) và hướng đi (lên/xuống/lặp). Bật máy đếm nhịp ở 60 BPM và đánh một mạch từ đầu đến cuối không dừng lại sửa lỗi.",
+    "target_metrics": {
+      "bpm": "60-66 BPM",
+      "max_errors": "<= 2 lỗi/8 ô nhịp",
+      "reading_speed_limit": "<= 2.5 giây/nốt"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-72",
+            "task": "Thực hiện Checklist tư thế 30 giây. Tập bài 'Đặt 5 ngón không nhổng' (Finger Independence — độc lập ngón tay): đặt nhẹ 5 ngón trên C-D-E-F-G, thả Trọng lượng Cánh tay từng ngón 1-2-3-4-5 trong khi 4 ngón còn lại nằm yên thư giãn trên mặt phím, tuyệt đối không nhổng cao lên. Tập HS từng tay với Metronome 60-72 BPM theo Luật 3x (+5/-5 BPM); nghỉ 2 phút nếu thấy mỏi mu bàn tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc nhanh 11 nốt quanh Middle C (từ Bass F đến Treble G) trên Khóa Sol (Treble Clef) và Khóa Fa (Bass Clef) bằng cách nhận diện dòng/khe thay vì đếm ngược từ dòng đầu. Đọc lướt bằng mắt Beyer Op. 101 (Bài 1-3) trong 30 giây rồi đọc to tên nốt theo nhịp 60 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Beyer Op. 101 (Bài 1-4) và Bartók Mikrokosmos Vol. 1 (Bài 1 — Unison: đồng âm, hai tay đi cùng nốt cách quãng 8). Áp dụng Reverse Chunking: chia Bài 1 Bartók thành Cụm 2 (ô 5-8) và Cụm 1 (ô 1-4). Tập HS từng tay Cụm 2 đạt 3 lần đúng liên tiếp từ 60 lên 70 BPM, nối HS Cụm 1, rồi mới ghép HT đồng âm ở 60 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học bản đồ định vị nhanh Khóa Sol (G4 ở dòng 2, A4 ở khe 2, B4 ở dòng 3) và Khóa Fa (F3 ở dòng 4, E3 ở khe 3, D3 ở dòng 3) ngay trên phím đàn. Tập nghe phân biệt bước đi liền bậc (Step — quãng 2) và bước nhảy (Skip — quãng 3) khi tự bấm từ Middle C."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition (Mốc Ngày 1 -> Ngày 3) cho tiểu phẩm 1 của M01 trong Repertoire Vault (Faber Unit 3 / Alfred p. 24-25): đánh 1 lượt trọn vẹn ở 70 BPM. Nếu <= 1 lỗi nhỏ -> thăng hạng mốc kế tiếp; nếu vấp >= 2 vị trí -> quay lại Ngày 1 cắt cụm sửa."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "62-74",
+            "task": "Tập chuyển động Xoay Cẳng tay (Forearm Rotation) cho hai ngón yếu là ngón 3-4 và 4-5: chạy mẫu C-D-E-F-G-F-E-D và mẫu đan chéo G-E-F-D-E-C cho từng tay riêng biệt. Giữ cổ tay thẳng mềm, xoay nhẹ cẳng tay quanh trục khuỷu tay từ 62 lên 74 BPM theo Luật 3x (+5/-5 BPM); dừng nghỉ 2 phút nếu xuất hiện căng gân."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Beyer Op. 101 (Bài 5-6) ở tốc độ 58-62 BPM, tập trung đọc hình dáng đường đi lên/xuống của giai điệu trên Khóa Sol và giữ mắt đi trước ngón tay 1 phách."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Beyer Op. 101 (Bài 7-8) và Bartók Mikrokosmos Vol. 1 (Bài 2-3). Dùng Reverse Chunking: ưu tiên tập HS tay trái của Bartók Bài 2 từ cụm 4 ô cuối trước (vì tay trái thường kém linh hoạt hơn tay phải), đạt 3 lần đúng liên tiếp ở 60-72 BPM rồi mới tập HS tay phải và ghép HT ở 62 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Giải thích thực hành nốt trắng chấm dôi (trường độ 3 phách đen) và dấu nối (tie — cộng dồn độ dài hai nốt cùng cao độ mà không đánh lại nốt thứ hai). Tập vỗ tay và đếm miệng các mẫu tiết tấu có nốt trắng chấm dôi trong nhịp 3/4 và 4/4 ở 64 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập tiểu phẩm 2 của M01 trong Repertoire Vault ở 72 BPM (Mốc Ngày 3), chú ý kiểm tra vai thả lỏng và đầu ngón cong đều khi chuyển đổi giữa tay phải và tay trái."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-74",
+            "task": "Luyện giữ nốt trụ nhẹ (không ghì ấn mạnh bằng cổ tay, chỉ để phím chìm tự nhiên dưới sức nặng ngón 1) trong khi các ngón 2-3-4-5 lần lượt thả Trọng lượng Cánh tay đánh chậm rãi; sau đó đổi sang giữ ngón 5. Tập HS từng tay ở 64-74 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Tập đọc chuyên sâu Khóa Fa (Bass Clef) qua các bài dành cho tay trái trong Beyer Op. 101 (Bài 9-10) và Bartók Mikrokosmos Vol. 1 (Bài 4) ở 60 BPM. Đọc thành tiếng tên nốt và bấm tay trái không cúi nhìn xuống phím."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Beyer Op. 101 (Bài 11-12) và Bartók Mikrokosmos Vol. 1 (Bài 4-5). Áp dụng Reverse Chunking: tập 4 ô cuối (Cụm 2) của Beyer Bài 12 bằng HS tay trái trước (60->72 BPM, 3x đúng), tập HS tay phải Cụm 2, ghép HT Cụm 2 ở 62 BPM rồi mới tập lùi lên Cụm 1 (ô 1-4)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Áp dụng quy luật 'Dòng sang Khe là Bước liền bậc (Step), Dòng sang Dòng hoặc Khe sang Khe là Bước nhảy (Skip)' để đọc nhanh 5 nốt trên cả Khóa Sol và Khóa Fa. Nghe 4 chuỗi 3 nốt đánh trên đàn (không nhìn phím) để phân biệt đúng chuỗi nào đi liền bậc và chuỗi nào nhảy quãng 3."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Bartók Mikrokosmos Vol. 1 (Bài 1-2) từ Ngày 1-2 ở 68 BPM: đánh 1 lượt trọn vẹn, <= 1 lỗi nhỏ thì chuyển sang Mốc Ngày 7, >= 2 lỗi vấp thì quay về Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-76",
+            "task": "Tập mẫu 5 ngón ngược chiều đối xứng hai tay (tay phải đi lên C-D-E-F-G cùng lúc tay trái đi xuống G-F-E-D-C trong vị trí 5 ngón) bằng chuyển động Xoay Cẳng tay (Forearm Rotation) đối xứng ở 64-76 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi ngón 4 hoặc cổ tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu đoạn nhạc mới 8 ô nhịp kết hợp cả hai khóa (theo cấu trúc Beyer Op. 101 Bài 13-14 và Bartók Mikrokosmos Vol. 1 Bài 6) ở 58-62 BPM, ưu tiên giữ nhịp đều không dừng lại dò nốt."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Beyer Op. 101 (Bài 13-15) và Bartók Mikrokosmos Vol. 1 (Bài 6 — Six Unison Melodies). Xử lý bẫy lệch số ngón giữa hai tay (tay phải ngón 1 cùng đánh nốt C với tay trái ngón 5): dùng Reverse Chunking tập HS 4 ô cuối từ 60 lên 74 BPM (Luật 3x), rồi ghép HT từ 58 lên 68 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nhận biết dấu lặp lại (Repeat sign), khung kết 1-2 và định nghĩa quãng 2, quãng 3, quãng 4, quãng 5 trong phạm vi 5 ngón tay. Tự bấm và nghe phân biệt bằng tai khoảng cách quãng 2 (hẹp, hơi căng) với quãng 5 (rộng, vang mở) tính từ nốt C."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại Beyer Op. 101 (Bài 7-8) ở tốc độ 70 BPM, rà soát xem ngón 4 và ngón 5 tay trái có bị nhổng lên khi ngón cái đánh hay không."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "66-76",
+            "task": "Luyện kiểm soát nốt lặp lại (Repeated notes — chuẩn bị cho Bartók Bài 7-8): sử dụng cổ tay dẻo kết hợp Trọng lượng Cánh tay nảy nhẹ lên cho mỗi lần đánh lại cùng một phím, tránh dùng ngón chọc cứng. Tập HS từng tay từ 66 lên 76 BPM theo Luật 3 lần đúng liên tiếp."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc và bấm tức thì 20 nốt ngẫu nhiên trên cả Khóa Sol (C4-G5) và Khóa Fa (F2-C4) dựa trên nhận diện quãng 2-3-4-5 trong Beyer Op. 101 (Bài 16-17), hướng tới tốc độ <= 2.2 giây/nốt mà không đếm từng dòng kẻ."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Bartók Mikrokosmos Vol. 1 (Bài 7 — Dotted Notes và Bài 8 — Repetition) cùng Beyer Op. 101 (Bài 16-17). Áp dụng Reverse Chunking: cắt cụm cuối có nốt trắng chấm dôi tập HS trước (đếm đủ '1-2-3' tránh hụt phách cuối) từ 60 lên 72 BPM (3x đúng), nối dần về đầu bài và ghép HT ở 62-70 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Củng cố cách đếm nốt trắng chấm dôi và dấu nối qua vạch nhịp trong Bartók Bài 7-8. Thực hành tay phải gõ phách 1-2-3-4 đều đặn trong khi tay trái giữ tiếng vỗ dài đúng 3 phách ở tốc độ 64 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn Mốc Ngày 7 cho tiểu phẩm M01 trong Repertoire Vault (đánh trọn vẹn 72-76 BPM) và đánh lại Bartók Bài 4 ở 70 BPM theo chu kỳ Spaced Repetition."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "66-78",
+            "task": "Tập chuyển dịch vị trí 5 ngón mượt mà giữa quãng Đô và quãng Sol (nhấc nhẹ cả cánh tay theo hình vòng cung mềm mại để đặt vào vị trí mới, không vặn cổ tay hay banh ngón). Tập HS từng tay ở 66-78 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Beyer Op. 101 (Bài 18-19) và đọc trước tiết tấu nghịch phách (Syncopation — trọng âm rơi vào phách yếu hoặc giữa phách) của Bartók Mikrokosmos Vol. 1 (Bài 9). Vỗ tay đọc tiết tấu 2 lần rồi mới đánh trên phím ở 60 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Beyer Op. 101 (Bài 18-20) và Bartók Mikrokosmos Vol. 1 (Bài 9 — Syncopation và Bài 10 — With Alternate Hands). Áp dụng Reverse Chunking: tập HS cụm 4 ô cuối trước ở 60-74 BPM (chú ý nhấc tay dứt khoát ở các dấu lặng khi hai tay đổi lượt trong Bài 10), ghép HT từ cuối lên đầu ở 62-72 BPM (Luật 3x)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hiểu bằng ngôn ngữ đời thường khái niệm Syncopation (nghịch phách — tạo cảm giác bước nhảy lệch bất ngờ vào phách nhẹ) và cách đọc hai khóa nhạc theo chiều dọc đồng thời. Tập nghe và vỗ tay nhại lại 2 mẫu tiết tấu nghịch phách 2 ô nhịp ở 64 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn Mốc Ngày 3 cho Bartók Mikrokosmos Vol. 1 (Bài 6-7) ở 70-74 BPM, kiểm tra kỹ không để ngón 4-5 nhổng lên khỏi mặt phím."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-78",
+            "task": "Khởi động tổng hợp bài tập độc lập 5 ngón (chuỗi C-D-E-F-G cùng chiều và ngược chiều hai tay) ở 68-78 BPM theo Luật 3x (+5/-5 BPM), đảm bảo cổ tay mềm dẻo và các ngón không bấm thì nằm thư giãn trên phím."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Tự kiểm tra bấm đúng 20 nốt ngẫu nhiên trên cả Khóa Sol và Khóa Fa (hướng tới <= 2 giây/nốt) và đọc thị tấu trực tiếp 8 ô nhịp trích từ nhóm Beyer Op. 101 (Bài 15-18) không dừng lại giữa chừng ở 62 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra hoàn chỉnh Beyer Op. 101 (Bài 20) và Bartók Mikrokosmos Vol. 1 (Bài 9 hoặc Bài 10) ở 72-76 BPM (mục tiêu <= 2 lỗi). Nếu vấp ở ô nào, dừng đánh lại cả bài và áp dụng Reverse Chunking tập HS riêng cụm 2 ô nhịp đó ở 60 BPM (3 lần đúng liên tiếp) rồi nối lại HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự kiểm tra 5 câu nghe phân biệt bước liền bậc/bước nhảy và quãng 2-3-4-5 + 3 mẫu vỗ tay có nốt trắng chấm dôi và dấu lặng ở 66 BPM, tự chấm đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang khi đánh Bartók Bài 10 ở 72 BPM để kiểm chứng ngón tay cong tự nhiên không nhổng, cổ tay thẳng mềm. Đưa Beyer Bài 20 và Bartók Bài 10 vào Repertoire Vault theo chu kỳ Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ ngày chẵn/lẻ); REVIEW 5 phút gộp vào ngày cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập bài 5 ngón không nhổng và Xoay Cẳng tay ngón 3-4-5 cho từng tay (60-76 BPM, Luật 3x).",
+        "READ": "5 phút: Đọc nhanh 10-15 nốt trên Khóa Sol và Khóa Fa theo bước Step/Skip trong Beyer Bài 1-20.",
+        "REP": "15 phút: Chia cụm 4 ô nhịp theo Reverse Chunking cho 1 bài trọng tâm của Beyer (1-20) hoặc Bartók (1-10): 8 phút HS từng tay + 7 phút ghép HT ở 60-74 BPM.",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 đọc bản đồ Khóa Sol/Khóa Fa & quãng 2-5 trên phím; Ngày 2, 4, 6 tập nghe Step/Skip và vỗ tay nốt trắng chấm dôi."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động 5 ngón ngược chiều ở 68-76 BPM.",
+        "READ": "5 phút: Test nhanh 20 nốt ngẫu nhiên trên 2 khóa.",
+        "REP": "10 phút: Chạy kiểm tra Beyer Bài 20 hoặc Bartók Bài 10 ở 72-76 BPM.",
+        "THEORY_EAR": "5 phút: Nghe phân biệt 4 câu quãng 2-3-5 trên phím.",
+        "REVIEW": "5 phút: Ôn Mốc Ngày 7 cho tiểu phẩm M01 trong Repertoire Vault và rà soát video 30 giây tư thế tay."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Tập đầy đủ 3 bài (đặt 5 ngón không nhổng, Xoay Cẳng tay ngón 3-4-5, 5 ngón ngược chiều đối xứng) từ 60 lên 78 BPM theo Luật 3x, kèm 2 phút nghỉ thả lỏng sau phút thứ 10.",
+        "READ": "10 phút: Đọc thị tấu liên tiếp 2 bài Beyer (Bài 1-20) và rèn phản xạ 20 nốt ngẫu nhiên trên cả 2 khóa đạt <= 2 giây/nốt.",
+        "REP": "40 phút: Tập song song trọn bộ bài giao trong ngày của cả Beyer Op. 101 (Bài 1-20) và Bartók Mikrokosmos Vol. 1 (Bài 1-10) bằng Reverse Chunking (20 phút HS kỹ từng tay đặc biệt tay trái + 20 phút HT kiểm soát độ đều âm), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Thực hành tìm nốt theo quy luật Step/Skip trên 2 khóa, tập nghe phân biệt toàn bộ quãng 2-3-4-5 và gõ phách nghịch phách Syncopation.",
+        "REVIEW": "10 phút: Ôn bài cũ M01 theo Spaced Repetition (5 phút) và ôn các bài Bartók/Beyer đầu tuần M02 (5 phút) ở 72-76 BPM."
+      }
+    }
+  },
+  "beginner_execution_notes": {
+    "target_learner": "Người trưởng thành tự học tại nhà, chưa từng chạm vào phím đàn piano trước đây.",
+    "setup_before_day_1": [
+      "Đặt đàn Piano điện 88 phím có độ nặng búa (Weighted Hammer Action — phím nặng gần giống đàn cơ) hoặc đàn Piano cơ ở nơi thoáng, đủ ánh sáng.",
+      "Chỉnh chiều cao ghế sao cho khi ngồi thẳng lưng và đặt ngón tay lên phím trắng, khuỷu tay ngang bằng hoặc cao hơn mặt phím một chút, cẳng tay song song với mặt đất.",
+      "Ngồi ở nửa trước của ghế (không tựa lưng ngả ra sau), hai bàn chân đặt vững trên sàn để giữ thăng bằng cho thân trên.",
+      "Cài sẵn một ứng dụng Metronome (máy đếm nhịp) miễn phí trên điện thoại và bật chế độ nhấn phách 1 to hơn các phách còn lại (ví dụ nhịp 4/4: Tíc - tặc - tặc - tặc)."
+    ],
+    "how_to_use_daily_plan": [
+      "Luôn dành 30 giây đầu mỗi buổi để rà soát Checklist chống chấn thương trước khi bấm nốt đầu tiên.",
+      "Không bao giờ tập quá 10 phút liên tục cho cùng một động tác lặp lại mà không dừng thả lỏng; nếu thấy mỏi vai, căng mu bàn tay hoặc tê bì, nghỉ ngay 2 phút.",
+      "Khi tập phần REP (Tác phẩm), luôn chia cụm 2–4 ô nhịp theo Reverse Chunking và tập riêng từng tay (HS) trước khi ghép hai tay (HT).",
+      "Mỗi lần tăng tốc độ trên Metronome phải tuân thủ Luật 3 lần đúng liên tiếp (+5 BPM nếu đúng cả 3 lần, -5 BPM ngay nếu vấp 2 lần liên tiếp ở mức mới).",
+      "Nếu bận rộn chỉ có 30 phút/ngày, dùng đúng khung plan_30_min_adaptation; nếu có 90 phút/ngày, dùng đúng khung plan_90_min_adaptation."
+    ]
+  },
+  "glossary_first_use_vietnamese": {
+    "Pre-Grade 1": "Trình độ tiền cấp 1, dành cho người hoàn toàn chưa từng chạm phím đàn.",
+    "BPM (Beats Per Minute)": "Số phách trong một phút; ví dụ 60 BPM tương đương mỗi giây có 1 tiếng gõ đều.",
+    "Metronome": "Máy đếm nhịp (cơ học hoặc ứng dụng điện thoại) phát tiếng gõ đều đặn để giữ tốc độ chuẩn.",
+    "Arm Weight (Trọng lượng Cánh tay)": "Dùng sức nặng tự nhiên của cả cánh tay thả xuống phím đàn, ngón tay cong tự nhiên làm trụ đỡ thay vì gõ mạnh bằng sức ngón.",
+    "Forearm Rotation (Xoay Cẳng tay Taubman)": "Xoay nhẹ cẳng tay quanh trục khuỷu tay như động tác vặn nắm đấm cửa khi di chuyển giữa các ngón, tuyệt đối không khóa cứng cổ tay.",
+    "Hands Separate (HS)": "Tập riêng từng tay: tập thuần thục tay phải hoặc tay trái riêng lẻ trước khi ghép hai tay.",
+    "Hands Together (HT)": "Ghép hai tay chơi cùng lúc sau khi từng tay đã đạt chuẩn về nốt, nhịp và thế ngón.",
+    "Reverse Chunking (Chia nhỏ & Tập ngược)": "Chia tác phẩm thành từng cụm 2–4 ô nhịp và tập từ đoạn khó nhất hoặc cụm cuối bài lùi dần lên đầu bài thay vì đánh từ đầu đến cuối.",
+    "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)": "Chỉ tăng +5 BPM khi đánh đúng hoàn toàn nốt, nhịp, số ngón và thả lỏng 3 lần liên tiếp; nếu ở tốc độ mới vấp 2 lần liên tiếp thì lùi ngay -5 BPM.",
+    "Spaced Repetition (Ôn tập ngắt quãng)": "Ôn lại bài đã qua kiểm duyệt theo chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30; đạt <= 1 lỗi nhỏ thì thăng hạng mốc kế tiếp, vấp >= 2 vị trí thì đặt lại Ngày 1.",
+    "Repertoire Vault (Kho Bảo trì)": "Danh sách các tác phẩm đã đạt chuẩn được đưa vào lịch ôn tập ngắt quãng để không bị quên.",
+    "Middle C (Đô giữa)": "Phím trắng nằm ngay bên trái cụm 2 phím đen ở vùng trung tâm bàn phím đàn 88 phím (ký hiệu C4).",
+    "Treble Clef (Khóa Sol)": "Khóa nhạc thường dùng cho tay phải, xác định nốt Sol (G4) nằm trên dòng kẻ thứ 2 từ dưới lên.",
+    "Bass Clef (Khóa Fa)": "Khóa nhạc thường dùng cho tay trái, xác định nốt Fa (F3) nằm trên dòng kẻ thứ 4 từ dưới lên.",
+    "Legato (Nối liền tiếng)": "Kỹ thuật chuyển trọng lượng cánh tay từ ngón này sang ngón kế tiếp sao cho nốt trước tắt đúng lúc nốt sau vang lên, âm thanh mượt liền mạch.",
+    "Staccato (Ngắt nảy gọn)": "Kỹ thuật chạm phím nhanh gọn rồi thả lỏng cổ tay nảy nhẹ lên, tạo khoảng ngắt rõ ràng giữa các nốt.",
+    "Forte (f) / Piano (p)": "Forte (f) là đánh vang mạnh bằng trọng lượng cánh tay thả xuống; Piano (p) là đánh nhẹ êm bằng cách kiểm soát tốc độ hạ tay chậm lại."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Đọc nốt 2 khóa quanh Đô giữa",
+      "threshold": "Đọc và bấm đúng 20 nốt ngẫu nhiên trên khóa Sol và khóa Fa với tốc độ <= 2.5 giây/nốt và <= 3 lỗi."
+    },
+    {
+      "metric": "Độc lập 5 ngón & Tác phẩm M02",
+      "threshold": "Chơi hoàn chỉnh Beyer Op. 101 Bài 15 và Bartók Mikrokosmos Vol. 1 Bài 10 ở 72-76 BPM với <= 2 lỗi."
+    },
+    {
+      "metric": "Kiểm soát ngón không đánh",
+      "threshold": "Video quay cận bàn tay 20 giây cho thấy ngón 4–5 đánh tròn tiếng bằng xoay cẳng tay mà các ngón còn lại không nhổng cứng lên trời."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và cơ học Giai đoạn 0."
+  }
+}

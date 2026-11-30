@@ -1,0 +1,815 @@
+{
+  "module_id": "M05",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M05 — thế giới âm nhạc Baroque qua tuyển tập Notebook for Anna Magdalena Bach! Ở học phần này, hai bàn tay bạn sẽ học cách 'tách đôi não bộ': một tay hát nối mượt Legato trong khi tay kia nhảy tách gọn Staccato/Non-legato, và làm chủ tác phẩm thi bắt buộc GATE_1 là Minuet in G Major BWV Anh. 114!",
+  "estimated_minutes": 130,
+  "lessons": [
+    {
+      "lesson_id": "M05_L01",
+      "week": 1,
+      "title": "Cơ học Tách Chạm phím Đối lập (Legato vs. Staccato) & Điệu Minuet",
+      "goal": "Tách độc lập hai kiểu chạm phím trái ngược trên hai tay cùng lúc và nắm cấu trúc Hình thức Hai đoạn (Binary Form A-A-B-B) của điệu Minuet 3/4.",
+      "illustration": "baroque-counterpoint",
+      "steps": [
+        {
+          "id": "M05_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Từ M05 trở đi, tay trái không chỉ 'làm nền' nữa mà trở thành một giọng hát thứ hai đối đáp với tay phải — đó gọi là Phức điệu / Đối vị (Counterpoint). Buổi đầu tiên mình tập tách não cho hai tay chơi hai kiểu chạm phím khác nhau cùng lúc nhé!",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M05_L01_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi tập tách bạch 2 tay:",
+          "checks": [
+            "Vai giữ thấp và thả lỏng đều hai bên, tuyệt đối không nhún vai khi hai tay làm hai động tác ngược nhau.",
+            "Cổ tay tay chơi Legato mềm dẻo thở nhẹ cuối mỗi vòng cung Slur; cổ tay tay chơi Staccato không khóa cứng.",
+            "Tuyệt đối không dùng pedal vang trong suốt M05 để đôi tai kiểm soát 100% độ sạch của ngón tay."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M05_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "1) Điệu nhảy Minuet thời Baroque viết ở nhịp 3/4 trang nhã: phách 1 có điểm tựa mềm mại, phách 2 và 3 nâng nhẹ bay bổng ('MỘT - hai - ba'). 2) Cấu trúc Hình thức Hai đoạn (Binary Form): gồm Phần A (ô 1–16) mở sang giọng Át như câu hỏi, và Phần B (ô 17–32) quay về giọng gốc như câu trả lời; mỗi phần có dấu lặp lại (AABB).",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M05_L01_S04",
+          "type": "show_keys",
+          "text": "Bài tập tách chạm phím trên Thế Sol (G): Tay phải đặt ở G4–D5, Tay trái đặt ở G3–D4 (chú ý thế 5 ngón Sol toàn phím trắng!).",
+          "keys": ["G3", "A3", "B3", "C4", "D4", "G4", "A4", "B4", "C5", "D5"],
+          "fingers": [5, 4, 3, 2, 1, 1, 2, 3, 4, 5],
+          "hand": "both",
+          "playDemo": true
+        },
+        {
+          "id": "M05_L01_S05",
+          "type": "listen_demo",
+          "text": "Nghe mẫu đối lập: Tay phải hát Legato mượt hai nốt dài (G4 - B4) trên nền tay trái nảy gọn 4 nốt (G3 - A3 - B3 - D4).",
+          "sequence": [
+            { "pitch": "G3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "A3", "beats": 0.5, "finger": 4, "hand": "L" },
+            { "pitch": "B3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "G4", "beats": 1.5, "finger": 1, "hand": "R" },
+            { "pitch": "B4", "beats": 1.5, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 66
+        },
+        {
+          "id": "M05_L01_S06",
+          "type": "play_notes",
+          "text": "Tập phần Tay phải Legato mượt mà ở Thế Sol (G4-A4-B4-C5-D5-C5-B4-A4-G4), giữ ngón cũ đến đúng lúc ngón mới chạm đáy phím nhé!",
+          "expected": ["G4", "A4", "B4", "C5", "D5", "C5", "B4", "A4", "G4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5, 4, 3, 2, 1],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Đi lên rồi đi xuống 5 phím trắng G4-A4-B4-C5-D5 bằng ngón 1-2-3-4-5.",
+          "praise": "Đường tiếng tay phải nối liền mượt như hát rồi đấy!"
+        },
+        {
+          "id": "M05_L01_S07",
+          "type": "play_notes",
+          "text": "Giờ sang phần Tay trái tách gọn (Staccato/Non-legato nhẹ kiểu đàn clavecin Baroque) trên G3-A3-B3-C4-D4!",
+          "expected": ["G3", "A3", "B3", "C4", "D4"],
+          "hand": "L",
+          "fingers": [5, 4, 3, 2, 1],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái bấm G3(5) - A3(4) - B3(3) - C4(2) - D4(1) gọn nhẹ, nhấc bật cổ tay mềm sau mỗi nốt.",
+          "praise": "Rất gọn gàng! Âm trầm nghe trong trẻo, không bị ù dính."
+        },
+        {
+          "id": "M05_L01_S08",
+          "type": "rhythm_tap",
+          "text": "Vỗ tay tách lớp nhịp 3/4 của điệu Minuet (66 BPM): phách 1 tựa nhẹ (2 phách nếu gộp? Không, đếm 1 | 2-và | 3-và): thử nhịp điệu đặc trưng [Đen] [2 Móc đơn] [2 Móc đơn].",
+          "pattern": [1, 0.5, 0.5, 0.5, 0.5],
+          "bpm": 66,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M05_L01_S09",
+          "type": "quiz",
+          "question": "Trong âm nhạc thời kỳ Baroque (như tuyển tập Anna Magdalena Bach), tại sao người học không sử dụng Pedal vang ở M05?",
+          "options": [
+            "Vì đàn Piano hiện đại không có pedal bên phải",
+            "Để đôi tai kiểm soát 100% độ sạch của đầu ngón tay và sự tương phản giữa Legato với Non-legato/Staccato",
+            "Vì pedal chỉ dùng được ở nhịp 4/4",
+            "Vì đạp pedal làm chậm tốc độ BPM"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đàn clavecin/harpsichord thời Baroque không có pedal vang; nghệ sĩ tạo cấu trúc âm nhạc bằng chính độ nối liền hay ngắt gọn của đầu ngón tay."
+        },
+        {
+          "id": "M05_L01_S10",
+          "type": "timer_practice",
+          "text": "Tập bài tách não 2 tay trên gam Sol trưởng (1 tay Legato / 1 tay Staccato, rồi đảo ngược) ở 60->72 BPM, và khởi công Minuet in G Major BWV Anh. 114 Phần B (ô 25–32 rồi 17–24) bằng HS trước HT.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 72,
+          "reminder": "Đừng quên đánh dấu hóa biểu 1 dấu thăng F# trong BWV Anh. 114. Áp dụng Luật 3x (+5/-5 BPM) và nghỉ 2 phút nếu thấy mỏi tay."
+        },
+        {
+          "id": "M05_L01_S11",
+          "type": "reflect",
+          "prompt": "Khi ghép một tay Legato và một tay Staccato ở 68 BPM, tay nào của bạn dễ bị 'lây' sang kiểu chạm phím của tay kia nhất?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M05_L02",
+      "week": 2,
+      "title": "BWV Anh. 114 Phần B & Bài tập Vàng: Hát Một Bè, Đánh Bè Kia",
+      "goal": "Làm chủ Phần B của Minuet in G Major BWV Anh. 114 (ô 17–32, lưu ý C# chuyển giọng và F# hồi quy) bằng kỹ thuật tách nghe đa tuyến.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M05_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Sang Tuần 2 rồi! Hôm nay mình sẽ áp dụng 'bài tập vàng' của mọi nghệ sĩ Baroque khi tập Minuet in G Major BWV Anh. 114 Phần B (ô 17–32): tự đàn một tay và hát to tuyến giai điệu của tay còn lại!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M05_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế trước khi ghép Phần B (ô 17–32):",
+          "checks": [
+            "Khi tay phải nhảy lên B5 ở ô 17, vai phải hoàn toàn không nhún lên.",
+            "Khi tay trái nhảy quãng 4–5 ở ô 17–20, khuỷu tay trái di chuyển tự do không kẹp vào sườn.",
+            "Dùng Forearm Rotation nhẹ cho các nhóm 4 nốt móc đơn liên tiếp."
+          ],
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M05_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Ở Phần B (ô 17–32) của BWV Anh. 114, giai điệu tạm ghé sang giọng Át Rê trưởng (có thêm dấu bất thường C# ở ô 20–24) rồi mới quay trở về Sol trưởng (F# ở ô 25–32). Khi bạn đàn riêng tay trái và hát giai điệu tay phải (và ngược lại), não bộ sẽ tách hai tuyến giai điệu thành hai 'ca sĩ' độc lập thực thụ!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M05_L02_S04",
+          "type": "show_staff",
+          "text": "Quan sát câu mở đầu Phần B (ô 17–18) trên Khóa Sol: nhảy lên B5 bằng ngón 5 thả Arm Weight nhẹ, rồi bước mượt qua G5-A5-B5-G5:",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "B5", "duration": "q", "finger": 5 },
+            { "pitch": "G5", "duration": "e", "finger": 3 },
+            { "pitch": "A5", "duration": "e", "finger": 4 },
+            { "pitch": "B5", "duration": "e", "finger": 5 },
+            { "pitch": "G5", "duration": "e", "finger": 3 },
+            { "pitch": "A5", "duration": "q", "finger": 4 }
+          ],
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M05_L02_S05",
+          "type": "play_notes",
+          "text": "Chơi thử motif mở đầu Phần B tay phải (ô 17 và đầu ô 18): B5 - G5 - A5 - B5 - G5 - A5. Đừng đập mạnh ngón 5 vào nốt B5 đầu tiên nhé!",
+          "expected": ["B5", "G5", "A5", "B5", "G5", "A5"],
+          "hand": "R",
+          "fingers": [5, 3, 4, 5, 3, 4],
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "Quãng 5 cao phía trên Đô 5: B5 (5) -> G5 (3) -> A5 (4) -> B5 (5) -> G5 (3) -> A5 (4).",
+          "praise": "Tiếng B5 mở đầu rất thanh thoát và nhẹ nhàng!"
+        },
+        {
+          "id": "M05_L02_S06",
+          "type": "play_notes",
+          "text": "Kiểm tra điểm hay quên dấu hóa ở ô 25–26 (hồi quy về Sol trưởng): chơi chuỗi đi xuống của tay phải D5 - B4 - C5 - D5 - G4 - F#4 - G4!",
+          "expected": ["D5", "B4", "C5", "D5", "G4", "F#4", "G4"],
+          "hand": "R",
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ dấu thăng F#4 của hóa biểu Sol trưởng trước khi kết về G4 nhé!",
+          "praise": "Rất tỉnh táo! Bạn không bị sót dấu F#4 chút nào."
+        },
+        {
+          "id": "M05_L02_S07",
+          "type": "listen_demo",
+          "text": "Nghe phần âm trầm dẫn câu kết ở tay trái (G3 -> F#3 -> G3 -> D3 -> G2) để tập hát thầm đường bass khi chơi tay phải.",
+          "sequence": [
+            { "pitch": "G3", "beats": 1, "finger": 1, "hand": "L" },
+            { "pitch": "F#3", "beats": 1, "finger": 2, "hand": "L" },
+            { "pitch": "G3", "beats": 1, "finger": 1, "hand": "L" },
+            { "pitch": "D3", "beats": 2, "finger": 4, "hand": "L" },
+            { "pitch": "G2", "beats": 1, "finger": 5, "hand": "L" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M05_L02_S08",
+          "type": "play_notes",
+          "text": "Chơi đường bass kết câu vừa nghe bằng tay trái: G3 - F#3 - G3 - D3 - G2 với nét chạm tách gọn nhẹ kiểu Baroque.",
+          "expected": ["G3", "F#3", "G3", "D3", "G2"],
+          "hand": "L",
+          "fingers": [1, 2, 1, 4, 5],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "G3 (1) -> F#3 (2) -> G3 (1) -> D3 (4) -> G2 (5).",
+          "praise": "Đường bass tách rõ từng nốt và giữ khung nhịp 3/4 cực vững!"
+        },
+        {
+          "id": "M05_L02_S09",
+          "type": "quiz",
+          "question": "Ở ô 20–24 trong Phần B của Minuet in G Major BWV Anh. 114, dấu hóa bất thường nào xuất hiện để tạo màu âm Rê trưởng?",
+          "options": [
+            "Dấu giáng Bb",
+            "Dấu thăng C# (cùng với F# của hóa biểu)",
+            "Dấu giáng Eb",
+            "Dấu thăng G#"
+          ],
+          "correctIndex": 1,
+          "explanation": "Giọng Rê trưởng (D Major) có 2 dấu thăng là F# và C#. Vì hóa biểu đã có F#, tác giả viết thêm dấu C# bất thường tại ô 20–24."
+        },
+        {
+          "id": "M05_L02_S10",
+          "type": "timer_practice",
+          "text": "Hoàn thiện ghép hai tay (HT) toàn bộ Phần B (ô 25–32 rồi ô 17–24) của Minuet in G Major BWV Anh. 114; thực hành đàn tay trái và hát tay phải ở 68 BPM trước khi đẩy lên 80–88 BPM.",
+          "minutes": 20,
+          "bpmStart": 68,
+          "bpmTarget": 88,
+          "reminder": "Giữ mắt nhìn vào tay trái ở những chỗ nhảy quãng rộng trong khi tay phải hát Legato. Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau mỗi 10 phút."
+        },
+        {
+          "id": "M05_L02_S11",
+          "type": "reflect",
+          "prompt": "Khi thử đàn một tay và hát to đường giai điệu của tay còn lại trên Phần B, bạn phát hiện ra nốt nào mình thường hay bỏ qua hoặc hát lệch nhịp?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M05_L03",
+      "week": 3,
+      "title": "BWV Anh. 114 Phần A: Câu Hỏi – Câu Trả Lời & Nối Toàn bài",
+      "goal": "Làm chủ Phần A (ô 1–16), phân biệt Kết lửng (ô 8) vs Kết trọn (ô 16) và nối toàn bộ 32 ô nhịp Minuet in G Major đạt 92–100 BPM.",
+      "illustration": "reverse-chunking",
+      "steps": [
+        {
+          "id": "M05_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 3 rồi! Phần B đã chắc chắn trong tay bạn. Hôm nay mình quay ngược lên Phần A (ô 9–16 rồi ô 1–8) của Minuet in G Major BWV Anh. 114 để hoàn chỉnh cả 32 ô nhịp nhé!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M05_L03_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi ghép toàn bài 32 ô nhịp:",
+          "checks": [
+            "Phách 1 thả Arm Weight mềm mại, không đập thô cứng như nhịp van-xơ nặng nề.",
+            "Cổ tay tay phải linh hoạt xoay cẳng tay nhẹ qua các nhóm 4 móc đơn.",
+            "Vai hạ thấp hoàn toàn trong suốt quá trình nối hai phần."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M05_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Cấu trúc 16 ô nhịp của Phần A chia thành 2 câu đối xứng 8 + 8 ô nhịp: Câu 1 (ô 1–8) dừng lại ở bậc V (Rê trưởng) gọi là Kết lửng (Half Cadence — nghe như câu hỏi mở); Câu 2 (ô 9–16) đi xuống kết về bậc I (Sol trưởng) gọi là Kết trọn (Authentic Cadence — câu trả lời dứt khoát).",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M05_L03_S04",
+          "type": "show_staff",
+          "text": "Nhìn 4 ô nhịp mở đầu kinh điển của Minuet in G Major BWV Anh. 114 (ô 1–2): chú ý D5 nhảy xuống G4 (Legato câu 1) rồi 2 nốt đen G4-G4 ở ô 2 tách nhẹ!",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "D5", "duration": "q", "finger": 5 },
+            { "pitch": "G4", "duration": "e", "finger": 1 },
+            { "pitch": "A4", "duration": "e", "finger": 2 },
+            { "pitch": "B4", "duration": "e", "finger": 3 },
+            { "pitch": "C5", "duration": "e", "finger": 4 },
+            { "pitch": "D5", "duration": "q", "finger": 5 },
+            { "pitch": "G4", "duration": "q", "finger": 1 },
+            { "pitch": "G4", "duration": "q", "finger": 1 }
+          ],
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M05_L03_S05",
+          "type": "listen_demo",
+          "text": "Lắng nghe câu 4 ô đầu của BWV Anh. 114: để ý phách 2–3 ở ô 2 và ô 4 (G4-G4) có độ tách nhẹ thanh lịch chứ không dính bết vào nhau.",
+          "sequence": [
+            { "pitch": "D5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "D5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 84
+        },
+        {
+          "id": "M05_L03_S06",
+          "type": "play_notes",
+          "text": "Chơi 2 ô nhịp đầu (8 nốt) của BWV Anh. 114 bằng tay phải: D5 - G4-A4-B4-C5 | D5 - G4 - G4. Tách nhẹ hai nốt G4 cuối nhé!",
+          "expected": ["D5", "G4", "A4", "B4", "C5", "D5", "G4", "G4"],
+          "hand": "R",
+          "fingers": [5, 1, 2, 3, 4, 5, 1, 1],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "D5 (5) nhảy xuống G4 (1), đi lên A4-B4-C5-D5 (2-3-4-5), rồi hai nốt G4-G4.",
+          "praise": "Tuyệt đẹp! Độ tương phản giữa nhóm móc đơn mượt và hai nốt G4 tách gọn nghe rất ra chất Baroque."
+        },
+        {
+          "id": "M05_L03_S07",
+          "type": "play_notes",
+          "text": "Nối tiếp ô 3–4 tay phải: E5 - C5-D5-E5-F#5 | G5 - G4 - G4 (nhớ phím đen F#5 trước khi lên đỉnh G5!).",
+          "expected": ["E5", "C5", "D5", "E5", "F#5", "G5", "G4", "G4"],
+          "hand": "R",
+          "fingers": [3, 1, 2, 3, 4, 5, 1, 1],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "E5 (3) xuống C5 (1), chạy lên D5-E5-F#5-G5 (2-3-4-5), rồi xuống G4-G4.",
+          "praise": "Chuẩn xác! Tiếng F#5 sáng lên và thả vào G5 mượt mà quá."
+        },
+        {
+          "id": "M05_L03_S08",
+          "type": "rhythm_tap",
+          "text": "Vỗ tay giữ đều nhóm 4 móc đơn ở ô 1 và ô 3 (không được chạy vội vào phách 1 ô kế tiếp!) tại 88 BPM trong nhịp 3/4.",
+          "pattern": [1, 0.5, 0.5, 0.5, 0.5, 1, 1, 1],
+          "bpm": 88,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M05_L03_S09",
+          "type": "quiz",
+          "question": "Lỗi đồng bộ phổ biến nhất ngay tại ô 2 của BWV Anh. 114 khi tay phải đánh hai nốt G4-G4 tách nhẹ là gì?",
+          "options": [
+            "Tay trái cũng vô thức nhấc sớm khỏi nốt dài để bắt chước tay phải",
+            "Tay phải đánh sang giọng Fa trưởng",
+            "Nhịp 3/4 tự biến thành nhịp 4/4",
+            "Ngón cái bị kẹt dưới ngón 5"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đó là hiệu ứng bắt chước đồng bộ (sympathetic articulation): tay trái giữ nốt dài rất dễ bị nhấc theo tay phải ở hai nốt G4-G4. Hãy tập siêu chậm ô 1–2 để khóa tay trái bám phím êm."
+        },
+        {
+          "id": "M05_L03_S10",
+          "type": "timer_practice",
+          "text": "Tập Phần A (ô 9–16 rồi ô 1–8) theo Reverse Chunking và nối hoàn chỉnh cả 32 ô nhịp Minuet in G Major BWV Anh. 114 lên mốc 92–100 BPM.",
+          "minutes": 22,
+          "bpmStart": 68,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Đếm '1-và 2-và 3-và' cho nhóm móc đơn để không chạy vội và nghỉ 2 phút sau mỗi 10 phút."
+        },
+        {
+          "id": "M05_L03_S11",
+          "type": "reflect",
+          "prompt": "Khi ghép cả 32 ô nhịp BWV Anh. 114 ở 92–96 BPM, hai tay của bạn đã giữ được hai kiểu chạm phím độc lập ở ô 1–2 và ô 17–20 chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M05_L04",
+      "week": 4,
+      "title": "Minuet in G Minor BWV Anh. 115: Giọng Thứ & Song song",
+      "goal": "Hiểu mối quan hệ Giọng song song (G Minor / Bb Major — 2 dấu giáng Bb, Eb), làm chủ phím đen Bb/Eb và F# bất thường khi khởi công BWV Anh. 115.",
+      "illustration": "romantic-expression",
+      "steps": [
+        {
+          "id": "M05_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 4 rồi! Hôm nay mình sẽ gặp 'người chị em sinh đôi' giàu tâm sự của bản Minuet tuần trước: Minuet in G Minor BWV Anh. 115. Cùng một điệu nhảy 3/4 nhưng chỉ cần đổi sang giọng Sol thứ, cảm xúc bỗng sâu lắng và da diết hẳn!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M05_L04_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây công thái học phím đen cho giọng Sol thứ (có Bb, Eb và F#):",
+          "checks": [
+            "Đẩy bàn tay tiến sâu vào phía trong phím trắng thêm 1–1.5 cm để ngón tay sẵn sàng bấm Bb, Eb và F#.",
+            "Cổ tay giữ thẳng mềm, tuyệt đối không rướn vươn cổ tay để với phím đen.",
+            "Vai hạ thấp hoàn toàn, tay trái đệm nhẹ nhàng không lấn át nét hát của tay phải."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M05_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Giọng Sol thứ (G Minor) là Giọng song song (Relative Minor) của Si giáng trưởng (Bb Major) — nghĩa là hai giọng này dùng chung hóa biểu 2 dấu giáng: Bb và Eb! Ngoài ra, ở các điểm kết câu của G Minor thường xuất hiện dấu bất thường F# (nâng bậc 7 lên làm âm dẫn về G) và E bình (E natural).",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M05_L04_S04",
+          "type": "show_keys",
+          "text": "Quan sát các phím của gam Sol thứ hòa thanh (G Harmonic Minor): G4 - A4 - Bb4 - C5 - D5 - Eb5 - F#5 - G5.",
+          "keys": ["G4", "A4", "Bb4", "C5", "D5", "Eb5", "F#5", "G5"],
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M05_L04_S05",
+          "type": "play_notes",
+          "text": "Khởi động ngón tay vào vị trí Sol thứ bằng cách chạy 1 quãng tám gam Sol thứ hòa thanh tay phải: G4-A4-Bb4-C5-D5-Eb5-F#5-G5 (ngón 1-2-3-1-2-3-4-5). Đưa tay vào sâu vừa đủ nhé!",
+          "expected": ["G4", "A4", "Bb4", "C5", "D5", "Eb5", "F#5", "G5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý 3 phím đen trong gam này: Bb4 (ngón 3), Eb5 (ngón 3) và F#5 (ngón 4).",
+          "praise": "Rất êm ái! Bàn tay đứng sâu vào phím đen nên không bị rướn chút nào."
+        },
+        {
+          "id": "M05_L04_S06",
+          "type": "play_chord",
+          "text": "Bấm Hợp âm chủ Sol thứ (G minor: G - Bb - D) để tai cảm nhận rõ màu âm trầm lắng của BWV Anh. 115.",
+          "expectedPitchClasses": ["G", "Bb", "D"],
+          "hintOnFail": "Gốc G, phím đen Bb (bên phải cụm 3 phím đen), và D.",
+          "praise": "Âm thanh sâu lắng đặc trưng của Sol thứ vang lên rất đẹp!"
+        },
+        {
+          "id": "M05_L04_S07",
+          "type": "play_chord",
+          "text": "Ở Phần A của BWV Anh. 115, nhạc lướt qua giọng song song Si giáng trưởng (Bb Major). Hãy bấm hợp âm Bb Major (Bb - D - F)!",
+          "expectedPitchClasses": ["Bb", "D", "F"],
+          "hintOnFail": "Phím đen Bb ở dưới cùng, cộng với phím trắng D và F.",
+          "praise": "Tươi sáng lên hẳn! Đó là sự tương phản tuyệt đẹp giữa G minor và Bb major."
+        },
+        {
+          "id": "M05_L04_S08",
+          "type": "listen_demo",
+          "text": "Nghe mẫu câu nhạc 3/4 mang sắc thái trữ tình (dolce) ở giọng Sol thứ để định hình cách bám phím êm dịu trước khi tập bản nhạc.",
+          "sequence": [
+            { "pitch": "D5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "Bb4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "A4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1.5, "finger": 1, "hand": "R" },
+            { "pitch": "F#4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 74
+        },
+        {
+          "id": "M05_L04_S09",
+          "type": "quiz",
+          "question": "Giọng Sol thứ (G Minor) có hóa biểu gồm 2 dấu giáng nào, và là giọng song song của giọng Trưởng nào?",
+          "options": [
+            "F# và C# — song song với Rê trưởng",
+            "Bb và Eb — song song với Si giáng trưởng (Bb Major)",
+            "Bb và Ab — song song với Đô thứ",
+            "Không có dấu hóa — song song với Đô trưởng"
+          ],
+          "correctIndex": 1,
+          "explanation": "G Minor và Bb Major dùng chung hóa biểu 2 dấu giáng là Bb và Eb (cách nhau 3 nửa cung)."
+        },
+        {
+          "id": "M05_L04_S10",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Minuet in G Minor BWV Anh. 115 theo Reverse Chunking (ô 25–32 -> 17–24 -> 9–16 -> 1–8), tập HS từng tay trước khi ghép HT ở 68–84 BPM.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 84,
+          "reminder": "Tô nhẹ đánh dấu các nốt F# và E bình bất thường trước khi ghép. Áp dụng Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau mỗi 10 phút."
+        },
+        {
+          "id": "M05_L04_S11",
+          "type": "reflect",
+          "prompt": "Khi đưa bàn tay sâu vào bên trong phím trắng để chạm Bb và Eb, bạn có thấy ngón tay bám chắc hơn và cổ tay đỡ bị mỏi hơn không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M05_L05",
+      "week": 5,
+      "title": "Musette in D Major BWV Anh. 126 & Xoay Cẳng tay Drone Bass",
+      "goal": "Làm chủ mẫu đệm kèn túi quãng 8 (D3–D2) ở tay trái bằng Taubman Forearm Rotation không mỏi cổ tay và hoàn thiện BWV Anh. 115.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M05_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 5 rồi! Hôm nay mình sang một bản nhạc Baroque cực kỳ vui tươi là Musette in D Major BWV Anh. 126 (nhịp 2/4), nơi tay trái mô phỏng âm trầm lặp lại của chiếc kèn túi (Drone bass)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M05_L05_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây chống căng cơ cẳng tay khi đánh quãng 8 lặp lại ở tay trái:",
+          "checks": [
+            "Tuyệt đối KHÔNG banh căng ngón 1 và ngón 5 giữ cố định khung quãng 8 suốt cả ô nhịp.",
+            "Dùng hoàn toàn chuyển động Xoay Cẳng tay (Forearm Rotation) quanh trục ngón giữa như vặn tay nắm cửa.",
+            "CẢNH BÁO AN TOÀN: Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập drone bass; dừng ngay nếu đau mặt ngoài cổ tay."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M05_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Giọng Rê trưởng (D Major) có 2 dấu thăng cố định: F# và C#. Trong Musette BWV Anh. 126, tay trái lặp liên tục cặp quãng 8 D3 - D2 - D3 - D2 như tiếng trống/kèn túi giữ nhịp (Drone bass / Pedal point). Bí quyết đánh nhẹ không tốn sức là lắc xoay cẳng tay trái sang ngón 5 (D2) rồi xoay sang ngón 1 (D3) thay vì nhấp cổ tay lên xuống!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M05_L05_S04",
+          "type": "show_keys",
+          "text": "Quan sát quãng 8 Drone bass của tay trái: D3 (ngón 1) và D2 (ngón 5) trong giọng Rê trưởng.",
+          "keys": ["D2", "D3"],
+          "fingers": [5, 1],
+          "hand": "L",
+          "playDemo": true
+        },
+        {
+          "id": "M05_L05_S05",
+          "type": "play_notes",
+          "text": "Thực hành riêng tay trái mẫu Drone bass 2 ô nhịp 2/4: D3-D2-D3-D2-D3-D2-D3-D2. Thả lỏng các ngón giữa 2-3-4 và chỉ lắc nhẹ cẳng tay qua lại như vặn nắm cửa nhé!",
+          "expected": ["D3", "D2", "D3", "D2", "D3", "D2", "D3", "D2"],
+          "hand": "L",
+          "fingers": [1, 5, 1, 5, 1, 5, 1, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Luân phiên D3 (ngón cái) xuống D2 (ngón út) đều đặn 8 nốt móc đơn.",
+          "praise": "Âm trầm gọn nhẹ và cực kỳ thả lỏng! Không hề có cảm giác gồng cổ tay."
+        },
+        {
+          "id": "M05_L05_S06",
+          "type": "play_notes",
+          "text": "Khởi động giọng Rê trưởng (D Major — nhớ 2 phím đen F# và C#!) cho tay phải đi lên 1 quãng tám: D4-E4-F#4-G4-A4-B4-C#5-D5.",
+          "expected": ["D4", "E4", "F#4", "G4", "A4", "B4", "C#5", "D5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "D4(1)-E4(2)-F#4(3), luồn ngón cái vào G4(1)-A4(2)-B4(3)-C#5(4)-D5(5).",
+          "praise": "Đúng hai phím đen F# và C# rất mượt mà!"
+        },
+        {
+          "id": "M05_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Vỗ tay giữ khung nhịp 2/4 linh hoạt của điệu Musette ở 84 BPM: hai phách đều với 4 nốt móc đơn '1-và 2-và'.",
+          "pattern": [0.5, 0.5, 0.5, 0.5],
+          "bpm": 84,
+          "timeSignature": "2/4"
+        },
+        {
+          "id": "M05_L05_S08",
+          "type": "quiz",
+          "question": "Để đánh mẫu đệm quãng tám D3–D2 lặp lại liên tục trong Musette BWV Anh. 126 mà không bị đau cổ tay, ta áp dụng kỹ thuật nào?",
+          "options": [
+            "Khóa cứng ngón 1 và ngón 5 thành hình quãng 8 cố định và gõ cổ tay lên xuống",
+            "Dùng Taubman Forearm Rotation (xoay cẳng tay qua lại quanh trục khuỷu tay) và thu gọn tay thả lỏng giữa mỗi nốt",
+            "Đạp giữ pedal vang suốt cả bài",
+            "Chỉ dùng ngón 2 và ngón 3"
+          ],
+          "correctIndex": 1,
+          "explanation": "Xoay cẳng tay quanh trục khuỷu tay biến quãng 8 thành chuyển động lắc cực nhẹ, loại bỏ hoàn toàn áp lực căng giãn ở cổ tay và gân ngón 1–5."
+        },
+        {
+          "id": "M05_L05_S09",
+          "type": "say",
+          "mood": "encourage",
+          "text": "Ở đoạn giữa (ô 9–16) của Musette BWV Anh. 126, bài chuyển qua giọng La trưởng (có thêm G#). Hãy tập riêng tay phải HS phần giữa trước khi ghép với tiếng drone bass tay trái nhé!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M05_L05_S10",
+          "type": "timer_practice",
+          "text": "Đưa BWV Anh. 115 lên 92–96 BPM và khởi công Musette in D Major BWV Anh. 126 (Phần B ô 17–28 -> 9–16 -> 1–8) HS trước HT ở 64–76 BPM.",
+          "minutes": 20,
+          "bpmStart": 64,
+          "bpmTarget": 92,
+          "reminder": "Giữ tay trái drone bass nhỏ gọn (piano) để làm nổi giai điệu nhảy múa tay phải. Nghỉ bắt buộc 2 phút sau mỗi 10 phút."
+        },
+        {
+          "id": "M05_L05_S11",
+          "type": "reflect",
+          "prompt": "Khi dùng Xoay Cẳng tay (Forearm Rotation) cho chuỗi D3–D2 của Musette, tay trái của bạn có đánh được liên tục nhiều ô nhịp mà vẫn mềm mại không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M05_L06",
+      "week": 6,
+      "title": "Nghệ thuật Baroque: Hiệu ứng Tiếng vọng (Echo) & Cân bằng Bè",
+      "goal": "Tạo tương phản sắc thái mf/p kiểu tiếng vọng khi lặp câu trong nhạc Baroque, hoàn thiện Musette BWV Anh. 126 và tự thẩm định qua thu âm.",
+      "illustration": "recording-review",
+      "steps": [
+        {
+          "id": "M05_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 6 rồi! Cả 3 tiểu phẩm Anna Magdalena Bach đã nằm gọn trong tay bạn. Hôm nay mình thêm 'chất nghệ sĩ Baroque' vào tiếng đàn: cách dùng hiệu ứng tiếng vọng (Echo effect) và độ dài-ngắn của nốt để kể chuyện mà không cần pedal!",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M05_L06_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây kiểm soát lực vai & cổ tay khi chơi hiệu ứng tiếng vọng (mf -> p):",
+          "checks": [
+            "Khi đánh nhỏ lại ở lần lặp lại (p), không gồng cứng ngón tay để 'kìm' phím — chỉ thả ít Trọng lượng Cánh tay hơn và chậm tốc độ chìm phím.",
+            "Vai giữ thấp hoàn toàn khi đổi trang hoặc thực hiện dấu nhắc lại.",
+            "Cổ tay mềm mại, thở nhẹ ở cuối mỗi câu 4 hoặc 8 ô nhịp."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M05_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong hình thức hai đoạn AABB, khi bạn đánh lại một câu nhạc hoặc một phần vừa chơi, đừng lặp lại y hệt như máy thu âm! Nghệ sĩ Baroque tạo chiều sâu bằng 'Sắc thái bậc thang' (Terraced dynamics): lần 1 đánh rõ ràng tự tin (mf), lần lặp lại đánh êm nhỏ như tiếng vọng từ xa (p). Đồng thời mắt luôn nhìn trước 1 ô nhịp tại các dấu quay lại.",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M05_L06_S04",
+          "type": "listen_demo",
+          "text": "Lắng nghe câu nhạc 4 ô đầu BWV Anh. 114 được nhấn phách 1 mềm mại và chuyển sắc thái rõ ràng để bạn cảm nhận hơi thở câu nhạc.",
+          "sequence": [
+            { "pitch": "D5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "D5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 96
+        },
+        {
+          "id": "M05_L06_S05",
+          "type": "play_notes",
+          "text": "Thử chơi lại 8 nốt mở đầu BWV Anh. 114 ở tốc độ chuẩn 92 BPM với độ mượt Legato cho 5 nốt đầu rồi tách nhẹ 2 nốt G4 cuối nhé!",
+          "expected": ["D5", "G4", "A4", "B4", "C5", "D5", "G4", "G4"],
+          "hand": "R",
+          "fingers": [5, 1, 2, 3, 4, 5, 1, 1],
+          "bpm": 92,
+          "tolerance": "strict",
+          "hintOnFail": "D5 - G4-A4-B4-C5 | D5 - G4 - G4.",
+          "praise": "Tốc độ và độ duyên dáng của câu nhạc rất ra dáng biểu diễn!"
+        },
+        {
+          "id": "M05_L06_S06",
+          "type": "play_notes",
+          "text": "Kiểm tra nhanh chuyển giọng ở phần giữa Musette BWV Anh. 126 (La trưởng — A Major có C#, F#, G#): chơi 5 nốt đầu gam La trưởng A4-B4-C#5-D5-E5!",
+          "expected": ["A4", "B4", "C#5", "D5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "A4(1) - B4(2) - C#5(3) - D5(4) - E5(5) — chú ý phím đen C#5!",
+          "praise": "Rất gọn! Nhớ phím đen C#5 này trong đoạn giữa của Musette nhé."
+        },
+        {
+          "id": "M05_L06_S07",
+          "type": "quiz",
+          "question": "Hiệu ứng 'tiếng vọng' (Echo effect) trong nhạc Baroque được thực hiện như thế nào khi gặp dấu quay lại `|: :|`?",
+          "options": [
+            "Đánh lần 2 nhanh gấp đôi lần 1",
+            "Lần 1 chơi rõ ràng (mf), lần lặp lại chơi nhỏ êm hơn (p) bằng cách giảm Trọng lượng Cánh tay",
+            "Đạp giữ pedal vang ở lần 2",
+            "Đổi sang chơi bằng 1 ngón"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đàn harpsichord thời Baroque thay đổi âm lượng theo từng bậc (terraced dynamics). Chơi lần 1 mf và lần lặp lại p tạo cảm giác tiếng vọng rất tinh tế."
+        },
+        {
+          "id": "M05_L06_S08",
+          "type": "say",
+          "mood": "encourage",
+          "text": "Hãy tự thu âm lại 1 lượt BWV Anh. 114 và BWV Anh. 126 rồi nghe lại mà không nhìn bản nhạc: kiểm tra xem hai tay có tách bạch rõ ràng không hay tay trái đang lấn át tay phải nhé!",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M05_L06_S09",
+          "type": "timer_practice",
+          "text": "Hoàn thiện Musette BWV Anh. 126 đạt 88–96 BPM và đánh bóng toàn bộ Minuet in G Major BWV Anh. 114 cùng hiệu ứng Echo khi lặp.",
+          "minutes": 20,
+          "bpmStart": 80,
+          "bpmTarget": 96,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Giữ 2 phút nghỉ sau mỗi 10 phút tập trung để tránh mỏi cẳng tay ở drone bass."
+        },
+        {
+          "id": "M05_L06_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu âm của chính mình, bạn thấy hiệu ứng lặp nhỏ lại (p) và độ tách bạch giữa tay trái – tay phải đã rõ nét chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M05_L07",
+      "week": 7,
+      "title": "Tổng duyệt M05 & Chuẩn Thi GATE_1 cho BWV Anh. 114",
+      "goal": "Kiểm tra sức bền cổ tay khi chơi liên hoàn 3 tác phẩm Baroque và đưa Minuet in G Major BWV Anh. 114 đạt chuẩn biểu diễn GATE_1 (96–104 BPM, <= 2 lỗi).",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M05_L07_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đến Tuần 7 — tuần tổng duyệt cuối M05! Hôm nay mình sẽ chạy thử nghiệm thu chuẩn sân khấu cho Minuet in G Major BWV Anh. 114 để sẵn sàng cho Cổng Kiểm duyệt GATE_1 nhé.",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M05_L07_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây chuẩn sân khấu trước khi chạy trọn vẹn cả 3 tiểu phẩm Baroque:",
+          "checks": [
+            "Hít thở sâu thả lỏng vai trước phách đầu tiên của mỗi bài.",
+            "Cổ tay luôn mềm dẻo suốt 32 ô nhịp không dừng nghỉ.",
+            "Đầu ngón cong đứng vững, giữ sạch 100% không pedal vang."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M05_L07_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Thước đo chuẩn của M05: chơi Minuet in G Major BWV Anh. 114 ở 96–104 BPM với <= 2 lỗi nhỏ, rõ từng dấu luyến Legato và nốt tách gọn, có thể hát một bè trong lúc tay đánh bè còn lại, và thị tấu một đoạn Baroque ngắn dễ hơn 1 cấp ở 72 BPM.",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M05_L07_S04",
+          "type": "show_staff",
+          "text": "Thử thách thị tấu Baroque nhanh (8 nốt ở 72 BPM trên Khóa Sol, giọng Sol trưởng có F#): G4 - B4 - A4 - F#4 - G4.",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "G4", "duration": "q", "finger": 1 },
+            { "pitch": "B4", "duration": "q", "finger": 3 },
+            { "pitch": "A4", "duration": "q", "finger": 2 },
+            { "pitch": "F#4", "duration": "q", "finger": 1 },
+            { "pitch": "G4", "duration": "h", "finger": 2 }
+          ],
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M05_L07_S05",
+          "type": "play_notes",
+          "text": "Đọc và đánh liền mạch đoạn thị tấu 5 nốt trên (không nhìn xuống tay nhiều): G4 - B4 - A4 - F#4 - G4!",
+          "expected": ["G4", "B4", "A4", "F#4", "G4"],
+          "hand": "R",
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ phím đen F#4 nằm ngay dưới G4 nhé.",
+          "praise": "Đọc mượt và trúng ngay dấu hóa F#4!"
+        },
+        {
+          "id": "M05_L07_S06",
+          "type": "play_notes",
+          "text": "Kiểm tra lại câu nối chuẩn bị kết thúc bài của BWV Anh. 114 (ô 29–32 tay phải): A4-B4-C5-D5-B4-G4-A4-G4!",
+          "expected": ["A4", "B4", "C5", "D5", "B4", "G4", "A4", "G4"],
+          "hand": "R",
+          "bpm": 96,
+          "tolerance": "strict",
+          "hintOnFail": "Đi lên A4-B4-C5-D5 rồi xuống B4-G4-A4-G4 thật đều nhịp ở 96 BPM.",
+          "praise": "Rất chắc tay ở tốc độ 96 BPM!"
+        },
+        {
+          "id": "M05_L07_S07",
+          "type": "rhythm_tap",
+          "text": "Chốt nhịp 3/4 điệu Minuet ở tốc độ chuẩn thi GATE_1 (96 BPM): đếm và vỗ đều 2 ô nhịp [Đen] [2 Móc đơn] [2 Móc đơn] + [Đen] [Đen] [Đen].",
+          "pattern": [1, 0.5, 0.5, 0.5, 0.5, 1, 1, 1],
+          "bpm": 96,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M05_L07_S08",
+          "type": "quiz",
+          "question": "Khi trình diễn trọn vẹn Minuet in G Major BWV Anh. 114 cho GATE_1, nếu lỡ đánh hụt 1 nốt nhỏ ở giữa bài, phản xạ đúng nhất là gì?",
+          "options": [
+            "Dừng hẳn lại quay về đầu ô nhịp đánh lại",
+            "Giữ nguyên khung nhịp 3/4 và đi tiếp qua các Điểm neo, chỉ ghi chú lại cụm đó để sửa sau bằng Reverse Chunking",
+            "Đập pedal vang để che nốt sai",
+            "Tăng tốc thật nhanh để qua đoạn đó"
+          ],
+          "correctIndex": 1,
+          "explanation": "Trong biểu diễn thực tế, giữ vững mạch nhịp quan trọng hơn 1 nốt đơn lẻ; sau khi kết bài mới tách cụm sai ra sửa theo Luật Chia nhỏ."
+        },
+        {
+          "id": "M05_L07_S09",
+          "type": "say",
+          "mood": "celebrate",
+          "text": "Chúc mừng bạn sắp hoàn thành M05! Hãy đưa cả 3 tiểu phẩm Baroque vào Kho Bảo trì (Spaced Repetition Vault) theo chu kỳ Ngày 1 -> 3 -> 7 -> 14 -> 30 để giữ ngón luôn sạch trước khi bước sang M06 học Pedal vang nhé.",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M05_L07_S10",
+          "type": "timer_practice",
+          "text": "Chạy tổng duyệt liên hoàn BWV Anh. 114 (96–104 BPM), BWV Anh. 115 (92–96 BPM) và BWV Anh. 126 (88–96 BPM) ở chế độ biểu diễn không dừng.",
+          "minutes": 20,
+          "bpmStart": 88,
+          "bpmTarget": 104,
+          "reminder": "Mỗi bài <= 2 lỗi nhỏ; thả lỏng cổ tay và vai xuyên suốt, nghỉ 2 phút sau mỗi 10 phút."
+        },
+        {
+          "id": "M05_L07_S11",
+          "type": "reflect",
+          "prompt": "Minuet in G Major BWV Anh. 114 của bạn đã đạt mức 96–104 BPM với <= 2 lỗi và tách bạch rõ nét hai tay để sẵn sàng thi GATE_1 chưa?"
+        }
+      ]
+    }
+  ]
+}

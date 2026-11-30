@@ -1,0 +1,570 @@
+{
+  "module_id": "M14B",
+  "stage_id": "STAGE_3",
+  "branch": "BRANCH_B_MODERN_JAZZ_30",
+  "title": "Nhánh Hiện đại/Jazz (30%): Hợp âm Màu sắc & Ứng tác",
+  "abrsm_equivalent": "Grade 6-7 (Jazz / Contemporary Equivalent)",
+  "estimated_weeks": 16,
+  "canonical_sources": [
+    {
+      "book_title": "Mark Levine – The Jazz Piano Book",
+      "section": "Chương 1–6 (Intervals/Triads, Major Modes & II-V-I, Three-Note Voicings, Sus & Phrygian Chords, Adding Notes to Three-Note Voicings, Tritone Substitution)"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 20,
+    "read": 15,
+    "theory": 15,
+    "ear": 10,
+    "rep": 40
+  },
+  "learning_outcomes": {
+    "tech": "Bấm và nối mượt mà các hợp âm mở rộng (Extended chords: 7, 9, 11, 13) bằng thế bấm bỏ nốt gốc kiểu Bill Evans (Rootless voicings — đặt nốt bậc 3 hoặc bậc 7 ở đáy hợp âm tay trái/tay phải theo hai khuôn chuẩn Type A [3-5-7-9] và Type B [7-9-3-5] hoặc thế 3 nốt mở rộng 3-7-9 / 7-3-13 từ Mark Levine Ch. 3 & Ch. 5) trên vòng hòa âm kinh điển II–V–I ở nhiều giọng (tối thiểu 6 giọng C, F, Bb, Eb, G, D và hướng tới 12 giọng); làm chủ cảm nhịp Swing (swing feel — chia cặp nốt móc đơn theo tỷ lệ lắc ~2:1 nhấn nhẹ phách 2 và 4) kết hợp kỹ thuật chạy câu ứng tác bằng Xoay cẳng tay mềm mại.",
+    "read": "Đọc thông thạo ký hiệu hợp âm Jazz trên Lead sheet (Cmaj7, Dm9, G13, G7alt, G7sus4, Db7#11) và nhận diện ngay vị trí vòng II–V–I trưởng và thứ ẩn trong mọi bản nhạc Jazz/Hiện đại.",
+    "theory": "Nắm trọn vẹn Chương 1–6 của Mark Levine – The Jazz Piano Book: 7 điệu thức tự nhiên (Major Modes: Ionian, Dorian, Phrygian, Lydian, Mixolydian, Aeolian, Locrian) gắn trực tiếp với II–V–I (Dorian cho ii7, Mixolydian cho V7, Ionian/Lydian cho Imaj7), cấu trúc 3-note voicings (Root + Guide Tones 3 & 7) nâng cấp thành thêm bậc 9/13 (Rootless voicings), hợp âm Sus & Phrygian (Ch. 4) và kỹ thuật Thay thế Tritone (Tritone Substitution — thay hợp âm V7 bằng bII7 có cùng cặp nốt bậc 3–7 đảo vị trí, Ch. 6).",
+    "ear": "Nghe và nhận biết ngay bằng tai màu sắc của II–V–I dùng rootless voicings (sang trọng, dày ấm hiện đại), nhận diện sự khác biệt giữa thẳng nhịp Pop (straight 8ths) và nhịp lắc Swing (swing 8ths nhấn phách 2 & 4), và hát được câu ứng tác ngắn trước khi tay chạm phím.",
+    "rep": "Chơi hoàn chỉnh và ứng tác tự tin trên vòng II–V–I ở đa dạng giọng (ít nhất 6 giọng chuẩn) cùng tối thiểu 2–3 bản chuyển soạn/ứng tác theo chuẩn Jazz Lead sheet (1 bài Swing II–V–I hoàn chỉnh + 1 bài ứng dụng Sus/Phrygian & Tritone Substitution), sẵn sàng cho phần thi thực hành Nhánh B tại GATE_3."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–4",
+      "theme": "Nền tảng II–V–I, 7 Major Modes & Shell/Three-Note Voicings (Mark Levine Ch. 1–3)",
+      "focus_by_pillar": {
+        "TECH": "Tập bấm nhanh Three-Note Voicings (Gốc + 3 + 7 hoặc Gốc + 7 + 3 — Guide Tones) ở tay trái hoặc chia 2 tay trên vòng II–V–I ở 6 giọng (C, F, Bb, Eb, G, D) sao cho khi chuyển từ ii7 -> V7 -> Imaj7 chỉ có 1 ngón nhích xuống nửa cung (voice leading 7 -> 3 mượt mà); tập cảm nhịp Swing (vỗ tay/đạp chân nhẹ phách 2 và 4).",
+        "READ": "Đọc nhanh ký hiệu hợp âm 7 (maj7, m7, 7, m7b5) trên Lead sheet Jazz và xác định ngay bộ Guide Tones (bậc 3 và bậc 7) của từng hợp âm.",
+        "THEORY": "Học Mark Levine Ch. 1–3: ôn quãng & hợp âm 3 nốt, 7 điệu thức Major Modes và ứng dụng trực tiếp lên II–V–I (ví dụ ở Đô trưởng: Dm7 dùng D Dorian, G7 dùng G Mixolydian, Cmaj7 dùng C Ionian).",
+        "EAR": "Nghe nhận diện bước chuyển giải quyết mượt mà từ bậc 7 của ii7 rơi xuống bậc 3 của V7, rồi bậc 7 của V7 rơi xuống bậc 3 của Imaj7.",
+        "REP": "Thực hành đệm vòng II–V–I Swing với Three-Note Voicings ở 6 giọng (C, F, Bb, Eb, G, D) cùng giai điệu đơn giản ở tay phải tại 88–104 BPM."
+      },
+      "week_milestone": "Nối mượt Three-Note Voicings vòng II–V–I ở 6 giọng chuẩn với nhịp Swing nhấn nhẹ phách 2 và 4."
+    },
+    {
+      "week_range": "Tuần 5–8",
+      "theme": "Rootless Voicings Kiểu Bill Evans (3-5-7-9 / 7-9-3-5) & Thêm Bậc 9, 11, 13 (Ch. 5)",
+      "focus_by_pillar": {
+        "TECH": "Nâng cấp từ 3-Note Voicings lên Bill Evans-style Rootless Voicings (bỏ nốt gốc ở tay trái — nốt gốc do bass hoặc tai ngầm hiểu): tập thuần thục hai khuôn Type A (từ dưới lên: 3-5-7-9, ví dụ Dm9: F-A-C-E -> G13: F-A-B-E -> Cmaj9: E-G-B-D) và Type B (7-9-3-5, ví dụ Dm9: C-E-F-A -> G13: B-E-F-A -> Cmaj9: B-D-E-G) trên vòng II–V–I ở đa giọng; tay phải chơi giai điệu hoặc chạy âm giai tự do.",
+        "READ": "Đọc ký hiệu mở rộng Dm9, G13, Cmaj9, C6/9, Fmaj7#11 trên Lead sheet và tự động quy đổi sang thế bấm Rootless Type A hoặc Type B phù hợp tầm trung tâm bàn phím (từ C3 đến G4).",
+        "THEORY": "Học Mark Levine Ch. 5 (Adding Notes to Three-Note Voicings): quy luật thay bậc 1 bằng bậc 9, thay bậc 5 bằng bậc 13 (đối với hợp âm V7 và Imaj7), tạo nên âm thanh hợp âm 9, 11, 13 chuẩn Bill Evans.",
+        "EAR": "Nghe so sánh độ sang trọng và không gian thoáng giữa hợp âm có gốc bình thường và Rootless Voicings Type A/B; tập tự hát theo nốt màu bậc 9 và bậc 13.",
+        "REP": "Chạy hoàn chỉnh vòng II–V–I bằng Rootless Voicings (Type A và Type B nối chéo mượt) qua ít nhất 6–12 giọng ở 96–112 BPM nhịp Swing."
+      },
+      "week_milestone": "Chuyển mượt Rootless Voicings Type A và Type B trên vòng II–V–I ở tối thiểu 6 giọng mà tay trái chỉ dịch chuyển tối thiểu 1–2 phím."
+    },
+    {
+      "week_range": "Tuần 9–12",
+      "theme": "Hợp âm Sus, Phrygian & Thay thế Tritone (Mark Levine Ch. 4 & Ch. 6)",
+      "focus_by_pillar": {
+        "TECH": "Tập thế bấm Rootless cho hợp âm treo 11/sus4 (Mark Levine Ch. 4: như xếp hợp âm trưởng trên bậc b7 — ví dụ F/G cho G9sus4/G11, hoặc C/D cho Dsus) và thế bấm Phrygian; áp dụng Tritone Substitution (Ch. 6: thay G7 bằng Db7 hoặc Db9#11 để tạo đường bass đi xuống nửa cung Dm9 -> Db13 -> Cmaj9).",
+        "READ": "Đọc nhận diện nhanh ký hiệu G7sus4, G11, Dm7b5, Db7#11 trên bản nhạc Jazz Lead sheet.",
+        "THEORY": "Học Mark Levine Ch. 4 & Ch. 6: cấu trúc hợp âm Sus (bỏ bậc 3 thay bằng bậc 4) và cơ chế toán học của Tritone Substitution (G7 có 3–7 là B–F; Db7 có 3–7 là F–Cb[=B] hoàn toàn giống nhau nên thay thế trực tiếp được cho nhau!).",
+        "EAR": "Nghe và nhận biết đường bass đi xuống nửa cung (II -> bII7 -> I) cực kỳ mượt mà do Tritone Substitution tạo ra.",
+        "REP": "Xây dựng và biểu diễn Bài chuyển soạn/ứng tác #1 trên Lead sheet có kết hợp Rootless II–V–I, hợp âm Sus và Tritone Substitution."
+      },
+      "week_milestone": "Ứng dụng thành thạo hợp âm Sus/11 và Tritone Substitution vào đệm Lead sheet Jazz mà không khựng nhịp."
+    },
+    {
+      "week_range": "Tuần 13–16",
+      "theme": "Ứng tác Giai điệu Swing & Hoàn thiện Tiết mục Tự chuyển soạn GATE_3",
+      "focus_by_pillar": {
+        "TECH": "Phối hợp tay trái đệm Rootless Voicings kiểu comping (chấm nhịp ngẫu hứng nhấn ở các phách đảo như '2-và' và '4' theo cảm nhịp Swing) trong khi tay phải ứng tác câu giai điệu bằng Xoay cẳng tay mượt mà trên các Modes của vòng II–V–I.",
+        "READ": "Đọc Lead sheet một bản Jazz/Pop tiêu chuẩn chưa tập kỹ và tự ứng tác ngay trong 30 giây chuẩn bị.",
+        "THEORY": "Tổng hợp Mark Levine Ch. 1–6: chọn đúng âm giai ứng tác (Dorian -> Mixolydian -> Ionian, và Lydian Dominant cho hợp âm Tritone bII7#11) và các nốt hướng (target notes 3, 7, 9).",
+        "EAR": "Thực hành 'Hát trước rồi đánh lại' (Sing-then-play improvisation): hát một câu ngắn 2 ô nhịp mang cảm nhịp Swing trên nền Rootless II–V–I tay trái rồi đánh lại đúng câu vừa hát bằng tay phải.",
+        "REP": "Hoàn thiện trọn vẹn Bài tự chuyển soạn & ứng tác hoàn chỉnh dài 3–4 phút (có Intro, Trình bày chủ đề với Rootless Voicings, 1–2 lượt ứng tác Solo Swing trên II–V–I, và Outro) cho kỳ thi Nhánh B của GATE_3."
+      },
+      "week_milestone": "Trình diễn mượt bài tự chuyển soạn/ứng tác hoàn chỉnh trên II–V–I với Rootless Voicings và Swing feel; hoàn thành M14B."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Bấm Rootless Voicings 4–5 nốt (Bill Evans Style): Các thế bấm Rootless Type A (3-5-7-9) và Type B (7-9-3-5) thường gói gọn cực kỳ vừa vặn trong phạm vi quãng 6 đến quãng 7 (rất an toàn cho bàn tay trung bình, KHÔNG vượt quá quãng 8!). Tuy nhiên, vì 4 ngón cùng lúc phải bấm xen kẽ phím trắng và phím đen (như F-A-B-E hoặc B-D-E-G), hãy đẩy bàn tay trái sâu vào phím 1.5 cm ngay từ đầu và thả Trọng lượng cánh tay (Arm Weight) đồng đều xuống cả 4 đầu ngón, sau đó lập tức nhả lỏng cổ tay khi nốt vang lên hoặc nhấc gọn khi comping theo nhịp Swing. 2) Cơ học Swing Feel (Nhịp lắc Swing & Comping): Đừng bao giờ đếm cứng nhắc máy móc kiểu gõ chân đều 1-2-3-4 nặng nề; cảm nhịp Swing đến từ việc thả lỏng cổ tay và nhấn nhẹ các hợp âm tay trái (comping) vào phách '2-và' hoặc '4' với cú bật đàn hồi từ cổ tay mềm (như đánh trống hi-hat). Ở tay phải khi chạy câu ứng tác Swing, xoay cẳng tay nhẹ (Forearm Rotation) và nhấn hơi luyến nhẹ vào các nốt ở phách yếu ('và') để tạo độ lắc tự nhiên.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Một số hợp âm 11/13 hoặc các thế bấm tay trái mở rộng trong Jazz nếu xếp sai thế đảo có thể kéo giãn ngón út và ngón cái vượt quãng 8. Tuyệt đối KHÔNG xếp thế bấm tay trái quá quãng 8 (nếu cần âm rộng hơn, hãy chia nốt lên tay phải theo kiểu Two-hand Voicings trong Mark Levine). BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập luyện hợp âm dày và dừng ngay nếu đau nhói cổ tay.",
+    "posture_checklist": [
+      "Tầm hoạt động của Rootless Voicings tay trái luôn nằm trong vùng 'ngọt' từ E3 đến G4 (nếu thấp quá sẽ bị ù đục, cao quá sẽ đụng tay phải).",
+      "Không giữ cứng ngón tay trái sau khi dập hợp âm comping Swing; luôn thả lỏng về mặt phím.",
+      "Trong khi tay phải ứng tác câu chạy nhanh, vai và cổ tay phải luôn mềm dẻo để chuyển hướng linh hoạt.",
+      "Khi đạp pedal trong nhạc Jazz Swing, chỉ chấm pedal cực ngắn để giữ độ sắc nét của nhịp, tránh làm đục các hợp âm 9, 11, 13 dày đặc."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp tập tốc độ Czerny Op. 299, hoa mỹ hoặc đa tiết tấu.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả lỏng hoàn toàn hai vai; không nhún vai khi đánh các chuỗi trill, hợp âm rải nhanh của Czerny Op. 299 hoặc khi dồn trọng lượng vào một ngón để tách giọng (Voicing)."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) giải phóng áp lực cho các nốt hoa mỹ (trill/mordent) và dẫn chuyển động gộp cụm xung lực (Impulse Grouping)."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi theo vòng thở tự nhiên của mỗi cụm 4-8 nốt; tuyệt đối không khóa cứng cổ tay khi đánh trill dài hoặc bấm rootless voicings 4 nốt."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Đầu ngón chắc chắn nhưng phần khớp gốc bàn tay mềm dẻo; các ngón đệm trong Voicing thả lỏng hơn ngón giai điệu thay vì co quắp."
+        },
+        {
+          "body_part": "Cảnh báo Quá tải Tốc độ (Velocity Rest Rule)",
+          "check": "Nghỉ 2 phút sau mỗi 10 phút tập Czerny Op. 299, hoa mỹ hoặc Cramer-Bülow; dừng tập ngay lập tức nếu xuất hiện nóng rát, đau nhói hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Hợp âm Mở rộng / Màu sắc (`7`, `9`, `11`, `13` — *Mark Levine – The Jazz Piano Book* Chương 1–6)**: Ở `M11` bạn đã dùng hợp âm 3 nốt (`1-3-5`). Trong nhạc Jazz và Hiện đại, người ta xếp chồng thêm các quãng 3 lên trên nữa để tạo 'màu sắc phong phú':\n   - **Bậc 7 (`7th`):** Thêm bậc 7 tạo 3 gia đình hợp âm cốt lõi: **Trưởng 7 (`Cmaj7 = C-E-G-B`, êm mơ mộng)**, **Thứ 7 (`Dm7 = D-F-A-C`, trầm ấm hiện đại)**, và **Át 7 (`G7 = G-B-D-F`, căng hút về chủ âm)**.\n   - **Bậc 9 (`9th`), Bậc 11 (`11th`), Bậc 13 (`13th`):** Chính là bậc 2, bậc 4, bậc 6 nâng lên một quãng tám! Ví dụ `Dm9` thêm `E` (`D-F-A-C-E`), `G13` thêm `E` (`G-B-D-F-A-E` — thường bỏ bậc 11 `C` để tránh chỏi với bậc 3 `B`), `Cmaj9` thêm `D`.\n2) **Nốt dẫn hướng (*Guide Tones* — Bậc 3 & Bậc 7):** Trong bất kỳ hợp âm Jazz nào, **Bậc 3** (quyết định Trưởng/Thứ) và **Bậc 7** (quyết định *maj7* hay *dom7*) là hai nốt quan trọng nhất — chỉ cần đánh đúng hai nốt này là tai người nghe đã nhận ra ngay hợp âm đó!\n3) **Thế bấm Bỏ nốt gốc kiểu Bill Evans (*Rootless Voicings* — Trọng tâm M14B):** Khi chơi với người đánh Bass (hoặc khi tay phải ứng tác còn tay trái đệm, hoặc tách nốt gốc xuống thấp trước khi lên đệm), nghệ sĩ huyền thoại **Bill Evans** bỏ hẳn nốt gốc (`Root`) và bậc 5 không cần thiết để tay trái xếp 4 nốt màu sắc gọn đẹp trong khoảng giữa đàn (`C3–C5`). Có 2 dạng đảo ngược nhau để chạy mượt vòng **`II - V - I`** ở mọi giọng:\n   - **Dạng A (*Form A* — xếp từ Bậc 3 ở dưới cùng: `3 - 5 - 7 - 9`):** Ví dụ trong giọng Đô trưởng (`Dm9 -> G13 -> Cmaj9`):\n     + **`Dm9`:** `F - A - C - E` (`3 - 5 - 7 - 9`)\n     + **`G13`:** `F - A - B - E` (`7 - 9 - 3 - 13` — chú ý chuyển từ `Dm9` sang `G13` chỉ hạ đúng 1 ngón `C` xuống `B` nửa cung!)\n     + **`Cmaj9`:** `E - G - B - D` (`3 - 5 - 7 - 9` — từ `G13` hạ `F->E`, `A->G`, `E->D` cực kỳ mượt!).\n   - **Dạng B (*Form B* — xếp từ Bậc 7 ở dưới cùng: `7 - 9 - 3 - 5`):** Ví dụ trong giọng Fa trưởng (`Gm9 -> C13 -> Fmaj9`):\n     + **`Gm9`:** `F - A - Bb - D` (`7 - 9 - 3 - 5`)\n     + **`C13`:** `E - A - Bb - D` (`3 - 13 - 7 - 9` — chỉ hạ `F` xuống `E` nửa cung!)\n     + **`Fmaj9`:** `E - G - A - C` (`7 - 9 - 3 - 5`).\n4) **Cảm nhịp Swing & Ứng tác Giai điệu (`Swing Feel` & Improvisation):** Thay vì chia đều 2 nốt móc đơn (`50% + 50%`), nhạc Jazz chơi **Swing** theo kiểu chùm 3 lượn (`67% + 33%` — đọc như `Đu - ba - Đu - ba` và nhấn nhẹ vào phách `2` và `4` *Backbeat*!). Khi ứng tác trên vòng `II-V-I`, ta dùng gam trưởng của giọng đó, gam ngũ cung (*Pentatonic*), hoặc *Blues scale* kết hợp giữ các nốt *Guide tones* (`3` và `7`) ở điểm đáp câu.",
+    "why_it_matters": "Nếu chơi Jazz bằng thế bấm đầy đủ `1-3-5-7` ở cả hai tay, âm thanh sẽ nghe nặng nề, thô cứng và tay trái phải nhảy liên tục qua nhiều phím. Thế bấm *Rootless Voicings* của Bill Evans trên vòng `II–V–I` biến các hợp âm 9, 13 phức tạp thành những bước trượt nửa cung siêu êm mượt chỉ cần nhích 1–2 ngón tay, giải phóng hoàn toàn tay phải cho việc ứng tác giai điệu *swing* bay bổng và đáp ứng trọn vẹn chuẩn Nhánh B của `GATE_3`.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Bill Evans Rootless Voicings trên `II–V–I` đa giọng + Swing comping):\n- Phút 1 (Chơi Dạng A `II–V–I` ở Đô trưởng): Đặt tay trái vào vùng `F3-E4`. Đánh lần lượt: `Dm9` (`F3-A3-C4-E4`, ngón `5-3-2-1`) -> hạ ngón `2` xuống `B3` thành `G13` (`F3-A3-B3-E4`, ngón `5-3-2-1`) -> dịch mượt xuống `Cmaj9` (`E3-G3-B3-D4`, ngón `5-3-2-1`). Trong lúc tập mới, tay phải bấm nhẹ 1 nốt gốc trầm/cao hoặc nốt `D -> G -> C` để tai nghe đủ cả nốt gốc lẫn màu sắc *rootless*.\n- Phút 2 (Chơi Dạng B `II–V–I` ở Fa trưởng): Tay trái bấm `Gm9` (`F3-A3-Bb3-D4`) -> hạ ngón `5` xuống `E3` thành `C13` (`E3-A3-Bb3-D4`) -> dịch xuống `Fmaj9` (`E3-G3-A3-C4`).\n- Phút 3 (Chuyển giọng sang Si giáng trưởng `Bb` và Sol trưởng `G`): Chơi Dạng A cho `Bb Major` (`Cm9: Eb-G-Bb-D` -> `F13: Eb-G-A-D` -> `Bbmaj9: D-F-A-C`) và Dạng B cho `G Major` (`Am9: G-B-C-E` -> `D13: F#-B-C-E` -> `Gmaj9: F#-A-B-D`). Chú ý thả lỏng vai, dùng **Arm Weight** bấm đều 4 nốt cùng lúc.\n- Phút 4 (Tập nhấp nhịp *Swing comping* — 'Charleston rhythm'): Bật metronome ở 66 BPM **đóng vai trò phách 2 và phách 4** (tức chỉ nghe tiếng gõ ở 2 và 4!). Tay trái bấm *rootless voicing* `Dm9` vào phách `1` và phách `2-và` (nhả ngắn lượn), sang `G13` ở ô 2, `Cmaj9` ở ô 3–4.\n- Phút 5 (Ứng tác đơn giản trên vòng `II–V–I` Đô trưởng): Tay trái giữ *rootless voicings* (`Dm9 -> G13 -> Cmaj9`) theo nhịp nhẹ ở phách 1 hoặc phách 2-và; tay phải ứng tác câu ngắn 3–5 nốt trên các phím trắng Đô trưởng (ưu tiên đáp vào nốt bậc 3 hoặc bậc 7 của từng hợp âm như `F -> B -> E`).",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu Swing & Backbeat 2–4): Tập cảm nhịp Swing với Metronome trên phách 2 và 4",
+        "instructions": "Khác với nhạc Cổ điển đếm mạnh vào phách 1 và 3, nhạc Jazz đặt trọng tâm nhún vào phách **2 và 4** (*Backbeat*). Hãy thực hiện bài tập 'nghe ngược metronome' ở 60 BPM (mỗi tiếng gõ là phách 2 và phách 4 -> vậy tốc độ thực của 4 phách là 120 BPM nhưng cực dễ giữ):\n- **Bước 1 (Tìm phách 1 giữa hai tiếng gõ):** Nghe metronome kêu 'tích... tích...'. Tự gật nhẹ đầu hoặc đếm thầm `'1 - TÍCH(2) - 3 - TÍCH(4)'` trong 4 ô nhịp.\n- **Bước 2 (Vỗ nhịp Charleston & Swing 8ths):** Tay phải vỗ hoặc đánh mẫu chùm 3 lượn `'Đu - ba - Đu - ba'` trên giai điệu 5 nốt `C-D-E-G-E`, trong khi tay trái bấm hợp âm *rootless* theo mẫu Charleston: bấm giữ `1` (1.5 phách) + chấm nhẹ `2-và` (ngay sau tiếng gõ phách 2).\n- **Bước 3 (Di chuyển vòng `II–V–I` liên tục qua 3 giọng `C -> F -> Bb`):** Không dừng metronome phách 2–4 khi chuyển từ `Cmaj9` sang `Gm9 -> C13 -> Fmaj9` rồi `Cm9 -> F13 -> Bbmaj9`.",
+        "self_check_answer": "Cách tự chấm: Ghi âm lượt chơi Bước 2 và Bước 3 với tiếng metronome gõ ở phách 2 và 4. Khi nghe lại: (1) Tiếng metronome phải nghe y như tiếng hi-hat trống Jazz dậm đều ở phách 2 và 4, tuyệt đối không bị lật ngược thành phách 1 và 3; (2) Các nốt móc đơn của tay phải có độ lơi swing mượt mà (không cứng thẳng đều 50/50 như đọc chữ, cũng không giật gắt như hành khúc chấm dôi)."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Màu sắc Hợp âm Jazz): Nhận diện Maj7, m7, Dom7, 9/13 và Vòng II–V–I đa giọng",
+        "instructions": "Phần A — Phân biệt 4 màu hợp âm nền tảng (bấm từ gốc `C` ở tay trái thật nhẹ rồi nghe 4 thế màu ở tay phải):\n1) `Cmaj7` (`E-G-B-D`): Rộng mở, lấp lánh, êm dịu.\n2) `Cm7` (`Eb-G-Bb-D`): Trầm ấm, hiện đại, thư giãn.\n3) `C7` / `C13` (`E-A-Bb-D`): Có lực căng Bluesy/Jazz do cặp quãng tam cung `E - Bb` (bậc 3 và bậc 7 giáng).\n4) `Cm7b5` (`Eb-Gb-Bb-C` — nửa giảm, dùng làm bậc `II` trong `II–V–I` giọng Thứ): Hơi u ám, hồi hộp.\nNhắm mắt nghe 6 hợp âm ngẫu nhiên (tự bấm hoặc nhờ bạn bấm): (a) `Fmaj9`, (b) `Am9`, (c) `D13`, (d) `Bbmaj9`, (e) `Em7b5`, (f) `G13` và gọi tên loại hợp âm (`Maj`, `m`, `Dom13`, hay `m7b5`).\nPhần B — Nhận diện **Guide-Tone Resolution** (`7 -> 3` trượt nửa cung): Nghe chuyển động của riêng hai nốt *Guide tones* trong `Dm7 -> G7 -> Cmaj7` (`C -> B` rồi `F -> E`), lắng nghe âm dẫn đi xuống nửa cung cực kỳ thuyết phục.",
+        "self_check_answer": "Đáp án chuẩn:\n- Phần A: (a) `Fmaj9` = **Major 9**; (b) `Am9` = **Minor 9**; (c) `D13` = **Dominant 13**; (d) `Bbmaj9` = **Major 9**; (e) `Em7b5` = **Half-diminished (`m7b5`)**; (f) `G13` = **Dominant 13**.\n- Phần B: Trong vòng `II–V–I`, bậc **7** của hợp âm trước luôn bước xuống đúng **nửa cung** (hoặc giữ nguyên) để thành bậc **3** của hợp âm kế tiếp (`C` là bậc 7 của `Dm7` hạ nửa cung thành `B` là bậc 3 của `G7`; `F` là bậc 7 của `G7` hạ nửa cung thành `E` là bậc 3 của `Cmaj7`).\nNgưỡng đạt: Nhận diện chính xác >= 5/6 hợp âm ở Phần A và hát lại được đường trượt nửa cung `C -> B` và `F -> E` ở Phần B."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M14B): Hợp âm 7/9/13, Rootless Voicings & Ứng tác",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không mở sách *Mark Levine*):\n1. Trong hợp âm mở rộng **`G13`**, số `13` thực chất tương ứng với nốt bậc mấy trong gam Sol trưởng (hãy gọi tên nốt cụ thể)?\n2. Hai nốt nào được gọi là **Guide Tones** quyết định bản sắc của một hợp âm Jazz?\n3. Tại sao thế bấm kiểu Bill Evans lại gọi là ***Rootless Voicings*** (bỏ nốt gốc)?\n4. Viết chính xác 4 nốt (từ dưới lên) của **`Dm9` Dạng A (`3-5-7-9`)** và **`G13` Dạng A**.\n5. Viết chính xác 4 nốt (từ dưới lên) của **`Gm9` Dạng B (`7-9-3-5`)** và **`C13` Dạng B**.\n6. Áp dụng sang giọng **Mi giáng trưởng (`Eb Major`)**: Hãy tìm 4 nốt *Rootless Voicing* Dạng A cho vòng **`Fm9 -> Bb13 -> Ebmaj9`**.\n7. Nếu trong một bài thi `M14B` bạn đang đệm solo không có tay guitar bass đi cùng, làm sao xử lý để người nghe vẫn biết nốt gốc của hợp âm dù tay trái dùng *rootless voicings*?\n8. Nhịp **Swing** khác nhịp thẳng (*Straight 8ths*) ở điểm cốt lõi nào?\n9. Khi ứng tác giai điệu tay phải trên vòng `Dm9 -> G13 -> Cmaj9`, đáp vào những nốt nào của hợp âm `Cmaj9` cho cảm giác mượt và 'sang' nhất (thay vì chỉ dừng ở nốt gốc `C`)?\n10. Kiểm chứng thực hành: Chơi liên tục vòng **`II–V–I`** bằng *rootless voicings* ở ít nhất 3 giọng (`C`, `F`, `Bb`) với cảm nhịp *swing* nhẹ (metronome bấm phách 2–4 ở 60 BPM) kết hợp tay phải ứng tác câu ngắn 2 ô nhịp có khoảng thở.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 3, 4, 5, 10 là bắt buộc của Nhánh Hiện đại/Jazz `M14B`):\n1. Bậc **6** nâng lên 1 quãng tám — trong giọng Sol trưởng là nốt **`E`** (`G-A-B-C-D-E-F#`).\n2. **Bậc 3 (`3rd`) và Bậc 7 (`7th`)**.\n3. Vì người chơi bỏ nốt gốc (`Root`) ra khỏi cụm bấm tay trái (nhường cho Bassist, hoặc tự bấm nốt gốc tách riêng trước đó) để giữ 4 nốt màu sắc (`3, 5, 7, 9/13`) tập trung ở vùng âm trung đẹp nhất của đàn và chuyển hợp âm mượt chỉ bằng 1–2 bước nửa cung.\n4. `Dm9` (Dạng A) = **`F - A - C - E`**; `G13` (Dạng A) = **`F - A - B - E`**.\n5. `Gm9` (Dạng B) = **`F - A - Bb - D`**; `C13` (Dạng B) = **`E - A - Bb - D`**.\n6. `Fm9` = **`Ab - C - Eb - G`**; `Bb13` = **`Ab - C - D - G`**; `Ebmaj9` = **`G - Bb - D - F`**.\n7. Đánh nốt gốc trầm ở đầu ô nhịp (hoặc bước *walking bass* đơn giản) rồi nhả/nhờ pedal vang hoặc nhảy lên vùng giữa bấm *rootless voicing* (kỹ thuật *Stride/Root-to-Rootless*), hoặc để tay trái bấm *rootless* khi chơi với backing track/bassist.\n8. Hai nốt móc đơn không chia đều `50/50` mà lượn theo tỷ lệ chùm ba **`2/3 + 1/3`** kết hợp nhấn nhẹ trọng âm ở phách `2` và `4` (*Backbeat*).\n9. Đáp vào **Bậc 3 (`E`)**, **Bậc 7 (`B`)**, hoặc **Bậc 9 (`D`)** (các nốt màu sắc *chord tones/extensions* giàu chất Jazz hơn nốt gốc `C`).\n10. Đạt câu 10 khi ghi âm nghe rõ hợp âm chuyển êm mượt không bị đục, nhịp swing bám chắc phách 2–4 của metronome và câu ứng tác tay phải tự nhiên có điểm dừng nghỉ."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Chuỗi Rootless Voicings Kiểu Bill Evans trên Vòng II–V–I Đa Giọng (Mark Levine Ch. 2, 3, 5)",
+      "total_measures": 16,
+      "time_signature": "4/4 (Swing Feel)",
+      "key_or_position": "Thực hành trọn bộ qua tối thiểu 6 giọng (C, F, Bb, Eb, G, D Major) với hai khuôn Type A và Type B",
+      "hs_before_ht_protocol": "Tập riêng tay trái (HS) nối mượt Type A -> Type B (chỉ dịch chuyển 1–2 phím cho cả vòng II–V–I) theo nhịp Swing comping (bấm ở phách 1 và 2-và) đạt 88–112 BPM; tập riêng tay phải (HS) đánh giai điệu hoặc câu Modes; sau đó ghép HT theo Reverse Chunking từ giọng nhiều phím đen (Bb, Eb) ngược về C.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Ô 13-16 (Nối Rootless II–V–I ở giọng Giáng: Bb & Eb Major)",
+          "practice_order": 1,
+          "bpm_start": 76,
+          "bpm_target": 108,
+          "hs_before_ht": "Tập ngược từ các giọng có nhiều phím đen (Bb và Eb Major): dùng Type B cho Cm9 (Bb-D-Eb-G) -> F13 (A-D-Eb-G) -> Bbmaj9 (A-C-D-F) để tay trái trượt cực êm giữa các phím đen.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh trượt phím đen hoặc vặn cổ tay khi hợp âm có cùng lúc 2–3 phím đen như Eb9/Ab13): Cách sửa: Đưa bàn tay trái tiến sâu vào gần nắp đàn 2 cm và dùng Arm Weight rơi thẳng đứng xuống mặt phím đen."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Ô 7-12 (Chuyển đổi Type A sang Type B & Vòng II–V–I giọng F, G, D)",
+          "practice_order": 2,
+          "bpm_start": 76,
+          "bpm_target": 108,
+          "hs_before_ht": "Tập HS -> HT ở giọng F, G, D: rèn phản xạ tự động chọn Type A hay Type B sao cho tay trái luôn nằm gọn trong vùng E3–G4 (tránh trượt xuống dưới C3 gây ù). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị đánh quá thấp xuống vùng trầm dưới C3 làm hợp âm 9, 13 nghe như tiếng ồn ù đục): Cách sửa: Áp dụng quy tắc vùng ngọt — nếu nốt đáy của Type A rơi xuống thấp hơn D3 thì lập tức nhảy lên thế Type B cho hợp âm đó."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Ô 1-6 (Rootless Voicings Type A & Type B tại Đô trưởng: Dm9 - G13 - Cmaj9)",
+          "practice_order": 3,
+          "bpm_start": 76,
+          "bpm_target": 108,
+          "hs_before_ht": "Tập HS -> HT tại Đô trưởng: so sánh cảm giác mượt khi từ Dm9 Type A (F-A-C-E) chỉ cần hạ ngón 2 từ C xuống B là thành G13 (F-A-B-E), rồi hạ ngón 5 từ F xuống E và ngón 3 từ A xuống G là thành Cmaj9 (E-G-B-D). Nối trọn chuỗi C3 -> C2 -> C1 theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Quên đánh nốt gốc khi chơi một mình mà không có người chơi bass hỗ trợ): Cách sửa: Trong lúc tập 1 mình, thỉnh thoảng bấm nốt gốc trầm bằng tay trái ở phách 1 rồi nhảy nhanh lên bấm Rootless Voicing ở phách 2-và (hoặc giữ nốt gốc bằng pedal cực gọn rồi nhả sạch)."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đặt Rootless Voicings quá thấp dưới C3 gây đục âm: khắc phục bằng luật chuyển đổi Type A <-> Type B để giữ tay trong vùng E3–G4.",
+        "Nhảy cả bàn tay khi đổi hợp âm thay vì giữ nốt chung: khắc phục bằng chỉ di chuyển 1–2 ngón (7 -> 3) giữa ii7, V7 và Imaj7.",
+        "Cứng nhắc nhịp thẳng Pop khi chơi Jazz: khắc phục bằng tập comping phách '2-và' và '4' theo Swing feel."
+      ]
+    },
+    {
+      "piece_name": "Ứng dụng Sus, Phrygian & Tritone Substitution trên Lead Sheet (Mark Levine Ch. 4 & Ch. 6)",
+      "total_measures": 16,
+      "time_signature": "4/4 (Swing / Contemporary Groove)",
+      "key_or_position": "Vòng II–V–I biến thể có hợp âm treo 11/sus4 và thay thế Tritone bII7#11",
+      "hs_before_ht_protocol": "Tập riêng tay trái (HS) bấm các cặp thay thế G7sus4 (F/G) -> G13 -> Db9#11 -> Cmaj9; tập riêng tay phải (HS) chơi giai điệu gắn nốt màu #11 (Lydian Dominant) trước khi ghép HT ở 72 -> 104 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Ô 9-16 (Thay thế Tritone bII7#11: Dm9 -> Db9#11 -> Cmaj9)",
+          "practice_order": 1,
+          "bpm_start": 72,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập ngược từ chuỗi Tritone Substitution: tay trái giữ thế bấm chung của G7/Db7 (cùng chứa cặp F–B) hoặc dậm đường bass đi xuống nửa cung D -> Db -> C mượt mà.",
+          "common_traps_and_fixes": "Bẫy 1 (Tay phải chạy nhầm âm giai Sol trưởng/Đô trưởng lên hợp âm Db7 khiến nghe bị chỏi tai): Cách sửa: Nhớ quy tắc Mark Levine Ch. 6 — trên hợp âm thay thế Tritone (Db7), tay phải dùng âm giai Lydian Dominant (Db-Eb-F-G-Ab-Bb-Cb) tức là giữ đúng 3-7 (F-B) và nốt #11 (G)."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Ô 1-8 (Hợp âm Sus & Phrygian: Dm11 / G9sus4 -> G13 -> Cmaj9)",
+          "practice_order": 2,
+          "bpm_start": 72,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập HS -> HT cụm hợp âm Sus: xếp triads trên bậc 7 giáng (F-A-C trên nền G, hoặc dùng Rootless F-A-C-E tạo G13sus4) mang lại màu sắc hiện đại đặc trưng. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bấm nhầm nốt bậc 3 [B] vào chung với hợp âm sus4 [C] làm âm thanh bị đụng chật chội): Cách sửa: Nhớ nguyên tắc Mark Levine Ch. 4 — hợp âm Sus4 không bao giờ chứa bậc 3 cùng lúc ở quãng sát dưới bậc 4."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Xung đột bậc 3 và bậc 4 trong hợp âm Sus: khắc phục bằng xếp hình triad trên bậc b7 (F/G) bỏ hẳn bậc 3.",
+        "Chạy sai âm giai khi gặp Tritone Substitution: khắc phục bằng tập riêng thang âm Lydian Dominant trên bII7.",
+        "Nhòe pedal trên các hợp âm màu có bậc 9, #11, 13: khắc phục bằng cắt gọn pedal và comping dứt khoát."
+      ]
+    },
+    {
+      "piece_name": "Bài Tự chuyển soạn & Ứng tác Hoàn chỉnh cho GATE_3 (Full Swing II–V–I Performance Piece)",
+      "total_measures": 32,
+      "time_signature": "4/4 (Swing Feel — cấu trúc A–A–B–A 32 ô nhịp chuẩn Jazz)",
+      "key_or_position": "Chủ đề 32 ô nhịp (ví dụ chuẩn vòng II–V–I qua nhiều giọng nối tiếp nhau — F/Bb/Eb hoặc C/F) kèm 1 lượt Solo ứng tác đầy đủ",
+      "hs_before_ht_protocol": "Áp dụng Reverse Chunking: (1) Chốt phần Outro & 8 ô cuối A cuối cùng trước; (2) Tập riêng đoạn Bridge (phần B chuyển giọng) với Rootless Voicings tay trái; (3) Tập phần trình bày Chủ đề với Rootless comping; (4) Tập phần Solo ứng tác bằng bài tập 'Sing-then-play' (hát trước rồi đánh lại) trước khi ghép thành bài biểu diễn 3–4 phút liền mạch.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Ô 25-32 & Outro (Đoạn kết A cuối cùng + Turnaround I–vi–ii–V)",
+          "practice_order": 1,
+          "bpm_start": 84,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập ngược từ đoạn kết: phối hợp nhịp lắc Swing trên Turnaround kết thúc và hạ cánh về hợp âm màu Imaj9 (hoặc Imaj7#11) sạch sẽ.",
+          "common_traps_and_fixes": "Bẫy 1 (Bị hụt nhịp hoặc mất hướng khi kết thúc phần Solo ứng tác quay về lại Chủ đề gốc): Cách sửa: Luôn đếm thầm cấu trúc 4–8 ô nhịp của mỗi đoạn và dùng câu dẫn Turnaround (I–vi–ii–V) ở ô 31–32 làm tín hiệu quay về."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Ô 17-24 (Phần B / Bridge — Chuyển giọng qua các vòng II–V–I mới)",
+          "practice_order": 2,
+          "bpm_start": 84,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập HS -> HT phần Bridge: đảm bảo tay trái đổi mượt Rootless Voicings qua giọng mới trong khi tay phải vừa chơi giai điệu vừa lót câu trả lời ngắn ở khoảng nghỉ. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị 'trống tay' hoặc ngưng comping tay trái mỗi khi tay phải bận suy nghĩ nốt ứng tác): Cách sửa: Khóa cứng nhịp comping tay trái ở mẫu đơn giản đều đặn (phách 1 hoặc 2-và) cho tới khi tay trái chạy tự động hoàn toàn."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Ô 1-16 (Phần A1–A2 — Trình bày Chủ đề & Vòng Solo Ứng tác Swing)",
+          "practice_order": 3,
+          "bpm_start": 84,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập trình bày chủ đề thật rõ nét Swing, sau đó bước vào lượt Solo 32 ô nhịp (dùng âm giai Modes, nối qua các Target Notes bậc 3 và 7 khi hợp âm đổi). Nối toàn bài C3 -> C2 -> C1 theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Ứng tác lan man chạy nốt liên tục không có hơi thở câu nhạc khiến người nghe mệt mỏi): Cách sửa: Bắt buộc chừa khoảng nghỉ 2–4 phách sau mỗi câu ứng tác ngắn 2 ô nhịp (nguyên tắc Hỏi – Đáp giống người hát/thổi kèn)."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Tay trái ngưng comping mỗi khi tay phải ứng tác: khắc phục bằng tự động hóa Rootless comping tay trái HS.",
+        "Câu Solo chạy nốt liên tục thiếu hơi thở và thiếu nhịp lắc Swing: khắc phục bằng bài tập Sing-then-play và chừa khoảng nghỉ giữa các câu.",
+        "Lạc mất khung 32 ô nhịp khi đang ứng tác: khắc phục bằng neo cấu trúc AABA và tín hiệu Turnaround cuối đoạn."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Lead sheet các bản Jazz Standards / Pop hiện đại có vòng II–V–I và hợp âm mở rộng (Mark Levine Ch. 1–6)",
+    "level_note": "Đọc trực tiếp giai điệu + ký hiệu hợp âm mở rộng (9, 13, sus4, bII7) và tự xếp Rootless Voicings ngay lần đầu tiên nhìn bài.",
+    "daily_protocol": "Mỗi ngày chọn 1 Lead sheet mới dài 16 ô nhịp: 30 giây khoanh nhanh bằng mắt các cụm II–V–I (chọn sẵn Type A hay Type B ở điểm xuất phát). Bật metronome gõ phách 2 & 4 (giả lập hi-hat Swing) ở 84–96 BPM và chơi liền mạch không dừng.",
+    "target_metrics": {
+      "bpm": "84-96 BPM (Swing)",
+      "max_errors": "0 lần dừng nhịp; chọn đúng Guide Tones >= 90%",
+      "reading_speed_limit": "Phản xạ hợp âm Rootless trong nhịp"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-100",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện tập hai thế bấm Hợp âm Bỏ nốt gốc (Rootless Voicings kiểu Bill Evans theo Mark Levine – The Jazz Piano Book Chương 5-6) cho vòng II-V-I giọng Đô trưởng (Dm9 - G13 - Cmaj9): Form A (bậc 3 ở dưới cùng: F-A-C-E cho Dm9 -> F-A-B-E cho G13 -> E-G-B-D cho Cmaj9) và Form B (bậc 7 ở dưới cùng: C-E-F-A -> B-E-F-A -> B-D-E-G). Bấm tay trái nhẹ gọn trong vùng phím trung tâm (E3-G4) với cổ tay mềm ở 72-100 BPM (Luật 3x: +5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc Lead sheet chuẩn Jazz (Real Book / Mark Levine Chương 1-6) chứa các ký hiệu hợp âm mở rộng 7, 9, 11, 13 (như Dm7, G7alt/G13, Cmaj7, F#m7b5) ở 80 BPM, rèn phản xạ xác định ngay 2 nốt dẫn đường cốt lõi là Bậc 3 và Bậc 7 (Guide Tones)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ vòng II-V-I chuẩn ở 4 giọng đầu tiên (C, F, Bb, Eb trưởng) theo Mark Levine – The Jazz Piano Book (Chương 3-6). Áp dụng Reverse Chunking: tập cụm chuyển từ V13 -> Imaj9 trước rồi nối ngược từ II9 -> V13 -> Imaj9. Bước 1 (HS): tay trái bấm mượt Form A và Form B rootless voicings dịch chuyển chỉ 1-2 nốt nửa cung; tay phải tập chạy âm giai Dorian (bậc II), Mixolydian (bậc V) và Major (bậc I) với cảm nhịp Swing (nhấn nhẹ phách 2 & 4 của metronome). Bước 2 (HT): tay trái đệm rootless voicings theo nhịp Charleston/Swing syncopated, tay phải đánh giai điệu mẫu ở 76-96 BPM (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hiểu nguyên lý vì sao 2 nốt Guide Tones (bậc 3 và bậc 7) định hình toàn bộ màu sắc hợp âm và quy tắc dẫn bè xuống nửa cung (bậc 7 của II thành bậc 3 của V; bậc 7 của V thành bậc 3 của I). Tập nghe và hát theo đường đi xuống nửa cung của Guide Tones khi đánh II-V-I trên đàn."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho bài Pop Lead sheet (M11) hoặc Bach Sinfonia (M13) trong Repertoire Vault: <= 1 lỗi nhỏ -> thăng Mốc Ngày 14; >= 2 vấp -> quay lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-104",
+            "task": "Chuyển đổi mượt mà Rootless Voicings (Form A & Form B) vòng II-V-I qua 4 giọng tiếp theo (Ab, Db, Gb, B trưởng) bằng Trọng lượng Cánh tay thả đều 4 ngón, tránh vặn cổ tay khi tay trái bấm cụm phím đen ở 76-104 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi mu bàn tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc Lead sheet các bài Jazz Standard cơ bản trong Mark Levine (Chương 4-6) ở giọng F, Bb, Eb, tập đọc hợp âm 9, 11, 13 bằng cách tách phần 3-7 (tay trái) và phần màu 9-11-13 (tay phải hoặc gộp rootless)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành ứng tác (Improvisation) giai điệu trên vòng II-V-I giọng F, Bb, Eb theo Mark Levine – The Jazz Piano Book (Chương 4-6). Áp dụng Reverse Chunking: tập giải quyết câu ứng tác hạ cánh êm vào bậc 3 hoặc bậc 9 của hợp âm Imaj7 ở ô cuối trước (HS tay phải tạo câu 2 ô nhịp có Swing feel ở 80-104 BPM, 3x đúng), sau đó nối câu dẫn từ II -> V và ghép HT với rootless voicings tay trái ở 80-100 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện cảm nhịp Swing (Swing Feel): bật Metronome gõ ở 60 BPM nhưng tưởng tượng tiếng gõ đó là phách 2 và phách 4 ('tíc - 2 - tíc - 4'), vỗ tay và gõ chân đều theo cảm giác lướt ba liên (triplet feel). Nghe và phân biệt hợp âm mở rộng 9, 11 (#11), 13."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập vòng II-V-I rootless voicings Form A & Form B ở giọng C, F, Bb, Eb từ Ngày 1 tại 96 BPM."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-108",
+            "task": "Tập Rootless Voicings (Form A & Form B) vòng II-V-I ở 4 giọng còn lại (E, A, D, G trưởng) + tập chuyển nối liên hoàn II-V-I đi vòng qua các giọng theo Vòng bậc 4/bậc 5 (C -> F -> Bb...) không nhảy quãng xa trên bàn phím ở 80-108 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Lead sheet một bài Jazz Ballad hoặc Swing mức trung cấp (Mark Levine Chương 5-6) ở 84 BPM, đọc thẳng tên hợp âm và đặt ngay tay trái vào thế Rootless Form A hoặc Form B phù hợp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ vòng II-V-I Thứ (Minor II-V-i, ví dụ Dm7b5 - G7b9/alt - Cm6/9) theo Mark Levine Chương 6 và xây dựng bản tự chuyển soạn/ứng tác 1 bài Jazz Standard hoàn chỉnh cho GATE_3 Nhánh B. Áp dụng Reverse Chunking: tập HS phần Turnaround kết bài (I - vi - ii - V) trước ở 80-104 BPM (3x đúng), sau đó nối ngược lên phần B (Bridge) và phần A, ghép HT vừa đệm rootless vừa solo giai điệu ở 84-100 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân biệt cấu tạo vòng II-V-I Trưởng (Dm9 - G13 - Cmaj9) và II-V-i Thứ (Dm7b5 - G7b9 - Cm6/9) cùng thang âm ứng tác tương ứng (Locrian / Altered scale sơ khởi hoặc Harmonic minor trên V7). Tập nghe 4 vòng II-V-I bất kỳ và đoán đúng là Trưởng hay Thứ."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho vòng II-V-I giọng Ab, Db, Gb, B và đoạn solo ứng tác ngày hôm qua ở 96 BPM."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-112",
+            "task": "Luyện chạy các câu mô-típ Swing (8th-note lines với nốt lướt nối chromatic tiếp cận bậc 3 của hợp âm) bằng tay phải theo Xoay Cẳng tay dẻo trong khi tay trái giữ nhịp đệm rootless voicings ở phách nghịch (comping) ở 84-112 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu mỏi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu trực tiếp 16 ô nhịp Lead sheet mới (trích từ danh mục mẫu Mark Levine Chương 1-6) ở 88 BPM: tay trái đệm rootless voicings ổn định, tay phải chơi chủ đề giai điệu có nhấn Swing."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Phát triển bản tự chuyển soạn/ứng tác (Self-arranged / Improvised piece) và 2 tác phẩm chuẩn (ví dụ 1 bản Bach Sinfonia M13 + 1 bản Czerny Op. 299 M12 hoặc tác phẩm chuẩn Nhánh B) cho GATE_3. Áp dụng Reverse Chunking: tập HS kỹ phần điệp khúc solo ứng tác 16-32 ô nhịp (xác định rõ câu hỏi-câu đáp để không đánh lan man) ở 84-108 BPM (3x đúng), rồi ghép HT với comping tay trái ở 88-104 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành kỹ năng 'Nghe và Hát câu solo trước khi đánh' (Sing-and-Play Improvisation): tự hát một câu ngắn 2 ô nhịp trên nền tay trái bấm II-V-I rồi đánh lại đúng câu vừa hát bằng tay phải để giai điệu ứng tác có hơi thở tự nhiên chứ không chỉ chạy ngón máy móc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập chạy trọn bộ 12 giọng II-V-I rootless voicings (Form A xen kẽ Form B) ở 100 BPM."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "88-116",
+            "task": "Luyện kết hợp hợp âm 2 tay (Two-Handed Voicings — tay trái nốt gốc/quãng 10 hoặc 3-7, tay phải xếp màu 9-11-13 hoặc chồng quãng 4 kiểu So What) kết hợp chuyển đổi mượt sang Rootless Voicings tay trái khi tay phải bắt đầu solo ở 88-116 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc Lead sheet có chuyển giọng nhanh qua nhiều vòng II-V-I liên tiếp ở 92 BPM (từ Mark Levine Chương 5-6), không nhìn tay trái khi chuyển Form A <-> Form B."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện trọn vẹn cấu trúc 3 phần cho tác phẩm tự chuyển soạn/ứng tác của GATE_3 Nhánh B: Intro (4-8 ô) -> Head (chủ đề chính với two-handed voicings) -> Solo ứng tác (1 chorus trên vòng II-V-I) -> Out-head & Ending. Dùng Reverse Chunking rà kỹ đoạn chuyển từ Solo quay về Head và đoạn Ending bằng HS rồi HT ở 92-112 BPM (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thu âm lại 1 lượt bài tự chuyển soạn/ứng tác vừa chơi, nghe kiểm tra: (1) cảm nhịp Swing có đúng phách 2-4 vững vàng không, (2) hợp âm rootless có nối bè mượt không, (3) câu solo có bám theo thay đổi hòa âm II-V-I không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho vòng II-V-i Thứ và Mốc Ngày 14 cho Bach Three-Part Sinfonia (M13)."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "92-120",
+            "task": "Chạy kiểm tra toàn bộ 12 giọng II-V-I Trưởng & Thứ bằng Rootless Voicings tay trái (Form A & Form B) + mẫu solo Swing câu nối 2 ô nhịp ở 92-120 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu 16 ô nhịp Lead sheet Jazz mới hoàn toàn (bao gồm hợp âm 7, 9, 11, 13) ở 92 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tổng duyệt trọn vẹn bộ chương trình GATE_3 Nhánh Hiện đại/Jazz (2 tác phẩm chuẩn Lõi từ M12/M13 + 1 bài tự chuyển soạn/ứng tác hoàn chỉnh của M14B). Áp dụng Reverse Chunking dọn sạch mọi đoạn chuyển hợp âm hoặc câu ứng tác còn gượng bằng HS rồi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Chuẩn bị phần thi Phân tích của GATE_3: trình bày bằng lời cấu trúc hợp âm mở rộng, các điểm chuyển giọng II-V-I và cách chọn Form A/Form B cho bài tự chuyển soạn."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại 2 tác phẩm chuẩn Lõi (Czerny Op. 299 và Bach Sinfonia) ở tốc độ biểu diễn chuẩn bị cho ngày kiểm tra."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "92-120",
+            "task": "Khởi động các thế Rootless Voicings II-V-I đa giọng (Form A & B) và thang âm Swing ở 92-120 BPM theo Luật 3x (+5/-5 BPM) với cổ tay hoàn toàn mềm mại."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu trực tiếp 16 ô nhịp Lead sheet chứa hợp âm 7, 9, 11, 13 ở 92 BPM với phần đệm rootless voicings ngay lần đọc đầu."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra trình diễn tác phẩm tự chuyển soạn/ứng tác hoàn chỉnh trên vòng II-V-I (Swing feel rõ, solo mượt) cùng tác phẩm chuẩn của M14B (<= 2 lỗi nhỏ). Nếu đoạn nào bị lệch nhịp Swing hoặc nhầm thế bấm, áp dụng Reverse Chunking sửa HS rồi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự test tổng kết M14B: (1) Bấm đúng không nhìn phím 6 vòng II-V-I rootless Form A/B ở các giọng ngẫu nhiên; (2) Nghe nhận diện các hợp âm 7, 9, 11, 13 và phân tích xong các điểm chuyển giọng đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang khi tay trái comping rootless voicings và tay phải solo Swing (kiểm tra vai/cổ tay mềm dẻo). Đưa bản tự chuyển soạn/ứng tác và các chuẩn Jazz của M14B vào Repertoire Vault theo lịch Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy vòng II-V-I Rootless Voicings (Form A & Form B) qua 3-4 giọng mỗi ngày (76-112 BPM, Luật 3x).",
+        "READ": "5 phút: Đọc nhanh 8-12 ô Lead sheet trong Mark Levine Chương 1-6 ở 84 BPM.",
+        "REP": "15 phút: Tập trung 1 đoạn (Head, Bridge hoặc Solo II-V-I) theo Reverse Chunking (8 phút HS comping/ứng tác + 7 phút ghép HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 phân tích dẫn bè bậc 3-7 & hợp âm 9-11-13; Ngày 2, 4, 6 hát câu solo trước khi đánh với Metronome phách 2-4."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Kiểm tra nhanh 6 giọng II-V-I rootless ở 100-112 BPM.",
+        "READ": "5 phút: Thị tấu 12 ô Lead sheet hợp âm mở rộng.",
+        "REP": "10 phút: Chạy trọn vẹn bài tự chuyển soạn/ứng tác hoàn chỉnh trên vòng II-V-I.",
+        "THEORY_EAR": "5 phút: Nghe phân biệt hợp âm 7, 9, 11, 13 và II-V-I Trưởng/Thứ.",
+        "REVIEW": "5 phút: Ôn tác phẩm Lõi M13 (Bach Sinfonia) và kiểm tra video tư thế tay."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Chạy đầy đủ 12 giọng II-V-I Trưởng & Thứ bằng cả Form A và Form B rootless voicings (8 phút) + luyện câu mô-típ Swing tay phải (5 phút) + 2 phút nghỉ thả lỏng.",
+        "READ": "10 phút: Thị tấu 2 bài Lead sheet khác nhau từ Mark Levine – The Jazz Piano Book (Chương 1-6) ở 84-92 BPM.",
+        "REP": "40 phút: Tập sâu bản tự chuyển soạn/ứng tác (20 phút Reverse Chunking cho Intro/Head/Solo/Ending) + 20 phút rèn ứng tác mở rộng qua 2-3 chorus trên nhiều giọng, nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Phân tích sâu Guide Tones và hợp âm mở rộng 9, 11, 13 + thực hành bài Sing-and-Play với Metronome nhấn phách 2-4.",
+        "REVIEW": "10 phút: Ôn các bài chuẩn Lõi M12/M13 (5 phút) và các vòng II-V-I đã học đầu tuần M14B (5 phút) theo Spaced Repetition."
+      }
+    }
+  },
+  "stage_3_execution_notes": {
+    "biomechanics_and_branching_guidance": [
+      "Giai đoạn 3 chia lộ trình 70% Lõi chung (M12, M13, M15) và 30% Phân nhánh chuyên sâu (chọn M14A Cổ điển hoặc M14B Hiện đại/Jazz; tài liệu cung cấp lịch tập đầy đủ cho cả hai nhánh).",
+      "Với Czerny Op. 299 (M12), tốc độ cao dễ gây quá tải gân cẳng tay: BẮT BUỘC dùng Impulse Grouping kết hợp Xoay Cẳng tay (Forearm Rotation) và Trọng lượng Cánh tay, nghỉ tối thiểu 2 phút sau mỗi 10 phút tập tốc độ.",
+      "Với Đa tiết tấu 3:2 và 4:3 (M13), luôn tập tách nhịp trên đùi/nắp đàn đóng theo khẩu lệnh tiết tấu trước khi đặt tay lên phím để tránh gồng cứng.",
+      "Với M14A (Voicing & Half-pedaling), luôn luyện đánh không pedal trước để tai kiểm soát 100% độ tách tầng giữa các ngón trong cùng bàn tay, sau đó mới đặt chân phải lên pedal.",
+      "Với M14B (Rootless Voicings II-V-I), giữ thế bấm tay trái nằm trọn ở quãng trung tâm ấm (từ E3 đến G4) để âm thanh không bị đục và chuyển giọng bằng dịch chuyển nửa cung tối thiểu.",
+      "Với M15 (Ghi nhớ 4 kênh), luôn luyện thói quen kiểm tra từng Điểm neo phục hồi (Memory Anchor) ngẫu nhiên chứ không chỉ đánh xuôi từ đầu bài."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm chuẩn GATE_2 (Bach Two-Part Invention, Clementi Sonatina Op. 36, bài đệm Pop Lead sheet) tiếp tục được ôn tại Mốc Ngày 14 và Ngày 30 trong Repertoire Vault trong khi các tác phẩm mới của M12-M15 đi vào lịch Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30."
+  },
+  "glossary_first_use_vietnamese": {
+    "Impulse Grouping (Chia cụm xung lực)": "Gộp 4–8 nốt chạy nhanh thành một chuyển động cánh tay và cổ tay duy nhất thay vì ra lực từng ngón riêng lẻ, giúp phá vỡ điểm nghẽn tốc độ.",
+    "Ornaments (Nốt hoa mỹ: Trill, Mordent, Turn, Grace Notes)": "Các nốt trang trí nhanh: Trill (láy rền luân phiên 2 nốt liền kề), Mordent (láy 3 nốt chớp nhoáng), Turn (lượn 4 nốt quanh nốt chính), Grace notes (nốt lướt nhỏ trước phách chính).",
+    "Three-Part Counterpoint (Phức điệu 3 bè)": "Tác phẩm có 3 đường giai điệu độc lập cùng lúc (Soprano – Alto – Bass), trong đó một bàn tay phải chia đôi đảm nhận đồng thời 2 bè.",
+    "Polyrhythm 3:2 & 4:3 (Đa tiết tấu)": "Hai tay chơi hai cách chia nhịp khác nhau trong cùng một khoảng thời gian: 3:2 (một tay 3 nốt đều khớp với tay kia 2 nốt đều) và 4:3 (4 nốt đều khớp với 3 nốt đều).",
+    "Voicing (Tách tầng âm thanh)": "Kỹ thuật kiểm soát Trọng lượng Cánh tay dồn vào một ngón cụ thể trong cùng bàn tay để giai điệu chính hát nổi bật lên trên nền đệm êm dịu.",
+    "Half-Pedaling (Nửa Pedal)": "Kỹ thuật nhấc mũi chân lên khoảng một nửa hành trình bàn đạp vang để làm tan bớt độ đục của âm trung/cao trong khi vẫn giữ âm bass trầm ấm.",
+    "Flutter Pedaling (Pedal rung)": "Kỹ thuật rung nhẹ bàn đạp vang liên tục rất nông trên những đoạn chạy giai điệu dài để giảm nhòe âm mà không làm khô tiếng đàn.",
+    "Extended Chords (Hợp âm mở rộng 7, 9, 11, 13)": "Hợp âm chồng thêm các bậc màu sắc phía trên bậc 5 (bậc 7, bậc 9, bậc 11, bậc 13) tạo âm sắc Jazz phong phú.",
+    "Rootless Voicings (Thế bấm bỏ nốt gốc kiểu Bill Evans)": "Xếp thế bấm hợp âm tay trái chỉ gồm các nốt màu sắc quan trọng (bậc 3, 5, 7, 9 hoặc 13) và bỏ nốt gốc (nhường nốt gốc cho bass hoặc tự hiểu ngầm), chia thành Form A (bậc 3 ở dưới cùng) và Form B (bậc 7 ở dưới cùng).",
+    "Swing Feel (Cảm nhịp Swing)": "Cách chơi 2 nốt móc đơn theo tỷ lệ lướt ba liên (dài-ngắn mềm mại) kết hợp nhấn nhẹ vào phách 2 và phách 4 thay vì đánh thẳng đều kiểu cổ điển.",
+    "4-Channel Memory System (Ghi nhớ 4 kênh)": "Kết hợp đồng thời 4 kênh ghi nhớ: Cơ bắp (Kinesthetic), Thính giác (Auditory), Thị giác (Visual) và Phân tích Hòa âm/Cấu trúc (Analytical-Harmonic).",
+    "Memory Anchors (Điểm neo phục hồi)": "Các vị trí đánh dấu cố định ở đầu đoạn hoặc điểm chuyển giọng trong tác phẩm cho phép người chơi bắt đầu đánh ngay lập tức từ điểm đó nếu lỡ quên bài trên sân khấu."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Rootless Voicings II–V–I đa giọng",
+      "threshold": "Chơi nối mượt cả Type A và Type B trên vòng II–V–I ở tối thiểu 6 giọng (C, F, Bb, Eb, G, D) ở 96–112 BPM nhịp Swing với sai sót <= 1 lỗi."
+    },
+    {
+      "metric": "Ứng tác & Chuyển soạn Jazz (GATE_3 Branch B)",
+      "threshold": "Trình diễn trọn vẹn 1 bài tự chuyển soạn/ứng tác hoàn chỉnh dài 3–4 phút dùng Rootless Voicings, hợp âm 7/9/11/13, Tritone/Sus và Solo Swing đúng cấu trúc 32 ô nhịp."
+    },
+    {
+      "metric": "Lý thuyết Mark Levine Ch. 1–6",
+      "threshold": "Giải thích và thị phạm ngay trên đàn được 7 Major Modes, Rootless Voicings, Sus/Phrygian và Tritone Substitution."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 4 (đa tiết tấu 3:2/4:3 M13, Voicing & Nửa Pedal M14A, Rootless II-V-I kiểu Bill Evans M14B, 4-Channel Memory M15 và GATE_3 phân nhánh A/B)."
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "module_id": "M21",
+  "lesson_version": 1,
+  "tutor_intro": "Chào bạn đến với M21 — Tác phẩm Quy mô lớn & Tương tác Hòa tấu! Không chỉ chơi một mình, ở học phần này mình sẽ cùng bạn rèn đôi tai đa hướng để hòa tấu ăn ý với dàn nhạc (Piano Concerto), nhóm Thính phòng (Chamber Music) hoặc làm chủ kỹ năng Chuyển soạn Đa phong cách (Nhánh Hiện đại).",
+  "estimated_minutes": 105,
+  "lessons": [
+    {
+      "lesson_id": "M21_L01",
+      "week": 1,
+      "title": "Đọc Tổng phổ 3–4 Khuông & Phóng chiếu Âm thanh (Sound Projection)",
+      "goal": "Làm chủ kỹ thuật phóng âm thanh vang xa xuyên qua dàn nhạc bằng Arm Weight sâu và đọc dòng nhắc (Cue notes) trên tổng phổ rút gọn.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M21_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 1–6 của M21 mình bước ra khỏi không gian độc tấu để tương tác với cả một dàn nhạc hoặc nhóm thính phòng! Khi chơi Piano Concerto (cùng Piano 2 hoặc bản đệm dàn nhạc), bài học đầu tiên là làm sao để tiếng piano vang xa cuối khán phòng mà không cần đập cứng cổ tay!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M21_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế ghế và hướng quan sát khi hòa tấu:",
+          "checks": [
+            "Chỉnh ghế mở nhẹ góc quan sát sao cho mắt vừa nhìn phím vừa liếc thấy bạn diễn/nhạc trưởng mà không phải vặn cổ.",
+            "Mở rộng lồng ngực, dùng Arm Weight từ lưng trên đi sâu vào đáy phím với cổ tay đàn hồi (Sound Projection).",
+            "Khi đếm các ô nhịp nghỉ Tutti của dàn nhạc, giữ tay nghỉ hoàn toàn trên đùi để tiết kiệm sức; luôn nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao và dừng ngay nếu thấy đau mỏi."
+          ],
+          "illustration": "bench-height"
+        },
+        {
+          "id": "M21_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao 'đập thật mạnh' (banging) lại khiến tiếng đàn chết ngấm ở giữa phòng? Vì cổ tay cứng làm búa đàn nảy méo tiếng, âm thanh chát ở hàng ghế đầu nhưng thiếu bồi âm trầm nên tắt lịm khi đi xa. Ngược lại, Sound Projection (Phóng chiếu âm thanh) thả toàn bộ Arm Weight sâu vào đáy phím với cổ tay dẻo giúp dây đàn rung hết biên độ, vang xa tự nhiên! Trên bản tổng phổ rút gọn (Orchestral Reduction), nhớ đọc cả dòng Cue notes nhỏ (Vln., Ob., Hrn.) phía trên để vào nhịp sau đoạn nghỉ Tutti.",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M21_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe tín hiệu vào nhịp (Aural Cue): sau câu kết của dàn nhạc (G7 -> C), piano Solo cất tiếng vang sâu sáng rõ:",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "E5", "beats": 2, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 84
+        },
+        {
+          "id": "M21_L01_S05",
+          "type": "rhythm_tap",
+          "text": "Luyện đếm nhẩm 4 phách nghỉ Tutti của dàn nhạc thật chính xác trong đầu rồi gõ vào đúng phách 1 của ô kế tiếp:",
+          "pattern": [1, 1, 1, 1],
+          "bpm": 84,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M21_L01_S06",
+          "type": "play_notes",
+          "text": "Thực hành Sound Projection: thả Arm Weight sâu êm nhưng tốc độ ngón gọn chắc qua câu vào Solo (C4–E4–G4–C5–E5) để tiếng đàn vang tròn xuyên suốt khán phòng:",
+          "expected": ["C4", "E4", "G4", "C5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt đầu ngón chắc vững trên C4, E4, G4, C5, E5 và thả trọng lượng lưng–vai xuống chứ không vung cổ tay đập từ trên cao nhé.",
+          "praise": "Âm thanh phóng đi rất vang, tròn và giàu bồi âm mà không hề bị gắt!"
+        },
+        {
+          "id": "M21_L01_S07",
+          "type": "play_chord",
+          "text": "Bấm một hợp âm cộng hưởng Cmaj7 (C–E–G–B) giữ đáy phím sâu bằng Arm Weight để cảm nhận độ ngân tự nhiên:",
+          "expectedPitchClasses": ["C", "E", "G", "B"],
+          "hintOnFail": "Bấm đồng thời C, E, G, B với vai thả rơi hoàn toàn và cổ tay dẻo nhé.",
+          "praise": "Rất đầy đặn và giàu độ ngân giao hưởng!"
+        },
+        {
+          "id": "M21_L01_S08",
+          "type": "quiz",
+          "question": "Cách đánh dấu trực quan tốt nhất trên bản nhạc piano cho đoạn nghỉ Tutti dài 40–60 ô nhịp của dàn nhạc để không bao giờ vào sai nhịp là gì?",
+          "options": [
+            "Chỉ ghi một con số '48' rồi ngồi đếm nhẩm một mình không cần nghe",
+            "Chép rút gọn nét giai điệu dẫn đường của dàn nhạc (Cue notes kèm tên nhạc cụ như Ob., Vln., Hrn.) lên khuông nhỏ phía trên ngay trước chỗ piano vào",
+            "Nhờ người lật trang vỗ vai nhắc"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Đọc theo dòng Cue notes kết hợp lắng nghe tín hiệu âm thanh 4 ô cuối (aural cue) giúp bạn vào chính xác đến từng phần mười giây."
+        },
+        {
+          "id": "M21_L01_S09",
+          "type": "timer_practice",
+          "text": "Mở tổng phổ rút gọn 1 chương Piano Concerto (hoặc tác phẩm Thính phòng / bộ Chuyển soạn đa phong cách đầu tiên): đánh dấu bút màu toàn bộ dòng Cue notes trước điểm piano vào, tập đếm nhẩm qua bản thu Tutti rồi vào đúng phách 1, áp dụng Reverse Chunking HS/HT cho đoạn Solo đầu tiên.",
+          "minutes": 20,
+          "bpmStart": 72,
+          "bpmTarget": 116,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) cùng metronome giữ chặt khung nhịp (vì trong hòa tấu không được tự ý rubato làm rớt đối tác), và nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao!"
+        },
+        {
+          "id": "M21_L01_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại đoạn thu âm chơi cùng bản đệm dàn nhạc, cú vào đàn đầu tiên sau đoạn nghỉ Tutti của bạn có trùng khít khoảnh khắc bắt nhịp không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M21_L02",
+      "week": 7,
+      "title": "Giao tiếp Cơ thể (Breathing Cue) & Nhịp Trill Kết Cadenza",
+      "goal": "Làm chủ động tác hít thở bắt nhịp đồng bộ với bạn diễn, kỹ thuật Trill báo hiệu cuối Cadenza và phản xạ xử lý khi bạn diễn trật nhịp.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M21_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 7–12 mình học thứ ngôn ngữ bí mật trên sân khấu hòa tấu: Giao tiếp phi ngôn ngữ (Visual & Breathing Cueing)! Không cần đếm '1–2–3–vào!' bằng miệng, chỉ một hơi hít vào và cử động nhẹ cổ tay đúng 1 phách lấy đà sẽ giúp cả dàn nhạc hoặc nghệ sĩ Violin rơi xuống phách 1 cùng bạn chính xác tuyệt đối!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M21_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra động tác Breathing Cue không gây gồng vai:",
+          "checks": [
+            "Hít nhẹ 1 hơi tự nhiên đúng 1 phách trước khi vào (upbeat breath) kết hợp nâng nhẹ cổ tay và ánh mắt nhìn bạn diễn.",
+            "Tuyệt đối không giật vai lên hay gật đầu quá mạnh đột ngột làm bạn diễn giật mình.",
+            "Chủ động giữ nhịp đều trong 2 ô cuối của chuỗi Trill kết Cadenza."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M21_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong Piano Concerto, đoạn Cadenza là lúc bạn chơi độc tấu tự do. Để trả lại nhịp cho dàn nhạc vào đoạn Coda đồng thanh mà không bị lệch, 2 ô nhịp cuối của chuỗi Trill tín hiệu PHẢI giữ đúng tốc độ Coda chuẩn, kết thúc bằng cái gật đầu lấy đà 1 phách rõ ràng. Và nếu khi hòa tấu bạn diễn lỡ nhảy bỏ qua 1 ô nhịp? Bạn lập tức nghe hòa âm và nhảy theo vị trí hiện tại của họ tại điểm neo gần nhất!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M21_L02_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu chuỗi Trill kết Cadenza ổn định nhịp trước khi thả hợp âm xuống phách 1 Coda cùng dàn nhạc:",
+          "sequence": [
+            { "pitch": "D5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "C5", "beats": 1.5, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 88
+        },
+        {
+          "id": "M21_L02_S05",
+          "type": "play_notes",
+          "text": "Bạn chơi chuỗi Trill kết câu (D5–E5–D5–E5–D5–C5) thật đều nhịp theo Forearm Rotation và tưởng tượng cái gật nhẹ 1 phách trước nốt C5 kết thúc:",
+          "expected": ["D5", "E5", "D5", "E5", "D5", "C5"],
+          "hand": "R",
+          "fingers": [2, 3, 2, 3, 2, 1],
+          "bpm": 88,
+          "tolerance": "strict",
+          "hintOnFail": "Dùng ngón 2–3 xoay nhẹ qua lại trên D5 và E5 rồi hạ gọn xuống C5 bằng ngón 1 nhé.",
+          "praise": "Nhịp Trill rất đều và tín hiệu rơi xuống C5 cực kỳ rõ ràng cho nhạc trưởng!"
+        },
+        {
+          "id": "M21_L02_S06",
+          "type": "play_chord",
+          "text": "Chốt lại hợp âm G13 (G–B–F–E) — màu át âm đầy đặn trước khi giải tỏa vào đoạn Coda hòa tấu:",
+          "expectedPitchClasses": ["G", "B", "F", "E"],
+          "hintOnFail": "Bấm đồng thời G, B, F và E — cảm nhận độ căng chờ giải tỏa về Đô trưởng nhé.",
+          "praise": "Rất đẹp và giàu màu sắc!"
+        },
+        {
+          "id": "M21_L02_S07",
+          "type": "rhythm_tap",
+          "text": "Luyện tập Upbeat Breathing Cue: giữ nhịp trong đầu, hít nhẹ lấy đà ở phách 4 rồi rơi đồng bộ xuống phách 1:",
+          "pattern": [1, 1, 1, 1],
+          "bpm": 80,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M21_L02_S08",
+          "type": "quiz",
+          "question": "Khi đang chơi hòa tấu (Concerto hoặc Nhạc thính phòng), nếu bạn diễn vô tình bỏ sót 1 ô nhịp và nhảy thẳng sang đoạn sau, người chơi piano chuyên nghiệp làm gì?",
+          "options": [
+            "Cố tình đánh tiếp chỗ cũ thật to để ép bạn diễn quay lại",
+            "Dừng hẳn lại hỏi bạn diễn đang ở ô nhịp nào",
+            "Lập tức lắng nghe hòa âm và nhảy theo vị trí hiện tại của bạn diễn tại điểm neo gần nhất"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tuyệt vời! Tính linh hoạt lắng nghe và đi cùng đồng đội là phẩm chất quý giá nhất trên sân khấu hòa tấu."
+        },
+        {
+          "id": "M21_L02_S09",
+          "type": "timer_practice",
+          "text": "Tập trước gương (hoặc cùng bạn diễn/bản thu đệm) các đoạn giao thoa: Tutti Ritardando -> Solo vào nhịp, và Cadenza -> Trill kết -> Coda hòa tấu theo Reverse Chunking (tập từ Coda ngược về Đối đáp hỏi–đáp).",
+          "minutes": 20,
+          "bpmStart": 72,
+          "bpmTarget": 116,
+          "reminder": "Tập HS trước HT và áp dụng Luật 3x (+5/-5 BPM) tại mọi điểm chuyển tốc độ/fermata!"
+        },
+        {
+          "id": "M21_L02_S10",
+          "type": "reflect",
+          "prompt": "Khi tập bài nghe bắt cue sau đoạn Tutti giảm tốc (ritardando), độ lệch giữa tiếng đàn của bạn và bản thu chuẩn đã thu hẹp xuống dưới 0.1 giây chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M21_L03",
+      "week": 13,
+      "title": "Đệm Thính phòng (Chamber Balance) & Tránh Xung đột Tần số",
+      "goal": "Làm chủ 3 vai trò hòa tấu (Lead – Dialogue – Support), kỹ thuật giảm lực 50% khi làm nền và làm sạch dải tần để không đè tiếng Cello/Violin.",
+      "illustration": "pedal-foot",
+      "steps": [
+        {
+          "id": "M21_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 13–18 (nhánh Cổ điển/Thính phòng) mình học nghệ thuật tinh tế nhất của một nghệ sĩ piano: biết khi nào phải tỏa sáng và khi nào phải lùi lại nhường sân khấu cho Violin hoặc Cello! Rất nhiều nghệ sĩ solo giỏi khi đánh Tam tấu lại bị chê là 'đè bẹp bạn diễn' vì không biết cách nhường tần số.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M21_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế và bàn đạp cho vai trò đệm thính phòng:",
+          "checks": [
+            "Giảm 50% độ sâu bàn đạp vang (dùng Half-pedaling) vì phòng thính phòng đã có độ cộng hưởng tự nhiên của đàn dây.",
+            "Chạm phím sát mặt đàn ở mức pp–p bằng tay trái nhẹ nhàng khi Violin/Cello đang hát.",
+            "Giữ đôi tai hướng về không gian giữa phòng để nghe tổng thể cả nhóm chứ không chỉ nghe đàn mình."
+          ],
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M21_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong Piano Trio (Violin + Cello + Piano), tránh xung đột tần số (Frequency Masking) rất quan trọng: khi Cello hoặc Violin đang hát đoạn trữ tình ở dải âm trung (C3–G4), piano tuyệt đối tránh bấm hợp âm dày đặc ngay tại C3–G4! Hãy giữ dải trầm gọn sạch và chỉ đóng 1 trong 3 vai trò rõ ràng: (a) Dẫn giai điệu chính, (b) Đối thoại hỏi–đáp vào khoảng nghỉ, hoặc (c) Đệm nền lùi 30–40% âm lượng.",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M21_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu nền đệm thính phòng trong suốt (Open Spacing) — các nốt cách thoáng để tiếng đàn dây bay qua ở giữa:",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1.5, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M21_L03_S05",
+          "type": "play_notes",
+          "text": "Thử đánh mẫu nền đệm nhẹ pp (C4–G4–E4–G4–C4–G4) thật êm và đều sát mặt phím như tiếng sương nâng đỡ cho đàn dây:",
+          "expected": ["C4", "G4", "E4", "G4", "C4", "G4"],
+          "hand": "R",
+          "fingers": [1, 3, 2, 3, 1, 3],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1–2–3 thật nhẹ trên C4, E4, G4 — giữ lực cực êm ở mức pp nhé.",
+          "praise": "Rất nhẹ nhàng và trong suốt! Đảm bảo tiếng Violin hoặc Cello sẽ nổi bật cực kỳ đẹp trên nền này."
+        },
+        {
+          "id": "M21_L03_S06",
+          "type": "play_chord",
+          "text": "Thử xếp hợp âm Fmaj7 thoáng rộng (F–C–E–A) — bỏ quãng 3 dày đặc ở vùng trầm để tránh đụng tần số với Cello:",
+          "expectedPitchClasses": ["F", "C", "E", "A"],
+          "hintOnFail": "Bấm đồng thời F, C, E và A với khoảng mở thoáng nhẹ nhé.",
+          "praise": "Khoảng âm thanh cực kỳ thoáng đãng và sạch sẽ!"
+        },
+        {
+          "id": "M21_L03_S07",
+          "type": "rhythm_tap",
+          "text": "Giữ nhịp đệm đều nhẹ nhàng ở 76 BPM trong khi tai lắng nghe câu hát tưởng tượng của đàn Violin/Cello phía trên:",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 1, 1],
+          "bpm": 76,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M21_L03_S08",
+          "type": "quiz",
+          "question": "Tại sao trong một bản Tam tấu (Piano Trio), khi Violin và Cello đang hát ở dải âm trung (C3–G4), người chơi piano cần tránh bấm các hợp âm dày ở đúng vùng phím đó?",
+          "options": [
+            "Vì các phím vùng giữa dễ bị kẹt hơn phím cao",
+            "Để tránh xung đột dải tần (frequency masking) làm mờ nhòa tiếng gỗ của Violin và Cello",
+            "Vì tay trái không với tới vùng C3–G4"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Nhường không gian dải tần và giảm 50% độ sâu pedal giúp tổng thể nhóm thính phòng vang sang và rõ nét."
+        },
+        {
+          "id": "M21_L03_S09",
+          "type": "timer_practice",
+          "text": "Tập phần Chương 2 hoặc các đoạn đối thoại Thính phòng (đánh cùng bản thu hoặc tập HS/HT kiểm soát cân bằng): chuyển đổi tức thời giữa 3 màu chạm phím (Woodwind gọn, Strings nối êm, Brass vang dứt khoát) và kiểm soát Half-pedaling.",
+          "minutes": 20,
+          "bpmStart": 68,
+          "bpmTarget": 112,
+          "reminder": "Tập HS trước HT theo Reverse Chunking với Luật 3x (+5/-5 BPM). Đặt máy thu cách đàn 3–4m để nghe thử độ cân bằng từ vị trí khán giả!"
+        },
+        {
+          "id": "M21_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu đặt ở vị trí khán giả (3–4m), bạn có phát hiện 3 điểm nào cần giảm bớt độ sâu pedal hoặc lực tay trái để nhường tiếng cho nhạc cụ đối tác không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M21_L04",
+      "week": 13,
+      "title": "Tái Hòa âm & Chuyển soạn Đa phong cách (Nhánh Hiện đại)",
+      "goal": "Làm chủ Thay thế Tam cung (Tritone Substitution), Vay mượn Điệu thức (Modal Interchange) và chuyển đổi mượt giữa Ballad & Bossa Nova.",
+      "illustration": "jazz-voicing",
+      "steps": [
+        {
+          "id": "M21_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Dành cho nhánh Hiện đại (hoặc nghệ sĩ đa năng), hôm nay mình thực hành Chuyển soạn Chuyên nghiệp Đa phong cách! Cùng một giai điệu quen thuộc, bạn sẽ biết cách tái hòa âm sang trọng và biến hóa mượt mà từ Ballad trữ tình sang Bossa Nova rồi Nhạc phim sử thi!",
+          "illustration": "jazz-voicing"
+        },
+        {
+          "id": "M21_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế cho các hợp âm mở rộng và tiết tấu đồng bộ groove:",
+          "checks": [
+            "Thả lỏng cổ tay khi bấm các hợp âm Jazz/Neo-Soul nhiều nốt sát nhau (cluster bậc 7–9–11).",
+            "Cảm nhận nhịp thẳng (straight 8ths) cho Bossa Nova vs nhịp lơi (swing) cho Jazz Mỹ — không để hai tay bị lẫn.",
+            "Cổ tay giữ nhịp đều khi thực hiện các đường Bass trượt nửa cung."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M21_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hai vũ khí Tái hòa âm (Reharmonization) mạnh nhất: (1) Thay thế Tam cung (Tritone Substitution): thay hợp âm át V7 (ví dụ G7 chứa cặp tam cung B–F) bằng hợp âm bII7 (Db7 chứa đúng cặp F–B!) để tạo đường Bass đi xuống nửa cung siêu mượt D -> Db -> C! (2) Vay mượn Điệu thức (Modal Interchange): mượn hợp âm từ giọng thứ cùng tên (như Fm6, Abmaj7, bVII Bb) đưa vào giọng Đô trưởng để tạo chiều sâu điện ảnh.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M21_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe đường Bass trượt nửa cung cực sang của Tritone Substitution (D3 -> Db3 -> C3) và màu sắc của Db7:",
+          "sequence": [
+            { "pitch": "D3", "beats": 1.5, "finger": 2, "hand": "L" },
+            { "pitch": "Db3", "beats": 1.5, "finger": 3, "hand": "L" },
+            { "pitch": "C3", "beats": 2, "finger": 4, "hand": "L" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M21_L04_S05",
+          "type": "play_notes",
+          "text": "Đánh đường Bass trượt nửa cung của vòng II–bII–I trong Đô trưởng (D3 -> Db3 -> C3):",
+          "expected": ["D3", "Db3", "C3"],
+          "hand": "L",
+          "fingers": [2, 3, 4],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Bấm từng bước đi xuống nửa cung: D3 -> Db3 -> C3 trên vùng bass nhé.",
+          "praise": "Rất mượt! Đường bass đi xuống nửa cung tạo lực hút về Cmaj9 cực kỳ tự nhiên."
+        },
+        {
+          "id": "M21_L04_S06",
+          "type": "play_chord",
+          "text": "Bấm hợp âm Thay thế Tam cung Db7 (Db–F–Ab–B, trong đó B là đồng âm của Cb!) thế chỗ cho G7:",
+          "expectedPitchClasses": ["Db", "F", "Ab", "B"],
+          "hintOnFail": "Bấm đồng thời Db, F, Ab và B — chú ý cặp F và B chính là cặp tam cung dùng chung với G7 đấy!",
+          "praise": "Tuyệt đỉnh! Màu sắc Jazz hiện đại vang lên ngay tức khắc."
+        },
+        {
+          "id": "M21_L04_S07",
+          "type": "rhythm_tap",
+          "text": "Gõ mẫu Bass Bossa Nova đặc trưng (1 – (2) – VÀ – 3 – (4) – VÀ) với móc đơn thẳng (straight 8ths — TUYỆT ĐỐI không lượn swing!):",
+          "pattern": [1.5, 0.5, 1.5, 0.5],
+          "bpm": 76,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M21_L04_S08",
+          "type": "quiz",
+          "question": "Trong vòng Am7 -> D7 -> Gmaj7, nếu áp dụng Tritone Substitution thay thế cho D7 để tạo đường Bass đi xuống nửa cung (A -> ? -> G), bạn sẽ dùng hợp âm nào?",
+          "options": [
+            "Eb7",
+            "Ab7 (hoặc Ab9#11) — vì D7 và Ab7 chia sẻ chung cặp tam cung F#–C",
+            "F7"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Thay D7 bằng Ab7 tạo ra đường Bass A -> Ab -> G vô cùng quyến rũ."
+        },
+        {
+          "id": "M21_L04_S09",
+          "type": "timer_practice",
+          "text": "Thực hành trên 1 giai điệu quen thuộc qua 3 phân đoạn phong cách (Reverse Chunking từ Phân đoạn 3 Giao hưởng phức hợp -> Phân đoạn 2 Jazz/Bossa có cầu nối turnaround -> Phân đoạn 1 Ballad trữ tình). Tập HS riêng đường Bass Bossa và hợp âm tay phải trước khi ghép HT.",
+          "minutes": 20,
+          "bpmStart": 68,
+          "bpmTarget": 112,
+          "reminder": "Luôn tạo 1 ô cầu nối turnaround rõ ràng khi chuyển phong cách để không bị sượng nhịp và áp dụng Luật 3x (+5/-5 BPM)!"
+        },
+        {
+          "id": "M21_L04_S10",
+          "type": "reflect",
+          "prompt": "Khi thu âm chuyển đổi từ Ballad sang Bossa Nova thẳng nhịp (straight 8ths), bạn có giữ được độ lơi tự nhiên mà không bị trượt nhầm sang swing không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M21_L05",
+      "week": 22,
+      "title": "Tổng duyệt Hòa tấu / Chuyển soạn & Nghiệm thu M21",
+      "goal": "Hoàn thành tổng duyệt trọn vẹn chương Concerto / Thính phòng (hoặc Chuyển soạn Đa phong cách) và kiểm tra cân bằng âm thanh từ vị trí khán giả.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M21_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn đến với buổi Tổng duyệt Cuối của M21! Hôm nay mình ghép toàn bộ tác phẩm hòa tấu (hoặc trọn bộ chuyển soạn 3 phong cách) với kỹ năng 'Nhảy vào bất kỳ số ký hiệu tập luyện nào' (Rehearsal Letters) và kiểm tra bản thu từ vị trí khán giả!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M21_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế và kỹ năng hỗ trợ tổng duyệt:",
+          "checks": [
+            "Nếu mở bản nhạc Thính phòng, luyện lật trang cực gọn (hoặc ra hiệu gật đầu rõ ràng cho người lật trang).",
+            "Nếu chơi Piano Concerto, thuộc lòng 100% phần Solo và mọi Điểm neo Rehearsal Letters.",
+            "Thả vai và duy trì Sound Projection không gồng cứng ở đoạn Finale tốc độ cao."
+          ],
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M21_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong buổi tập thực tế với nhạc trưởng hoặc ban nhạc, mọi người thường dừng lại và hô: 'Mình chạy lại từ chữ C!' (Rehearsal Letter C). Việc chuẩn bị sẵn Điểm neo ở mỗi chữ cái tập luyện giúp bạn vào ngay không cần chạy từ đầu bài. Ngoài ra, hãy ôn lại Vay mượn Điệu thức (Modal Interchange) iv -> I (Fm6 -> Cmaj9) để làm kết thúc điện ảnh đầy cảm xúc!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M21_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe câu kết Vay mượn Điệu thức (Fmaj7 -> Fm6 -> Cmaj9) — lắng nghe nốt A hạ xuống Ab tạo dư âm sâu lắng:",
+          "sequence": [
+            { "pitch": "A4", "beats": 1.5, "finger": 3, "hand": "R" },
+            { "pitch": "Ab4", "beats": 1.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 2, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M21_L05_S05",
+          "type": "play_chord",
+          "text": "Bấm hợp âm vay mượn Fm6 (F–Ab–C–D) từ giọng Đô thứ đưa vào kết thúc giọng Đô trưởng:",
+          "expectedPitchClasses": ["F", "Ab", "C", "D"],
+          "hintOnFail": "Bấm đồng thời F, Ab, C và D — cảm nhận màu sắc hoài niệm rất đặc trưng của nhạc phim nhé.",
+          "praise": "Cực kỳ giàu cảm xúc và sang trọng!"
+        },
+        {
+          "id": "M21_L05_S06",
+          "type": "play_notes",
+          "text": "Chơi nét rải mở kết thúc hiện đại rộng thoáng (C4–G4–D5–E5) với lực thả Arm Weight êm tan dần vào không gian:",
+          "expected": ["C4", "G4", "D5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 4, 5],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón lần lượt trên C4, G4, D5 và E5 — giữ cả 4 phím vang hòa quyện êm ái.",
+          "praise": "Âm thanh tan ra rất rộng mở và chuyên nghiệp!"
+        },
+        {
+          "id": "M21_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Tập chuyển nhịp turnaround mượt mà 1 ô nhịp trước khi bước vào phong cách hoặc phần đối đáp mới:",
+          "pattern": [1, 0.5, 0.5, 1, 1],
+          "bpm": 76,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M21_L05_S08",
+          "type": "quiz",
+          "question": "Khi thu âm buổi tổng duyệt hòa tấu để đánh giá khách quan nhất xem tiếng piano có hòa quyện với bạn diễn/dàn nhạc hay không, nên đặt máy thu ở đâu?",
+          "options": [
+            "Đặt sát ngay bên trong dây đàn trầm của piano",
+            "Đặt ở vị trí khán giả cách sân khấu/đàn khoảng 3–4 mét",
+            "Đặt ngay cạnh chân bàn đạp"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Chỉ vị trí khán giả cách 3–4m mới phản ánh trung thực tỷ lệ âm lượng và độ cộng hưởng của cả tập thể."
+        },
+        {
+          "id": "M21_L05_S09",
+          "type": "timer_practice",
+          "text": "Tổng duyệt hoàn chỉnh 1 chương Piano Concerto / Tác phẩm Thính phòng (cùng Piano 2 hoặc track đệm) HOẶC trọn bộ 1 Tổ khúc Chuyển soạn Đa phong cách từ đầu đến cuối, đặt máy thu cách 3–4m để nghiệm thu độ ăn khớp và cân bằng tần số.",
+          "minutes": 25,
+          "bpmStart": 68,
+          "bpmTarget": 116,
+          "reminder": "Kiểm tra lại từng Rehearsal Letter với Luật 3x (+5/-5 BPM) nếu thấy còn bất kỳ đoạn đối đáp nào chưa khớp tuyệt đối!"
+        },
+        {
+          "id": "M21_L05_S10",
+          "type": "reflect",
+          "prompt": "Chúc mừng bạn hoàn thành M21! Khi nghe lại bản thu tổng duyệt hòa tấu/chuyển soạn từ vị trí khán giả, khoảnh khắc tương tác hoặc chuyển phong cách nào khiến bạn tự hào nhất?"
+        }
+      ]
+    }
+  ]
+}

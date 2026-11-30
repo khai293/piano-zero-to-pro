@@ -1,0 +1,657 @@
+{
+  "module_id": "M14B",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với Nhánh Hiện đại/Jazz M14B (30% tự chọn — Grade 6–7)! Cùng mình khám phá thế giới hợp âm mở rộng 7, 9, 11, 13, thế bấm bỏ nốt gốc kiểu Bill Evans (Rootless Voicings), hợp âm Sus/Tritone và nghệ thuật ứng tác Swing trên vòng II–V–I (tham khảo Mark Levine – The Jazz Piano Book Chương 1–6).",
+  "estimated_minutes": 180,
+  "lessons": [
+    {
+      "lesson_id": "M14B_L01",
+      "week": 1,
+      "title": "Guide Tones (Bậc 3 & 7), 7 Major Modes & Shell Voicings II–V–I",
+      "goal": "Nắm vững 2 nốt dẫn hướng cốt lõi (bậc 3 & 7), quy luật trượt nửa cung 7 -> 3 trên vòng II–V–I và nối 7 Major Modes với hợp âm tương ứng.",
+      "illustration": "jazz-voicing",
+      "steps": [
+        {
+          "id": "M14B_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Chào mừng bạn bước sang Nhánh Hiện đại/Jazz M14B (Mark Levine – The Jazz Piano Book Chương 1–3). Hôm nay mình sẽ cùng bạn giải mã vòng hòa âm vua của nhạc Jazz — vòng II–V–I — bắt đầu từ hai 'nốt dẫn hướng' thần kỳ gọi là Guide Tones!",
+          "illustration": "jazz-voicing"
+        },
+        {
+          "id": "M14B_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế bàn tay trước khi làm quen với các thế bấm Jazz 3–4 nốt:",
+          "checks": [
+            "Hai vai thả thấp tự nhiên, cổ tay mềm dẻo không khóa cứng.",
+            "Không xếp thế bấm tay trái quá quãng 8; giữ vùng bấm sạch sẽ ở khoảng trung tâm (E3–G4).",
+            "Nếu bấm nhiều hợp âm dày liên tiếp, nghỉ 2 phút sau mỗi 10 phút tập."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M14B_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong hợp âm Jazz 7/9/13, Bậc 3 (quyết định Trưởng/Thứ) và Bậc 7 (quyết định maj7 hay dom7) được gọi là Guide Tones. Điều tuyệt vời trên vòng II–V–I (Dm7 -> G7 -> Cmaj7): Bậc 7 của Dm7 (C) chỉ cần bước xuống ĐÚNG NỬA CUNG thành Bậc 3 của G7 (B); rồi Bậc 7 của G7 (F) lại hạ ĐÚNG NỬA CUNG thành Bậc 3 của Cmaj7 (E)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M14B_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe bước trượt nửa cung siêu mượt của 2 nốt Guide Tones trên tay phải trong vòng Dm7 -> G7 -> Cmaj7: (F4-C5) -> (F4-B4) -> (E4-B4).",
+          "sequence": [
+            { "pitch": "F4", "beats": 1.0, "finger": 1, "hand": "R" },
+            { "pitch": "C5", "beats": 1.0, "finger": 5, "hand": "R" },
+            { "pitch": "F4", "beats": 1.0, "finger": 1, "hand": "R" },
+            { "pitch": "B4", "beats": 1.0, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 1.0, "finger": 1, "hand": "R" },
+            { "pitch": "B4", "beats": 1.0, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M14B_L01_S05",
+          "type": "play_notes",
+          "text": "Chơi cặp Guide Tones trượt nửa cung trên tay phải (F4-C5 -> F4-B4 -> E4-B4) để tai cảm nhận lực giải quyết mượt mà từ Dm7 -> G7 -> Cmaj7!",
+          "expected": ["F4", "C5", "F4", "B4", "E4", "B4"],
+          "hand": "R",
+          "fingers": [1, 5, 1, 4, 1, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Đầu tiên F4-C5 (Dm7), giữ F4 hạ C5 xuống B4 (G7), rồi giữ B4 hạ F4 xuống E4 (Cmaj7).",
+          "praise": "Chỉ nhích từng nửa cung một mà âm thanh nghe cực kỳ thuyết phục!"
+        },
+        {
+          "id": "M14B_L01_S06",
+          "type": "play_chord",
+          "text": "Bây giờ ghép thành Three-Note Voicing (Gốc + 3 + 7) cho Dm7: bấm D - F - C nhé!",
+          "expectedPitchClasses": ["D", "F", "C"],
+          "hintOnFail": "Hợp âm Dm7 rút gọn gồm nốt gốc D, bậc 3 F và bậc 7 C.",
+          "praise": "Chuẩn xác!"
+        },
+        {
+          "id": "M14B_L01_S07",
+          "type": "play_chord",
+          "text": "Chuyển sang Three-Note Voicing cho G7 (Gốc + 7 + 3): bấm G - F - B (hoặc G - B - F)!",
+          "expectedPitchClasses": ["G", "B", "F"],
+          "hintOnFail": "Gồm nốt gốc G, bậc 3 B và bậc 7 F.",
+          "praise": "Rất gọn! Độ căng của quãng tam cung F–B nghe đậm chất Jazz."
+        },
+        {
+          "id": "M14B_L01_S08",
+          "type": "play_chord",
+          "text": "Và giải tỏa về Three-Note Voicing cho Cmaj7 (Gốc + 3 + 7): bấm C - E - B!",
+          "expectedPitchClasses": ["C", "E", "B"],
+          "hintOnFail": "Gồm nốt gốc C, bậc 3 E và bậc 7 trưởng B.",
+          "praise": "Êm ái và sáng trong!"
+        },
+        {
+          "id": "M14B_L01_S09",
+          "type": "quiz",
+          "question": "Theo Mark Levine Chương 2 (Major Modes & II–V–I), ở giọng Đô trưởng (Dm7 -> G7 -> Cmaj7), 3 điệu thức (Modes) tương ứng dùng để ứng tác trên từng hợp âm là gì?",
+          "options": [
+            "D Ionian -> G Phrygian -> C Locrian",
+            "D Dorian (trên Dm7) -> G Mixolydian (trên G7) -> C Ionian (trên Cmaj7)",
+            "D Lydian -> G Aeolian -> C Dorian",
+            "Cả 3 hợp âm đều dùng gam ngũ cung Rê thứ."
+          ],
+          "correctIndex": 1,
+          "explanation": "Điệu thức bậc II là Dorian, bậc V là Mixolydian, và bậc I là Ionian (cả ba đều dùng chung bộ phím trắng của gam Đô trưởng)."
+        },
+        {
+          "id": "M14B_L01_S10",
+          "type": "timer_practice",
+          "text": "Luyện nối Three-Note Voicings (Gốc + Guide Tones 3 & 7) trên vòng II–V–I ở 3 giọng đầu tiên (C, F, Bb trưởng) theo nhịp đều 4/4.",
+          "minutes": 12,
+          "bpmStart": 68,
+          "bpmTarget": 92,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Luôn nhìn trước bước trượt nửa cung từ bậc 7 sang bậc 3 của hợp âm kế tiếp."
+        },
+        {
+          "id": "M14B_L01_S11",
+          "type": "reflect",
+          "prompt": "Khi chỉ dùng 3 nốt (Gốc + 3 + 7) thay vì bấm đủ 4 nốt dày đặc, bạn thấy âm thanh thoáng hơn và ngón tay dễ chuyển thế hơn như thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14B_L02",
+      "week": 3,
+      "title": "II–V–I 6 Giọng & Cảm nhịp Swing Backbeat (2 & 4)",
+      "goal": "Chuyển mượt Three-Note Voicings qua 6 giọng chuẩn (C, F, Bb, Eb, G, D) và cảm nhận nhịp lắc Swing với metronome đặt ở phách 2 và 4.",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M14B_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ giúp bạn mở khóa 'linh hồn nhịp điệu' của nhạc Jazz: Swing Feel (nhịp lắc Swing nhấn nhẹ phách 2 & 4 — Backbeat) và đưa vòng II–V–I qua 6 giọng thực chiến (C, F, Bb, Eb, G, D)!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M14B_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế để tay cổ tay bật nảy Swing thoải mái:",
+          "checks": [
+            "Thả lỏng vai và khuỷu tay; cú chấm hợp âm comping Swing bật đàn hồi từ cổ tay mềm (như trống hi-hat).",
+            "Khi chạy các giọng nhiều phím đen (Bb, Eb), đẩy bàn tay tiến sâu vào phím 1.5 cm.",
+            "Chấm pedal cực ngắn nếu cần, tránh để đục nhịp Swing."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M14B_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khác với nhịp thẳng 50/50 của nhạc Pop, Swing chia 2 nốt móc đơn theo tỷ lệ lắc chùm ba (~2/3 + 1/3, đọc như 'Đu - ba - Đu - ba') và nhấn trọng tâm vào phách 2 và 4! Mẹo tập cực đỉnh: bật metronome chậm (54–60 BPM) nhưng coi tiếng gõ đó là phách 2 và 4 ('1 - TÍCH(2) - 3 - TÍCH(4)').",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M14B_L02_S04",
+          "type": "rhythm_tap",
+          "text": "Vỗ thử tiết tấu Charleston Swing kinh điển ở 76 BPM: phách 1 (1.5 phách) rồi bật nhẹ ở phách '2-và' (0.5 phách) và nghỉ lướt phách 3–4!",
+          "pattern": [1.5, 2.5],
+          "bpm": 76,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M14B_L02_S05",
+          "type": "listen_demo",
+          "text": "Nghe câu giai điệu Swing ngắn trên thang âm F Mixolydian (F4-G4-A4-Bb4-C5-Eb5-D5) với độ lơi nhún vào phách 'và' rất tự nhiên.",
+          "sequence": [
+            { "pitch": "F4", "beats": 0.67, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.33, "finger": 2, "hand": "R" },
+            { "pitch": "A4", "beats": 0.67, "finger": 3, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.33, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 0.67, "finger": 1, "hand": "R" },
+            { "pitch": "Eb5", "beats": 0.33, "finger": 3, "hand": "R" },
+            { "pitch": "D5", "beats": 1.0, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 88
+        },
+        {
+          "id": "M14B_L02_S06",
+          "type": "play_notes",
+          "text": "Thử chơi câu Swing nhỏ trên vòng II–V–I giọng Fa trưởng (G4-A4-Bb4-C5-Eb5-D5-C5) với cảm nhịp lắc 'Đu-ba' thoải mái nhé!",
+          "expected": ["G4", "A4", "Bb4", "C5", "Eb5", "D5", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 3, 2, 1],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ phím đen Bb4 và Eb5, luồn ngón cái sang C5 thật mềm và hơi nhấn nhẹ vào các nốt phách yếu.",
+          "praise": "Độ lơi Swing nghe tự nhiên quá! Không hề bị cứng máy móc."
+        },
+        {
+          "id": "M14B_L02_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh giọng Si giáng trưởng (Bb Major): bấm Three-Note Voicing cho hợp âm ii7 là Cm7 (C - Eb - Bb) nhé!",
+          "expectedPitchClasses": ["C", "Eb", "Bb"],
+          "hintOnFail": "Hợp âm Cm7 rút gọn gồm nốt gốc C, bậc 3 giáng Eb và bậc 7 giáng Bb.",
+          "praise": "Chính xác!"
+        },
+        {
+          "id": "M14B_L02_S08",
+          "type": "play_chord",
+          "text": "Tiếp tục bước giải quyết về Imaj7 của giọng Bb Major: bấm Bbmaj7 (Bb - D - A)!",
+          "expectedPitchClasses": ["Bb", "D", "A"],
+          "hintOnFail": "Gồm nốt gốc Bb, bậc 3 D và bậc 7 trưởng A.",
+          "praise": "Tuyệt vời! Bạn đã nắm nhanh vòng II–V–I ở giọng nhiều phím đen."
+        },
+        {
+          "id": "M14B_L02_S09",
+          "type": "quiz",
+          "question": "Khi tập luyện Swing với metronome gõ chậm ở 54–60 BPM đóng vai trò phách 2 và phách 4 (Backbeat), bạn cần nghe nó giống nhạc cụ nào trong ban nhạc Jazz?",
+          "options": [
+            "Trống bass dậm mạnh vào phách 1.",
+            "Tiếng hi-hat của tay trống Jazz gõ đều vào phách 2 và phách 4 ('1 - TÍCH(2) - 3 - TÍCH(4)').",
+            "Gõ đều 8 nốt thẳng nhau như metronome Cổ điển.",
+            "Không cần nghe metronome khi chơi Swing."
+          ],
+          "correctIndex": 1,
+          "explanation": "Cảm nhận metronome như tiếng hi-hat ở phách 2 và 4 là bài tập chuẩn mực nhất để giữ đúng nhịp nhún Swing."
+        },
+        {
+          "id": "M14B_L02_S10",
+          "type": "timer_practice",
+          "text": "Chơi nối Three-Note Voicings trên vòng II–V–I qua đủ 6 giọng (C -> F -> Bb -> Eb -> G -> D) kết hợp Swing comping Charleston và giai điệu tay phải đơn giản.",
+          "minutes": 14,
+          "bpmStart": 84,
+          "bpmTarget": 104,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Giữ nhịp Backbeat 2–4 vững vàng khi chuyển giọng."
+        },
+        {
+          "id": "M14B_L02_S11",
+          "type": "reflect",
+          "prompt": "Khi đặt tiếng metronome vào phách 2 và phách 4 thay vì phách 1 và 3, bạn thấy cảm giác lắc Swing của mình thay đổi rõ rệt thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14B_L03",
+      "week": 5,
+      "title": "Rootless Voicings Kiểu Bill Evans (Type A & Type B — C & F)",
+      "goal": "Nâng cấp từ 3-Note Voicings lên Bill Evans Rootless Voicings 4 nốt (Type A 3-5-7-9 và Type B 7-9-3-5) cho vòng II–V–I ở Đô và Fa trưởng.",
+      "illustration": "jazz-voicing",
+      "steps": [
+        {
+          "id": "M14B_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay là bài học trọng tâm nhất của M14B (Mark Levine Ch. 5): Thế bấm bỏ nốt gốc kiểu huyền thoại Bill Evans (Rootless Voicings)! Chỉ cần 4 ngón tay trái trong khoảng nhỏ hơn quãng 7 là bạn tạo được màu hợp âm 9 và 13 siêu sang trọng!",
+          "illustration": "jazz-voicing"
+        },
+        {
+          "id": "M14B_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế tay trái cho thế bấm Rootless 4 nốt xen kẽ phím trắng và đen:",
+          "checks": [
+            "Thế bấm Rootless Type A và B chỉ rộng từ quãng 6 đến quãng 7 — cực kỳ an toàn, KHÔNG vượt quá quãng 8.",
+            "Đẩy tay trái tiến sâu vào phím 1.5 cm và thả Arm Weight đồng đều xuống cả 4 đầu ngón.",
+            "Nhả lỏng cổ tay ngay sau khi hợp âm vang lên; nghỉ 2 phút sau mỗi 10 phút tập hợp âm dày."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M14B_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí quyết của Bill Evans là bỏ nốt gốc (nhường cho Bass hoặc bấm tách trước) và thay bậc 1 bằng bậc 9, thay bậc 5 bằng bậc 13 (cho V7): Type A (từ dưới lên: 3-5-7-9) ở Đô trưởng là Dm9 (F-A-C-E) -> G13 (F-A-B-E, CHỈ HẠ C XUỐNG B!) -> Cmaj9 (E-G-B-D). Type B (7-9-3-5 ở dưới cùng) ở Fa trưởng là Gm9 (F-A-Bb-D) -> C13 (E-A-Bb-D) -> Fmaj9 (E-G-A-C)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M14B_L03_S04",
+          "type": "play_chord",
+          "text": "Bấm ngay Dm9 Rootless Type A bằng tay trái trong vùng ngọt (F3 - A3 - C4 - E4, ngón 5-3-2-1)!",
+          "expectedPitchClasses": ["F", "A", "C", "E"],
+          "hintOnFail": "Từ dưới lên gồm 4 phím trắng F3, A3, C4 và E4 (bỏ hẳn nốt D).",
+          "praise": "Nghe rộng mở và sang trọng hơn hẳn hợp âm Dm7 thường đúng không?"
+        },
+        {
+          "id": "M14B_L03_S05",
+          "type": "play_chord",
+          "text": "Giờ chỉ hạ ĐÚNG 1 NGÓN (C4 xuống B3) để biến Dm9 thành G13 Type A (F3 - A3 - B3 - E4)!",
+          "expectedPitchClasses": ["F", "A", "B", "E"],
+          "hintOnFail": "Giữ nguyên F, A, E và chỉ hạ C xuống B.",
+          "praise": "Cực kỳ mượt! Chỉ nhích 1 ngón nửa cung mà màu hợp âm chuyển sang G13 ngay."
+        },
+        {
+          "id": "M14B_L03_S06",
+          "type": "play_chord",
+          "text": "Và hạ nhẹ 3 ngón còn lại về Cmaj9 Type A (E3 - G3 - B3 - D4)!",
+          "expectedPitchClasses": ["E", "G", "B", "D"],
+          "hintOnFail": "Bấm 4 phím trắng E, G, B và D (bỏ hẳn nốt C).",
+          "praise": "Trọn vẹn vòng II–V–I kiểu Bill Evans ở Đô trưởng rồi đấy!"
+        },
+        {
+          "id": "M14B_L03_S07",
+          "type": "play_chord",
+          "text": "Giờ thử sang Type B (bậc 7 ở dưới cùng) cho hợp âm ii7 giọng Fa trưởng — Gm9 (F3 - A3 - Bb3 - D4) -> rồi hạ F xuống E thành C13 (E3 - A3 - Bb3 - D4)! Hãy bấm Gm9 Type B trước nhé.",
+          "expectedPitchClasses": ["F", "A", "Bb", "D"],
+          "hintOnFail": "Từ dưới lên gồm F, A, phím đen Bb và D.",
+          "praise": "Quá đẹp! Bạn vừa làm chủ cả hai khuôn Type A và Type B."
+        },
+        {
+          "id": "M14B_L03_S08",
+          "type": "listen_demo",
+          "text": "Nghe chuyển động rải chậm của chuỗi Type A ở Đô trưởng (F-A-C-E -> F-A-B-E -> E-G-B-D) để tai khắc sâu sự êm ái của bậc 9 và bậc 13.",
+          "sequence": [
+            { "pitch": "F3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "A3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "E4", "beats": 1.0, "finger": 1, "hand": "L" },
+            { "pitch": "F3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "A3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "B3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "E4", "beats": 1.0, "finger": 1, "hand": "L" },
+            { "pitch": "E3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "B3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "D4", "beats": 1.5, "finger": 1, "hand": "L" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M14B_L03_S09",
+          "type": "quiz",
+          "question": "Khi đang đệm solo piano (không có người chơi guitar bass đi cùng), làm thế nào để người nghe vẫn cảm nhận rõ nốt gốc của hợp âm dù tay trái dùng Rootless Voicings?",
+          "options": [
+            "Không cần nốt gốc, cứ đánh mình Rootless Voicings ở quãng C2 thật thấp.",
+            "Đánh nhẹ nốt gốc trầm ở phách 1 (hoặc bước walking bass đơn giản) rồi nhích lên bấm Rootless Voicing ở vùng ngọt E3–G4, kết hợp chấm pedal gọn.",
+            "Cố xoạc cả bàn tay bấm cùng lúc cả nốt gốc và 4 nốt trên vượt quãng 10.",
+            "Chỉ chơi bằng tay phải."
+          ],
+          "correctIndex": 1,
+          "explanation": "Kỹ thuật Root-to-Rootless giúp vừa giữ được độ dày sang trọng ở vùng E3–G4 vừa neo được âm trầm gốc mà không bao giờ phải kéo giãn tay quá quãng 8."
+        },
+        {
+          "id": "M14B_L03_S10",
+          "type": "timer_practice",
+          "text": "Luyện chuyển mượt Rootless Voicings Type A (giọng C) và Type B (giọng F) bằng tay trái HS kết hợp tay phải bấm nhẹ nốt gốc hoặc giai điệu đơn giản.",
+          "minutes": 12,
+          "bpmStart": 72,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Sau 10 phút tập hợp âm 4 nốt, nghỉ 2 phút thả lỏng cổ tay."
+        },
+        {
+          "id": "M14B_L03_S11",
+          "type": "reflect",
+          "prompt": "So với hợp âm 1-3-5-7 có nốt gốc, màu âm của Bill Evans Rootless Voicings (Dm9 -> G13 -> Cmaj9) nghe hiện đại và gọn tay hơn như thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14B_L04",
+      "week": 8,
+      "title": "Rootless Voicings Giọng Giáng (Bb, Eb, G, D) & Vùng Ngọt E3–G4",
+      "goal": "Mở rộng Rootless Voicings Type A và Type B sang tối thiểu 6–12 giọng và áp dụng quy tắc giữ tay trái luôn nằm trong vùng ngọt E3–G4.",
+      "illustration": "keyboard-landmarks",
+      "steps": [
+        {
+          "id": "M14B_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay chúng ta giải phóng hoàn toàn bàn tay trái trên các giọng Jazz kinh điển có nhiều phím đen như Bb Major và Eb Major, đồng thời học quy tắc 'Vùng ngọt E3–G4' để hợp âm không bao giờ bị ù đục!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M14B_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế khi đánh các thế bấm có 2–3 phím đen như Eb9/Ab13/Bb13:",
+          "checks": [
+            "Đẩy bàn tay trái tiến sâu vào gần nắp đàn 2 cm để ngón tay rơi thẳng đứng tự nhiên lên phím đen.",
+            "Cổ tay giữ thẳng trục, thả Trọng lượng cánh tay đều xuống cả 4 ngón.",
+            "Luôn giữ thế bấm tay trái trong vùng E3–G4 (tránh trượt xuống dưới C3 gây ù)."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M14B_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Quy tắc Vùng Ngọt (Sweet Spot E3–G4): Nếu chơi Type A mà nốt đáy rơi xuống thấp hơn D3 (nghe bị ù đục), bạn lập tức nhảy lên thế Type B cho vòng II–V–I đó! Ví dụ ở giọng Si giáng trưởng (Bb): dùng Type B cho Cm9 (Bb3-D4-Eb4-G4) -> F13 (A3-D4-Eb4-G4) -> Bbmaj9 (A3-C4-D4-F4); còn ở Mi giáng trưởng (Eb): dùng Type A cho Fm9 (Ab3-C4-Eb4-G4) -> Bb13 (Ab3-C4-D4-G4) -> Ebmaj9 (G3-Bb3-D4-F4)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M14B_L04_S04",
+          "type": "play_chord",
+          "text": "Thử bấm Cm9 Type B trong vùng ngọt của giọng Bb Major: Bb3 - D4 - Eb4 - G4!",
+          "expectedPitchClasses": ["Bb", "D", "Eb", "G"],
+          "hintOnFail": "Từ dưới lên gồm Bb, D, phím đen Eb và G.",
+          "praise": "Rất gọn tay! Đẩy sâu vào phím giúp D-Eb kế nhau bấm cực êm."
+        },
+        {
+          "id": "M14B_L04_S05",
+          "type": "play_chord",
+          "text": "Hạ đúng 1 ngón (Bb xuống A) để biến Cm9 thành F13 Type B: A3 - D4 - Eb4 - G4!",
+          "expectedPitchClasses": ["A", "D", "Eb", "G"],
+          "hintOnFail": "Giữ nguyên D, Eb, G và chỉ hạ Bb xuống A.",
+          "praise": "Chính xác!"
+        },
+        {
+          "id": "M14B_L04_S06",
+          "type": "play_chord",
+          "text": "Và giải tỏa về Bbmaj9 Type B của giọng Si giáng trưởng (Bb): A3 - C4 - D4 - F4!",
+          "expectedPitchClasses": ["A", "C", "D", "F"],
+          "hintOnFail": "Từ dưới lên gồm 4 phím trắng A, C, D và F (hạ Eb-G của F13 xuống D-F và giữ A, thêm C).",
+          "praise": "Âm thanh lấp lánh tuyệt đẹp! Trọn vẹn vòng II–V–I (Cm9 -> F13 -> Bbmaj9) vang rất ấm trong vùng ngọt."
+        },
+        {
+          "id": "M14B_L04_S07",
+          "type": "listen_demo",
+          "text": "Nghe vòng II–V–I chuyển tiếp mượt mà trong giọng Si giáng trưởng (Cm9 -> F13 -> Bbmaj9) ở nhịp Swing 96 BPM nhé.",
+          "sequence": [
+            { "pitch": "Bb3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "D4", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "A3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "D4", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "A3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 4, "hand": "L" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "F4", "beats": 1.5, "finger": 1, "hand": "L" }
+          ],
+          "bpm": 96
+        },
+        {
+          "id": "M14B_L04_S08",
+          "type": "quiz",
+          "question": "Tại sao ta cần linh hoạt chuyển đổi giữa Rootless Voicing Type A và Type B khi đi qua nhiều giọng khác nhau?",
+          "options": [
+            "Để giữ bàn tay trái luôn nằm gọn trong 'vùng ngọt' (khoảng E3–G4) — không bị quá thấp dưới C3 gây ù đục và không quá cao đụng tay phải.",
+            "Vì Type A chỉ dùng được cho phím trắng.",
+            "Để tay trái phải nhảy quãng xa hơn cho đẹp mắt.",
+            "Vì hợp âm trưởng không dùng được Type B."
+          ],
+          "correctIndex": 0,
+          "explanation": "Vùng âm trung E3–G4 là nơi các khoảng quãng 2 và quãng 3 của hợp âm 9, 13 cộng hưởng rõ ràng và ấm áp nhất."
+        },
+        {
+          "id": "M14B_L04_S09",
+          "type": "timer_practice",
+          "text": "Chạy nối vòng II–V–I bằng Rootless Voicings qua ít nhất 6 giọng (C, F, Bb, Eb, G, D) theo Reverse Chunking (tập các giọng nhiều phím đen Bb, Eb trước rồi quay về C).",
+          "minutes": 14,
+          "bpmStart": 76,
+          "bpmTarget": 108,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Sau 10 phút tập hợp âm 4 nốt liên tục, nghỉ 2 phút thả lỏng cổ tay."
+        },
+        {
+          "id": "M14B_L04_S10",
+          "type": "reflect",
+          "prompt": "Trong 6 giọng (C, F, Bb, Eb, G, D), giọng nào có thế bấm Rootless Type A/B mà bàn tay bạn cảm thấy vừa vặn nhất và giọng nào cần luyện thêm?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14B_L05",
+      "week": 10,
+      "title": "Hợp âm Sus/Phrygian & Thay thế Tritone (Mark Levine Ch. 4 & 6)",
+      "goal": "Xếp thế bấm hiện đại cho hợp âm treo Sus (triad trên bậc b7) và ứng dụng Thay thế Tritone (bII7#11) tạo đường bass đi xuống nửa cung.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M14B_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ mở khóa hai thủ thuật hòa âm làm bản đệm Jazz nghe 'đắt giá' tức thì từ Mark Levine Chương 4 & 6: Hợp âm Sus/Phrygian và Thay thế Tritone (Tritone Substitution)!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M14B_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế và độ sạch pedal khi chuyển hợp âm màu dày:",
+          "checks": [
+            "Đẩy tay vào sâu vừa đủ cho các hợp âm có phím đen như Db9#11.",
+            "Cắt gọn pedal ở cuối mỗi hợp âm màu để tránh đục các quãng 2 và #11.",
+            "Vai hạ thấp thoải mái."
+          ],
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M14B_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hai bí mật cực hay: (1) Hợp âm Sus4 (Ch. 4): bỏ hẳn bậc 3 và xếp một hợp âm trưởng trên bậc b7 (ví dụ trên nốt bass G, tay phải/trái xếp hợp âm F trưởng F-A-C hoặc Fmaj7 F-A-C-E -> tạo G9sus4/G11 siêu hiện đại!); (2) Thay thế Tritone (Ch. 6): hợp âm G7 (có Guide tones B–F) và hợp âm Db7 (có Guide tones F–Cb[=B]) DÙNG CHUNG CẶP GUIDE TONES! Vì thế ta có thể thay G7 bằng Db7 để tạo đường bass trượt nửa cung siêu mượt: Dm9 -> Db9#11 -> Cmaj9!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M14B_L05_S04",
+          "type": "play_chord",
+          "text": "Thử thế bấm G9sus4 chuẩn Mark Levine Ch. 4: bấm hợp âm Fa trưởng 7 (F - A - C - E) — khi đi trên nốt gốc G, nó biến ngay thành G9sus4/G13sus4 cực sang!",
+          "expectedPitchClasses": ["F", "A", "C", "E"],
+          "hintOnFail": "Bấm 4 phím trắng F, A, C và E (chú ý không bấm nốt B).",
+          "praise": "Âm thanh thoáng đãng đúng chất Herbie Hancock và Bill Evans!"
+        },
+        {
+          "id": "M14B_L05_S05",
+          "type": "play_chord",
+          "text": "Bây giờ thử hợp âm Thay thế Tritone Db7 (thay cho G7 để về Cmaj9): bấm Db - F - Ab - B (chú ý cặp F và B chính là cặp Guide tones chung với G7!).",
+          "expectedPitchClasses": ["Db", "F", "Ab", "B"],
+          "hintOnFail": "Bấm Db, F, Ab và B (tức Cb trong lý thuyết).",
+          "praise": "Cực kỳ quyến rũ! Hãy nghe sức hút nửa cung của Db7 trượt về Cmaj9."
+        },
+        {
+          "id": "M14B_L05_S06",
+          "type": "listen_demo",
+          "text": "Nghe thang âm Lydian Dominant ứng tác trên hợp âm thay thế Tritone Db7#11 (Db4-Eb4-F4-G4-Ab4-Bb4-B4-Db5) — giữ nguyên nốt #11 là G!",
+          "sequence": [
+            { "pitch": "Db4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Db5", "beats": 1.0, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 80
+        },
+        {
+          "id": "M14B_L05_S07",
+          "type": "play_notes",
+          "text": "Chơi thử 5 nốt màu sắc đặc trưng của thang âm Lydian Dominant trên Db7#11 (Db4-Eb4-F4-G4-Ab4) với ngón 2-3-1-2-3 để tai quen với âm #11 (G4) nhé!",
+          "expected": ["Db4", "Eb4", "F4", "G4", "Ab4"],
+          "hand": "R",
+          "fingers": [2, 3, 1, 2, 3],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Bấm Db4 (2), Eb4 (3), luồn ngón cái sang F4 (1), G4 (2), Ab4 (3).",
+          "praise": "Màu âm #11 vang lên nghe rất hiện đại và thông minh!"
+        },
+        {
+          "id": "M14B_L05_S08",
+          "type": "quiz",
+          "question": "Tại sao theo Mark Levine Chương 6, hợp âm Db7 (bII7) có thể thay thế trực tiếp cho hợp âm G7 (V7) trong vòng Dm7 -> G7 -> Cmaj7?",
+          "options": [
+            "Vì cả hai hợp âm đều không có phím đen.",
+            "Vì G7 (bậc 3 = B, bậc 7 = F) và Db7 (bậc 3 = F, bậc 7 = Cb/B) chia sẻ ĐÚNG CÙNG MỘT CẶP GUIDE TONES (F và B) chỉ đảo vị trí cho nhau, đồng thời tạo đường bass đi xuống nửa cung D -> Db -> C.",
+            "Vì Db7 chứa nốt bậc 3 của hợp âm sus4.",
+            "Vì G7 và Db7 có cùng nốt gốc."
+          ],
+          "correctIndex": 1,
+          "explanation": "Bậc 3 và 7 của G7 là B–F; bậc 3 và 7 của Db7 là F–Cb(=B). Sự trùng khớp tritone này tạo ra bước giải quyết nửa cung cực kỳ mượt mà."
+        },
+        {
+          "id": "M14B_L05_S09",
+          "type": "timer_practice",
+          "text": "Luyện cặp vòng hòa âm hiện đại: (1) G9sus4 (Fmaj7/G) -> G13 -> Cmaj9; và (2) Dm9 -> Db9#11 -> Cmaj9 (HS rồi HT kết hợp tập giai điệu Lydian Dominant tay phải).",
+          "minutes": 14,
+          "bpmStart": 72,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Lưu ý tránh bấm bậc 3 (B) vào trong hợp âm G9sus4."
+        },
+        {
+          "id": "M14B_L05_S10",
+          "type": "reflect",
+          "prompt": "Khi thay G7 bằng Db7#11 để đi bass D -> Db -> C, bạn nghe thấy sự khác biệt về màu sắc và độ mượt so với vòng II–V–I truyền thống thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14B_L06",
+      "week": 14,
+      "title": "Sing-Then-Play Ứng tác Swing & Tổng duyệt Nhánh B GATE_3",
+      "goal": "Ứng tác câu giai điệu Swing có khoảng thở qua phương pháp 'Hát trước rồi đánh lại' trên nền Rootless II–V–I và tổng duyệt tiết mục 32 ô nhịp GATE_3.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M14B_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi tới chặng cuối của Nhánh Hiện đại/Jazz M14B! Hôm nay mình sẽ rèn kỹ năng 'Sing-then-play' (Hát trước rồi đánh lại) để câu Solo ứng tác của bạn luôn có hơi thở tự nhiên, và chạy tổng duyệt bài thi 32 ô nhịp cho GATE_3!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M14B_L06_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế trước khi ứng tác tự do trên khung 32 ô nhịp:",
+          "checks": [
+            "Tay trái giữ nhịp Rootless comping tự động ở phách 1 và phách '2-và' / '4' mà không bị đứng máy khi tay phải đang nghĩ nốt.",
+            "Cổ tay phải xoay nhẹ nhàng (Forearm Rotation) khi lướt câu ứng tác Swing.",
+            "Hít thở đều, luôn chừa khoảng nghỉ 2–4 phách sau mỗi câu ứng tác 2 ô nhịp (nguyên tắc Hỏi – Đáp)."
+          ],
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M14B_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí quyết ứng tác hay mà không chạy nốt lan man: (1) Hát nhẩm một câu ngắn 2 ô nhịp mang nhịp lắc Swing rồi mới đánh lại bằng tay phải (Sing-then-play); (2) Chọn đáp câu vào các nốt màu (Target Notes) là Bậc 3, Bậc 7, hoặc Bậc 9 của hợp âm đang vang (ví dụ trên Cmaj9 đáp vào E, B hoặc D cho cảm giác 'sang' hơn hẳn nốt gốc C!).",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M14B_L06_S04",
+          "type": "listen_demo",
+          "text": "Nghe một câu Solo ứng tác Hỏi–Đáp mẫu trên vòng Dm9 -> G13 -> Cmaj9: kết nối qua nốt bậc 3 F4 -> dẫn sang B4 -> đáp êm vào bậc 9 D5 trên Cmaj9.",
+          "sequence": [
+            { "pitch": "A4", "beats": 0.67, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.33, "finger": 2, "hand": "R" },
+            { "pitch": "F4", "beats": 1.0, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 0.67, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 0.33, "finger": 3, "hand": "R" },
+            { "pitch": "D5", "beats": 2.0, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 96
+        },
+        {
+          "id": "M14B_L06_S05",
+          "type": "play_notes",
+          "text": "Chơi thử câu ứng tác kết nối Target Notes trên tay phải (A4-G4-F4 rồi A4-B4-D5): cảm nhận sự thỏa mãn khi đáp nhẹ vào nốt D5 (bậc 9 của Cmaj9) và giữ nghỉ 2 phách nhé!",
+          "expected": ["A4", "G4", "F4", "A4", "B4", "D5"],
+          "hand": "R",
+          "fingers": [3, 2, 1, 2, 3, 5],
+          "bpm": 92,
+          "tolerance": "strict",
+          "hintOnFail": "Đánh A4-G4-F4 (ngón 3-2-1), nghỉ 1 nhịp ngắn rồi nối A4-B4-D5 (2-3-5) ngân vang trên D5.",
+          "praise": "Rất biết cách 'thở' trong câu Solo! Tiếng đáp vào bậc 9 D5 nghe cực kỳ tinh tế."
+        },
+        {
+          "id": "M14B_L06_S06",
+          "type": "play_chord",
+          "text": "Chốt lại một hợp âm kết Turnaround màu sắc đẹp cho bài chuyển soạn GATE_3: bấm Cmaj9 Rootless (E - G - B - D) thật ấm áp!",
+          "expectedPitchClasses": ["E", "G", "B", "D"],
+          "hintOnFail": "Bấm 4 phím trắng E, G, B và D.",
+          "praise": "Âm thanh kết bài đẹp như một đĩa thu âm Jazz thực thụ!"
+        },
+        {
+          "id": "M14B_L06_S07",
+          "type": "rhythm_tap",
+          "text": "Khóa khung Swing ở 100 BPM (tưởng tượng metronome gõ nhẹ ở phách 2–4 hoặc gõ đều 4 phách) trước khi chạy trọn vẹn bài 32 ô nhịp A–A–B–A.",
+          "pattern": [1, 1, 1, 1, 1, 1, 1, 1],
+          "bpm": 100,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M14B_L06_S08",
+          "type": "quiz",
+          "question": "Tại cổng kiểm duyệt GATE_3 (Nhánh B — Hiện đại/Jazz), phần thi ứng tác & chuyển soạn từ M14B yêu cầu những yếu tố cốt lõi nào?",
+          "options": [
+            "Chỉ cần đánh 1 vòng C - F - G đơn giản không dùng hợp âm 7/9/13.",
+            "Chơi mượt Rootless Voicings Type A/B trên II–V–I đa giọng (>= 6 giọng) và trình diễn 1 bài tự chuyển soạn/ứng tác hoàn chỉnh 3–4 phút có Rootless comping, hợp âm 7/9/11/13, Sus/Tritone và Solo Swing đúng cấu trúc 32 ô nhịp.",
+            "Chơi thật nhanh liên tục không chừa khoảng nghỉ giữa các câu Solo.",
+            "Đọc nguyên văn bản nhạc Cổ điển Mozart thay cho Lead sheet."
+          ],
+          "correctIndex": 1,
+          "explanation": "GATE_3 Nhánh B đánh giá toàn diện khả năng nối Rootless Voicings đa giọng, áp dụng hòa âm Mark Levine Ch. 1–6 và tư duy cấu trúc 32 ô nhịp khi ứng tác Swing."
+        },
+        {
+          "id": "M14B_L06_S09",
+          "type": "timer_practice",
+          "text": "Chạy tổng duyệt trọn vẹn bài tự chuyển soạn & ứng tác 3–4 phút (Intro -> Chủ đề Rootless -> Solo Sing-then-play 32 ô -> Outro) theo Reverse Chunking (chốt Outro & Turnaround I–vi–ii–V trước -> Bridge -> A1–A2).",
+          "minutes": 15,
+          "bpmStart": 84,
+          "bpmTarget": 112,
+          "reminder": "Áp dụng Luật 3x cho đoạn chuyển giọng Bridge. Giữ tay trái comping đều đặn tự động và nhớ chừa khoảng thở 2–4 phách trong Solo."
+        },
+        {
+          "id": "M14B_L06_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu tổng duyệt bài chuyển soạn/ứng tác Jazz 3–4 phút của mình, bạn thấy phần chuyển đổi Rootless giữa các đoạn A và Bridge đã mượt chưa và câu Solo đã có 'khoảng thở' tự nhiên chưa?"
+        }
+      ]
+    }
+  ]
+}

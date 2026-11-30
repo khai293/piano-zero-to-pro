@@ -1,0 +1,143 @@
+{
+  "gate_id": "GATE_3",
+  "stage_id": "STAGE_3",
+  "title": "Cổng kiểm duyệt Giai đoạn 3 (GATE_3 — Grade 6–7 Branching 70/30 Mastery Gate)",
+  "passing_rule": "Học viên BẮT BUỘC hoàn thành ĐỦ phần thi chung (Phân tích Cấu trúc & Chuyển giọng) VÀ vượt qua phần thi trình diễn liên tục 15 phút đúng theo nhánh tự chọn của mình (Nhánh A Cổ điển HOẶC Nhánh B Hiện đại/Jazz) trước khi mở khóa Giai đoạn 4 (M16 — Nâng cao & Nghệ thuật Biểu diễn).",
+  "common_requirement": {
+    "criterion_id": "GATE_3_COMMON",
+    "name": "Phân tích Cấu trúc & Các điểm Chuyển giọng (Áp dụng Hệ thống 4 Kênh M15)",
+    "requirement": "Phân tích bằng lời hoặc trên giấy toàn bộ cấu trúc đoạn (Form: Binary/Ternary/Sonata/Rondo hoặc AABA Jazz) và gọi tên chính xác các điểm chuyển giọng (modulations) của ít nhất 1 tác phẩm dài trong chương trình thi, kèm thị phạm 4 Điểm neo phục hồi (Random Anchor Test).",
+    "quantitative_threshold": "Số tác phẩm phân tích sâu: >= 1 tác phẩm dài | Gọi đúng 100% giọng gốc, các giọng chuyển và ranh giới đoạn | Bắt đầu chơi được ngay từ >= 4 Điểm neo ngẫu nhiên trong <= 2 giây/điểm."
+  },
+  "branch_a_classical": {
+    "branch_id": "BRANCH_A",
+    "branch_name": "Nhánh A: Cổ điển (Classical Branch — 30% tự chọn + 70% Lõi chung)",
+    "criteria": [
+      {
+        "criterion_id": "GATE_3_A1",
+        "name": "Trình diễn Liên tục 15 Phút — 3 Tác phẩm 3 Thời kỳ",
+        "requirement": "Trình diễn liên tục 15 phút (hoặc trọn vẹn 3 tác phẩm tiêu chuẩn trong 1 buổi chạy liền mạch không nhìn bản nhạc) thuộc đủ 3 thời kỳ: (1) Baroque: 1 bản J.S. Bach Three-Part Sinfonia (No. 1, 6 hoặc 11); (2) Cổ điển: Mozart Sonata K. 545 hoặc K. 331; (3) Lãng mạn: Chopin Nocturne Op. 9 No. 2, Waltz B. 150 hoặc Prelude Op. 28 No. 4/6/15.",
+        "quantitative_threshold": "Thời lượng liên tục: ~15 phút | Số lượng: 3 tác phẩm đủ 3 thời kỳ (Baroque – Cổ điển – Lãng mạn) | Sai sót tối đa: <= 2 lỗi nhỏ/tác phẩm, 0 lần dừng gãy cấu trúc | Tách rõ 3 bè (Bach), trong sáng jeu perlé (Mozart), tách tầng Voicing & Half-pedaling sạch (Chopin)."
+      },
+      {
+        "criterion_id": "GATE_3_A2",
+        "name": "Kiểm chứng Kỹ thuật M12–M13 & Video Tư thế",
+        "requirement": "Chạy mượt 1 bài Czerny Op. 299 đạt tốc độ (108–120 BPM) với nốt hoa mỹ thanh thoát, thực hiện được đa tiết tấu 3:2 và 4:3, và quay video góc ngang xác nhận không gồng vai/cổ tay suốt chương trình 15 phút.",
+        "quantitative_threshold": "Polyrhythm 3:2 & 4:3 đều nhịp ở 68–80 BPM | Video không có dấu hiệu đau mỏi hay khóa cứng cổ tay."
+      }
+    ],
+    "self_check_rubric": [
+      {
+        "check_item": "[Nhánh A - 1] Trình diễn liền mạch 3 tác phẩm Baroque (Bach Sinfonia) – Cổ điển (Mozart K. 545/K. 331) – Lãng mạn (Chopin) từ trí nhớ trong ~15 phút không vỡ cấu trúc.",
+        "pass_condition": "PASS nếu mỗi tác phẩm đạt <= 2 lỗi nhỏ, giữ vững tốc độ và không dừng lại đánh lại từ đầu.",
+        "remediation_if_fail": "Quay lại M15 thiết lập lại Điểm neo phục hồi ở những chỗ hay vấp và thực hành chạy chậm 50% tốc độ."
+      },
+      {
+        "check_item": "[Nhánh A - 2] Tách rõ 3 bè trong Bach Three-Part Sinfonia (đặc biệt bè Alto giữa) và thực hiện chuẩn đa tiết tấu 3:2 / 4:3.",
+        "pass_condition": "PASS nếu hát được bè Alto trong khi chơi 2 bè còn lại và gõ/đàn mượt cả 3:2 và 4:3.",
+        "remediation_if_fail": "Quay lại M13 tập cặp bè (S+B, A+B) và lặp lại 4 bước đếm lưới LCM cho 3:2 và 4:3."
+      },
+      {
+        "check_item": "[Nhánh A - 3] Thể hiện rõ Voicing cùng bàn tay và Half-pedaling / Flutter pedaling sạch sẽ trong tác phẩm Chopin.",
+        "pass_condition": "PASS nếu bản thu âm cho thấy giai điệu hát nổi rõ trên nền đệm cùng tay và 0 chỗ nhòe pedal đục.",
+        "remediation_if_fail": "Quay lại M14A tập phân bổ Arm Weight lệch trục cho ngón hát và luyện Half-pedaling trên từng cặp hợp âm."
+      },
+      {
+        "check_item": "[Nhánh A - 4] Hoàn thành phân tích bằng lời/giấy toàn bộ cấu trúc và các điểm chuyển giọng của tác phẩm dài (Mozart/Chopin).",
+        "pass_condition": "PASS nếu chỉ ra chính xác Trình bày – Phát triển – Tái hiện (hoặc A-B-A) và gọi đúng tên mọi giọng chuyển.",
+        "remediation_if_fail": "Quay lại M15 lập lại sơ đồ phân tích hòa âm bằng chữ số La Mã và ký hiệu chuyển giọng."
+      }
+    ]
+  },
+  "branch_b_modern_jazz": {
+    "branch_id": "BRANCH_B",
+    "branch_name": "Nhánh B: Hiện đại/Jazz (Modern/Jazz Branch — 30% tự chọn + 70% Lõi chung)",
+    "criteria": [
+      {
+        "criterion_id": "GATE_3_B1",
+        "name": "Trình diễn Liên tục 15 Phút — 2 Tác phẩm Chuẩn + 1 Bài Tự chuyển soạn/Ứng tác",
+        "requirement": "Trình diễn liên tục 15 phút gồm: (1) 2 tác phẩm chuẩn (ví dụ: 1 bản J.S. Bach Three-Part Sinfonia từ lõi chung M13 + 1 bài luyện kỹ thuật/tác phẩm chuẩn từ Cramer-Bülow/Czerny Op. 299 hoặc bản Jazz tiêu chuẩn viết sẵn); VÀ (2) 1 bài Tự chuyển soạn/Ứng tác hoàn chỉnh dùng Bill Evans-style Rootless Voicings trên vòng II–V–I với nhịp Swing.",
+        "quantitative_threshold": "Thời lượng liên tục: ~15 phút | Số lượng: 2 tác phẩm chuẩn + 1 bài tự chuyển soạn/ứng tác hoàn chỉnh | Sai sót tối đa: <= 2 lỗi cấu trúc/nhịp | Bài tự chuyển soạn phải sử dụng hợp âm 7/9/11/13, Rootless Voicings Type A/B, Sus/Tritone Substitution và tối thiểu 1 lượt Solo ứng tác Swing đúng vòng II–V–I."
+      },
+      {
+        "criterion_id": "GATE_3_B2",
+        "name": "Kiểm chứng Kỹ thuật M12–M13, Đa giọng II–V–I & Video Tư thế",
+        "requirement": "Thực hiện trôi chảy Rootless Voicings vòng II–V–I ở tối thiểu 6 giọng (C, F, Bb, Eb, G, D) ở 96–112 BPM nhịp Swing, làm chủ đa tiết tấu 3:2 / 4:3 từ M13 và quay video góc ngang xác nhận thả lỏng suốt 15 phút.",
+        "quantitative_threshold": "Rootless II–V–I >= 6 giọng ở 96–112 BPM | Polyrhythm 3:2 & 4:3 ở 68–80 BPM | Không vượt quãng 8 gây căng tay trái khi xếp voicing."
+      }
+    ],
+    "self_check_rubric": [
+      {
+        "check_item": "[Nhánh B - 1] Trình diễn liền mạch 2 tác phẩm chuẩn (bao gồm Bach Three-Part Sinfonia lõi M13) + 1 bài tự chuyển soạn/ứng tác hoàn chỉnh trong ~15 phút.",
+        "pass_condition": "PASS nếu giữ vững nhịp Swing (phách 2 & 4) trong bài tự chuyển soạn, tách 3 bè Bach rõ ràng và không vỡ cấu trúc.",
+        "remediation_if_fail": "Quay lại M15 neo lại cấu trúc 32 ô nhịp AABA và Turnaround của bài ứng tác."
+      },
+      {
+        "check_item": "[Nhánh B - 2] Sử dụng nhuần nhuyễn Bill Evans-style Rootless Voicings (Type A và Type B), hợp âm 7/9/11/13 và Tritone Substitution trên vòng II–V–I đa giọng.",
+        "pass_condition": "PASS nếu tay trái giữ comping mượt trong vùng E3–G4, chuyển tiếp voice leading <= 2 phím và không bị đục pedal.",
+        "remediation_if_fail": "Quay lại M14B luyện lại chuỗi Type A <-> Type B qua 6 giọng ở 84 BPM."
+      },
+      {
+        "check_item": "[Nhánh B - 3] Thực hiện được phần Solo ứng tác có hơi thở câu nhạc (Hỏi–Đáp) và đúng âm giai Modes (Dorian/Mixolydian/Lydian Dominant) trên II–V–I.",
+        "pass_condition": "PASS nếu các câu Solo bám sát Target Notes (bậc 3, 7, 9) khi hợp âm đổi và giữ được cảm nhịp Swing.",
+        "remediation_if_fail": "Quay lại M14B thực hành bài tập Sing-then-play (hát trước rồi đánh lại) trên nền comping tay trái tự động."
+      },
+      {
+        "check_item": "[Nhánh B - 4] Hoàn thành phân tích bằng lời/giấy cấu trúc đoạn, hòa âm II–V–I và các điểm chuyển giọng của ít nhất 1 tác phẩm dài trong chương trình thi.",
+        "pass_condition": "PASS nếu gọi đúng toàn bộ các vòng II–V–I, điểm chuyển giọng, hợp âm thay thế Tritone hoặc cấu trúc Bach Sinfonia.",
+        "remediation_if_fail": "Quay lại M15 lập bảng phân tích công năng hòa âm và 4 Điểm neo phục hồi."
+      }
+    ]
+  },
+  "practice_readiness": {
+    "gate_id": "GATE_3",
+    "pass_criteria_by_branch": {
+      "branch_a_classical": {
+        "branch_name": "Nhánh A: Cổ điển (30% tự chọn + 70% Lõi)",
+        "performance_requirement": "Trình diễn liên tục 15 phút hoàn chỉnh 3 tác phẩm thuộc 3 thời kỳ: (1) Baroque (Bach Three-Part Sinfonia No. 1, 6 hoặc 11 từ M13), (2) Cổ điển (Mozart Sonata K. 545 hoặc K. 331 từ M14A), và (3) Lãng mạn (Chopin Nocturne Op. 9 No. 2, Waltz B. 150 hoặc Preludes Op. 28 No. 4, 6, 15 từ M14A) với <= 2 lỗi nhỏ, thuộc lòng 4 kênh và sử dụng thuần thục Voicing + Nửa Pedal.",
+        "analysis_requirement": "Phân tích bằng lời hoặc giấy toàn bộ cấu trúc đoạn (Hình thức 3 phần/Sonata/Rondo) và các điểm chuyển giọng của ít nhất 1 tác phẩm dài trong chương trình thi."
+      },
+      "branch_b_modern_jazz": {
+        "branch_name": "Nhánh B: Hiện đại / Jazz (30% tự chọn + 70% Lõi)",
+        "performance_requirement": "Trình diễn liên tục 15 phút hoàn chỉnh: (1) 2 tác phẩm chuẩn (ví dụ Bach Three-Part Sinfonia từ M13 và Czerny Op. 299 hoặc tác phẩm chuẩn từ M12/M13) + (2) 1 bài tự chuyển soạn/ứng tác hoàn chỉnh trên vòng II-V-I với Rootless Voicings kiểu Bill Evans, hợp âm 7/9/11/13 và cảm nhịp Swing vững vàng.",
+        "analysis_requirement": "Phân tích bằng lời hoặc giấy toàn bộ cấu trúc đoạn (Intro/Head/Solo/Ending), công năng hòa âm mở rộng và các điểm chuyển giọng II-V-I của ít nhất 1 tác phẩm dài trong chương trình thi."
+      }
+    },
+    "spaced_repetition_vault_rules": {
+      "sequence": "Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30",
+      "promote_rule": "Đánh trọn vẹn 1 lần từ đầu đến cuối với <= 1 lỗi nhỏ -> chuyển sang mốc kế tiếp.",
+      "reset_rule": "Vấp nhịp hoặc quên bài tại >= 2 vị trí -> lập tức quay lại Ngày 1 và chỉ tập lại đúng cụm bị vấp bằng Reverse Chunking, HS và Điểm neo phục hồi."
+    }
+  },
+  "anti_injury_posture_checklist_30s": {
+    "duration_seconds": 30,
+    "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp tập tốc độ Czerny Op. 299, hoa mỹ hoặc đa tiết tấu.",
+    "items": [
+      {
+        "body_part": "Vai (Shoulders)",
+        "check": "Thả lỏng hoàn toàn hai vai; không nhún vai khi đánh các chuỗi trill, hợp âm rải nhanh của Czerny Op. 299 hoặc khi dồn trọng lượng vào một ngón để tách giọng (Voicing)."
+      },
+      {
+        "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+        "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) giải phóng áp lực cho các nốt hoa mỹ (trill/mordent) và dẫn chuyển động gộp cụm xung lực (Impulse Grouping)."
+      },
+      {
+        "body_part": "Cổ tay (Wrists)",
+        "check": "Cổ tay đàn hồi theo vòng thở tự nhiên của mỗi cụm 4-8 nốt; tuyệt đối không khóa cứng cổ tay khi đánh trill dài hoặc bấm rootless voicings 4 nốt."
+      },
+      {
+        "body_part": "Ngón tay (Curved Fingers)",
+        "check": "Đầu ngón chắc chắn nhưng phần khớp gốc bàn tay mềm dẻo; các ngón đệm trong Voicing thả lỏng hơn ngón giai điệu thay vì co quắp."
+      },
+      {
+        "body_part": "Cảnh báo Quá tải Tốc độ (Velocity Rest Rule)",
+        "check": "Nghỉ 2 phút sau mỗi 10 phút tập Czerny Op. 299, hoa mỹ hoặc Cramer-Bülow; dừng tập ngay lập tức nếu xuất hiện nóng rát, đau nhói hoặc tê bì cẳng tay."
+      }
+    ]
+  },
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí cho Cổng kiểm duyệt Giai đoạn 3 (GATE_3 — tách riêng Nhánh A Cổ điển và Nhánh B Hiện đại/Jazz)."
+  }
+}

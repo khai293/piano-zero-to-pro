@@ -1,0 +1,647 @@
+{
+  "module_id": "M14A",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với Nhánh Cổ điển M14A (30% tự chọn — Grade 6–7)! Cùng mình bước vào sự tinh khiết của Mozart Sonata K. 545 / K. 331 và nghệ thuật Tách tầng âm thanh (Voicing) + Nửa pedal (Half-pedaling) qua các kiệt tác Chopin (Waltz B. 150, Preludes Op. 28 No. 4, 6, 15, Nocturne Op. 9 No. 2).",
+  "estimated_minutes": 180,
+  "lessons": [
+    {
+      "lesson_id": "M14A_L01",
+      "week": 1,
+      "title": "Tinh khiết Cổ điển & Ngã rẽ Fa trưởng — Mozart Sonata K. 545 (Ch. 1)",
+      "goal": "Chơi trong sáng câu hát mở đầu & chuỗi thang âm Mozart K. 545 Chương 1 và nắm vững điểm Tái hiện độc đáo ở giọng Fa trưởng (ô 42).",
+      "illustration": "arm-weight",
+      "steps": [
+        {
+          "id": "M14A_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Mở đầu Nhánh Cổ điển M14A, mình cùng bạn chạm tay vào một trong những bản Sonata nổi tiếng nhất mọi thời đại: Mozart Piano Sonata in C Major K. 545 Chương 1 (73 ô nhịp, 4/4). Hãy giữ tiếng đàn trong suốt như pha lê!",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M14A_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế để chơi Mozart K. 545 nhẹ nhàng và thanh thoát:",
+          "checks": [
+            "Cổ tay luôn mềm mại nhún thở ở cuối mỗi vòng cung câu luyến (slur), không đánh cứng như máy.",
+            "Tay trái Alberti bass xoay cẳng tay (Forearm Rotation) cực nhẹ ở mức âm lượng p/pp.",
+            "Chân phải không giữ pedal dài qua các chuỗi thang âm đi liền bậc."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M14A_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí mật cấu trúc cực thú vị của Mozart K. 545 Chương 1: Phần Trình bày (ô 1–28) đi từ Đô trưởng (I) sang Sol trưởng (V). Nhưng khi vào Tái hiện (ô 42), Mozart KHÔNG về Đô trưởng ngay mà bắt đầu Chủ đề 1 ở giọng Hạ át Fa trưởng (IV — có Bb) trước khi lái cầu nối đưa Chủ đề 2 về Đô trưởng ở ô 58!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M14A_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe câu mở đầu hát như giọng opera ở ô 1–2 của Mozart K. 545: C5 (2 phách) - E5 - G5 | B4 (1.5 phách) - C5 - D5 - C5.",
+          "sequence": [
+            { "pitch": "C5", "beats": 2.0, "finger": 1, "hand": "R" },
+            { "pitch": "E5", "beats": 1.0, "finger": 3, "hand": "R" },
+            { "pitch": "G5", "beats": 1.0, "finger": 5, "hand": "R" },
+            { "pitch": "B4", "beats": 1.5, "finger": 2, "hand": "R" },
+            { "pitch": "C5", "beats": 0.25, "finger": 3, "hand": "R" },
+            { "pitch": "D5", "beats": 0.25, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 1.0, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 108
+        },
+        {
+          "id": "M14A_L01_S05",
+          "type": "show_staff",
+          "text": "Quan sát 2 ô nhịp mở đầu này trên khóa Sol: chú ý nốt C5 đầu tiên thả Arm Weight ấm áp rồi nâng nhẹ thanh lịch khi bước lên E5–G5.",
+          "clef": "treble",
+          "timeSignature": "4/4",
+          "notes": [
+            { "pitch": "C5", "duration": "h", "finger": 1 },
+            { "pitch": "E5", "duration": "q", "finger": 3 },
+            { "pitch": "G5", "duration": "q", "finger": 5 },
+            { "pitch": "B4", "duration": "q", "finger": 2 },
+            { "pitch": "C5", "duration": "e", "finger": 3 },
+            { "pitch": "D5", "duration": "e", "finger": 4 },
+            { "pitch": "C5", "duration": "q", "finger": 3 }
+          ]
+        },
+        {
+          "id": "M14A_L01_S06",
+          "type": "play_notes",
+          "text": "Chơi 2 ô nhịp mở đầu của Mozart K. 545 bằng tay phải thật hát và duyên dáng nhé (C5 - E5 - G5 | B4 - C5 - D5 - C5)!",
+          "expected": ["C5", "E5", "G5", "B4", "C5", "D5", "C5"],
+          "hand": "R",
+          "fingers": [1, 3, 5, 2, 3, 4, 3],
+          "bpm": 96,
+          "tolerance": "strict",
+          "hintOnFail": "Bắt đầu ngón 1 ở C5, lên E5 (3), G5 (5), rồi hạ nhẹ xuống B4 (2) lướt C5-D5-C5.",
+          "praise": "Rất tinh tế! Âm thanh vang sáng đúng phong cách thanh lịch của Mozart."
+        },
+        {
+          "id": "M14A_L01_S07",
+          "type": "play_notes",
+          "text": "Bây giờ thử ngay phần mở đầu Tái hiện ở giọng Fa trưởng (ô 42–43): F4 - A4 - C5 | E4 - F4 - G4 - F4 — nhớ giữ tay mềm và lắng nghe sự ấm áp của giọng Fa trưởng nhé!",
+          "expected": ["F4", "A4", "C5", "E4", "F4", "G4", "F4"],
+          "hand": "R",
+          "fingers": [1, 3, 5, 2, 3, 4, 3],
+          "bpm": 96,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1 ở F4 (thấp hơn C5 ban nãy), lên A4-C5 rồi E4-F4-G4-F4.",
+          "praise": "Chuẩn xác! Bạn đã ghi dấu ấn cột mốc Fa trưởng của phần Tái hiện vào tai rồi."
+        },
+        {
+          "id": "M14A_L01_S08",
+          "type": "quiz",
+          "question": "Tại sao khi tập Mozart K. 545 Chương 1 theo Reverse Chunking, ta phải tập phần Tái hiện (ô 42–73) đầu tiên và đánh dấu rõ chữ 'FA TRƯỞNG -> VỀ ĐÔ'?",
+          "options": [
+            "Vì phần Tái hiện dễ hơn phần Trình bày.",
+            "Để tránh trí nhớ tay bị trượt nhầm từ cầu nối ô 46–57 sang giọng Sol trưởng của phần Trình bày, và để chắc chắn điểm vào Fa trưởng ở ô 42.",
+            "Vì phần Phát triển không có nốt nào khó.",
+            "Để đánh nhanh hơn 150 BPM."
+          ],
+          "correctIndex": 1,
+          "explanation": "Phần Tái hiện mở đầu ở Fa trưởng rồi bẻ lái về Đô trưởng ở ô 58 — tập đoạn này trước giúp não ghi nhớ chắc lộ trình chuyển hướng."
+        },
+        {
+          "id": "M14A_L01_S09",
+          "type": "timer_practice",
+          "text": "Tập phần Tái hiện (ô 42–73) của Mozart K. 545 Chương 1 (HS trước HT): đặc biệt tập biến tấu tiết tấu cho chuỗi chạy thang âm ô 46–57 để đều như ngọc.",
+          "minutes": 14,
+          "bpmStart": 80,
+          "bpmTarget": 124,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) và Impulse Grouping cho chuỗi thang âm. Giữ tay trái Alberti bass thật nhẹ (p)."
+        },
+        {
+          "id": "M14A_L01_S10",
+          "type": "reflect",
+          "prompt": "Khi đánh chuỗi thang âm ở phần Tái hiện của Mozart K. 545, biến tấu tiết tấu và giữ Alberti bass nhẹ đã giúp độ trong trẻo tăng lên ra sao?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14A_L02",
+      "week": 3,
+      "title": "Phát triển Tay trái & Trình bày Trọn vẹn — Mozart K. 545",
+      "goal": "Làm chủ các chuỗi chạy nhanh của tay trái ở phần Phát triển (ô 29–41) và ghép hoàn chỉnh Mozart K. 545 Chương 1 đạt 120–132 BPM.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M14A_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần này mình xử lý 'điểm nóng' nhất của Mozart K. 545 Chương 1: phần Phát triển (ô 29–41) — nơi tay trái bất ngờ rời khỏi vai trò đệm Alberti bass êm dịu để chạy những chuỗi 16th-note đối đáp đầy kịch tính!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M14A_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế trước khi cho tay trái chạy chuỗi thang âm tốc độ Allegro:",
+          "checks": [
+            "Vai trái hạ thấp, cẳng tay trái trượt ngang tự do qua các giọng Sol thứ, Rê thứ, La thứ.",
+            "Áp dụng Impulse Grouping riêng cho tay trái ở ô 33–38 (5 lượt HS trước khi ghép).",
+            "Nghỉ 2 phút nếu tập tốc độ liên tục quá 10 phút."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M14A_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong phần Phát triển (ô 29–41), Mozart luân phiên tung hứng mô-típ từ tay phải sang tay trái qua vòng hòa âm Sol thứ -> Rê thứ -> La thứ -> Đô trưởng. Nếu tay trái chưa tập riêng HS đủ kỹ bằng Impulse Grouping, tay trái sẽ khựng lại ngay!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M14A_L02_S04",
+          "type": "play_chord",
+          "text": "Chạm vào màu sắc kịch tính của đoạn chuyển giọng Phát triển: bấm hợp âm Sol thứ (Gm: G - Bb - D).",
+          "expectedPitchClasses": ["G", "Bb", "D"],
+          "hintOnFail": "Hợp âm Sol thứ gồm G, phím đen Bb và D.",
+          "praise": "Rất gọn!"
+        },
+        {
+          "id": "M14A_L02_S05",
+          "type": "listen_demo",
+          "text": "Nghe mẫu chuỗi chạy tay trái đi xuống rồi đi lên trong âm giai Rê thứ (A3-G3-F3-E3-D3-E3-F3-G3) mượt mà bằng Forearm Rotation nhé.",
+          "sequence": [
+            { "pitch": "A3", "beats": 0.25, "finger": 1, "hand": "L" },
+            { "pitch": "G3", "beats": 0.25, "finger": 2, "hand": "L" },
+            { "pitch": "F3", "beats": 0.25, "finger": 3, "hand": "L" },
+            { "pitch": "E3", "beats": 0.25, "finger": 4, "hand": "L" },
+            { "pitch": "D3", "beats": 0.25, "finger": 5, "hand": "L" },
+            { "pitch": "E3", "beats": 0.25, "finger": 4, "hand": "L" },
+            { "pitch": "F3", "beats": 0.25, "finger": 3, "hand": "L" },
+            { "pitch": "G3", "beats": 0.75, "finger": 2, "hand": "L" }
+          ],
+          "bpm": 96
+        },
+        {
+          "id": "M14A_L02_S06",
+          "type": "play_notes",
+          "text": "Tập riêng tay trái HS chuỗi 8 nốt A3-G3-F3-E3-D3-E3-F3-G3 thật tròn đều, không gõ nặng ngón út D3 nhé!",
+          "expected": ["A3", "G3", "F3", "E3", "D3", "E3", "F3", "G3"],
+          "hand": "L",
+          "fingers": [1, 2, 3, 4, 5, 4, 3, 2],
+          "bpm": 88,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1-2-3-4-5 gọn trên A3-D3 và xoay nhẹ cẳng tay trái qua lại.",
+          "praise": "Tay trái chạy rất sáng rõ và đều đặn!"
+        },
+        {
+          "id": "M14A_L02_S07",
+          "type": "rhythm_tap",
+          "text": "Vỗ nhịp 4/4 chắc chắn ở tốc độ mục tiêu Allegro 120 BPM để chuẩn bị ghép nối toàn bộ 73 ô nhịp của K. 545 Chương 1.",
+          "pattern": [1, 1, 1, 1, 1, 1, 1, 1],
+          "bpm": 120,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M14A_L02_S08",
+          "type": "quiz",
+          "question": "Khi tập nối cụm chuỗi thang âm dài ở ô 5–10 (Trình bày) của Mozart K. 545, làm thế nào để tay trái Alberti bass không vô thức gõ to ồn ào theo tốc độ tay phải?",
+          "options": [
+            "Tập biến tấu tiết tấu riêng tay phải, còn tay trái tập 'chạm ma' (chạm hờ sát phím ở mức p) bằng Forearm Rotation.",
+            "Đạp pedal giữ suốt 6 ô nhịp thang âm.",
+            "Bỏ bớt một nửa số nốt Alberti bass.",
+            "Chơi cả hai tay ở mức ff."
+          ],
+          "correctIndex": 0,
+          "explanation": "Giữ tay trái chạm sát mặt phím với biên độ xoay cẳng tay nhỏ (p) giúp giai điệu và thang âm tay phải luôn trong sáng."
+        },
+        {
+          "id": "M14A_L02_S09",
+          "type": "timer_practice",
+          "text": "Hoàn thiện phần Phát triển (ô 29–41) -> Trình bày (ô 1–28) -> ghép trọn bộ 73 ô nhịp của Mozart K. 545 Chương 1 đạt 120–132 BPM.",
+          "minutes": 15,
+          "bpmStart": 84,
+          "bpmTarget": 128,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau mỗi 10 phút luyện tốc độ. Thu âm 1 lượt kiểm tra độ đều thang âm."
+        },
+        {
+          "id": "M14A_L02_S10",
+          "type": "reflect",
+          "prompt": "Sau khi ghép trọn vẹn 73 ô nhịp K. 545, bạn thấy phần chuyển đổi vai trò của tay trái ở đoạn Phát triển (ô 29–41) đã mượt mà ngang bằng tay phải chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14A_L03",
+      "week": 5,
+      "title": "Tách tầng Voicing Trong Cùng Một Bàn Tay — Chopin Op. 28 No. 4, 6 & Waltz B. 150",
+      "goal": "Điều khiển Arm Weight lệch trục để làm nổi bật 1 nốt giai điệu trong hợp âm cùng bàn tay (Ghosting & Voicing) cho Chopin Preludes & Waltz.",
+      "illustration": "romantic-expression",
+      "steps": [
+        {
+          "id": "M14A_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Từ ánh sáng Cổ điển của Mozart, hôm nay mình bước sang chiều sâu tâm hồn Lãng mạn của Chopin qua Prelude Op. 28 No. 4 (Mi thứ), Prelude No. 6 (Si thứ) và Waltz in A Minor B. 150! Kỹ năng trung tâm hôm nay là Voicing — 'vẽ tranh 3 chiều bằng một bàn tay'!",
+          "illustration": "romantic-expression"
+        },
+        {
+          "id": "M14A_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế tách tầng âm thanh (Voicing) đúng cơ học Arm Weight:",
+          "checks": [
+            "Tuyệt đối KHÔNG nhún vai lên để lấy sức khi nhấn nổi ngón 5 hát giai điệu.",
+            "Đầu ngón hát giữ cong chắc chắn để đón Trọng lượng cánh tay, trong khi các ngón đệm thả lỏng hơn và chạm phím nông/êm hơn.",
+            "Cổ tay mềm dẻo thở theo từng bước chuyển màu hòa âm."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M14A_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí quyết Voicing trong cùng 1 bàn tay: Khi bấm hợp âm 3 nốt bằng tay phải (ví dụ E4-G4-B4 hay C4-E4-G4), ta tập bài 'Ma & Ngôi sao' (Ghosting): ngón 5 đón 100% Arm Weight đi xuống đáy phím thật nhanh để hát vang (mf), còn ngón 1–2 chạm hờ nhẹ đến mức gần như không kêu (pp)! Trong Prelude No. 6 (Si thứ), vai trò đảo ngược: tay trái giữ giai điệu cello nổi bật còn tay phải đệm nhẹ phía trên!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M14A_L03_S04",
+          "type": "play_chord",
+          "text": "Thực hành Ghosting trên hợp âm Mi thứ (Em: E - G - B): bấm cùng lúc 3 nốt nhưng dồn trọng lượng về ngón 5 (nốt B trên cùng) để nghe B vang rõ nhất nhé!",
+          "expectedPitchClasses": ["E", "G", "B"],
+          "hintOnFail": "Bấm E, G, B cùng lúc với độ chắc đầu ngón ở nốt B trên đỉnh.",
+          "praise": "Rất đẹp! Bạn vừa nghe thấy nốt đỉnh B ngân vang hẳn lên trên nền E-G."
+        },
+        {
+          "id": "M14A_L03_S05",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi hợp âm đi xuống nửa cung (Chromaticism) đầy ám ảnh của tay trái trong Chopin Prelude Op. 28 No. 4 (E3-G3-B3 -> E3-F#3-A3 -> D#3-F3-A3 -> D3-F3-A3).",
+          "sequence": [
+            { "pitch": "G3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "B3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "E4", "beats": 1.0, "finger": 1, "hand": "L" },
+            { "pitch": "F#3", "beats": 0.5, "finger": 4, "hand": "L" },
+            { "pitch": "A3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "E4", "beats": 1.0, "finger": 1, "hand": "L" },
+            { "pitch": "F3", "beats": 0.5, "finger": 4, "hand": "L" },
+            { "pitch": "A3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "D#4", "beats": 1.0, "finger": 1, "hand": "L" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M14A_L03_S06",
+          "type": "play_notes",
+          "text": "Thử chơi đường giai điệu cello trầm buồn của tay trái trong giọng Si thứ (như phong cách Prelude Op. 28 No. 6): B2-D3-F#3-B3-A3-G3-F#3 bằng Arm Weight hát ấm áp nhé!",
+          "expected": ["B2", "D3", "F#3", "B3", "A3", "G3", "F#3"],
+          "hand": "L",
+          "fingers": [5, 4, 2, 1, 2, 3, 4],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ hai phím đen F#3 và thế tay ấm sâu ở B2-D3-F#3-B3 rồi bước xuống A3-G3-F#3.",
+          "praise": "Tiếng đàn trầm ấm hệt như một cây đàn Cello!"
+        },
+        {
+          "id": "M14A_L03_S07",
+          "type": "rhythm_tap",
+          "text": "Vỗ thử khung nhịp 3/4 uyển chuyển của Chopin Waltz in A Minor B. 150 ở 88 BPM: phách 1 trầm ấm nhẹ nhàng, phách 2–3 lướt bay bổng (không gõ nặng 'bùm-CHÁT-CHÁT'!).",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 88,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M14A_L03_S08",
+          "type": "quiz",
+          "question": "Làm sao để ngón 5 tay phải hát một nốt giai điệu vang rõ (mf) trong khi ngón 1 và 2 CÙNG BÀN TAY ĐÓ bấm các nốt đệm thật nhỏ (pp) rơi xuống cùng lúc?",
+          "options": [
+            "Đánh ngón 5 trước hẳn 1 phách rồi mới đánh ngón 1–2.",
+            "Gồng cứng cả cổ tay và nhún vai phải lên.",
+            "Giữ đầu ngón 5 cong vững chắc đón Arm Weight chìm phím nhanh hơn, trong khi ngón 1–2 thả mềm hơn và chạm phím nông/chậm hơn một chút.",
+            "Đạp pedal trái suốt từ đầu đến cuối."
+          ],
+          "correctIndex": 2,
+          "explanation": "Tốc độ búa gõ vào dây quyết định âm lượng: đầu ngón 5 chắc chắn chìm phím nhanh đón trọng lượng cánh tay sẽ hát vang, còn các ngón đệm mềm hơn sẽ kêu êm."
+        },
+        {
+          "id": "M14A_L03_S09",
+          "type": "timer_practice",
+          "text": "Thực hành Voicing cho Chopin Prelude Op. 28 No. 4 (hoặc No. 6) và Chopin Waltz in A Minor B. 150 (chú ý chùm arpeggio lướt nhanh ô 21–22 dùng Forearm Rotation, chia cụm Reverse Chunking HS trước HT).",
+          "minutes": 15,
+          "bpmStart": 60,
+          "bpmTarget": 88,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Dùng syncopated pedaling đổi thật sạch mỗi bước hạ bán cung ở Prelude No. 4."
+        },
+        {
+          "id": "M14A_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi áp dụng bài tập 'Ma & Ngôi sao' (Ghosting) lên hợp âm tay phải hoặc giai điệu tay trái của Chopin, bạn nghe thấy sự tách lớp giữa giai điệu và nền đệm rõ rệt thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14A_L04",
+      "week": 8,
+      "title": "Nửa Pedal (Half-Pedaling) & Nốt Lặp — Prelude Op. 28 No. 15 'Raindrop'",
+      "goal": "Làm chủ thao tác Nửa pedal (giữ âm bass trầm nhưng lọc sạch âm cao bị nhòe) và đánh nốt lặp Ab/G# đều êm không mỏi cổ tay.",
+      "illustration": "pedal-foot",
+      "steps": [
+        {
+          "id": "M14A_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay chúng ta khám phá kỹ thuật chân cực kỳ tinh tế của nhạc Lãng mạn: Nửa Pedal (Half-pedaling) qua kiệt tác Chopin Prelude Op. 28 No. 15 'Raindrop' (89 ô nhịp — chuyển đẳng âm từ Db Major 5 dấu giáng sang C# Minor 4 dấu thăng)!",
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M14A_L04_S02",
+          "type": "posture_check",
+          "text": "Cảnh báo an toàn bắt buộc cho bài lặp 1 nốt 89 ô nhịp liên tục:",
+          "checks": [
+            "Tuyệt đối KHÔNG gõ nốt lặp 'giọt mưa' Ab/G# bằng một ngón cứng đơ; luôn dùng Forearm Rotation vi mô và giữ ngón sát mặt phím.",
+            "Gót chân phải tì vững trên sàn để ức bàn chân nhấc thả chính xác từng milimet hành trình pedal.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập đoạn cao trào C# minor."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M14A_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Cơ chế vật lý của Nửa Pedal (Half-pedaling): Dây đàn trầm (Bass) rất dày và nặng nên có quán tính rung lớn, còn dây cao mảnh nhẹ hơn. Khi bạn chỉ nhấc bàn chân lên 1/2 đến 2/3 hành trình rồi đạp xuống lại ngay, miếng nỉ (damper) chỉ kịp triệt tiêu bớt âm cao bị nhòe mà vẫn giữ lại hơi ấm âm Bass trầm ngân vang!",
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M14A_L04_S04",
+          "type": "play_chord",
+          "text": "Làm quen với màu âm 5 dấu giáng của Db Major (Bb, Eb, Ab, Db, Gb): hãy bấm hợp âm chủ Rê giáng trưởng (Db: Db - F - Ab) thật êm ấm.",
+          "expectedPitchClasses": ["Db", "F", "Ab"],
+          "hintOnFail": "Gồm Db (phím đen), F (phím trắng) và Ab (phím đen).",
+          "praise": "Âm thanh ngọt ấm đặc trưng của giọng Rê giáng trưởng!"
+        },
+        {
+          "id": "M14A_L04_S05",
+          "type": "play_chord",
+          "text": "Bây giờ cảm nhận bước chuyển đẳng âm (Enharmonic modulation) ở ô 28: nốt Ab giữ nguyên đổi tên thành G# để chuyển sang giọng bão tố Đô thăng thứ (C#m: C# - E - G#)!",
+          "expectedPitchClasses": ["C#", "E", "G#"],
+          "hintOnFail": "Gồm C#, E và G# (cùng vị trí phím với Ab ban nãy).",
+          "praise": "Tuyệt vời! Chỉ đổi tên Ab thành G# mà cả bầu trời âm nhạc đổi từ bình yên sang giông bão."
+        },
+        {
+          "id": "M14A_L04_S06",
+          "type": "listen_demo",
+          "text": "Nghe mẫu bài tập Voicing cùng bàn tay của Prelude No. 15: nốt lặp Ab4 ở ngón cái thật khẽ đều (pp) trong khi giai điệu F5-Eb5-Db5 hát rõ phía trên.",
+          "sequence": [
+            { "pitch": "Ab4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "F5", "beats": 1.0, "finger": 5, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Eb5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Db5", "beats": 1.0, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M14A_L04_S07",
+          "type": "play_notes",
+          "text": "Thực hành bài tập Voicing 'giọt mưa' xen kẽ giai điệu này bằng tay phải (Ab4-F5-Ab4-Eb5-Ab4-Db5): giữ ngón 1 tại Ab4 sát phím thật nhẹ (pp) và dồn Arm Weight cho ngón 5-4-3 hát rõ nhé!",
+          "expected": ["Ab4", "F5", "Ab4", "Eb5", "Ab4", "Db5"],
+          "hand": "R",
+          "fingers": [1, 5, 1, 4, 1, 3],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Giữ ngón cái ở phím đen Ab4 chạm thật nông và nhẹ, các nốt F5-Eb5-Db5 hát nổi hẳn lên.",
+          "praise": "Tiếng 'giọt mưa' Ab4 đều nhẹ không hề át mất giai điệu hát!"
+        },
+        {
+          "id": "M14A_L04_S08",
+          "type": "quiz",
+          "question": "Trong đoạn bão tố C# Minor (ô 28–75) của Prelude Op. 28 No. 15, làm thế nào để giữ âm bass trầm vang uy nghiêm mà không biến phần ff thành mớ âm thanh ù đục?",
+          "options": [
+            "Đạp chặt hết cỡ (full pedal) suốt 4 ô nhịp.",
+            "Bỏ hẳn không dùng pedal trong đoạn ff.",
+            "Thực hiện Half-pedaling (nhấc chân 1/2 hành trình) hoặc Flutter pedaling tại phách 1 và phách 3 để xả bớt tần số đục tầng trung-cao nhưng giữ lại âm bass.",
+            "Đạp pedal trái suốt bài."
+          ],
+          "correctIndex": 2,
+          "explanation": "Half-pedaling giúp triệt tiêu độ nhòe ở dải trung-cao nhưng giữ được bệ đỡ âm trầm vang sâu."
+        },
+        {
+          "id": "M14A_L04_S09",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Chopin Prelude Op. 28 No. 15 theo Reverse Chunking (ô 76–89 -> 28–75 -> 1–27), tập trung kiểm soát nốt lặp Ab/G# bằng Forearm Rotation và Half-pedaling.",
+          "minutes": 14,
+          "bpmStart": 54,
+          "bpmTarget": 72,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). BẮT BUỘC nghỉ 2 phút sau 10 phút tập lặp nốt; thả mềm cổ tay mỗi 2 ô nhịp."
+        },
+        {
+          "id": "M14A_L04_S10",
+          "type": "reflect",
+          "prompt": "Khi thử Half-pedaling (chỉ nhấc chân 1/2 hành trình trên mặt pedal), bạn có nghe được âm trầm Db/C# vẫn ngân ấm trong khi âm cao được gột sạch không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14A_L05",
+      "week": 10,
+      "title": "Nghệ thuật Bel Canto & Pedal Rung — Nocturne Op. 9 No. 2",
+      "goal": "Làm chủ tay trái nhảy quãng 12/8 bằng vòng cung thấp, hát giai điệu Bel Canto và dùng Flutter pedaling cho các chùm fioritura trong Nocturne Op. 9 No. 2.",
+      "illustration": "romantic-expression",
+      "steps": [
+        {
+          "id": "M14A_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ đồng hành cùng bạn trong một trong những tác phẩm trữ tình đẹp nhất của piano: Chopin Nocturne Op. 9 No. 2 giọng Mi giáng trưởng (Eb Major, 34 ô nhịp, nhịp 12/8)!",
+          "illustration": "romantic-expression"
+        },
+        {
+          "id": "M14A_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế cho các cú nhảy quãng rộng tay trái và chùm hoa mỹ fioritura tay phải:",
+          "checks": [
+            "Tay trái nhảy từ nốt trầm lên hợp âm ở quãng giữa bằng vòng cung thấp (lateral arc), tuyệt đối không búng giật cổ tay.",
+            "Cổ tay phải mềm dẻo thả Arm Weight êm sâu bằng đầu ngón hơi duỗi nhẹ (Bel Canto touch) cho nốt G5 mở đầu.",
+            "Chân phải sẵn sàng rung nhẹ nông (Flutter pedaling) khi chạy chùm hoa mỹ dài."
+          ],
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M14A_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hai bí quyết làm nên chất thơ của Nocturne Op. 9 No. 2: (1) Tay trái nhịp 12/8 đóng vai trò con lắc nhịp nhàng (1-2-3 | 4-5-6...) với nốt bass trầm ấm nhẹ và 2 hợp âm sau thật êm — KHÔNG bao giờ khựng lại để 'đợi' tay phải đánh chùm fioritura 7, 11, 21 nốt!; (2) Dùng Flutter pedaling (nhấp nhả nông 2–3 mm) làm mỏng màn sương hòa âm khi chạy chùm hoa mỹ.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M14A_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe bước nhảy quãng 6 mở đầu nổi tiếng của tay phải (Bb4 lên G5 thật êm sáng, không đập thô vào G5) và câu đáp trữ tình (F5-G5-F5-Eb5).",
+          "sequence": [
+            { "pitch": "Bb4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G5", "beats": 2.5, "finger": 5, "hand": "R" },
+            { "pitch": "F5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "G5", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "F5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "Eb5", "beats": 1.5, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 52
+        },
+        {
+          "id": "M14A_L05_S05",
+          "type": "play_notes",
+          "text": "Thử chơi câu mở đầu Bel Canto này bằng tay phải (Bb4 -> G5 -> F5-G5-F5-Eb5): hãy dùng đầu ngón hơi duỗi nhẹ (phần thịt ngón tiếp xúc phím êm) khi đáp xuống G5 để tiếng đàn hát ngọt như vĩ cầm!",
+          "expected": ["Bb4", "G5", "F5", "G5", "F5", "Eb5"],
+          "hand": "R",
+          "fingers": [1, 5, 4, 5, 4, 3],
+          "bpm": 50,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1 ở Bb4 vươn nhẹ sang ngón 5 ở G5 (không đập mạnh), rồi F5-G5-F5-Eb5 (nhớ phím đen Eb5).",
+          "praise": "Quá ngọt ngào! Nốt G5 vang dài ấm áp chứ không hề bị gõ chói tai."
+        },
+        {
+          "id": "M14A_L05_S06",
+          "type": "play_notes",
+          "text": "Chuyển sang tập bước nhảy tay trái nhịp 12/8 của ô 1 (Eb2 bass -> lên hợp âm G3-Bb3-Eb4): chơi rải chậm Eb2-G3-Bb3-Eb4 để tay trái làm quen khoảng cách nhảy vòng cung thấp!",
+          "expected": ["Eb2", "G3", "Bb3", "Eb4"],
+          "hand": "L",
+          "fingers": [5, 4, 2, 1],
+          "bpm": 52,
+          "tolerance": "strict",
+          "hintOnFail": "Từ Eb2 trầm, đưa cả cánh tay trái lướt ngang hình vòng cung thấp lên G3-Bb3-Eb4.",
+          "praise": "Bước nhảy vòng cung thấp rất gọn và chuẩn xác!"
+        },
+        {
+          "id": "M14A_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Cảm nhận nền 12/8 mượt mà ở 48 BPM (mỗi phách lớn có 3 nốt móc đơn: '1-2-3 | 2-2-3 | 3-2-3 | 4-2-3') — giữ con lắc tay trái đều tuyệt đối.",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5],
+          "bpm": 48,
+          "timeSignature": "12/8"
+        },
+        {
+          "id": "M14A_L05_S08",
+          "type": "quiz",
+          "question": "Khi tay phải chạy các chùm hoa mỹ tự do 7, 11, hoặc 21 nốt (fioritura) trong Nocturne Op. 9 No. 2, tay trái và chân phải cần làm gì?",
+          "options": [
+            "Tay trái dừng hẳn lại đợi tay phải đánh xong hết 11 nốt mới đánh tiếp; chân giữ chặt full pedal.",
+            "Tay trái giữ nhịp 12/8 trôi đều đặn như con lắc (không khựng đợi) và chân phải dùng Flutter pedaling nhẹ để âm thanh không bị đục.",
+            "Tay trái đánh thật to át đi chùm hoa mỹ.",
+            "Bỏ qua tất cả các chùm hoa mỹ."
+          ],
+          "correctIndex": 1,
+          "explanation": "Rubato trong Chopin luôn dựa trên sự ổn định tương đối của tay trái làm điểm tựa, kết hợp Flutter pedaling để các nốt lướt cao không dính thành đám mây đục."
+        },
+        {
+          "id": "M14A_L05_S09",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Chopin Nocturne Op. 9 No. 2 theo Reverse Chunking (ô 25–34 Cadenza -> ô 13–24 Phần B -> ô 1–12 Phần A): tập tay trái HS bằng mắt nhắm/nhìn sơ trước khi ghép HT.",
+          "minutes": 15,
+          "bpmStart": 40,
+          "bpmTarget": 52,
+          "reminder": "Tốc độ tính theo phách chấm dôi (dotted-quarter). Áp dụng Luật 3x (+5/-5 BPM) và kiểm tra Flutter pedaling ở Cadenza."
+        },
+        {
+          "id": "M14A_L05_S10",
+          "type": "reflect",
+          "prompt": "Khi tập tay trái nhảy quãng bằng vòng cung thấp không nhìn xuống phím liên tục, mắt bạn đã rảnh hơn để dẫn đường cho giai điệu Bel Canto tay phải chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M14A_L06",
+      "week": 14,
+      "title": "Thu âm Cân bằng 3 Tầng & Tổng duyệt Nhánh Cổ điển GATE_3",
+      "goal": "Kiểm chứng tỷ lệ Voicing qua bản thu âm (giai điệu nổi >= 30% so với đệm cùng bàn tay) và tổng duyệt cặp tác phẩm Cổ điển – Lãng mạn cho GATE_3.",
+      "illustration": "recording-review",
+      "steps": [
+        {
+          "id": "M14A_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Chặng tổng kết của Nhánh Cổ điển M14A đã tới! Hôm nay mình cùng bạn làm bài kiểm tra tai nghe khắt khe nhất: thu âm cả Mozart K. 545 và tác phẩm Chopin (Nocturne Op. 9 No. 2 / Prelude Op. 28 No. 15 / Waltz B. 150) để kiểm chứng Voicing và Pedal.",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M14A_L06_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi chạy tổng duyệt mô phỏng biểu diễn:",
+          "checks": [
+            "Hai vai thả rơi tự nhiên, không gồng khi chuyển phong cách từ Mozart trong sáng sang Chopin nồng nàn.",
+            "Cổ tay mềm dẻo ở mọi cú chuyển thế và hợp âm dày.",
+            "Gót chân phải tì chắc trên sàn cho Half-pedaling và Flutter pedaling."
+          ],
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M14A_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Thang chấm chuẩn tai nghe 3 tầng cho bản thu âm M14A: Giai điệu chính hát sáng 100% — Bass trầm nền ấm 60% — Hòa âm đệm giữa mịn 30%. Khi nghe lại bản thu của mình, hãy tự hỏi: giọng hát chính có bay cao hơn lớp đệm nằm trong cùng bàn tay >= 30% không?",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M14A_L06_S04",
+          "type": "play_chord",
+          "text": "Bài test Voicing trực tiếp: bấm hợp âm Đô trưởng 4 nốt (C - E - G - C) bằng tay phải và dồn trọng lượng làm nổi bật duy nhất nốt C cao ở ngón 5!",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm C4-E4-G4-C5 cùng lúc sao cho C5 vang sáng nhất.",
+          "praise": "Rất tách bạch! Tỷ lệ âm lượng tầng trên và tầng dưới rất rõ."
+        },
+        {
+          "id": "M14A_L06_S05",
+          "type": "listen_demo",
+          "text": "Nghe lại câu kết thúc êm dịu (smorzando — nhỏ dần và lơi tự nhiên) ở giọng Eb Major (G4-F4-Eb4) cho đoạn Coda Nocturne Op. 9 No. 2.",
+          "sequence": [
+            { "pitch": "Bb4", "beats": 1.0, "finger": 5, "hand": "R" },
+            { "pitch": "Ab4", "beats": 1.0, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 1.0, "finger": 2, "hand": "R" },
+            { "pitch": "Eb4", "beats": 2.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 48
+        },
+        {
+          "id": "M14A_L06_S06",
+          "type": "play_notes",
+          "text": "Chơi đoạn kết tan vào yên bình (smorzando) ở giọng Mi giáng trưởng (Bb4-Ab4-G4-F4-Eb4) bằng Arm Weight tan dần tới ppp nhé.",
+          "expected": ["Bb4", "Ab4", "G4", "F4", "Eb4"],
+          "hand": "R",
+          "fingers": [5, 4, 3, 2, 1],
+          "bpm": 48,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ 3 phím đen Bb4, Ab4, Eb4 và giảm dần lực ngón tay qua từng nốt.",
+          "praise": "Âm thanh tan biến nhẹ nhàng đầy chất thơ!"
+        },
+        {
+          "id": "M14A_L06_S07",
+          "type": "rhythm_tap",
+          "text": "Kiểm chứng nhịp nội tâm trước khi tổng duyệt: gõ nhịp 4/4 đều đặn ở 120 BPM (nhịp Allegro của Mozart K. 545) để giữ mạch vững chắc không vội.",
+          "pattern": [1, 1, 1, 1, 1, 1, 1, 1],
+          "bpm": 120,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M14A_L06_S08",
+          "type": "quiz",
+          "question": "Tại cổng kiểm duyệt GATE_3 (Nhánh A — Cổ điển), ngoài việc chơi tác phẩm Baroque (M13), học viên cần hoàn thiện gì từ M14A?",
+          "options": [
+            "Chỉ cần chơi 1 bài Chopin Waltz là đủ.",
+            "Chơi trọn vẹn ít nhất 1 chương Sonata Mozart (như K. 545 Ch. 1 ở 120–132 BPM) + ít nhất 1–2 tác phẩm Chopin (Nocturne Op. 9 No. 2 / Prelude Op. 28 / Waltz B. 150) với <= 2 lỗi, tách tầng Voicing >= 30% và dùng Half/Flutter pedaling sạch.",
+            "Đánh theo Lead sheet và ứng tác Swing.",
+            "Chỉ cần đọc bản nhạc bằng mắt mà không cần biểu diễn."
+          ],
+          "correctIndex": 1,
+          "explanation": "GATE_3 Nhánh A yêu cầu đủ cả 3 thời kỳ Baroque (M13) – Cổ điển (Mozart M14A) – Lãng mạn (Chopin M14A) với chất lượng Voicing và pedal sạch."
+        },
+        {
+          "id": "M14A_L06_S09",
+          "type": "timer_practice",
+          "text": "Chạy tổng duyệt liên tục cặp tác phẩm Mozart K. 545 Chương 1 + Chopin (Nocturne Op. 9 No. 2 / Prelude Op. 28 No. 15) và thu âm lại để tự chấm tỷ lệ Voicing và độ sạch pedal.",
+          "minutes": 15,
+          "bpmStart": 44,
+          "bpmTarget": 52,
+          "reminder": "Duy trì nghỉ 2 phút giữa hai tác phẩm lớn để thả lỏng vai và tay. Chơi một mạch không dừng như trên sân khấu."
+        },
+        {
+          "id": "M14A_L06_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu tổng duyệt Mozart + Chopin của mình, bạn tự chấm phần tách tầng Voicing và độ sạch của Half-pedaling đạt bao nhiêu điểm và cần chỉnh gì thêm ở M15?"
+        }
+      ]
+    }
+  ]
+}

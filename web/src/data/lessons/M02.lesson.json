@@ -1,0 +1,719 @@
+{
+  "module_id": "M02",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M02! Ở học phần này, mình sẽ cùng bạn giải phóng từng ngón tay để ngón 4 và ngón 5 không còn kéo theo các ngón khác nhổng lên trời nữa, đồng thời rèn mắt đọc thẳng cả hai Khóa Sol – Khóa Fa bằng 3 'cột mốc giao thông' siêu nhanh quanh Đô giữa!",
+  "estimated_minutes": 100,
+  "lessons": [
+    {
+      "lesson_id": "M02_L01",
+      "week": 1,
+      "title": "Độc lập 5 Ngón Không Nhổng & Giải phóng Ngón 4–5",
+      "goal": "Thả Trọng lượng Cánh tay vào từng ngón 1–5 mà 4 ngón còn lại vẫn thả lỏng chạm phím, kết hợp Xoay Cẳng tay cho ngón 4 và 5.",
+      "illustration": "hand-shape-ball",
+      "steps": [
+        {
+          "id": "M02_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 1 của M02 bắt đầu bằng một thử thách rất thú vị: làm sao để khi bạn bấm ngón áp út (ngón 4) hay ngón út (ngón 5), các ngón còn lại vẫn nằm thư giãn trên phím mà không bị bật cứng lên trời.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M02_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế 30 giây trước khi tập độc lập ngón:",
+          "checks": [
+            "Vai hạ thấp hoàn toàn, không nhún lên khi dồn lực cho ngón yếu (4 và 5).",
+            "Cổ tay giữ phẳng ngang, mềm dẻo theo nhịp thở.",
+            "Cả 5 đầu ngón chạm hờ trên 5 phím trắng như đang ôm nhẹ một quả bóng nhỏ.",
+            "Ngón cái chạm bằng cạnh bên ngoài đốt đầu tiên, không nằm bẹt."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M02_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khi bạn gồng ngón 4 nhấc cao lên để gõ xuống, các sợi gân dùng chung sẽ kéo ngón 3 và ngón 5 bật ngược lên. Bí quyết của Luật Xoay Cẳng tay (Forearm Rotation) là: giữ đầu cả 5 ngón chạm mặt phím, rồi xoay nhẹ cẳng tay quanh trục khuỷu tay khoảng 5–10 độ về phía ngón 4 để truyền Trọng lượng Cánh tay xuống phím êm ái.",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M02_L01_S04",
+          "type": "show_keys",
+          "text": "Đặt tay phải vào Thế 5 ngón Đô (C4–G4). Quan sát mẫu bài tập đánh thức ngón 3–4–5: E4 -> F4 -> G4 -> F4 -> E4.",
+          "keys": ["E4", "F4", "G4", "F4", "E4"],
+          "fingers": [3, 4, 5, 4, 3],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M02_L01_S05",
+          "type": "play_notes",
+          "text": "Mình cùng thử với tay phải! Hãy xoay nhẹ cẳng tay sang phải mỗi khi bước từ E4 (ngón 3) sang F4 (ngón 4) và G4 (ngón 5), giữ các ngón khác nghỉ hờ trên phím.",
+          "expected": ["E4", "F4", "G4", "F4", "E4"],
+          "hand": "R",
+          "fingers": [3, 4, 5, 4, 3],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Dùng 3 ngón cuối tay phải (3-4-5) trên ba phím E4-F4-G4-F4-E4 nhé.",
+          "praise": "Rất gọn gàng! Ngón 4 và ngón 5 đã đứng vững bằng trục xương thay vì gồng cơ."
+        },
+        {
+          "id": "M02_L01_S06",
+          "type": "play_notes",
+          "text": "Bây giờ đổi sang tay trái ở Thế Đô (C3–G3) — chú ý ngón 5 nằm ở C3, ngón 4 ở D3, ngón 3 ở E3. Xoay nhẹ cẳng tay trái sang trái khi bấm D3 và C3!",
+          "expected": ["E3", "D3", "C3", "D3", "E3"],
+          "hand": "L",
+          "fingers": [3, 4, 5, 4, 3],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái đi từ E3 (ngón 3) xuống D3 (ngón 4) -> C3 (ngón 5) rồi quay lại D3 -> E3.",
+          "praise": "Quá chuẩn! Tay trái rất cân bằng và không bị sập cổ tay."
+        },
+        {
+          "id": "M02_L01_S07",
+          "type": "say",
+          "mood": "caution",
+          "text": "Cảnh báo an toàn: Trong Beyer Op. 101 Bài 1–7 có nhiều đoạn lặp ngón 4–5. Tuyệt đối không ép ngón 4–5 gõ mạnh bằng cơ ngón đơn lẻ, và bắt buộc nghỉ 2 phút sau mỗi 10 phút tập trung tập ngón nhé!",
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M02_L01_S08",
+          "type": "rhythm_tap",
+          "text": "Tập nhịp ổn định 4/4 với nốt tròn 4 phách ở tay trái giữ nền trong khi tay phải chuẩn bị gõ đều 4 nốt đen (vỗ 4 phách đều ở 60 BPM).",
+          "pattern": [1, 1, 1, 1],
+          "bpm": 60,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M02_L01_S09",
+          "type": "quiz",
+          "question": "Khi tập luyện ngón 4 và ngón 5, điều gì khiến các ngón còn lại bị nhổng cứng lên trời?",
+          "options": [
+            "Do xoay nhẹ cẳng tay quanh trục khuỷu tay",
+            "Do gồng cơ nhấc cao ngón 4–5 lên rồi gõ xuống từ cổ tay khóa cứng",
+            "Do đặt các ngón không đánh chạm hờ mặt phím",
+            "Do thả lỏng bả vai khi chạm phím"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cơ duỗi các ngón 3–4–5 dùng chung gân nên khi bạn gồng nhấc cao ngón 4 để gõ, các ngón kia tự động bật theo. Hãy dùng Forearm Rotation và giữ các ngón chạm hờ mặt phím."
+        },
+        {
+          "id": "M02_L01_S10",
+          "type": "timer_practice",
+          "text": "Mở Beyer Op. 101 (Bài 1–7): tập tách riêng từng tay (HS) từng đoạn 4 ô nhịp từ 60 BPM lên 72 BPM, kiểm soát 4 ngón không đánh luôn thả lỏng trên phím.",
+          "minutes": 15,
+          "bpmStart": 60,
+          "bpmTarget": 72,
+          "reminder": "Áp dụng Luật 3x: đúng 3 lần liên tiếp mới tăng +5 BPM; vấp 2 lần liên tiếp lùi -5 BPM. Nghỉ 2 phút sau mỗi 10 phút tập."
+        },
+        {
+          "id": "M02_L01_S11",
+          "type": "reflect",
+          "prompt": "Ngón 4 và ngón 5 của tay nào (trái hay phải) khiến bạn dễ bị nhổng ngón bên cạnh nhất? Khi xoay nhẹ cẳng tay, bạn có thấy tiếng đàn tròn hơn không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M02_L02",
+      "week": 1,
+      "title": "Hệ thống 3 Nốt mốc (C4, G4, F3) & Đọc Bước Step–Skip",
+      "goal": "Đọc nhanh nốt trên Khóa Sol và Khóa Fa bằng 3 nốt mốc và quy tắc Dòng/Khe cho quãng 2 (Step) và quãng 3 (Skip); khởi công Beyer Bài 12.",
+      "illustration": "sight-reading",
+      "steps": [
+        {
+          "id": "M02_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Hôm nay mình chia tay thói quen đếm nhẩm từng dòng kẻ từ dưới lên nhé! Mình sẽ hướng dẫn bạn cách đọc Khuông nhạc kép siêu nhanh nhờ 3 nốt mốc và hình dáng Step/Skip.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M02_L02_S02",
+          "type": "posture_check",
+          "text": "Giữ cổ đứng thẳng tự nhiên, mắt nhìn ngang bản nhạc và kiểm tra nhanh 3 điểm:",
+          "checks": [
+            "Đầu không cúi gập xuống bàn phím khi tìm nốt mốc.",
+            "Hai vai thả lỏng tự nhiên, khuỷu tay mở thoải mái.",
+            "Cổ tay mềm mại khi chuyển giữa tay trái giữ nốt tròn và tay phải chạy nốt đen."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M02_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hãy nhớ 3 'cột mốc giao thông': (1) Đô giữa C4 nằm trên dòng kẻ phụ giữa hai khuông; (2) Sol khóa Sol (G4) nằm trên Dòng 2 của khuông trên; (3) Fa khóa Fa (F3) nằm trên Dòng 4 của khuông dưới (giữa hai dấu chấm). Từ mốc đó, bước đi liền bậc (Step / Quãng 2) luôn chuyển Dòng <-> Khe kế tiếp, còn bước nhảy cách phím (Skip / Quãng 3) luôn nhảy Dòng -> Dòng hoặc Khe -> Khe!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M02_L02_S04",
+          "type": "show_staff",
+          "text": "Quan sát 3 nốt mốc và bước đi: từ C4 đi lên Step (D4), rồi nhảy Skip (F4) và dừng ở mốc G4 trên Dòng 2 Khóa Sol.",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "C4", "duration": "q", "finger": 1 },
+            { "pitch": "D4", "duration": "q", "finger": 2 },
+            { "pitch": "F4", "duration": "q", "finger": 4 },
+            { "pitch": "G4", "duration": "h", "finger": 5 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M02_L02_S05",
+          "type": "show_staff",
+          "text": "Nhìn xuống Khóa Fa: bắt đầu từ mốc F3 (Dòng 4), nhảy xuống Skip tới D3 (Dòng 3), bước xuống Step tới C3 (Khe 2) rồi về lại F3.",
+          "clef": "bass",
+          "notes": [
+            { "pitch": "F3", "duration": "q", "finger": 2 },
+            { "pitch": "D3", "duration": "q", "finger": 4 },
+            { "pitch": "C3", "duration": "q", "finger": 5 },
+            { "pitch": "F3", "duration": "h", "finger": 2 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M02_L02_S06",
+          "type": "listen_demo",
+          "text": "Lắng nghe mẫu phân biệt Step (C4->D4, đi liền bậc) và Skip (C4->E4, nhảy cách phím) rồi cùng thử trên đàn nhé.",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 62
+        },
+        {
+          "id": "M02_L02_S07",
+          "type": "play_notes",
+          "text": "Thử đọc theo hình dáng trên Khóa Sol: bắt đầu từ G4 (Dòng 2), đi xuống Step tới F4 (Khe 1), nhảy xuống Skip tới D4 (Khe dưới dòng 1) rồi bước lên Step về E4 (Dòng 1).",
+          "expected": ["G4", "F4", "D4", "E4"],
+          "hand": "R",
+          "fingers": [5, 4, 2, 3],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Tay phải ở Thế Đô: G4 (5) -> F4 (4) -> D4 (2) -> E4 (3).",
+          "praise": "Đọc hình khối chuẩn xác lắm! Bạn không cần đánh vần từng dòng kẻ nữa rồi."
+        },
+        {
+          "id": "M02_L02_S08",
+          "type": "play_notes",
+          "text": "Giờ thử đọc trên Khóa Fa từ mốc F3: F3 (Dòng 4) -> bước lên Step G3 -> nhảy xuống Skip E3 -> bước xuống Step D3 -> C3.",
+          "expected": ["F3", "G3", "E3", "D3", "C3"],
+          "hand": "L",
+          "fingers": [2, 1, 3, 4, 5],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái trên Thế C3–G3: bắt đầu ở F3 (ngón 2) -> G3 (ngón 1) -> E3 (ngón 3) -> D3 (4) -> C3 (5).",
+          "praise": "Tuyệt! Khóa Fa đã trở nên rõ ràng hơn rất nhiều đúng không?"
+        },
+        {
+          "id": "M02_L02_S09",
+          "type": "quiz",
+          "question": "Trên Khóa Fa, nếu nốt đầu nằm ở Dòng 4 (mốc F3) và nốt kế tiếp nằm ở Dòng 3, đó là bước đi nào và tên nốt là gì?",
+          "options": [
+            "Step đi xuống — nốt E3",
+            "Skip đi xuống — nốt D3",
+            "Skip đi lên — nốt A3",
+            "Step đi lên — nốt G3"
+          ],
+          "correctIndex": 1,
+          "explanation": "Từ Dòng 4 xuống Dòng 3 là chuyển động Dòng -> Dòng liền kề (bỏ qua khe E3), tức là một bước nhảy Skip (quãng 3) đi xuống tới D3."
+        },
+        {
+          "id": "M02_L02_S10",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong Beyer Op. 101 Bài 12 (8 ô nhịp), tay trái giữ các nốt tròn 4 phách còn tay phải đi các bước nốt đen. Nhớ tập theo Reverse Chunking từ 2 ô kết 7–8 trước để tay trái không vô tình nhấc sớm theo nhịp kết của tay phải nhé!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M02_L02_S11",
+          "type": "timer_practice",
+          "text": "Mở Beyer Op. 101 Bài 1–12: đọc 3 nốt mốc trước mỗi bài và hoàn thiện Bài 12 từ cụm 7–8 ngược lên 1–4 (tách tay HS trước khi ghép HT).",
+          "minutes": 15,
+          "bpmStart": 56,
+          "bpmTarget": 72,
+          "reminder": "Khi tay trái giữ nốt tròn 4 phách, thả lỏng cổ tay ở phách 2–3 để không gồng phím. Áp dụng Luật 3x +5/-5 BPM."
+        },
+        {
+          "id": "M02_L02_S12",
+          "type": "reflect",
+          "prompt": "Khi ghép hai tay ở Beyer Bài 12, tay trái của bạn có bị nhấc lên sớm khỏi nốt tròn theo tay phải ở phách 3 ô 8 không? Cách đếm to '1-2-3-4' có giúp giữ chắc tay trái không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M02_L03",
+      "week": 2,
+      "title": "Đồng âm Hai tay (Unison) & Dấu Chấm dôi",
+      "goal": "Chơi đồng âm hai tay cách quãng tám cân bằng lực và làm chủ nhịp nốt trắng chấm dôi (3 phách) trong nhịp 4/4 và 3/4.",
+      "illustration": "arm-weight",
+      "steps": [
+        {
+          "id": "M02_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 2 rồi! Hôm nay mình sẽ khám phá kỹ thuật Đồng âm (Unison — hai tay chơi cùng tên nốt cách nhau 1 hoặc 2 quãng tám) và quy tắc Dấu chấm dôi (Dotted notes) rất phổ biến trong Bartók Mikrokosmos Vol. 1 Bài 1–8.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M02_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế hai tay trước khi chơi đồng âm:",
+          "checks": [
+            "Hai khuỷu tay cân đối hai bên sườn, vai thả lỏng đều nhau.",
+            "Cổ tay hai bên thẳng mềm, không để tay phải nặng hơn tay trái quá nhiều.",
+            "Các ngón không đánh giữ hờ sát mặt phím."
+          ],
+          "illustration": "bench-height"
+        },
+        {
+          "id": "M02_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Đồng âm (Unison) nghĩa là hai tay cùng hát chung một giai điệu (ví dụ tay phải chơi C4-D4-E4 cùng lúc tay trái chơi C3-D3-E3). Điều thú vị là hai tay phải dùng số ngón KHÁC NHAU (ngón 1 tay phải đi cùng ngón 5 tay trái!), nên cần Xoay Cẳng tay đối xứng nhẹ để hai tiếng rơi xuống cùng một tích tắc!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M02_L03_S04",
+          "type": "show_keys",
+          "text": "Quan sát vị trí đồng âm 1 quãng tám trên Thế Đô: Tay trái C3–G3 (ngón 5–1) và Tay phải C4–G4 (ngón 1–5).",
+          "keys": ["C3", "D3", "E3", "F3", "G3", "C4", "D4", "E4", "F4", "G4"],
+          "fingers": [5, 4, 3, 2, 1, 1, 2, 3, 4, 5],
+          "hand": "both",
+          "playDemo": true
+        },
+        {
+          "id": "M02_L03_S05",
+          "type": "play_notes",
+          "text": "Thử chơi đồng âm đi lên từng tay nối tiếp nhanh để kiểm tra vị trí C3–G3 rồi C4–G4 trước khi chập đôi trên đàn thật: tay trái bấm C3-E3-G3, tiếp ngay bằng tay phải C4-E4-G4.",
+          "expected": ["C3", "E3", "G3", "C4", "E4", "G4"],
+          "hand": "both",
+          "fingers": [5, 3, 1, 1, 3, 5],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái bấm C3 (5) - E3 (3) - G3 (1), rồi tay phải lặp lại C4 (1) - E4 (3) - G4 (5).",
+          "praise": "Âm lượng hai tay vang lên cân bằng và gọn gàng lắm!"
+        },
+        {
+          "id": "M02_L03_S06",
+          "type": "say",
+          "mood": "explain",
+          "text": "Về Dấu chấm dôi (Dot): một dấu chấm nằm BÊN PHẢI đầu nốt nhạc làm tăng thêm 50% độ dài của nốt đó. Ví dụ: nốt trắng (2 phách) + 1/2 của nó (1 phách) = nốt trắng chấm dôi dài 3 phách; nốt đen (1 phách) + 1/2 của nó (0.5 phách) = 1.5 phách!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M02_L03_S07",
+          "type": "rhythm_tap",
+          "text": "Luyện vỗ tay trong nhịp 4/4 với nốt trắng chấm dôi: Ô 1 gồm [nốt trắng chấm dôi 3 phách + 1 nốt đen], Ô 2 gồm [2 nốt đen + 1 nốt trắng].",
+          "pattern": [3, 1, 1, 1, 2],
+          "bpm": 64,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M02_L03_S08",
+          "type": "listen_demo",
+          "text": "Nghe mẫu câu nhạc nhịp 4/4 chứa nốt trắng chấm dôi (3 phách) ở C4-D4-E4 để cảm nhận độ ngân dài trước khi chuyển nốt ở phách 4.",
+          "sequence": [
+            { "pitch": "C4", "beats": 3, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 2, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 2, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 66
+        },
+        {
+          "id": "M02_L03_S09",
+          "type": "quiz",
+          "question": "Khi hai tay chơi đồng âm (Unison) ở Thế Đô từ C lên G, tại sao tay trái lại hay bị trễ hơn tay phải ở nốt đầu tiên?",
+          "options": [
+            "Vì tay trái dùng ngón 5 yếu hơn trong khi tay phải dùng ngón 1 khỏe hơn",
+            "Vì tay trái nằm ở quãng cao hơn",
+            "Vì nốt trắng chấm dôi chỉ áp dụng cho tay trái",
+            "Vì phải nhấc cao ngón 5 hết cỡ trước khi đánh"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tay trái khởi đầu bằng ngón út (ngón 5) thường yếu và chậm hơn ngón cái (ngón 1) của tay phải. Hãy xoay nhẹ cẳng tay trái về phía ngón 5 để hai tay rơi phím đồng thời."
+        },
+        {
+          "id": "M02_L03_S10",
+          "type": "timer_practice",
+          "text": "Mở Bartók Mikrokosmos Vol. 1 (Bài 1 Six Unison Melodies và Bài 7 Dotted Notes — tham chiếu theo số bài trong sách): tập HS từng tay cụm cuối trước rồi ghép đồng âm 2 tay.",
+          "minutes": 18,
+          "bpmStart": 60,
+          "bpmTarget": 74,
+          "reminder": "Lắng nghe xem hai tay có vang thành 1 tiếng chập duy nhất không (tránh tiếng 'tạch-tạch' lệch nhau). Luật 3x: đúng 3 lần liên tiếp mới +5 BPM."
+        },
+        {
+          "id": "M02_L03_S11",
+          "type": "reflect",
+          "prompt": "Khi chơi đồng âm hai tay, bạn có nghe rõ tiếng hai nốt rơi xuống cùng một lúc không hay ngón 5 tay trái vẫn hơi chậm hơn ngón 1 tay phải một tích tắc?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M02_L04",
+      "week": 2,
+      "title": "Chuyển động Song song vs Ngược chiều qua Beyer Bài 15",
+      "goal": "Làm chủ hai tay chuyển động song song và ngược chiều (đối xứng) trong Beyer Op. 101 Bài 15 bằng Reverse Chunking.",
+      "illustration": "reverse-chunking",
+      "steps": [
+        {
+          "id": "M02_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Hôm nay mình chinh phục Beyer Op. 101 Bài 15 (16 ô nhịp) — một bài cực hay kết hợp cả hai hướng đi: lúc hai tay đi song song (parallel motion), lúc hai tay soi gương ngược chiều (contrary motion)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M02_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh 30 giây trước khi tập phối hợp hai hướng:",
+          "checks": [
+            "Vai thả lỏng hoàn toàn, không gồng lưng khi hai tay đi ngược chiều nhau.",
+            "Cổ tay thẳng hàng cẳng tay, xoay nhẹ cẳng tay đều đặn cho cả ngón 1 và ngón 5.",
+            "Giữ đầu ngón tay cong vững, không sụp khớp đốt đầu tiên."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M02_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Ở đoạn đi ngược chiều (Contrary motion), hai tay lại dùng CÙNG số ngón (1-2-3-4-5) nhưng đi tới các tên nốt khác nhau! Mẹo của thầy/cô là: tập riêng tay trái HS thật thuộc bằng cách đọc to số ngón của riêng tay trái trước khi ghép hai tay.",
+          "illustration": "finger-hands"
+        },
+        {
+          "id": "M02_L04_S04",
+          "type": "show_staff",
+          "text": "Xem mẫu đoạn đối xứng gương (Contrary motion): tay phải đi lên C4-D4-E4-F4-G4 trên Khóa Sol:",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "C4", "duration": "q", "finger": 1 },
+            { "pitch": "D4", "duration": "q", "finger": 2 },
+            { "pitch": "E4", "duration": "q", "finger": 3 },
+            { "pitch": "F4", "duration": "q", "finger": 4 },
+            { "pitch": "G4", "duration": "h", "finger": 5 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M02_L04_S05",
+          "type": "play_notes",
+          "text": "Tập phần tay trái của chuyển động ngược chiều trước: đi xuống từ G3 (ngón 1) -> F3 (2) -> E3 (3) -> D3 (4) -> C3 (5) cho thật chắc chắn.",
+          "expected": ["G3", "F3", "E3", "D3", "C3"],
+          "hand": "L",
+          "fingers": [1, 2, 3, 4, 5],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 1 tay trái ở G3 và bước xuống từng phím trắng về tới ngón 5 ở C3.",
+          "praise": "Rất vững! Khi tay trái thuộc đường đi xuống này, lúc ghép với tay phải đi lên sẽ cực kỳ tự nhiên."
+        },
+        {
+          "id": "M02_L04_S06",
+          "type": "play_notes",
+          "text": "Giờ thử mẫu cụm kết (Reverse Chunking) cho tay phải ở Beyer Bài 15: E4-G4-F4-D4-C4 (ngón 3-5-4-2-1), giữ nhịp đều và âm lượng ngón 5 cân bằng ngón 1.",
+          "expected": ["E4", "G4", "F4", "D4", "C4"],
+          "hand": "R",
+          "fingers": [3, 5, 4, 2, 1],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Mẫu nhảy Skip lùi nhẹ ở Thế Đô: E4 (3) -> G4 (5) -> F4 (4) -> D4 (2) -> C4 (1).",
+          "praise": "Chuẩn lắm! Chuyển động xoay cẳng tay qua ngón 5 và ngón 1 nghe rất êm."
+        },
+        {
+          "id": "M02_L04_S07",
+          "type": "listen_demo",
+          "text": "Nghe lại câu hỏi-đáp giai điệu 5 nốt trên Thế Đô để tai quen với lực rơi đều của cả 5 ngón.",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "F4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "C4", "beats": 2, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M02_L04_S08",
+          "type": "quiz",
+          "question": "Trong Beyer Op. 101 Bài 15, cụm nào nên được tập đầu tiên theo Luật Chia nhỏ & Tập ngược (Reverse Chunking)?",
+          "options": [
+            "Cụm mở đầu (ô 1–4) vì dễ nhất",
+            "Cụm kết bài (ô 13–16) rồi nối ngược lên ô 9–12, 5–8, 1–4",
+            "Đánh thẳng từ ô 1 đến ô 16 thật nhanh rồi sửa chỗ sai",
+            "Chỉ tập tay phải từ đầu đến cuối"
+          ],
+          "correctIndex": 1,
+          "explanation": "Reverse Chunking yêu cầu bắt đầu từ cụm kết (ô 13–16) hoặc đoạn khó nhất, tập HS từng tay rồi ghép HT và nối lùi dần về đầu bài để càng đánh càng tự tin."
+        },
+        {
+          "id": "M02_L04_S09",
+          "type": "say",
+          "mood": "encourage",
+          "text": "Đừng quên đưa các bài đã đạt từ Tuần 1 (như Beyer Bài 12) vào lịch ôn Spaced Repetition (Ngày 1 -> 3 -> 7 -> 14 -> 30) 5 phút cuối buổi nhé!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M02_L04_S10",
+          "type": "timer_practice",
+          "text": "Tập hoàn chỉnh Beyer Op. 101 Bài 15 theo 4 cụm Reverse Chunking (13–16 -> 9–12 -> 5–8 -> 1–4), tập HS trước khi ghép HT.",
+          "minutes": 20,
+          "bpmStart": 56,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3x: đúng 3 lần liên tiếp mới +5 BPM; vấp 2 lần lùi -5 BPM. Nghỉ 2 phút nếu mỏi ngón 4–5."
+        },
+        {
+          "id": "M02_L04_S11",
+          "type": "reflect",
+          "prompt": "Giữa đoạn đi song song (cùng tên nốt, khác số ngón) và đoạn đi ngược chiều (cùng số ngón, khác tên nốt) trong Beyer Bài 15, đoạn nào khiến não bạn dễ nhầm hơn và bạn đã khắc phục bằng cách nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M02_L05",
+      "week": 3,
+      "title": "Dây cung Nối nốt (Tie), Đảo phách Sơ khởi & Chuyển giao Tay",
+      "goal": "Hiểu và giữ đúng trường độ nốt nối (Tie) qua vạch nhịp, không bỏ sót dấu lặng khi hai tay chơi luân phiên.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M02_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Bước sang Tuần 3, mình sẽ học hai kỹ thuật nhịp rất hay trong Bartók Mikrokosmos Vol. 1 Bài 9 và Bài 10: giữ nốt nối qua vạch nhịp (Tie) và chuyền câu nhạc mượt mà luân phiên giữa hai tay.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M02_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế giữ vai và cổ tay thả lỏng khi một tay phải chờ dấu lặng:",
+          "checks": [
+            "Tay đang nghỉ vẫn đặt thư giãn ngay trên vị trí 5 ngón ở mặt phím, không rút tay xuống đùi.",
+            "Vai giữ thấp hoàn toàn trong lúc giữ các nốt nối dài.",
+            "Cổ tay mềm mại, không ghì chặt xuống đáy phím khi giữ nốt nối (Tie)."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M02_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Dây cung nối nốt (Tie) là đường cong nối HAI nốt CÙNG TÊN VÀ CÙNG CAO ĐỘ nằm cạnh nhau (ví dụ qua vạch nhịp): bạn chỉ bấm nốt đầu tiên rồi GIỮ YÊN NGÓN TAY cộng dồn cả độ dài nốt thứ hai, tuyệt đối KHÔNG bấm lại nốt thứ hai! Khi một tay ngân nốt qua vạch nhịp trong lúc tay kia đánh phách mạnh, đó là cảm giác Đảo phách (Syncopation) sơ khởi.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M02_L05_S04",
+          "type": "rhythm_tap",
+          "text": "Thực hành cảm giác giữ Tie qua vạch nhịp: Vỗ ở phách 1 (giữ 1-2), phách 3 (giữ 3-4-1 sang ô tiếp theo — tổng 3 phách!), rồi vỗ 2-3-4 ở ô hai. Đếm to không ngừng nhé!",
+          "pattern": [2, 3, 1, 1, 1],
+          "bpm": 62,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M02_L05_S05",
+          "type": "show_keys",
+          "text": "Khi hai tay luân phiên (Alternate hands), hãy đặt sẵn cả hai tay trên vị trí để chuyền âm thanh như chuyền một quả bóng từ tay trái sang tay phải.",
+          "keys": ["C3", "D3", "E3", "F3", "G3", "C4", "D4", "E4", "F4", "G4"],
+          "fingers": [5, 4, 3, 2, 1, 1, 2, 3, 4, 5],
+          "hand": "both",
+          "playDemo": true
+        },
+        {
+          "id": "M02_L05_S06",
+          "type": "listen_demo",
+          "text": "Nghe mẫu đối đáp luân phiên hai tay: Tay phải hát câu 4 nốt (C4-D4-E4-G4), rồi Tay trái đáp ngay vào phách 1 tiếp theo (G3-F3-E3-C3) không hề khựng nhịp.",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "G3", "beats": 1, "finger": 1, "hand": "L" },
+            { "pitch": "F3", "beats": 1, "finger": 2, "hand": "L" },
+            { "pitch": "E3", "beats": 1, "finger": 3, "hand": "L" },
+            { "pitch": "C3", "beats": 1, "finger": 5, "hand": "L" }
+          ],
+          "bpm": 66
+        },
+        {
+          "id": "M02_L05_S07",
+          "type": "play_notes",
+          "text": "Đến lượt bạn chuyền bóng giữa hai tay! Chơi nối tiếp mượt mà C4-D4-E4-G4 (tay phải) sang G3-F3-E3-C3 (tay trái) không để hở khoảng trống ở chỗ đổi tay nhé.",
+          "expected": ["C4", "D4", "E4", "G4", "G3", "F3", "E3", "C3"],
+          "hand": "both",
+          "fingers": [1, 2, 3, 5, 1, 2, 3, 5],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Sau ngón 5 tay phải ở G4, đặt sẵn ngón 1 tay trái ở G3 để nối liền xuống F3-E3-C3.",
+          "praise": "Chuyền câu quá mượt! Nghe giống như một nhạc công đánh liền một hơi vậy."
+        },
+        {
+          "id": "M02_L05_S08",
+          "type": "quiz",
+          "question": "Dây cung nối nốt (Tie) nối hai nốt trắng C4 ở cuối ô 1 và đầu ô 2 yêu cầu người chơi làm gì?",
+          "options": [
+            "Đánh nốt C4 ở ô 1, rồi đánh lại mạnh hơn ở đầu ô 2",
+            "Đánh nốt C4 ở ô 1 và giữ yên phím suốt 4 phách (2 + 2), không đánh lại nốt thứ hai",
+            "Đánh staccato cả hai nốt",
+            "Nghỉ hoàn toàn 2 phách ở ô 2"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dây cung Tie nối hai nốt cùng cao độ sẽ cộng dồn trường độ của chúng (2 + 2 = 4 phách) và chỉ đánh duy nhất nốt đầu tiên."
+        },
+        {
+          "id": "M02_L05_S09",
+          "type": "say",
+          "mood": "encourage",
+          "text": "Khi tập riêng từng tay (HS) các bài luân phiên tay trong Bartók Mikrokosmos Vol. 1 Bài 10, hãy đọc to 'nghỉ - nghỉ' ở mọi dấu lặng để không vào sớm 1 phách khi ghép hai tay nhé!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M02_L05_S10",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Bartók Mikrokosmos Vol. 1 Bài 9 (Syncopation) và Bài 10 (With Alternate Hands — tham chiếu số bài trong sách) theo Reverse Chunking từ ô 13–18 ngược lên ô 1–6.",
+          "minutes": 18,
+          "bpmStart": 56,
+          "bpmTarget": 76,
+          "reminder": "Giữ tay đang nghỉ đặt hờ ngay trên phím vị trí của nó. Áp dụng Luật 3x +5/-5 BPM; nghỉ 2 phút nếu mỏi vai."
+        },
+        {
+          "id": "M02_L05_S11",
+          "type": "reflect",
+          "prompt": "Khi tập tay trái và tay phải luân phiên nhau, tay đang nghỉ của bạn có bị rút về quá xa khỏi phím không? Bạn đếm dấu lặng khi tập HS đã chuẩn xác chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M02_L06",
+      "week": 3,
+      "title": "Phản xạ 20 Nốt (<= 2.5s) & Tổng duyệt M02",
+      "goal": "Kiểm chứng tốc độ đọc 2 khóa quanh Đô giữa đạt <= 2.5 giây/nốt và hoàn thiện chuẩn đầu ra 72–78 BPM cho các tác phẩm M02.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M02_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi tới buổi tổng duyệt M02! Hôm nay mình sẽ kiểm tra phản xạ đọc nốt 2 khóa quanh Đô giữa và hoàn thiện tốc độ 72–78 BPM cho Beyer Bài 12, Bài 15 cùng Bartók Bài 1, Bài 10 nhé.",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M02_L06_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước bài kiểm tra cuối M02:",
+          "checks": [
+            "Vai hạ thấp thoải mái trong suốt buổi tập.",
+            "Cổ tay thẳng hàng cẳng tay, mềm dẻo khi chuyển đổi giữa hai tay.",
+            "Đầu ngón cong đứng vững, các ngón không đánh giữ thả lỏng trên mặt phím."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M02_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí quyết để đạt mốc đọc nốt <= 2.5 giây/nốt là luôn giữ mắt ở trên khuông nhạc và dùng cảm giác sờ cụm phím đen để định vị tay, kết hợp 3 nốt mốc C4, G4, F3.",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M02_L06_S04",
+          "type": "show_staff",
+          "text": "Thử thách đọc nhanh Khóa Sol (dùng mốc G4 Dòng 2): F4 (Khe 1), A4 (Khe 2), G4 (Dòng 2), E4 (Dòng 1), C4 (Đô giữa).",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "F4", "duration": "q", "finger": 4 },
+            { "pitch": "A4", "duration": "q" },
+            { "pitch": "G4", "duration": "q", "finger": 5 },
+            { "pitch": "E4", "duration": "q", "finger": 3 },
+            { "pitch": "C4", "duration": "h", "finger": 1 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M02_L06_S05",
+          "type": "play_notes",
+          "text": "Đọc và bấm nhanh chuỗi Khóa Sol vừa hiện trên khuông nhạc: F4 - A4 - G4 - E4 - C4 (chú ý A4 nằm cao hơn G4 một bước đi lên!).",
+          "expected": ["F4", "A4", "G4", "E4", "C4"],
+          "hand": "R",
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "F4 (dưới G4 1 bước) -> A4 (trên G4 1 bước) -> G4 -> E4 -> C4.",
+          "praise": "Phản xạ cực nhanh! Bạn đã đọc qua được nốt A4 mở rộng ngoài thế 5 ngón luôn rồi."
+        },
+        {
+          "id": "M02_L06_S06",
+          "type": "show_staff",
+          "text": "Giờ sang Khóa Fa (dùng mốc F3 Dòng 4): G3 (Khe 4), E3 (Khe 3), D3 (Dòng 3), C3 (Khe 2), F3 (Dòng 4).",
+          "clef": "bass",
+          "notes": [
+            { "pitch": "G3", "duration": "q", "finger": 1 },
+            { "pitch": "E3", "duration": "q", "finger": 3 },
+            { "pitch": "D3", "duration": "q", "finger": 4 },
+            { "pitch": "C3", "duration": "q", "finger": 5 },
+            { "pitch": "F3", "duration": "h", "finger": 2 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M02_L06_S07",
+          "type": "play_notes",
+          "text": "Bấm nhanh chuỗi Khóa Fa trên bằng tay trái: G3 - E3 - D3 - C3 - F3.",
+          "expected": ["G3", "E3", "D3", "C3", "F3"],
+          "hand": "L",
+          "fingers": [1, 3, 4, 5, 2],
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái ở C3–G3: G3 (1) -> E3 (3) -> D3 (4) -> C3 (5) -> F3 (2).",
+          "praise": "Xuất sắc! Khóa Fa không làm khó được bạn nữa rồi."
+        },
+        {
+          "id": "M02_L06_S08",
+          "type": "listen_demo",
+          "text": "Nghe lại 4 quãng nền tảng xuất phát từ C4 (Step C-D, Skip C-E, Quãng 4 C-F, Quãng 5 C-G) để chốt lại cảm âm của M02.",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "F4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M02_L06_S09",
+          "type": "quiz",
+          "question": "Mức ngưỡng đầu ra (Mastery Gate) của M02 yêu cầu tốc độ đọc 20 nốt ngẫu nhiên trên 2 khóa quanh Đô giữa là bao nhiêu?",
+          "options": [
+            "<= 5 giây/nốt",
+            "<= 2.5 giây/nốt",
+            "<= 0.5 giây/nốt",
+            "Chỉ cần đọc đúng Khóa Sol"
+          ],
+          "correctIndex": 1,
+          "explanation": "M02 đặt mục tiêu đọc <= 2.5 giây/nốt trên cả hai khóa Sol và Fa để chuẩn bị bứt lên <= 2 giây/nốt ở M03 (GATE_0)."
+        },
+        {
+          "id": "M02_L06_S10",
+          "type": "timer_practice",
+          "text": "Tổng duyệt trọn vẹn Beyer Op. 101 Bài 12, Bài 15 và Bartók Mikrokosmos Vol. 1 Bài 1, Bài 10 cùng metronome ở 72–78 BPM (<= 2 lỗi).",
+          "minutes": 20,
+          "bpmStart": 64,
+          "bpmTarget": 78,
+          "reminder": "Áp dụng Luật 3x: đạt 3 lần đúng liên tiếp mới tăng +5 BPM. Giữ ngón 4–5 thả lỏng nhờ Xoay Cẳng tay và nghỉ 2 phút nếu mỏi."
+        },
+        {
+          "id": "M02_L06_S11",
+          "type": "reflect",
+          "prompt": "Bạn đã tự tin đánh hết 4 bài trọng tâm của M02 ở 72–78 BPM với <= 2 lỗi chưa? Hãy ghi lại bài nào bạn thấy tiến bộ rõ nhất để đưa vào Kho Bảo trì nhé!"
+        }
+      ]
+    }
+  ]
+}

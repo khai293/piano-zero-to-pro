@@ -1,0 +1,607 @@
+{
+  "module_id": "M10",
+  "stage_id": "STAGE_2",
+  "title": "Tốc độ đều ngón & Hình thức Sonata Cổ điển",
+  "abrsm_equivalent": "Grade 3-5",
+  "estimated_weeks": 16,
+  "canonical_sources": [
+    {
+      "book_title": "Clementi Sonatinas Op. 36",
+      "section": "No. 1-3"
+    },
+    {
+      "book_title": "Kuhlau Sonatinas Op. 55",
+      "section": "No. 1-2"
+    },
+    {
+      "book_title": "Burgmüller Op. 100",
+      "section": "Hoàn thành các bài còn lại"
+    },
+    {
+      "book_title": "Czerny Op. 849",
+      "section": "Bài 16-30"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 25,
+    "read": 15,
+    "theory": 15,
+    "ear": 10,
+    "rep": 35
+  },
+  "learning_outcomes": {
+    "tech": "Tạo ra chất âm 'Jeu perlé' (tiếng đàn tròn, sáng, đều tăm tắp như chuỗi ngọc trai) trong các câu chạy thang âm tốc độ trung bình–nhanh của nhạc Cổ điển và Czerny Op. 849 Bài 16–30; làm chủ kỹ thuật đệm Alberti bass (mẫu đệm tay trái rải 4 nốt theo thứ tự thấp–cao–giữa–cao như Đô–Sol–Mi–Sol) hoàn toàn không mỏi cổ tay nhờ Taubman Forearm Rotation.",
+    "read": "Đọc mượt các chương Sonatina dài (40–80 ô nhịp) và nhận diện nhanh cấu trúc phân đoạn của Hình thức Sonata (Sonata Form): dấu hai chấm kết thúc phần Trình bày (Exposition), vùng Phát triển (Development) nhiều dấu hóa bất thường, và điểm quay về phần Tái hiện (Recapitulation).",
+    "theory": "Hiểu sâu sắc kiến trúc Hình thức Sonata Cổ điển (Trình bày — Exposition: Chủ đề 1 ở bậc I -> Cầu nối -> Chủ đề 2 ở bậc V; Phát triển — Development: xào nấu mô-típ qua các giọng; Tái hiện — Recapitulation: đưa cả Chủ đề 1 và Chủ đề 2 về giọng gốc bậc I); hoàn thành các bài còn lại của Burgmüller Op. 100 về mặt sắc thái Lãng mạn sơ khởi.",
+    "ear": "Nghe và nhận diện ngay bằng tai khi chương Sonatina chuyển từ Chủ đề 1 (tươi vui/nhịp nhàng ở bậc I) sang Chủ đề 2 (du dương hơn ở bậc V), nhận biết điểm căng thẳng hòa âm của Phát triển và khoảnh khắc 'về nhà' của Tái hiện.",
+    "rep": "Trình diễn hoàn chỉnh tối thiểu 2 chương Sonatina (ví dụ: Clementi Op. 36 No. 1 Chương 1 & No. 3 Chương 1, hoặc Kuhlau Op. 55 No. 1 Chương 1) cùng với các bài hoàn thiện Czerny Op. 849 (16–30) và Burgmüller Op. 100 còn lại; đạt chuẩn GATE_2 cho tối thiểu 1 chương Clementi Sonatina Op. 36 đúng tốc độ chỉ định với <= 2 lỗi."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–4",
+      "theme": "Chất âm Jeu Perlé, Alberti Bass & Clementi Op. 36 No. 1 (Chương 1)",
+      "focus_by_pillar": {
+        "TECH": "Tập chất âm jeu perlé trên Czerny Op. 849 Bài 16–20 (tập đầu ngón chắc chắn kết hợp thả lỏng cổ tay sau mỗi xung lực câu, chơi từng nốt tách sáng rõ không dính nhòe pedal); luyện Alberti bass tay trái bằng Forearm Rotation qua lại nhịp nhàng.",
+        "READ": "Đọc toàn bộ bản đồ Chương 1 (Allegro, 2/2, 38 ô nhịp) của Clementi Sonatina Op. 36 No. 1 (C Major).",
+        "THEORY": "Tìm hiểu chi tiết 3 phần Hình thức Sonata trên Clementi Op. 36 No. 1 Chương 1: Trình bày (ô 1–15: C trưởng sang G trưởng), Phát triển (ô 16–23), Tái hiện (ô 24–38: cả hai chủ đề đều về C trưởng).",
+        "EAR": "Nghe lại bản thân chơi Alberti bass và thang âm tay phải: kiểm tra xem âm thanh nốt nào bị nuốt mất hay bị lồi lên không đều.",
+        "REP": "Mổ xẻ Clementi Op. 36 No. 1 Chương 1 theo Reverse Chunking (Tái hiện 24–38 -> Phát triển 16–23 -> Trình bày 1–15) bằng HS trước HT từ 64 BPM lên 96–108 BPM (nhịp cắt đôi 2/2)."
+      },
+      "week_milestone": "Hoàn thành Clementi Op. 36 No. 1 Chương 1 đúng tốc độ Allegro (96–108 BPM nửa nốt hoặc tương đương) với chất âm jeu perlé sáng rõ."
+    },
+    {
+      "week_range": "Tuần 5–8",
+      "theme": "Hoàn thiện Trọn bộ Sonatina No. 1/No. 2 & Czerny Op. 849 Bài 21–25",
+      "focus_by_pillar": {
+        "TECH": "Tập Czerny Op. 849 Bài 21–25 (phát triển độ linh hoạt đồng đều của ngón 3-4-5 trong chuỗi chạy dài) và luyện nét hát cantabile chương chậm (Andante của Op. 36 No. 1 hoặc Allegretto No. 2) với đạp pedal cực tinh tế.",
+        "READ": "Đọc mượt nhịp 3/8 tốc độ nhanh ở Chương 3 (Vivace, 70 ô nhịp) của Clementi Op. 36 No. 1 và Chương 1 (Allegretto, 2/4, 55 ô) của Op. 36 No. 2 (Sol trưởng).",
+        "THEORY": "Phân tích sự tương phản tính chất giữa 3 chương của một bản Sonatina Cổ điển (Nhanh – Chậm – Nhanh/Vui) và hoàn thành các bài còn lại của Burgmüller Op. 100 (như No. 18 Inquietude, No. 20 Tarantella).",
+        "EAR": "Nghe và cảm nhận sự khác biệt giữa phong cách Cổ điển trong sáng gọn ghẽ (Clementi) và phong cách Lãng mạn trữ tình (các bài cuối Burgmüller Op. 100).",
+        "REP": "Hoàn thiện Clementi Op. 36 No. 1 Chương 2–3 (hoặc Op. 36 No. 2 Chương 1) và 2 bài chọn lọc từ phần cuối Burgmüller Op. 100."
+      },
+      "week_milestone": "Chơi hoàn chỉnh trọn vẹn một bản Sonatina Clementi Op. 36 No. 1 (hoặc No. 2) và hoàn thành các bài trọng tâm Burgmüller Op. 100."
+    },
+    {
+      "week_range": "Tuần 9–12",
+      "theme": "Tác phẩm Trọng điểm Cổ điển: Clementi Op. 36 No. 3 (Chương 1 Spiritoso)",
+      "focus_by_pillar": {
+        "TECH": "Tập chuỗi chạy thang âm tay phải tốc độ nhanh trên nền Alberti bass đều đặn ở Clementi Op. 36 No. 3 Chương 1 (4/4, 64 ô nhịp); giải quyết kỹ thuật nốt láy (trill) cuối câu kết phần Trình bày & Tái hiện.",
+        "READ": "Đọc nhanh các bước nhảy quãng rộng tay phải (ô 1–4) và đoạn chuyển giọng sang Sol trưởng / Đô thứ trong Clementi Op. 36 No. 3.",
+        "THEORY": "So sánh quy mô mở rộng của Op. 36 No. 3 (64 ô nhịp) so với Op. 36 No. 1 (38 ô nhịp): nhận diện chủ đề 1 mạnh mẽ (hợp âm C) và chủ đề 2 duyên dáng (G major) cùng đoạn đuôi (Codetta).",
+        "EAR": "Kiểm tra cân bằng âm lượng: tay trái Alberti bass giữ ở mức p mượt mà không bao giờ át mất câu chạy jeu perlé của tay phải.",
+        "REP": "Mổ xẻ Clementi Op. 36 No. 3 Chương 1 theo Reverse Chunking (Tái hiện 42–64 -> Phát triển 28–41 -> Trình bày 1–27) từ 72 BPM lên 108–120 BPM (nốt đen) theo Luật 3x."
+      },
+      "week_milestone": "Hoàn thành Clementi Op. 36 No. 3 Chương 1 (Spiritoso) ở 108–120 BPM với Alberti bass êm nhẹ và câu chạy tròn đều."
+    },
+    {
+      "week_range": "Tuần 13–16",
+      "theme": "Mở rộng Sang Kuhlau Op. 55 (No. 1–2) & Tổng duyệt Chuẩn GATE_2",
+      "focus_by_pillar": {
+        "TECH": "Hoàn thành Czerny Op. 849 Bài 26–30 (vận tốc & độ gọn ngón đỉnh cao GĐ 2); áp dụng kiểm soát âm sắc cho Kuhlau Sonatina Op. 55 No. 1 Chương 1 (4/4, ~80 ô) hoặc No. 2 (Sol trưởng).",
+        "READ": "Đọc mượt một chương Kuhlau dài ~80 ô nhịp và thị tấu Grade 3 sơ khởi (8–12 ô nhịp) giữ vững nhịp.",
+        "THEORY": "Phân tích và ghi chú đầy đủ 3 phần Trình bày – Phát triển – Tái hiện cho tác phẩm Clementi Op. 36 chọn thi GATE_2.",
+        "EAR": "Thu âm lại bản Clementi Op. 36 chọn thi (No. 1 hoặc No. 3) để kiểm tra chất lượng tiếng đàn jeu perlé và độ chính xác của sắc thái Cổ điển.",
+        "REP": "Hoàn thiện Kuhlau Op. 55 No. 1 Chương 1 và tổng duyệt chương Clementi Sonatina Op. 36 thi GATE_2 đạt tốc độ chỉ định với <= 2 lỗi."
+      },
+      "week_milestone": "Hoàn thành Czerny Op. 849 (trọn bộ tới Bài 30), Kuhlau Op. 55 và đạt chuẩn GATE_2 cho Clementi Sonatina Op. 36."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Chất âm 'Jeu Perlé' (Tiếng ngọc trai tròn đều): Để đạt âm thanh sáng, rõ, tách từng hạt như ngọc trai trong Clementi, Kuhlau và Czerny Op. 849, ngón tay phải có độ cong chắc ở đốt đầu tiên (không sụp khớp) để truyền lực gọn xuống đáy phím, sau đó nhả lực nhanh tức thì khi phím nảy lên (fast release) mà không giữ đè nặng dưới đáy phím. Kết hợp cánh tay di chuyển ngang cực mượt (Arm Weight phân bổ nhẹ theo từng nhóm 4–8 nốt chứ không gõ nặng từng nốt một). 2) Cơ học Alberti Bass (Đệm rải 1-5-3-5 hoặc 5-1-3-1 tay trái): Tuyệt đối KHÔNG cố giữ ngón cái hay ngón út bất động rồi vặn cổ tay. Hãy sử dụng chuyển động Xoay cẳng tay (Forearm Rotation) lắc qua lắc lại cực nhẹ quanh ngón giữa (trục ngón 3): lắc sang trái cho nốt trầm ngón 5, lắc sang phải cho nốt cao ngón 1, lắc về giữa cho ngón 3. Bàn tay gần như tự lắc nhẹ nhàng mà không hề tốn sức cơ ngón, đồng thời giữ âm lượng Alberti bass thật nhỏ gọn (p) để làm nền tôn giai điệu tay phải.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Trong Czerny Op. 849 Bài 16–30 và các chương Vivace/Spiritoso của Clementi/Kuhlau, tốc độ tay phải tăng rất cao trong khi tay trái phải đánh Alberti bass liên tục hàng chục ô nhịp. Nếu tay trái không dùng Forearm Rotation mà cố gõ ngón 5–1, nguy cơ đau căng cơ cẳng tay trái rất cao. BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập tốc độ/Alberti bass và dừng ngay lập tức nếu xuất hiện đau nhói hoặc tê bì.",
+    "posture_checklist": [
+      "Đốt ngón tay đầu tiên của tay phải giữ vững chắc (không gãy lõm) để tạo chất âm jeu perlé sáng rõ.",
+      "Cẳng tay trái thực hiện chuyển động xoay nhẹ liên tục khi đánh Alberti bass, vai trái hạ thấp thư giãn.",
+      "Khi chơi các hợp âm nhấn mở đầu Cổ điển (như hợp âm đầu Clementi Op. 36 No. 3), thả Arm Weight dứt khoát và nhấc cổ tay xả lực ngay.",
+      "Không lạm dụng pedal vang ở nhạc Cổ điển (chỉ chấm cực ngắn tại hợp âm kết câu hoặc đoạn hát chậm chương 2)."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và lặp lại ngay trước mỗi lượt chạy Hanon, hợp âm rải 2 quãng tám hoặc Czerny Op. 849.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai hoàn toàn tự nhiên; không nhún vai khi kéo cánh tay sang hai đầu bàn phím trong gam 2 quãng tám hoặc hợp âm rải."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay di chuyển tự do theo chiều ngang của đàn để dẫn bàn tay luôn nằm thẳng hàng với phím đang bấm; dùng Xoay Cẳng tay (Forearm Rotation) thay cho lực ngón."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay mềm dẻo, không khóa cứng khi đánh Alberti bass hay Hanon; giữ thẳng trục cẳng tay – mu bàn tay khi luồn ngón cái qua hợp âm rải."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Giữ vòm bàn tay cong tự nhiên, không ép thẳng căng ngón tay hoặc nhấc ngón cao hết cỡ rồi đập xuống phím."
+        },
+        {
+          "body_part": "Cảnh báo Viêm gân & Nghỉ 2 phút (Tendinitis Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập Hanon, Czerny Op. 849 hoặc hợp âm rải; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Tiếng đàn tròn đều 'như chuỗi ngọc trai' (*Jeu perlé*) & Đệm Alberti Bass**: Âm nhạc thời kỳ Cổ điển (như *Clementi Sonatinas Op. 36* No. 1–3, *Kuhlau Sonatinas Op. 55* No. 1–2, *Czerny Op. 849* Bài 16–30) đòi hỏi tiếng đàn trong suốt, lấp lánh và cực kỳ đều đặn giữa các ngón (*Jeu perlé* — phát âm kiểu Pháp nghĩa là 'chơi tròn như hạt ngọc'). Ở tay trái, các bản Sonatina thường dùng mẫu đệm kinh điển gọi là **Alberti Bass**: chia 1 hợp âm 3 nốt thành chuỗi 4 nốt theo thứ tự **`Thấp - Cao - Giữa - Cao`** (ví dụ hợp âm Đô trưởng đánh thành `C - G - E - G`). Để đánh *Alberti bass* nhẹ và không mỏi cổ tay, phải áp dụng **Xoay Cẳng tay (Forearm Rotation)** đung đưa nhẹ qua trái–phải và giữ tay trái nhỏ hơn tay phải (`mp`/`p` so với giai điệu `mf`/`f`).\n2) **Hình thức Sonatina (Sonatina Form — Kiến trúc 3 chương nhỏ trong 1 bản nhạc)**: Hãy tưởng tượng Chương 1 của một bản *Clementi Sonatina Op. 36* như một bộ phim 3 hồi rất logic:\n   - **Hồi 1 — Trình bày (Exposition):** Giới thiệu 2 nhân vật đối lập nhau ở 2 giọng khác nhau:\n     + **Chủ đề 1 (Theme 1):** Thường dứt khoát, rộn ràng, nằm ở **Giọng chính / Chủ âm (`I` — Tonic)** (ví dụ Đô trưởng ở *Clementi Op. 36 No. 1*).\n     + **Cầu nối (Transition/Bridge):** Dẫn dắt nâng năng lượng sang giọng mới.\n     + **Chủ đề 2 (Theme 2):** Thường mượt mà, trữ tình hơn, nằm ở **Giọng Át (`V` — Dominant)** (ví dụ Sol trưởng trong *Clementi Op. 36 No. 1*; nếu bản Sonatina viết ở giọng Thứ như *Op. 36 No. 4* thì chuyển sang Giọng Trưởng song song `III`). Hết phần Trình bày thường có dấu quay lại `|: :|`.\n   - **Hồi 2 — Phát triển (Development):** Phần giữa ngắn gọn (đôi khi chỉ 8–16 ô nhịp ở Sonatina): nhạc sĩ lấy mảnh ghép của Chủ đề 1 hoặc 2 cho đi du ngoạn qua các màu âm thứ/chuyển giọng kịch tính, tạo cảm giác phiêu lưu trước khi dừng ở hợp âm bậc `V` (ví dụ `G7`) chuẩn bị quay về nhà.\n   - **Hồi 3 — Tái hiện (Recapitulation):** Quay trở lại **Chủ đề 1 ở Giọng chính (`I`)**, rồi dẫn sang **Chủ đề 2 CŨNG nằm ở Giọng chính (`I`)** (thay vì giọng `V` như lúc đầu!). Việc kéo Chủ đề 2 về giọng `I` tạo cảm giác giải tỏa trọn vẹn và kết thúc câu chuyện êm đẹp tại quê nhà.",
+    "why_it_matters": "Nếu tập *Clementi Op. 36* hoặc *Kuhlau Op. 55* mà không biết đâu là Trình bày, Phát triển, Tái hiện, bạn sẽ học thuộc 3 lần một đoạn nhạc giống hệt nhau như người mù dò đường — rất dễ bị 'lộn ngã rẽ' nhảy nhầm từ Chủ đề 2 phần Trình bày sang Chủ đề 2 phần Tái hiện khi thi `GATE_2`! Nắm vững kiến trúc `I -> V | Phát triển | I -> I` giúp bạn nhớ bài bằng tư duy bản đồ hòa âm, biết cách chỉnh sắc thái tương phản giữa Chủ đề 1 và Chủ đề 2, đồng thời kiểm soát độ nhẹ của *Alberti bass* để giai điệu *jeu perlé* tỏa sáng.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Đọc bản đồ Sonatina + Alberti Bass xoay cẳng tay + Jeu perlé):\n- Phút 1 (Cảm nhận trục hòa âm `I -> V -> I` của *Clementi Op. 36 No. 1*): Tay trái bấm hợp âm `C Major (I)` giữ 4 phách -> chuyển sang `G Major (V)` ở Chủ đề 2 -> chuyển sang `C minor / D minor` ngắn mô phỏng Phát triển -> quay về `G7 (V7)` -> kết thúc toàn bộ bằng `C Major (I)`. Nghe rõ cảm giác 'ra khỏi nhà (`V`) -> phiêu lưu -> về nhà (`I`)'.\n- Phút 2 (Xoay cẳng tay trên *Alberti Bass*): Đặt tay trái vào `C3-E3-G3` (`5-3-1`). Đánh thật nhẹ và êm (`p`) mẫu `C3 - G3 - E3 - G3` liên tục 4 ô nhịp ở 72 BPM bằng động tác xoay cẳng tay lắc nhẹ qua lại, tuyệt đối không nâng từng ngón tay đánh gõ xuống phím.\n- Phút 3 (Tách tầng âm lượng — Melody nổi trên Alberti bass): Trong lúc tay trái giữ *Alberti bass* `C3-G3-E3-G3` ở mức `p`, tay phải đánh chậm 5 nốt `C5-E5-G5-E5-C5` (*Clementi Op. 36 No. 1* ô 1–2) ở mức `mf` sắc nét tròn tiếng.\n- Phút 4 (Luyện *Jeu perlé* cho chuỗi chạy *Czerny Op. 849* / *Clementi*): Chơi chùm 4 nốt/phách `C5-D5-E5-F5-G5` tay phải (ở 66 BPM), chú ý nhấc gọn ngón trước đúng khoảnh khắc ngón sau chạm phím (không dính nhòe như tập pedal, không đập nặng tay) để từng nốt vang lên lấp lánh như hạt ngọc rời.\n- Phút 5 (So sánh điểm rẽ giữa Trình bày và Tái hiện): Mở trang 1 và trang 2 của *Clementi Op. 36 No. 1* (hoặc *Kuhlau Op. 55 No. 1*), chỉ bấm hợp âm gốc của Chủ đề 2 ở Trình bày (`G Major`) rồi bấm sang hợp âm gốc Chủ đề 2 ở Tái hiện (`C Major`) để khắc sâu 'ngã rẽ giọng' vào tai.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu & Cân bằng động cơ): Vỗ và chơi Alberti Bass đối chiếu giai điệu Jeu perlé",
+        "instructions": "Bật metronome 76 BPM nhịp 4/4 (hoặc 68 BPM nhịp C gạch / Alla breve ở nhịp 2 vừa). Thực hiện bài luyện cân bằng động lực hai tay cho nhạc Cổ điển:\n- **Bước 1 (Khung nhịp Cổ điển không dao động):** Vỗ tay theo chùm 4 nốt đều (`1-e-&-a | 2-e-&-a`) ở tay trái thật nhỏ nhẹ (chỉ gõ đầu ngón tay xuống mặt bàn) trong khi tay phải gõ câu giai điệu chấm dôi hoặc nốt đen/trắng rõ hơn hẳn.\n- **Bước 2 (Trên đàn với *Alberti Bass* `C3-G3-E3-G3`):** Chơi tay trái *Alberti bass* ở mức `pp/p` suốt 4 ô nhịp (16 nốt đều tăm tắp) và đánh tay phải câu `C5 (đen) - E5 (đen) | G5 (trắng)` ở mức `f` tròn đầy. Kiểm tra xem nốt ngón cái (`G3`) của tay trái trong mẫu `C-G-E-G` có bị vô tình đánh to bùm bùm lớn hơn các nốt khác hay không (lỗi kinh điển làm vỡ âm thanh Cổ điển!).",
+        "self_check_answer": "Cách tự chấm: Thu âm 4 ô nhịp Bước 2 rồi nghe lại. Đạt chuẩn khi: (1) Chuỗi *Alberti bass* của tay trái êm đều như tiếng nước chảy nhẹ phía nền, đặc biệt nốt ngón cái `G3` không bị giật mạnh hơn `C3` và `E3`; (2) Giai điệu tay phải nổi bật rõ ràng phía trên (tỷ lệ nghe ước lượng khoảng 70% tay phải / 30% tay trái); (3) Không có dấu hiệu khựng nhịp khi chuyển sang hợp âm `G7` (`B2-G3-F3-G3`) ở ô tiếp theo."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Hình thức Sonatina): Nghe phân biệt Chủ đề 1, Chủ đề 2, Phát triển và Ngã rẽ Tái hiện",
+        "instructions": "Nghe bản thu âm (hoặc tự chơi chậm) Chương 1 của *Clementi Sonatina Op. 36 No. 1 in C Major* (hoặc *Op. 36 No. 3*, *Kuhlau Op. 55 No. 1*) và trả lời 6 bài kiểm tra nghe:\n1. Nghe 8 ô nhịp đầu (**Chủ đề 1**): Tính chất âm nhạc của Chủ đề 1 mang sắc thái nào (hùng dũng vui tươi/năng động hay buồn chậm)?\n2. Nghe đoạn chuyển qua **Cầu nối (Transition)** vào **Chủ đề 2**: Nhận diện khoảnh khắc bản nhạc xuất hiện nốt `F#` dẫn sang giọng mới (Sol trưởng). Cảm giác tai lúc vào Chủ đề 2 so với Chủ đề 1 như thế nào?\n3. Nghe đoạn ngay sau dấu quay lại kép ở giữa bài (**Phát triển / Development**): Tại sao đoạn này tai nghe thấy cảm giác 'không ổn định / đang tìm đường về'?\n4. Nghe khoảnh khắc **Tái hiện (Recapitulation)** bắt đầu: Làm sao tai nhận ra ngay Chủ đề 1 đã quay về đúng y hệt lúc mở đầu bài?\n5. So sánh đoạn kết phần Trình bày (kết ở giọng G) và đoạn kết phần Tái hiện (kết ở giọng C): Nghe cặp nốt cuối cùng xem cặp nào cho cảm giác 'câu chuyện khép lại hoàn toàn ở nhà'?\n6. Nghe phân biệt giữa một bản Cổ điển chơi bằng *Jeu perlé* sạch sẽ và một bản bị đạp thừa pedal vang: mô tả sự khác biệt ở các nốt chạy bậc thang.",
+        "self_check_answer": "Đáp án chuẩn:\n1. **Chủ đề 1** của *Clementi Op. 36 No. 1* (C Major) và *Kuhlau Op. 55 No. 1* (C Major) mang tính chất **tươi sáng, rộn ràng, dứt khoát và đầy năng lượng**.\n2. Khi xuất hiện `F#` dẫn vào **Chủ đề 2** ở giọng Sol trưởng (`V`), tai nghe thấy không gian âm thanh như được **nâng sáng lên một bậc** và giai điệu thường chuyển sang nét uyển chuyển, hát nhẹ nhàng hơn.\n3. Vì phần **Phát triển** cắt nhỏ ý nhạc thành các chuỗi mô phỏng qua nhiều giọng tạm (có các dấu thăng/giáng bất thường và màu âm thứ) rồi mới neo lại trên hợp âm bậc `V` chờ giải tỏa.\n4. Tai nghe thấy nguyên vẹn nét giai điệu mở đầu Chủ đề 1 quay trở lại đúng cao độ ban đầu ở giọng chính Đô trưởng (`I`).\n5. Đoạn kết **Tái hiện** ở giọng chính (`C Major`) cho cảm giác ổn định hoàn toàn (vì cao độ quay về nốt gốc của cả bản nhạc), khác với kết Trình bày ở `G Major` vẫn còn cảm giác mở sang phần tiếp theo.\n6. Chơi *Jeu perlé* chuẩn cho âm thanh từng nốt tách bạch như chuỗi ngọc lấp lánh; đạp thừa pedal làm các nốt chạy bậc thang dính thành vệt mờ đục."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M10): Kiến trúc Sonatina, Alberti Bass & Chuẩn bị GATE_2",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không mở bản nhạc):\n1. Kể tên 3 phần lớn theo đúng thứ tự của Hình thức Sonatina (Sonatina Form).\n2. Trong một bản Sonatina viết ở giọng **Đô trưởng (C Major)**, Chủ đề 1 và Chủ đề 2 trong phần Trình bày lần lượt nằm ở hai giọng nào?\n3. Trong phần **Tái hiện (Recapitulation)** của bản Sonatina giọng Đô trưởng đó, Chủ đề 2 được chuyển về chơi ở giọng nào?\n4. Nếu một bản Sonatina viết ở giọng **Sol trưởng (G Major)** (như *Clementi Op. 36 No. 2*), Chủ đề 2 ở phần Trình bày sẽ nằm ở giọng nào (bậc V của Sol trưởng)?\n5. Thứ tự bấm 4 nốt của mẫu đệm **Alberti Bass** từ một hợp âm 3 nốt thế gốc (`Thấp - Giữa - Cao`) là gì?\n6. Luật cơ học nào giúp tay trái chơi *Alberti bass* nhanh và đều mà không bị mỏi cứng cẳng tay?\n7. Thuật ngữ tiếng Pháp ***Jeu perlé*** mô tả chất lượng âm thanh như thế nào?\n8. Tại sao khi tập *Clementi Sonatinas Op. 36* không nên lạm dụng Pedal vang kéo dài xuyên suốt ô nhịp?\n9. Khi tập các chương *Clementi Op. 36* hoặc *Czerny Op. 849* Bài 16–30, phương pháp phân đoạn hiệu quả nhất để tránh 'học vẹt rồi lộn ngã rẽ' giữa Trình bày và Tái hiện là gì?\n10. Kiểm chứng thực hành: Chơi từ đầu đến hết phần Trình bày của 1 chương *Clementi Sonatina Op. 36* (hoặc *Kuhlau Op. 55*) ở tốc độ tập ổn định, chỉ ra chính xác bằng lời ô nhịp nào bắt đầu Chủ đề 1, Cầu nối và Chủ đề 2.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%):\n1. **(1) Trình bày (Exposition) -> (2) Phát triển (Development) -> (3) Tái hiện (Recapitulation)**.\n2. Chủ đề 1 ở **Đô trưởng (`I`)**; Chủ đề 2 ở **Sol trưởng (`V`)**.\n3. Chủ đề 2 quay về **Đô trưởng (`I`)**.\n4. Giọng **Rê trưởng (D Major — `2#`: `F#, C#`)**, là bậc V của Sol trưởng.\n5. **`Thấp - Cao - Giữa - Cao`** (ví dụ với `G-B-D` là `G - D - B - D`).\n6. **Luật Xoay Cẳng tay (Taubman Forearm Rotation)** kết hợp giữ các ngón tay gần mặt phím và thả lỏng cổ tay.\n7. Tiếng đàn **tròn trịa, tách bạch, đều đặn và lấp lánh như chuỗi ngọc trai**.\n8. Vì cấu trúc hòa âm Cổ điển cần độ trong suốt tuyệt đối; pedal dài sẽ làm nhòe các câu chạy *jeu perlé* và xóa mất các dấu ngắt câu tinh tế (*staccato* nhẹ, *rests*).\n9. Đánh dấu rõ trên bản nhạc hai 'ngã rẽ' tại phần Cầu nối (điểm chuyển sang `V` ở Trình bày vs giữ lại `I` ở Tái hiện) và luyện tập riêng 2 điểm rẽ đó bằng phương pháp chia cụm *Reverse Chunking*.\n10. Đạt câu 10 khi chơi mượt hết phần Trình bày (tách rõ *Alberti bass* nhẹ hơn giai điệu) và gọi đúng tên 3 cột mốc cấu trúc không bị nhầm."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Clementi Sonatina Op. 36 No. 1 in C Major — Chương 1 (Allegro — Ứng viên Tác phẩm Thi GATE_2)",
+      "total_measures": 38,
+      "time_signature": "2/2 (Alla breve — 2 phách nửa nốt mỗi ô nhịp)",
+      "key_or_position": "Đô trưởng (C Major) — Hình thức Sonata thu gọn (Trình bày: 1–15; Phát triển: 16–23; Tái hiện: 24–38)",
+      "hs_before_ht_protocol": "Chia đúng theo 3 phần Hình thức Sonata để tập ngược (Reverse Chunking): Tập phần Tái hiện (ô 24–38) trước, rồi phần Phát triển (ô 16–23), cuối cùng là Trình bày (ô 1–15). Ở mỗi phần, BẮT BUỘC đánh riêng tay phải (HS) sáng rõ từng nốt và tay trái (HS) êm đều trước khi ghép HT theo Luật 3x lên 96–108 BPM (tính theo phách nốt trắng — hoặc 120–132 BPM nếu tập đếm nốt đen trước).",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "24-38 (Phần Tái hiện — Recapitulation)",
+          "practice_order": 1,
+          "bpm_start": 68,
+          "bpm_target": 104,
+          "hs_before_ht": "Tập ngược từ đoạn Tái hiện (ô 24–38): điểm mấu chốt là ô 29–38 chuyển hướng Chủ đề 2 từ giọng Sol trưởng (ở Trình bày) về lại giọng gốc Đô trưởng (phải chú ý ngón tay khác đi để không trượt theo trí nhớ tay của phần Trình bày!).",
+          "common_traps_and_fixes": "Bẫy 1 (Đang đánh Chủ đề 2 ở Tái hiện ô 31 thì tay tự động trượt nhầm sang nốt của giọng Sol trưởng như phần Trình bày): Cách sửa: Tập riêng cụm chuyển hướng ô 28–34 bằng HS và đọc to 'Đô trưởng — không có Fa#' trước khi ghép HT."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "16-23 (Phần Phát triển — Development)",
+          "practice_order": 2,
+          "bpm_start": 68,
+          "bpm_target": 104,
+          "hs_before_ht": "Tập HS -> HT cụm 16–23: phần này ngắn gọn nhưng tay trái và tay phải đổi vai đối đáp trên giọng Đô thứ / Sol trưởng (xuất hiện dấu Mib và Fa# bất thường). Nối C2 -> C1 (ô 16–38).",
+          "common_traps_and_fixes": "Bẫy 2 (Bị khựng nhịp ở ô 16–19 khi hai tay đột ngột chuyển màu sắc sang thứ): Cách sửa: Đặt tay sâu nhẹ vào phím để bấm phím đen Mib tự nhiên và giữ nhịp phách 1 vững vàng."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "8-15 (Chủ đề 2 & Đoạn Kết Trình bày tại Sol trưởng)",
+          "practice_order": 3,
+          "bpm_start": 68,
+          "bpm_target": 104,
+          "hs_before_ht": "Tập HS -> HT cụm 8–15: ô 8–11 là Chủ đề 2 song song êm dịu (p) rồi ô 12–15 bứt tốc bằng chuỗi thang âm đi xuống kết thúc ở Sol trưởng. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Chuỗi chạy thang âm ở ô 12–15 bị trượt ngón hoặc tăng tốc vội vã): Cách sửa: Áp dụng chất âm jeu perlé — tập biến tấu tiết tấu chậm ở 68 BPM cho ô 12–15 trước khi đưa lên tốc độ Allegro."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-7 (Chủ đề 1 Trình bày — Mở đầu Đô trưởng)",
+          "practice_order": 4,
+          "bpm_start": 68,
+          "bpm_target": 104,
+          "hs_before_ht": "Tập HS -> HT cụm 1–7: giữ rõ tính chất tương phản giữa hai nốt bước lên mạnh dạn và câu lướt nhẹ ở ô 1–4. Ghép toàn bài C4 -> C3 -> C2 -> C1 đạt 96–108 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 4 (Đánh nốt trắng ở ô 2 hoặc ô 4 bị rút ngắn trường độ mất vẻ thanh lịch Cổ điển): Cách sửa: Đếm rõ 2 phách lớn trong nhịp 2/2 xuyên suốt câu mở đầu."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhầm lẫn đoạn Tái hiện (ô 29–38) quay ngược lại giọng Sol trưởng của đoạn Trình bày: khắc phục bằng tập phần Tái hiện đầu tiên theo Reverse Chunking.",
+        "Chuỗi chạy thang âm ở ô 12–15 và 34–37 bị dính nhòe hoặc lệch nhịp: khắc phục bằng biến tấu tiết tấu jeu perlé và tập HS.",
+        "Đánh nặng phách quá mức mất chất nhẹ nhàng của nhịp 2/2: khắc phục bằng cảm nhận 2 phách lớn mỗi ô thay vì gõ 4 phách nặng."
+      ]
+    },
+    {
+      "piece_name": "Clementi Sonatina Op. 36 No. 3 in C Major — Chương 1 (Spiritoso — Ứng viên Tác phẩm Thi GATE_2)",
+      "total_measures": 64,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — Hình thức Sonata (Trình bày: 1–27; Phát triển: 28–41; Tái hiện: 42–64)",
+      "hs_before_ht_protocol": "Tập riêng tay trái (HS) thuần thục chuỗi Alberti bass (xoay cẳng tay liên tục ở mức âm lượng p) và tập riêng tay phải (HS) các câu chạy 16th-note và trill kết câu. Ghép HT từng phần (Tái hiện -> Phát triển -> Trình bày) từ 72 BPM lên 108–120 BPM (nốt đen) theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "42-64 (Phần Tái hiện — Recapitulation)",
+          "practice_order": 1,
+          "bpm_start": 72,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập ngược từ đoạn kết 42–64: chú ý đưa Chủ đề 2 về Đô trưởng cùng chuỗi trill kết thúc dứt khoát tại ô 62–64.",
+          "common_traps_and_fixes": "Bẫy 1 (Bị hụt hơi và rối ngón ở các chuỗi chạy 16th-note kéo dài ở ô 52–60): Cách sửa: Chia các chuỗi dài thành từng cụm 4 nốt có điểm thở cổ tay siêu nhỏ ở đầu mỗi phách."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "28-41 (Phần Phát triển — Development)",
+          "practice_order": 2,
+          "bpm_start": 72,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập HS -> HT cụm 28–41: phần này đảo qua giọng thứ và liên tục thay đổi hình mẫu tay trái. Nối C2 -> C1 (ô 28–64).",
+          "common_traps_and_fixes": "Bẫy 2 (Tay trái mỏi cứng khi đổi sang các quãng nhảy liên tiếp trong Phát triển): Cách sửa: Áp dụng Forearm Rotation triệt để cho tay trái và nghỉ 2 phút nếu thấy mỏi."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "12-27 (Chủ đề 2 & Kết Trình bày tại Sol trưởng)",
+          "practice_order": 3,
+          "bpm_start": 72,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập HS -> HT cụm 12–27: chuyển từ Chủ đề 1 mạnh mẽ sang Chủ đề 2 duyên dáng (có chuỗi móc kép đều đặn và trill ở ô 25). Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Tay trái Alberti bass đánh quá ồn lấn át hoàn toàn Chủ đề 2 duyên dáng của tay phải): Cách sửa: Tập đánh tay trái kiểu 'chạm ma' (ghosting — chạm hờ cực nhẹ trên phím) trong khi tay phải hát to rõ nét."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-11 (Chủ đề 1 Trình bày — Mở đầu Spiritoso)",
+          "practice_order": 4,
+          "bpm_start": 72,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập HS -> HT cụm 1–11: thể hiện rõ tương phản giữa 3 hợp âm mở đầu hào sảng và câu đáp duyên dáng trên nền Alberti bass. Ghép toàn bài C4 -> C3 -> C2 -> C1 đạt 108–120 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 4 (Cú nhảy tay phải từ C5 xuống E4–G4 ở ô 1–2 bị đập cứng cổ tay): Cách sửa: Nhấc nhẹ cổ tay vẽ hình vòng cung mềm từ C5 hạ xuống nhẹ nhàng, không gõ mạnh."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Alberti bass tay trái quá nặng tiếng và gây mỏi cổ tay: khắc phục bằng Taubman Forearm Rotation sát mặt phím ở mức âm lượng p.",
+        "Trill ở ô 25 và 62 bị khựng nhịp hoặc sai độ dài: khắc phục bằng chia nhịp trill khớp chuẩn theo phách tay trái.",
+        "Nhầm lẫn hòa âm giữa Trình bày (Sol trưởng) và Tái hiện (Đô trưởng): khắc phục bằng học phần Tái hiện trước."
+      ]
+    },
+    {
+      "piece_name": "Kuhlau Sonatina Op. 55 No. 1 in C Major — Chương 1 (Allegro) & Czerny Op. 849 Bài 21–30 (Luyện Jeu Perlé)",
+      "total_measures": 80,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — mở rộng kỹ thuật chạy gam & hợp âm rải xuyên suốt 80 ô nhịp",
+      "hs_before_ht_protocol": "Với độ dài 80 ô nhịp, chia nhỏ thành 4 phân đoạn (Tái hiện 50–80, Phát triển 33–49, Trình bày II 17–32, Trình bày I 1–16). Tập HS thuần thục từng phân đoạn ở 80–96 BPM rồi ghép HT theo Reverse Chunking, kết hợp tập bổ trợ Czerny Op. 849 Bài 21–30 để giữ ngón tròn đều.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "50-80 (Phần Tái hiện & Kết bài)",
+          "practice_order": 1,
+          "bpm_start": 72,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập ngược từ đoạn kết 50–80: kiểm soát sức bền ngón tay phải khi chạy các câu gam/arpeggio kéo dài liên tục về Đô trưởng.",
+          "common_traps_and_fixes": "Bẫy 1 (Đuối sức về cuối bài làm tốc độ tụt dần hoặc ngón 4–5 bị sụp): Cách sửa: Tập phân bổ hơi thở thả lỏng cổ tay ở mọi dấu lặng hoặc nốt trắng nghỉ nhẹ giữa câu."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "33-49 (Phần Phát triển)",
+          "practice_order": 2,
+          "bpm_start": 72,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập HS -> HT cụm 33–49: xử lý các câu chuyển giọng qua La thứ và Rê thứ với sắc thái kịch tính nhẹ. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị lạc thế tay trong các đoạn biến đổi hợp âm rải ở Phát triển): Cách sửa: Đánh chập khối hợp âm (Blocking) cho cả ô nhịp trước khi chạy nốt rải."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-32 (Phần Trình bày — Chủ đề 1 & Chủ đề 2)",
+          "practice_order": 3,
+          "bpm_start": 72,
+          "bpm_target": 112,
+          "hs_before_ht": "Tập cụm 17–32 trước rồi 1–16 HS -> HT, sau đó nối toàn bài C3 -> C2 -> C1 lên 104–116 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Đánh mờ nhạt bước chuyển từ Chủ đề 1 sang Chủ đề 2 làm bài nghe đều đều đơn điệu): Cách sửa: Tạo điểm ngắt hơi thở rõ rệt và đổi màu sắc âm thanh dịu hơn khi bước vào Chủ đề 2."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đuối sức và căng cứng cẳng tay ở bài dài 80 ô nhịp: khắc phục bằng chia cụm nhỏ tập HS và nghỉ 2 phút sau mỗi 10 phút.",
+        "Không phân tách được tính chất tương phản giữa Chủ đề 1 và Chủ đề 2: khắc phục bằng điều chỉnh sắc thái và độ sâu Arm Weight.",
+        "Chạy chuỗi gam không đều tiếng: khắc phục bằng luyện song song Czerny Op. 849 Bài 21–30 theo phong cách jeu perlé."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tài liệu đọc mới trình độ Grade 2–3 (nhịp 2/4, 3/4, 4/4 với mẫu Alberti bass hoặc hợp âm đơn giản)",
+    "level_note": "Trình độ Grade 2–3 (dễ hơn Clementi Op. 36 No. 3 và Kuhlau Op. 55 từ 1–2 cấp), tập trung đọc nhanh hình dáng Alberti bass tay trái và các bước nhảy quãng của giai điệu Cổ điển.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 8–12 ô nhịp: 30 giây quét tìm mẫu Alberti bass (để tay trái tự động chạy theo hình khối hợp âm I-IV-V mà không cần nhìn từng nốt) và xác định câu giai điệu tay phải. Đánh liền mạch ở 76–84 BPM.",
+    "target_metrics": {
+      "bpm": "76-84 BPM",
+      "max_errors": "<= 2 lỗi/12 ô nhịp",
+      "reading_speed_limit": "Nhận diện ngay mẫu hợp âm Alberti bass không dừng"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện kỹ thuật tiếng đàn tròn đều như ngọc trai (Jeu perlé) qua bài tập chạy gam Đô/Sol trưởng 2 quãng tám ở 88-96 BPM (giữ đầu ngón chắc, cổ tay mềm không nhảy lên xuống) và mẫu đệm rải Alberti bass tay trái thật nhẹ bằng Xoay Cẳng tay (Forearm Rotation) quanh trục khuỷu tay ở 80-92 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu mỏi cẳng tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lướt bản nhạc Clementi Sonatina Op. 36 No. 1 (Chương 1 — giọng Đô trưởng) ở 68 BPM để xác định ranh giới 3 phần của Hình thức Sonatina (Exposition Trình bày -> Development Phát triển -> Recapitulation Tái hiện) và đánh dấu các mẫu gam ngắn trong giai điệu."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ bài thi GATE_2: Clementi Sonatina Op. 36 No. 1 (Chương 1) và Czerny Op. 849 (Bài 16-18). Áp dụng Reverse Chunking từ phần Tái hiện (Recapitulation) lùi về Phát triển (Development) rồi Trình bày (Exposition): tập HS tay trái đệm nhẹ đều nhịp bằng Xoay Cẳng tay ở 76-92 BPM (3x đúng), tập HS tay phải câu chạy Jeu perlé sáng rõ không vấp, rồi ghép HT ở 76-88 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích kiến trúc giọng của Hình thức Sonatina Cổ điển trên Clementi Op. 36 No. 1: Chủ đề 1 ở giọng chính Đô trưởng (I) -> Chủ đề 2 chuyển sang giọng át Sol trưởng (V) ở cuối phần Trình bày -> phần Tái hiện đưa Chủ đề 2 quay về lại giọng chính Đô trưởng (I). Tập nghe bằng tai xem thời điểm nào bản nhạc chuyển sang giọng mới."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Bach Invention No. 1 (BWV 772 — M09) ở 76-80 BPM: <= 1 lỗi nhỏ -> thăng Mốc Ngày 14; >= 2 vấp -> quay lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "82-98",
+            "task": "Luyện tốc độ đều ngón trên Czerny Op. 849 (Bài 19-20 — dùng biến tấu tiết tấu nhóm 4 nốt nhanh dừng nhẹ ở nốt đầu để rèn phản xạ ngón Jeu perlé) ở 82-96 BPM và chạy hợp âm rải 2 quãng tám ở 80 BPM theo Luật 3x (+5/-5 BPM). CẢNH BÁO AN TOÀN: nghỉ bắt buộc 2 phút sau 10 phút tập tốc độ."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu chậm Chương 2 (Andante giọng Fa trưởng) và Chương 3 (Vivace) của Clementi Sonatina Op. 36 No. 1 hoặc các bài nhẹ trong Burgmüller Op. 100 (phần còn lại) ở 68 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện Clementi Sonatina Op. 36 No. 1 (Chương 1 & Chương 3) và tập Czerny Op. 849 (Bài 19-22). Áp dụng Reverse Chunking cho Chương 3 Clementi (tập HS câu chạy gam lên xuống và các nốt staccato cuối câu ở 80-96 BPM, 3x đúng) rồi ghép HT đạt sự tương phản rõ giữa giai điệu tay phải và đệm tay trái ở 84-96 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu sự khác biệt sắc thái Cổ điển (trong sáng, chuẩn xác, dùng rất ít pedal hoặc chỉ nhấn nhẹ ở hợp âm kết) so với Lãng mạn (Burgmüller Op. 100 nhiều cảm xúc và pedal mượt). Nghe phân biệt mẫu đệm Alberti bass (nhịp nhàng) với hợp âm rải ngân dài."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập lại phần Trình bày và Tái hiện của Clementi Op. 36 No. 1 Chương 1 ở 88-96 BPM, kiểm tra không bị sụp tốc độ khi vào phần Phát triển."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-98",
+            "task": "Chạy gam & hợp âm rải giọng Sol trưởng và Rê trưởng (liên quan đến Clementi Op. 36 No. 2 và Kuhlau Op. 55) 2 tay 2 quãng tám ở 88-96 BPM (hợp âm rải 80 BPM) kết hợp bài tập đảo ngược tay phải đệm Alberti bass bằng Xoay Cẳng tay theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu Clementi Sonatina Op. 36 No. 2 (Chương 1 — giọng Sol trưởng) và một bài mới trong nhóm còn lại của Burgmüller Op. 100 ở 70 BPM, tập nhận diện nhanh các dấu nhấn và bước nhảy quãng 6-8."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Clementi Sonatina Op. 36 No. 2 (Chương 1) và hoàn thành thêm 2 bài còn lại của Burgmüller Op. 100 (chẳng hạn Tarentelle hoặc L'Orage/L'Adieu nếu trong bộ còn lại). Dùng Reverse Chunking: tập HS phần Phát triển và Tái hiện trước ở 78-94 BPM (3x đúng), kiểm soát Xoay Cẳng tay trong các mẫu chạy liên hoàn trước khi ghép HT ở 80-92 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích phần Phát triển (Development) của Clementi Op. 36 No. 2: xem tác giả cắt mảnh mô-típ Chủ đề 1 để chuyển qua các giọng khác nhau như thế nào. Tập nghe và nhận biết các câu kết (Cadence — kết nửa V hay kết trọn vẹn V-I)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Clementi Op. 36 No. 1 (Chương 1 & 3) ở 92-100 BPM và Mốc Ngày 7 cho Bach Invention No. 8 (BWV 779) ở 92 BPM."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-98",
+            "task": "Tập Czerny Op. 849 (Bài 23-24) dùng kỹ thuật chia cụm xung lực ngắn (4 nốt + 1 nốt đích nghỉ nhẹ cổ tay) và Xoay Cẳng tay để tăng tốc độ đều ngón Jeu perlé ở 84-96 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau block kỹ thuật để phòng ngừa viêm gân."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Clementi Sonatina Op. 36 No. 3 (Chương 1 — giọng Đô trưởng, nhịp C gạch cắt / Alla breve) và Kuhlau Sonatina Op. 55 No. 1 ở 70 BPM, chú ý cảm nhận nhịp 2 phách lớn mỗi ô nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Clementi Sonatina Op. 36 No. 3 (Chương 1) và Czerny Op. 849 (Bài 23-26). Áp dụng Reverse Chunking: tập HS phần kết bài và các câu chạy gam dài cuối Trình bày bằng đầu ngón chắc, cổ tay đàn hồi ở 80-96 BPM (3x đúng), giữ âm thanh Jeu perlé sáng đều rồi mới ghép HT ở 82-94 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu nhịp C gạch cắt (2/2 — Alla breve: mỗi ô có 2 phách trắng để câu nhạc Cổ điển trôi nhanh khoáng đạt chứ không bị nặng từng phách đen). Tập vỗ tay theo nhịp 2/2 ở 66-76 BPM cho Chủ đề mở đầu Clementi Op. 36 No. 3."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho Clementi Op. 36 No. 2 (Chương 1) ở 88-92 BPM và các bài Burgmüller Op. 100 đã tập."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "86-98",
+            "task": "Chạy toàn bộ 12 gam trưởng ở 96 BPM và 12 hợp âm rải ở 80 BPM + luyện chuyển đổi nhanh giữa Alberti bass, hợp âm bật staccato và câu chạy gam Jeu perlé ở 86-98 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Kuhlau Sonatina Op. 55 No. 1 (Chương 2 Vivace) và No. 2 (Chương 1) ở 72 BPM, chú ý cấu trúc câu hỏi-đáp đặc trưng của Kuhlau và các nốt hoa mỹ ngắn (appoggiatura/grace note)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Kuhlau Sonatinas Op. 55 (No. 1 và No. 2) cùng Czerny Op. 849 (Bài 27-30). Áp dụng Reverse Chunking: tập HS cụm cuối mỗi chương và các câu chuyển giọng trong phần Phát triển của Kuhlau từ 80 lên 96 BPM (3x đúng), đặc biệt giữ tay trái rất nhẹ và dẻo khi đánh mẫu đệm lặp, rồi ghép HT ở 82-94 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "So sánh phong cách Clementi Op. 36 (chặt chẽ, gọn gàng, nhiều gam và Alberti bass) với Kuhlau Op. 55 (bay bổng, giàu chất hát và câu chuyển giọng dài hơn). Nghe 3 đoạn nhạc và đoán đúng vị trí bắt đầu phần Tái hiện (khi Chủ đề 1 quay lại ở giọng chính)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 7 cho Clementi Op. 36 No. 1 và Mốc Ngày 3 cho Clementi Op. 36 No. 3 ở 94-100 BPM."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "88-100",
+            "task": "Tập phần tốc độ trên Czerny Op. 849 (Bài 28-30) với Xoay Cẳng tay và thả lỏng cổ tay ở 88-100 BPM + ôn nhanh hợp âm rải 2 quãng tám ở 80-84 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau 10 phút tập tốc độ."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu một bài hoàn toàn mới trong phần còn lại của Burgmüller Op. 100 hoặc một chương Sonatina chậm ở 72 BPM, tập thể hiện đúng sắc thái và không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện Czerny Op. 849 (Bài 30), hoàn tất các bài còn lại của Burgmüller Op. 100 và đánh bóng 1 chương Clementi Sonatina Op. 36 xuất sắc nhất cho kỳ thi GATE_2 (ví dụ Op. 36 No. 3 Chương 1 hoặc Op. 36 No. 1 Chương 1). Dùng Reverse Chunking dọn sạch mọi câu chạy nhanh bị dính nốt bằng HS ở 88-104 BPM trước khi chạy ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự thu âm chương Clementi Sonatina chọn dự thi GATE_2, nghe lại bản thu để đánh giá 3 điểm: (1) tiếng chạy gam có tròn đều Jeu perlé không, (2) tay trái có bị to át tay phải không, (3) có phân biệt rõ 3 phần Trình bày – Phát triển – Tái hiện không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 14 cho Bach Invention No. 4 / No. 8 (M09) và kiểm tra lại đoạn chuyển tiếp giữa Trình bày và Phát triển của Kuhlau Op. 55 No. 1."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Kiểm tra duy trì bộ 12 gam trưởng ở 96 BPM và 12 hợp âm rải ở 80 BPM + khởi động nhẹ mẫu chạy Jeu perlé theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 12-16 ô nhịp trình độ Grade 3 ở 72 BPM (đọc lướt 30 giây trước khi đánh, không dừng nhịp)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra trình diễn trọn vẹn 1 chương Clementi Sonatina Op. 36 (bài thi GATE_2) ở đúng tốc độ chỉ định (Allegro / Spiritoso 100-112 BPM hoặc theo chương đã chọn), kèm 1 chương Kuhlau Op. 55 và Czerny Op. 849 Bài 30 (<= 2 lỗi nhỏ). Nếu vấp ở ô nào, dừng chạy cả bài và áp dụng Reverse Chunking sửa cụm 2-4 ô đó bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự test nhận biết bằng tai và trên bản nhạc: chỉ ra đúng mốc ô nhịp bắt đầu Trình bày (Chủ đề 1 & 2), Phát triển và Tái hiện của chương Clementi Op. 36 và Kuhlau Op. 55 đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang soi cổ tay khi chơi Alberti bass và câu chạy Jeu perlé trong Clementi Op. 36. Đưa chương Clementi Sonatina Op. 36, Kuhlau Op. 55 và Czerny Op. 849 Bài 30 vào Repertoire Vault theo lịch Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập 1 mẫu chạy Jeu perlé từ Czerny Op. 849 (16-30) bằng Xoay Cẳng tay + 4 gam/hợp âm rải ở 80-96 BPM.",
+        "READ": "5 phút: Thị tấu 8-12 ô nhịp trong Burgmüller Op. 100 hoặc Kuhlau Op. 55 ở 70 BPM.",
+        "REP": "15 phút: Tập trung đúng 1 phần của Clementi Sonatina Op. 36 (Trình bày / Phát triển / Tái hiện) theo Reverse Chunking: 8 phút HS sạch nốt Jeu perlé + 7 phút HT với Alberti bass nhẹ.",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 phân tích cấu trúc Sonatina I-V; Ngày 2, 4, 6 nghe tự đánh giá độ đều tiếng Jeu perlé và ranh giới chuyển giọng."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy kiểm tra gam (96 BPM) và hợp âm rải (80 BPM).",
+        "READ": "5 phút: Thị tấu 12 ô nhịp Grade 3 không dừng nhịp.",
+        "REP": "10 phút: Chạy trọn vẹn chương Clementi Sonatina Op. 36 dự thi GATE_2 ở đúng tốc độ.",
+        "THEORY_EAR": "5 phút: Test nhanh cấu trúc 3 phần Sonatina và nghe nhận diện Tái hiện.",
+        "REVIEW": "5 phút: Ôn Bach Invention (M09) trong Repertoire Vault và kiểm tra video góc ngang."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Tập biến tấu Jeu perlé trên Czerny Op. 849 (5 phút) + tập Alberti bass Xoay Cẳng tay (4 phút) + chạy 12 gam (96 BPM) & hợp âm rải (80 BPM) (4 phút) + 2 phút nghỉ chống viêm gân.",
+        "READ": "10 phút: Thị tấu qua các chương chưa học trong Kuhlau Op. 55 và phần còn lại của Burgmüller Op. 100.",
+        "REP": "40 phút: Tập sâu Clementi Sonatina Op. 36 No. 1-3 (20 phút Reverse Chunking HS/HT) + 20 phút tập Kuhlau Op. 55 và hoàn thành Czerny Op. 849 (16-30), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Phân tích trọn bộ Hình thức Sonatina (I->V, Development, I) trên cả Clementi và Kuhlau + thu âm nghe kiểm tra độ đều Jeu perlé.",
+        "REVIEW": "10 phút: Vận hành Spaced Repetition cho Bach Inventions M09 (5 phút) và các chương Sonatina đầu tuần M10 (5 phút)."
+      }
+    }
+  },
+  "stage_2_execution_notes": {
+    "biomechanics_and_tendinitis_lock": [
+      "Trong Giai đoạn 2, người học tiếp xúc với Hanon (1-10), Czerny Op. 849 (1-30), hợp âm rải 2 quãng tám và các câu chạy tốc độ trung bình-nhanh của Clementi/Kuhlau. Nguy cơ lớn nhất là căng gân (Tendinitis) do cố nhấc cao ngón hoặc banh rộng bàn tay.",
+      "TUYỆT ĐỐI tuân thủ Luật Xoay Cẳng tay (Forearm Rotation — trường phái Taubman) cho mọi bài Hanon, Alberti bass và hợp âm rải 2 quãng tám; không khóa cứng cổ tay rồi rướn ngón.",
+      "Bắt buộc nghỉ giải lao tối thiểu 2 phút sau mỗi 10 phút tập Hanon, Czerny hoặc hợp âm rải tốc độ; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì cẳng tay.",
+      "Với Bach Two-Part Inventions (M09), tập tách riêng từng bè và thường xuyên thực hành bài tập hát 1 bè trong khi đánh bè còn lại để não bộ nghe được hai tuyến độc lập mà không dồn lực cơ học.",
+      "Với M11 (Đệm hát Lead sheet), dùng kỹ thuật đảo hợp âm (Chord Inversions) để tay trái hoặc tay phải giữ vùng phím gọn gàng, tránh nhảy xa đột ngột gây gồng vai."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm đã đạt chuẩn từ Giai đoạn 1 (GATE_1: Minuet in G Major BWV Anh. 114 và Burgmüller Op. 100 No. 2 Arabesque) được duy trì ở Mốc Ngày 14 và Ngày 30 trong Repertoire Vault song song với việc nạp liên tục các tác phẩm đạt chuẩn của M08, M09, M10, M11 theo chuỗi Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30."
+  },
+  "glossary_first_use_vietnamese": {
+    "Circle of Fifths (Vòng bậc 5)": "Sơ đồ sắp xếp 12 giọng âm nhạc theo chiều tăng dần quãng 5 đúng (C -> G -> D -> A -> E -> B -> F#...), giúp ghi nhớ số lượng dấu thăng/giáng của mọi gam.",
+    "Arpeggio (Hợp âm rải)": "Đánh lần lượt từng nốt của một hợp âm đi lên và đi xuống qua 2 quãng tám, bắt buộc dùng Xoay Cẳng tay (Forearm Rotation) và dịch cánh tay ngang thay vì kéo căng banh ngón.",
+    "Rhythmic Variations (Biến tấu tiết tấu)": "Cách chia nhóm các nốt đều nhau trong bài Hanon/Czerny thành nhịp Dài-Ngắn, Ngắn-Dài hoặc nhóm 4 nốt dừng nghỉ ở nốt đầu để não và ngón tay đạt độ đều chính xác mà không gồng cứng.",
+    "Tendinitis (Viêm gân cẳng tay/cổ tay)": "Chấn thương do lặp lại động tác gồng cứng quá lâu hoặc banh ngón quá mức; phòng ngừa bằng cách tập chậm, xoay cẳng tay và nghỉ bắt buộc 2 phút sau mỗi 10 phút.",
+    "Two-Part Counterpoint (Phức điệu 2 bè)": "Phong cách viết nhạc trong đó hai tay chơi hai đường giai điệu độc lập ngang hàng nhau, đối thoại qua lại thay vì một tay giai điệu – một tay đệm.",
+    "Subject / Motif (Chủ đề / Mô-típ)": "Câu nhạc ngắn đặc trưng mở đầu bản Bach Invention, sau đó lặp lại luân phiên ở tay trái, tay phải và các giọng khác nhau.",
+    "Jeu perlé (Tiếng đàn tròn như ngọc trai)": "Kỹ thuật đánh các câu chạy nhanh sao cho từng nốt vang tròn, sáng rõ, tách bạch và đều đặn như những hạt ngọc xếp cạnh nhau nhờ đầu ngón chắc và cổ tay thả lỏng.",
+    "Sonatina Form (Hình thức Sonatina)": "Cấu trúc 3 phần chuẩn của nhạc Cổ điển: Exposition (Trình bày 2 chủ đề), Development (Phát triển biến tấu ngắn), và Recapitulation (Tái hiện đưa chủ đề 2 về giọng chính).",
+    "Alberti Bass (Đệm rải Alberti)": "Mẫu đệm tay trái cổ điển đánh rải hợp âm theo thứ tự Thấp - Cao - Giữa - Cao (ví dụ C - G - E - G), phải thực hiện bằng Xoay Cẳng tay quanh trục khuỷu tay.",
+    "Functional Harmony (Hòa âm Công năng I-IV-V-vi)": "Hệ thống vai trò của các hợp âm trong giọng: I (chủ âm ổn định), IV (hạ át mở rộng), V (át tạo lực hút về I), vi (thứ song song tạo màu trữ tình).",
+    "Chord Inversions (Đảo hợp âm)": "Thay đổi thứ tự nốt dưới cùng của hợp âm (thế gốc C-E-G, đảo 1 E-G-C, đảo 2 G-C-E) để chuyển giữa các hợp âm I-IV-V-vi với quãng di chuyển bàn tay ngắn nhất.",
+    "Lead Sheet (Bản nhạc Ký hiệu hợp âm)": "Bản nhạc hiện đại chỉ ghi 1 dòng giai điệu chính kèm tên hợp âm viết phía trên (như C, Am, F, G7), đòi hỏi người chơi tự sáng tạo mẫu đệm tay trái."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn Clementi Sonatina Op. 36 (GATE_2 core)",
+      "threshold": "Chơi trọn vẹn 1 chương nhanh của Clementi Sonatina Op. 36 (ví dụ Op. 36 No. 1 Chương 1 ở 96–108 BPM nhịp 2/2, hoặc Op. 36 No. 3 Chương 1 ở 108–120 BPM nhịp 4/4) với <= 2 lỗi, âm thanh jeu perlé sáng đều và Alberti bass nhẹ nhàng."
+    },
+    {
+      "metric": "Làm chủ Hình thức Sonata",
+      "threshold": "Chỉ ra và giải thích chính xác 3 phần Trình bày – Phát triển – Tái hiện cùng các giọng chuyển đổi trên bản nhạc Clementi."
+    },
+    {
+      "metric": "Kỹ thuật Czerny Op. 849 & Burgmüller",
+      "threshold": "Hoàn thành Czerny Op. 849 (tới Bài 30) và các bài còn lại của Burgmüller Op. 100 ở tốc độ ổn định không căng cơ."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 3 (Hanon xoay cẳng tay & chống viêm gân M08; tách bè & hát bè còn lại M09; Jeu perlé & Hình thức Sonatina M10; cầu nối Cổ điển sang Lead sheet M11)."
+  }
+}

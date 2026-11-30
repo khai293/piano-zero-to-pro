@@ -1,0 +1,541 @@
+{
+  "module_id": "M20",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn bước lên Giai đoạn 5 (Chuyên nghiệp) với M20 — Đỉnh cao Kỹ thuật & Sức bền Hòa nhạc! Ở học phần này, mình sẽ cùng bạn giải quyết những bài toán kỹ thuật khắc nghiệt nhất của Franz Liszt và Sergei Rachmaninoff bằng cơ học toàn thân an toàn tuyệt đối.",
+  "estimated_minutes": 105,
+  "lessons": [
+    {
+      "lesson_id": "M20_L01",
+      "week": 1,
+      "title": "Liszt 'Un sospiro' — Đan chéo Tay & Tổng phổ 3 Khuông",
+      "goal": "Làm chủ kỹ thuật đan chéo tay bay bổng không va chạm và tách rõ một dòng giai điệu hát liên tục giữa hai tay trong tổng phổ 3 khuông.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M20_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào mừng bạn đến với Giai đoạn Chuyên nghiệp! Tuần 1–6 mình chinh phục Franz Liszt – Three Concert Etudes S. 144, trọng tâm là 'Un sospiro' (86 ô, giọng Db Major) hoặc 'La leggierezza'. Trong 'Un sospiro', giai điệu chính cứ chuyền qua lại giữa tay trái và tay phải trên nền sóng arpeggio liên tục!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M20_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế hòa nhạc trước khi tập kỹ thuật đan chéo tay:",
+          "checks": [
+            "Lưng trên và vai thả rơi tự do; khuỷu tay mở linh hoạt để hai cánh tay vắt chéo không đụng nhau.",
+            "Phân tầng không gian rõ: tay chơi giai điệu bay ở tầng trên và lùi sâu nhẹ vào phía nắp đàn; tay chơi arpeggio lướt ở tầng dưới sát mép ngoài phím.",
+            "Chuẩn bị đồng hồ nghỉ 2 phút sau mỗi 10 phút tập cường độ cao."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M20_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Làm sao để bản in 3 khuông nhạc (3 staves) của Liszt không làm rối mắt? Mắt bạn đọc theo cấu trúc: khuông giữa/trên ghi đường giai điệu hát nổi chuyền giữa hai tay, hai khuông còn lại chia đều chùm 6 nốt arpeggio nền. Hãy tập riêng CHỈ các nốt giai điệu bằng hai tay (bỏ toàn bộ arpeggio) trước để hai tay chuyền giọng hát mượt như một giọng duy nhất!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M20_L01_S04",
+          "type": "show_keys",
+          "text": "Làm nóng tay với làn sóng hợp âm rải Rê giáng trưởng (Db4–F4–Ab4–Db5–Ab4–F4–Db4) thật nhẹ nhàng ở mức pp:",
+          "keys": ["Db4", "F4", "Ab4", "Db5", "Ab4", "F4", "Db4"],
+          "fingers": [2, 1, 2, 4, 2, 1, 2],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M20_L01_S05",
+          "type": "listen_demo",
+          "text": "Nghe sóng arpeggio Db trưởng lướt nhẹ như hơi thở (Un sospiro nghĩa là 'Một tiếng thở dài') — đều tăm tắp không bị giật phách:",
+          "sequence": [
+            { "pitch": "Db4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Db5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Db4", "beats": 1, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M20_L01_S06",
+          "type": "play_notes",
+          "text": "Bạn chơi sóng rải Db trưởng mượt mà sát mặt phím với chuyển động Xoay Cẳng tay êm ái, chú ý ngón cái trên F4 không đập nặng:",
+          "expected": ["Db4", "F4", "Ab4", "Db5", "Ab4", "F4", "Db4"],
+          "hand": "R",
+          "fingers": [2, 1, 2, 4, 2, 1, 2],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý 3 phím đen Db4, Ab4, Db5 và phím trắng F4 ở giữa nhé.",
+          "praise": "Rất êm mượt và nhẹ nhàng! Nền sóng của bạn đã đủ tinh tế để làm bệ phóng cho giai điệu hát."
+        },
+        {
+          "id": "M20_L01_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra khối hợp âm Db Major (Db–F–Ab) — phương pháp Chord Blocking giúp xóa mọi căng giãn trước khi rải nhanh:",
+          "expectedPitchClasses": ["Db", "F", "Ab"],
+          "hintOnFail": "Bấm gọn 3 nốt Db, F, Ab cùng một lúc bằng bàn tay cong tự nhiên nhé.",
+          "praise": "Tròn đầy và rất thư giãn!"
+        },
+        {
+          "id": "M20_L01_S08",
+          "type": "rhythm_tap",
+          "text": "Gõ đều dòng chảy chùm 6 nốt nền arpeggio của Un sospiro ở 68 BPM — giữ nhịp đều phẳng như mặt hồ trước khi đặt giai điệu lên trên:",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5],
+          "bpm": 68,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M20_L01_S09",
+          "type": "quiz",
+          "question": "Khi hai tay đan chéo qua lại nhanh trong Liszt 'Un sospiro', cách sắp xếp vị trí không gian nào giúp hai tay không bao giờ va chạm vào nhau?",
+          "options": [
+            "Cả hai tay đều bấm sát ở phần mép ngoài cùng của phím",
+            "Tay chơi giai điệu đi ở tầng trên cao hơn một chút và lùi sâu vào phía nắp đàn; tay chơi arpeggio nền lướt ở tầng dưới sát mép ngoài phím",
+            "Đánh chậm hẳn lại mỗi lần vắt chéo tay"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Phân tách hai tầng cao–thấp và sâu–nông trên phím đàn tạo ra hai 'làn xe' riêng biệt hoàn toàn an toàn."
+        },
+        {
+          "id": "M20_L01_S10",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Liszt 'Un sospiro' (86 ô) theo Reverse Chunking: C1 (ô 65–86 Cadenza & kết thúc) -> C2 (ô 35–64 Phát triển & Trill đan xen với Half-pedaling) -> C3 (ô 1–34 Mở đầu). Tập riêng phần nền arpeggio pp và phần giai điệu hát chuyền hai tay trước khi ghép chung.",
+          "minutes": 20,
+          "bpmStart": 52,
+          "bpmTarget": 76,
+          "reminder": "Dùng Chord Blocking + Forearm Rotation và Luật 3x (+5/-5 BPM). Bắt buộc nghỉ 2 phút sau mỗi 10 phút tập!"
+        },
+        {
+          "id": "M20_L01_S11",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu đoạn giai điệu chuyền từ tay trái sang tay phải trong Un sospiro, bạn có nghe thấy vết nối liền mạch như chỉ có một bàn tay đang hát không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M20_L02",
+      "week": 7,
+      "title": "Rachmaninoff Op. 23 No. 5 — Hợp âm Hành khúc & An toàn Bàn tay Nhỏ",
+      "goal": "Làm chủ hợp âm hành khúc nhảy rộng bằng Arm Weight + Wrist Bounce và xử lý an toàn mọi hợp âm vượt quãng 8 trong Rachmaninoff.",
+      "illustration": "arm-weight",
+      "steps": [
+        {
+          "id": "M20_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 7–12 mình chinh phục kiệt tác lừng danh Sergei Rachmaninoff – Prelude in G Minor Op. 23 No. 5 (64 ô nhịp). Rachmaninoff nổi tiếng có bàn tay cực lớn với tới quãng 12–13, nên bài học sống còn hôm nay là cách tạo uy lực giao hưởng mà KHÔNG BAO GIỜ ép giãn cổ tay vượt quá tầm tay tự nhiên!",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M20_L02_S02",
+          "type": "posture_check",
+          "text": "Checklist An toàn Gân khớp Hòa nhạc cho hợp âm hành khúc Rachmaninoff:",
+          "checks": [
+            "Truyền trọng lượng từ lưng trên và bả vai qua Arm Weight; tuyệt đối không khóa cổ tay để gõ hợp âm ff.",
+            "Nếu hợp âm vượt quá quãng 8, TUYỆT ĐỐI KHÔNG căng giãn cố bấm chập: hãy rải cực nhanh bằng Forearm Rotation hoặc chia sẻ 1 nốt cho tay kia.",
+            "Bắt buộc nghỉ 2 phút sau mỗi 10 phút tập đoạn Alla marcia; dừng ngay nếu thấy đau nhói hoặc tê bì."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M20_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khi đánh hợp âm hành khúc nhảy nhanh ở đoạn Alla marcia (ô 1–34), đừng giữ chặt khung tay rộng giữa không trung! Hãy dùng kỹ thuật Wrist Bounce (bật cổ tay đàn hồi): thả Arm Weight vào hợp âm, nảy nhẹ lên, thu hẹp bàn tay thư giãn 10% khi bay sát mặt phím sang vị trí mới, rồi chạm định vị trước khi rơi.",
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M20_L02_S04",
+          "type": "show_keys",
+          "text": "Làm quen bản đồ giọng Sol thứ hòa thanh (G Minor: G, A, Bb, C, D, Eb, F#, G) — nền tảng của Op. 23 No. 5:",
+          "keys": ["G4", "A4", "Bb4", "C5", "D5", "Eb5", "F#5", "G5"],
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M20_L02_S05",
+          "type": "listen_demo",
+          "text": "Nghe nhịp hành khúc dứt khoát và hào hùng của Sol thứ (cảm nhận lực rơi từ lưng trên nhưng nốt cuối mỗi cụm bật nảy gọn gàng):",
+          "sequence": [
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "G5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "F#5", "beats": 1, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 96
+        },
+        {
+          "id": "M20_L02_S06",
+          "type": "play_notes",
+          "text": "Bạn chơi thang âm Sol thứ hòa thanh từ G4 lên G5 thật gọn chắc, khớp gốc bàn tay vững vàng không sụp vòm:",
+          "expected": ["G4", "A4", "Bb4", "C5", "D5", "Eb5", "F#5", "G5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 88,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ đúng 2 dấu giáng Bb4, Eb5 và nốt F#5 dẫn về G5 nhé.",
+          "praise": "Rất sắc nét và vững vòm bàn tay! Ngón 1 luồn sang C5 rất êm."
+        },
+        {
+          "id": "M20_L02_S07",
+          "type": "play_chord",
+          "text": "Thử bấm hợp âm Sol thứ (G–Bb–D) bằng toàn bộ trọng lượng lưng trên và vai thả xuống đầu ngón vững, ngay lập tức xả mềm cổ tay sau khi tiếng vang lên:",
+          "expectedPitchClasses": ["G", "Bb", "D"],
+          "hintOnFail": "Bấm đồng thời G, Bb và D — nhớ buông áp lực đè xuống đáy gỗ ngay sau khoảnh khắc búa gõ dây.",
+          "praise": "Tiếng đàn dày ấm như chuông đồng mà cổ tay vẫn hoàn toàn mềm mại!"
+        },
+        {
+          "id": "M20_L02_S08",
+          "type": "rhythm_tap",
+          "text": "Gõ tiết tấu hành khúc đặc trưng của Alla marcia (1 phách – hai móc kép/móc đơn – 1 phách – 1 phách) ở 96 BPM:",
+          "pattern": [1, 0.5, 0.5, 1, 1],
+          "bpm": 96,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M20_L02_S09",
+          "type": "quiz",
+          "question": "Khi gặp một hợp âm tay trái trải rộng quãng 9 hoặc quãng 10 trong Rachmaninoff vượt quá tầm mở tự nhiên của bàn tay, giải pháp chuẩn quốc tế là gì?",
+          "options": [
+            "Cố gồng giãn tối đa gân cổ tay để bấm chập cùng lúc tất cả các nốt",
+            "Rải cực nhanh gọn bằng một cú Xoay Cẳng tay (quick roll) khớp nốt đỉnh vào đúng phách, hoặc chia sẻ bớt 1 nốt cho tay kia",
+            "Bỏ hẳn nốt trầm Bass đi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Rải cực nhanh xoay cẳng tay hoặc chia sẻ tay giữ nguyên toàn vẹn hòa âm của Rachmaninoff mà bảo vệ gân khớp 100%."
+        },
+        {
+          "id": "M20_L02_S10",
+          "type": "timer_practice",
+          "text": "Tập đoạn Alla marcia của Rachmaninoff Prelude Op. 23 No. 5 theo Reverse Chunking: tập C1 (ô 51–64 tái hiện tắt dần về pp) trước -> rồi C3 (ô 1–34 mở đầu hành khúc). Tập HS tay trái bước nhảy hợp âm bằng Aim-Before-Drop + Wrist Bounce trước khi ghép HT.",
+          "minutes": 20,
+          "bpmStart": 76,
+          "bpmTarget": 108,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Bắt buộc nghỉ 2 phút sau mỗi 10 phút tập đoạn hành khúc!"
+        },
+        {
+          "id": "M20_L02_S11",
+          "type": "reflect",
+          "prompt": "Ở đoạn kết Alla marcia hồi quy (ô 60–64) giảm dần từ f xuống pp tắt lịm, cổ tay bạn có giữ được sự gọn nhẹ không bị nặng nề mất nhịp không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M20_L03",
+      "week": 13,
+      "title": "Giai điệu Nội tâm (Inner-Voice Cantabile) & Hòa âm Bán cung",
+      "goal": "Tách rõ 3 tầng giao hưởng (Bass – Bè hát nội tâm – Sóng rải) ở đoạn giữa Op. 23 No. 5 / Op. 32 No. 12 và hiểu chuyển giọng Chromatic Mediant.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M20_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 7–18 mình khám phá 'trái tim' của Rachmaninoff: đoạn giữa Poco meno mosso (Eb Major, ô 35–50 của Op. 23 No. 5) và Prelude Op. 32 No. 12 (G# minor). Điểm kỳ diệu nhất là một giọng hát ẩn sâu ở giữa lòng bàn tay (Inner-Voice Cantabile) vang lên như tiếng cello giữa bão tố!",
+          "illustration": "romantic-expression"
+        },
+        {
+          "id": "M20_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra cơ học cho các sóng hợp âm rải rộng tay trái và tách bè nội tâm:",
+          "checks": [
+            "Ở tay trái rải 6–8 nốt rộng (Eb Major), KHÔNG căng giữ phím cũ mà dùng Forearm Rotation lướt liên tục.",
+            "Ở tay phải, dồn trọng lượng sâu ấm vào ngón cái/trỏ hát bè nội tâm trong khi các ngón trên lướt cực nhẹ.",
+            "Chỉnh Half-pedaling để tiếng chuông trầm vang rền mà không làm đục dải trung."
+          ],
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M20_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Ở thời kỳ Hậu Lãng mạn của Liszt và Rachmaninoff, hòa âm thường chuyển giọng đột ngột bằng hai thủ pháp: (1) Enharmonic Pivot (Đồng âm khác tên — cùng phím đàn nhưng đổi tên gọi ngữ pháp, như G# biến thành Ab); và (2) Chromatic Mediant (chuyển cách quãng 3, như từ Đô trưởng sang La giáng trưởng hay Mi trưởng) nhưng vẫn nghe cực kỳ mượt vì giữ lại nốt chung!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M20_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe chuyển giọng Chromatic Mediant kỳ ảo của Rachmaninoff: từ C Major -> Ab Major (giữ chung nốt C) -> E Major (giữ chung G#/Ab) -> về lại C Major:",
+          "sequence": [
+            { "pitch": "C4", "beats": 1.5, "finger": 1, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Ab4", "beats": 1.5, "finger": 4, "hand": "R" },
+            { "pitch": "G#4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 2, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M20_L03_S05",
+          "type": "play_notes",
+          "text": "Tập riêng đường Bè Hát Nội tâm (chỉ 1 dòng đơn, tưởng tượng giọng nam trung hát opera dày ấm trên Mi giáng trưởng: G4–Ab4–Bb4–Eb5–D5–C5–Bb4):",
+          "expected": ["G4", "Ab4", "Bb4", "Eb5", "D5", "C5", "Bb4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5, 4, 3, 2],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ 3 phím đen của Eb trưởng (Bb, Eb, Ab) và nối từng nốt sâu lắng bằng Arm Weight nhé.",
+          "praise": "Giọng hát nội tâm cực kỳ sâu lắng và giàu hơi thở! Bây giờ mới nên ghép nền rải xung quanh."
+        },
+        {
+          "id": "M20_L03_S06",
+          "type": "play_chord",
+          "text": "Thực hành chuyển màu Chromatic Mediant: từ C Major (C–E–G), hãy bấm hợp âm La giáng trưởng (Ab–C–Eb) và nghe nốt C được giữ chung làm cầu nối:",
+          "expectedPitchClasses": ["Ab", "C", "Eb"],
+          "hintOnFail": "Bấm đồng thời Ab, C và Eb nhé — lắng nghe sự chuyển màu trầm hùng đầy bất ngờ.",
+          "praise": "Rất chuẩn xác! Chính nốt chung C đã giúp bước chuyển giọng xa nghe vô cùng mượt mà."
+        },
+        {
+          "id": "M20_L03_S07",
+          "type": "quiz",
+          "question": "Tỷ lệ cân bằng âm lượng chuẩn cho 3 tầng giao hưởng ở đoạn giữa Poco meno mosso của Rachmaninoff Op. 23 No. 5 là gì?",
+          "options": [
+            "Nền rải đệm trên cùng to nhất 100%, bè giữa 35%",
+            "Bè hát nội tâm (Inner Melody) nổi nhất ấm dày (~100%), Bass cộng hưởng nâng đỡ (~60%), lớp rải đệm lấp lánh êm dịu (~35%)",
+            "Cả 3 tầng đánh đều 80% như nhau"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tuyệt vời! Tách bạch 3 tầng theo tỷ lệ 100% – 60% – 35% tạo nên chiều sâu giao hưởng đích thực trên cây đàn piano."
+        },
+        {
+          "id": "M20_L03_S08",
+          "type": "quiz",
+          "question": "Từ hợp âm Đô thăng thứ (C#–E–G#), khi Rachmaninoff chuyển sang hợp âm La trưởng (A–C#–E), yếu tố nào giúp tai người nghe vẫn cảm thấy liền mạch?",
+          "options": [
+            "Nhờ giữ chung tới 2 nốt (C# và E) làm cầu nối âm thanh giữa hai hợp âm",
+            "Nhờ không có nốt nào giống nhau",
+            "Nhờ đổi tốc độ chậm lại một nửa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đúng rồi! Hai nốt chung C# và E là sợi dây tơ kết nối hoàn hảo cho màu sắc Chromatic Mediant."
+        },
+        {
+          "id": "M20_L03_S09",
+          "type": "timer_practice",
+          "text": "Mổ xẻ đoạn giữa Op. 23 No. 5 (ô 35–50) và/hoặc Rachmaninoff Prelude Op. 32 No. 12 (G# minor, 48 ô): tập riêng bè hát nội tâm trước, rồi ghép Bass + Bè giữa (bỏ nốt rải), cuối cùng mới thả nền rải pp bằng Forearm Rotation.",
+          "minutes": 20,
+          "bpmStart": 56,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng HS trước HT và Luật 3x (+5/-5 BPM). Lưu ý các dấu thăng kép (F##, C##) trong Op. 32 No. 12 và nghỉ 2 phút sau mỗi 10 phút!"
+        },
+        {
+          "id": "M20_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại đoạn thu âm Poco meno mosso, bạn có nghe thấy bè hát nội tâm ngân vang liên tục như tiếng đàn Cello mà không bị lớp rải đệm che lấp không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M20_L04",
+      "week": 19,
+      "title": "Liszt Cadenza, Cross-Accents & Xả Lực Tức thì",
+      "goal": "Làm chủ cadenza không chia vạch nhịp (senza misura), luyện nhấn trọng âm chéo (Cross-Accents) và kỹ thuật xả lực tức thì sau hợp âm ff.",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M20_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình giải quyết một nét đặc trưng hoa mỹ của Franz Liszt: những chuỗi Cadenza dài viết bằng nốt nhỏ không chia ô nhịp đều (senza misura — tự do theo hơi thở). Bí quyết là chia Cadenza thành 3 chặng trên các cột mốc hợp âm chứ không đánh mù quáng từng nốt!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M20_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra quy tắc xả lực tức thì và an toàn cổ tay:",
+          "checks": [
+            "Ngay sau khoảnh khắc bấm hợp âm ff, lập tức rũ mềm cổ tay ở trạng thái giữ nhẹ — KHÔNG tiếp tục ấn đè xuống đáy gỗ.",
+            "Cadenza chạy nhanh dùng Impulse Grouping 4–6 nốt sát mặt phím bằng Forearm Rotation.",
+            "Tuân thủ nghỉ 2 phút sau mỗi 10 phút tập cường độ cao."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M20_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao ấn đè lực xuống phím sau khi hợp âm đã phát tiếng lại gây hại? Vì dây đàn chỉ nhận năng lượng từ tốc độ búa gõ ở khoảnh khắc chạm đáy phím — ấn thêm chỉ tích tụ lực căng gây viêm gân! Ngoài ra, khi tập chuỗi chạy 16ths đều, hãy dùng Cross-Accents (nhấn trọng âm theo nhóm 3 trên chuỗi 4 nốt) để phát hiện mọi ngón tay yếu.",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M20_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe cột mốc hợp âm Bảy giảm (Bdim7: B–D–F–Ab) rải đi lên làm xương sống cho một đoạn Cadenza kiểu Liszt:",
+          "sequence": [
+            { "pitch": "B3", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F5", "beats": 1.5, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M20_L04_S05",
+          "type": "play_notes",
+          "text": "Bạn lướt nhẹ chuỗi hợp âm rải Bdim7 đi lên từ B3 tới F5 (cảm nhận 3 chặng: khởi đầu êm -> vút nhanh ở giữa -> hãm mềm đáp vào F5):",
+          "expected": ["B3", "D4", "F4", "Ab4", "B4", "D5", "F5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 1, 2, 4],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý phím đen Ab4 ở ngón 4 rồi luồn nhẹ ngón cái lên B4 nhé.",
+          "praise": "Làn sóng cadenza vút lên rất bay bổng và hạ cánh chuẩn xác trên F5!"
+        },
+        {
+          "id": "M20_L04_S06",
+          "type": "play_chord",
+          "text": "Bấm chập hợp âm cột mốc Bdim7 (B–D–F–Ab) để khóa hình tay, rồi lập tức thả rũ cổ tay ngay sau tiếng vang:",
+          "expectedPitchClasses": ["B", "D", "F", "Ab"],
+          "hintOnFail": "Bấm đồng thời 4 nốt B, D, F và Ab rồi thả lỏng hoàn toàn trọng lực thừa trong cổ tay nhé.",
+          "praise": "Tuyệt vời! Âm thanh dày dặn mà bàn tay vẫn vô cùng nhẹ nhõm."
+        },
+        {
+          "id": "M20_L04_S07",
+          "type": "rhythm_tap",
+          "text": "Bài tập Cross-Accents (Trọng âm chéo) giúp kiểm soát từng ngón trong chuỗi chạy: gõ trọng âm rơi lệch theo chu kỳ nhóm 3:",
+          "pattern": [0.75, 0.75, 0.75, 0.75],
+          "bpm": 76,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M20_L04_S08",
+          "type": "quiz",
+          "question": "Tại sao sau khoảnh khắc bấm xuống một hợp âm ff đầy đặn kiểu Rachmaninoff hoặc Liszt, người chơi phải lập tức thả mềm phần dư lực trong cổ tay?",
+          "options": [
+            "Để làm tiếng đàn tắt ngay lập tức",
+            "Vì búa đã rời khỏi dây ngay sau cú gõ; tiếp tục ấn ép xuống đáy gỗ không làm tiếng to hơn mà chỉ tích tụ căng thẳng gây viêm gân và cản trở di chuyển",
+            "Để ngón tay tự bật ra khỏi đàn"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Xả lực tức thì (immediate release) là bí mật tạo nên sức bền 60 phút của mọi nghệ sĩ hòa nhạc."
+        },
+        {
+          "id": "M20_L04_S09",
+          "type": "timer_practice",
+          "text": "Lấy đoạn Cadenza trong Liszt Etude (như ô 65–86 Un sospiro): dùng Reverse Chunking chia nhỏ từ nốt đích cuối cùng lùi về điểm xuất phát theo cụm 4–6 nốt, bấm hợp âm cột mốc trước rồi chạy HS với Cross-Accents trước khi ghép HT.",
+          "minutes": 20,
+          "bpmStart": 68,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) và BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập tốc độ cao!"
+        },
+        {
+          "id": "M20_L04_S10",
+          "type": "reflect",
+          "prompt": "Khi chạy Cadenza theo 3 chặng (khởi đầu chậm -> tăng tốc ở giữa -> hãm đáp êm ở cuối), cú hạ cánh vào phách 1 mới có khớp tự nhiên không bị rơi hụt không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M20_L05",
+      "week": 22,
+      "title": "Sức bền Hòa nhạc Liên hoàn (25 Phút) & Tổng kết M20",
+      "goal": "Chạy liên hoàn tổ hợp Liszt + Rachmaninoff từ trí nhớ với quy trình Reverse Chunking cho các đoạn crescendo fff và tự chấm >= 90/100.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M20_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn đến với chặng tổng kết Tuần 19–24 của M20! Hôm nay mình kiểm chứng Sức bền Hòa nhạc (Concert Endurance) bằng cách chạy liên hoàn tổ hợp Liszt + Rachmaninoff trong cùng một phiên 20–25 phút, đảm bảo nốt kết thúc vẫn uy lực và không hề đau mỏi cơ!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M20_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế trước buổi chạy thử sức bền cấp hòa nhạc:",
+          "checks": [
+            "Khớp gốc bàn tay (MCP arch) vững vàng chịu lực mà không sụp vòm.",
+            "Tận dụng mọi đoạn lắng dịu p/pp để thả vai và thở sâu lấy lại oxy.",
+            "Áp dụng quy tắc nghỉ 2 phút sau mỗi 10 phút tập đoạn cao trào nặng."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M20_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Làm sao luyện một đoạn dài 16 ô nhịp crescendo dẫn lên cao trào fff mà không bị kiệt sức trước khi tới đỉnh? Dùng Reverse Chunking từ đỉnh fff lùi dần về điểm khởi đầu p! Nhờ vậy bạn biết chính xác điểm đỉnh cần bao nhiêu trọng lượng và chia bậc p -> mp -> mf -> f -> ff -> fff thật tiết kiệm!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M20_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe đường cong năng lượng tăng bậc từ êm dịu lên đỉnh cộng hưởng rồi buông xả êm (không bị đập chát ở đỉnh):",
+          "sequence": [
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "Bb4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "D5", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "D5", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "Bb4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 2, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 80
+        },
+        {
+          "id": "M20_L05_S05",
+          "type": "play_notes",
+          "text": "Chơi mẫu sóng G minor (G4–Bb4–D5–G5–D5–Bb4–G4) tăng dần nhẹ lên đỉnh G5 rồi thu gọn về G4 cực êm như đoạn kết của Op. 23 No. 5:",
+          "expected": ["G4", "Bb4", "D5", "G5", "D5", "Bb4", "G4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5, 3, 2, 1],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý Bb4 ở giữa và thả nhẹ dần trọng lượng khi quay xuống G4 nhé.",
+          "praise": "Kiểm soát sắc thái lên–xuống cực kỳ tinh tế và gọn gàng!"
+        },
+        {
+          "id": "M20_L05_S06",
+          "type": "play_chord",
+          "text": "Kiểm tra một màu âm trầm hùng của Rachmaninoff Op. 32 No. 12: bấm hợp âm Sol thăng thứ (G#–B–D#):",
+          "expectedPitchClasses": ["G#", "B", "D#"],
+          "hintOnFail": "Bấm đồng thời G#, B bình và D# thật ấm đầy bằng Arm Weight nhé.",
+          "praise": "Rất sâu lắng và sang trọng!"
+        },
+        {
+          "id": "M20_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Gõ nhịp kiểm soát bước tăng dần đều lực (crescendo p -> mp -> mf -> f -> ff) qua 5 nhịp vững chắc không bị vội tốc độ:",
+          "pattern": [1, 1, 1, 1, 2],
+          "bpm": 80,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M20_L05_S08",
+          "type": "quiz",
+          "question": "Nếu bản thu âm Rachmaninoff của bạn nghe bị 'nặng nề ầm ĩ' dù bạn đánh rất đúng nốt, lỗi thường gặp nhất nằm ở đâu?",
+          "options": [
+            "Do đàn quá mới",
+            "Do tầng hòa âm đệm giữa bị đánh quá to và chân pedal không dùng Half-pedaling để lọc bớt tần số trầm–trung tích tụ",
+            "Do ngón út hát giai điệu quá rõ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Làm sạch tầng đệm giữa và dùng Half-pedaling thông minh sẽ giúp tiếng chuông trầm vang rền mà tổng thể vẫn trong suốt."
+        },
+        {
+          "id": "M20_L05_S09",
+          "type": "timer_practice",
+          "text": "Tổng duyệt liên hoàn tổ hợp Liszt Concert Etude + Rachmaninoff Prelude/Etude-Tableau từ trí nhớ 4 Kênh, thu âm và chấm điểm theo Bảng 5 Lớp (M19) ở chuẩn nghệ sĩ chuyên nghiệp (>= 90/100).",
+          "minutes": 25,
+          "bpmStart": 76,
+          "bpmTarget": 108,
+          "reminder": "Nghỉ 5 giây thả tay giữa hai tác phẩm và giữ nguyên kỷ luật nghỉ 2 phút nếu phải tập lại các đoạn khó bằng Reverse Chunking + Luật 3x!"
+        },
+        {
+          "id": "M20_L05_S10",
+          "type": "reflect",
+          "prompt": "Tuyệt vời! Bạn đã chạm ngưỡng kỹ thuật hòa nhạc ở M20. Trong hai phong cách Liszt bay bổng và Rachmaninoff giao hưởng, tay và tai bạn làm chủ phần nào tự tin nhất?"
+        }
+      ]
+    }
+  ]
+}

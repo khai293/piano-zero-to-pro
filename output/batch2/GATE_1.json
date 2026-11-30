@@ -1,0 +1,103 @@
+{
+  "gate_id": "GATE_1",
+  "stage_id": "STAGE_1",
+  "title": "Cổng kiểm duyệt Giai đoạn 1 (GATE_1 — Grade 1–2 Mastery Gate)",
+  "passing_rule": "Học viên BẮT BUỘC đạt ĐỦ 3/3 tiêu chí định lượng (cộng kiểm chứng video thả lỏng cơ học) dưới đây trước khi mở khóa sang Giai đoạn 2 (M08). Nếu trượt tiêu chí nào, quay lại ôn đúng lỗ hổng ở M04–M07 trong 5–7 ngày rồi kiểm tra lại.",
+  "criteria": [
+    {
+      "criterion_id": "GATE_1_C1",
+      "name": "Chạy đều 6 Gam Trưởng & Thứ Hòa thanh ở 80 BPM",
+      "requirement": "Chạy song song 2 tay, độ dài 1 quãng tám các gam: Đô trưởng (C), Sol trưởng (G), Fa trưởng (F); La thứ hòa thanh (Am), Mi thứ hòa thanh (Em), Rê thứ hòa thanh (Dm) cùng máy đếm nhịp.",
+      "quantitative_threshold": "Số lượng: 6 gam | Tốc độ: 80 BPM (tối thiểu 2 nốt/phách hoặc chuẩn 1 quãng tám đều nhịp) | Sai sót tối đa: <= 1 lỗi dấu hóa/ngón | Luồn ngón cái mềm mại không vặn cổ tay."
+    },
+    {
+      "criterion_id": "GATE_1_C2",
+      "name": "Trình diễn hoàn chỉnh 2 Tác phẩm Thi (Burgmüller & Bach)",
+      "requirement": "Trình diễn trọn vẹn Burgmüller Op. 100 No. 2 (Arabesque) và Notebook for Anna Magdalena Bach — Minuet in G Major BWV Anh. 114 đúng sắc thái, chạm phím và sạch pedal.",
+      "quantitative_threshold": "Arabesque: 96-108 BPM, <= 2 lỗi, không nhòe pedal | BWV Anh. 114: 96-104 BPM, <= 2 lỗi, không dùng pedal, tách bạch rõ legato/staccato hai tay | Quay video góc ngang 60 giây xác nhận cổ tay mềm, vai không nhún."
+    },
+    {
+      "criterion_id": "GATE_1_C3",
+      "name": "Thị tấu trực tiếp Grade 1 không dừng nhịp",
+      "requirement": "Đọc lướt 30 giây một đoạn nhạc hoàn toàn mới dài 8 ô nhịp ở trình độ Grade 1 (từ Paul Harris – Improve Your Sight-Reading! Grade 1 hoặc tương đương), sau đó đánh liền mạch hai tay.",
+      "quantitative_threshold": "Độ dài: 8 ô nhịp mới | Chuẩn bị: 30 giây | 0 lần dừng hẳn để dò nốt | Sai sót tối đa: <= 2 lỗi nốt nhỏ không làm vỡ khung nhịp."
+    }
+  ],
+  "self_check_rubric": [
+    {
+      "check_item": "1. Bộ 6 gam (C, G, F Major; A, E, D Harmonic Minor) 2 tay 1 quãng tám chạy tròn tiếng ở 80 BPM không giật cổ tay khi luồn ngón cái.",
+      "pass_condition": "PASS nếu cả 6 gam đúng ngón, đúng bậc 7 tăng (G#, D#, C#) và đạt Luật 3 lần đúng liên tiếp ở 80 BPM.",
+      "remediation_if_fail": "Quay lại M04 (gam trưởng) hoặc M07 (gam thứ hòa thanh), tập tách tay HS ở 64 BPM sửa lại trục cổ tay thẳng và chuyển động ra-vào cánh tay."
+    },
+    {
+      "check_item": "2. Minuet in G Major BWV Anh. 114 đạt 96–104 BPM với <= 2 lỗi, hai tay độc lập hoàn toàn (legato đối lập tách nốt) và 0 pedal.",
+      "pass_condition": "PASS nếu hát được đường bass khi đánh tay phải và giữ nguyên khung nhịp 3/4 trang nhã suốt 32 ô nhịp.",
+      "remediation_if_fail": "Quay lại M05, tập lại bài tập tách não đối lập chạm phím và Reverse Chunking Phần B (ô 17–32)."
+    },
+    {
+      "check_item": "3. Burgmüller Op. 100 No. 2 (Arabesque) đạt 96–108 BPM với <= 2 lỗi, chùm móc kép hai tay đều mượt và sạch pedal.",
+      "pass_condition": "PASS nếu đoạn giữa (ô 11–18 tay trái chạy móc kép) mượt ngang bằng đoạn đầu và có tương phản sắc thái p -> ff rõ rệt.",
+      "remediation_if_fail": "Quay lại M06, tập riêng tay trái HS cụm 11–18 với Forearm Rotation và kiểm soát Arm Weight đoạn kết ô 26–33."
+    },
+    {
+      "check_item": "4. Thực hành đạp pedal trễ (syncopated pedaling) sạch sẽ trong 1 tác phẩm trữ tình M06 (La Candeur hoặc Schumann Melody) và vượt qua thị tấu 8 ô nhịp Grade 1 không dừng.",
+      "pass_condition": "PASS nếu 0 chỗ nhòe hòa âm khi nghe lại bản thu và đánh trọn 8 ô nhịp thị tấu không dừng nhịp.",
+      "remediation_if_fail": "Quay lại M06 luyện bài tập 2 bước đạp pedal trễ ở 52 BPM và quay lại M07 đọc 2 bài Paul Harris Grade 1 mỗi ngày trong 1 tuần."
+    },
+    {
+      "check_item": "5. Video kiểm chứng tư thế 60 giây khi thi không có dấu hiệu nhún vai, vặn cổ tay hay gồng cẳng tay; đạt >= 80% bài kiểm tra Nhạc lý & Cảm âm Grade 2.",
+      "pass_condition": "PASS nếu cả video cơ học lẫn điểm lý thuyết/cảm âm (trưởng-thứ, quãng 2–5, thứ hòa thanh) đều đạt chuẩn.",
+      "remediation_if_fail": "Kiểm tra lại chiều cao ghế, nghỉ ngơi đầy đủ và ôn tập ABRSM Discovering Music Theory Grade 2."
+    }
+  ],
+  "practice_readiness_summary": [
+    {
+      "criterion": "Kỹ thuật 6 Gam chuẩn",
+      "requirement": "Chạy đều 6 gam (Đô, Sol, Fa trưởng; La, Mi, Rê thứ hòa thanh) 2 tay 1 quãng tám ở 80 BPM không vấp, cổ tay mềm không vặn xoắn khi luồn ngón cái."
+    },
+    {
+      "criterion": "Trình diễn 2 Tác phẩm Giai đoạn 1",
+      "requirement": "Trình diễn hoàn chỉnh Burgmüller Op. 100 No. 2 (Arabesque) và Minuet in G Major BWV Anh. 114 đúng sắc thái, tách bạch hai tay, sạch pedal (không dùng pedal nhòe cho Bach)."
+    },
+    {
+      "criterion": "Thị tấu trực tiếp",
+      "requirement": "Thị tấu trực tiếp 1 đoạn nhạc mới 8 ô nhịp trình độ Grade 1 hoàn toàn không dừng nhịp."
+    }
+  ],
+  "spaced_repetition_vault_rules": {
+    "sequence": "Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30",
+    "promote_rule": "Đánh trọn vẹn 1 lần từ đầu đến cuối với <= 1 lỗi nhỏ -> chuyển sang mốc kế tiếp.",
+    "reset_rule": "Vấp nhịp hoặc quên bài tại >= 2 vị trí -> lập tức quay lại Ngày 1 và chỉ tập lại đúng cụm bị vấp bằng Reverse Chunking và HS."
+  },
+  "anti_injury_posture_checklist_30s": {
+    "duration_seconds": 30,
+    "frequency": "Thực hiện đầu mỗi buổi tập và kiểm tra lại trước khi tập phần REP (Tác phẩm) hoặc chạy gam nhanh.",
+    "items": [
+      {
+        "body_part": "Vai (Shoulders)",
+        "check": "Thả rơi hai vai tự nhiên, không nhún vai lên khi luồn ngón cái, khi đánh quãng nhảy hoặc khi đánh sắc thái mạnh (f/ff)."
+      },
+      {
+        "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+        "check": "Khuỷu tay treo tự do hơi phía trước thân, cẳng tay song song mặt phím và sẵn sàng xoay nhẹ quanh trục (Forearm Rotation) trong các mẫu rải hoặc móc kép."
+      },
+      {
+        "body_part": "Cổ tay (Wrists)",
+        "check": "Cổ tay thẳng hàng tự nhiên, mềm dẻo đàn hồi; tuyệt đối không vặn nghiêng cổ tay khi luồn ngón cái và không khóa cứng khi bấm hợp âm 3 nốt."
+      },
+      {
+        "body_part": "Ngón tay (Curved Fingers)",
+        "check": "Ngón tay cong tự nhiên hình vòm, các đốt ngón đầu chịu lực tốt không sụp lõm; các ngón không dùng đến luôn thả lỏng trên mặt phím."
+      },
+      {
+        "body_part": "Nghỉ phục hồi & Dừng khẩn cấp (Rest & Strain Rule)",
+        "check": "Nghỉ 2 phút sau mỗi 10 phút tập kỹ thuật Burnam/Czerny hoặc chạy gam tốc độ; dừng tập ngay lập tức nếu thấy đau nhói, nóng rát hoặc tê bì ở cẳng tay và cổ tay."
+      }
+    ]
+  },
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí cho Cổng kiểm duyệt Giai đoạn 1 (GATE_1)."
+  }
+}

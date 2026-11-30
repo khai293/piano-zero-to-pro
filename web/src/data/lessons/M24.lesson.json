@@ -1,0 +1,531 @@
+{
+  "module_id": "M24",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M24 — Đồ án Tốt nghiệp Chuyên nghiệp (Capstone) & Chặng cuối Chinh phục GATE_5! Đây là thời khắc tỏa sáng tổng hợp toàn bộ hành trình từ Zero đến Pro: thực hiện trọn vẹn buổi Độc tấu Công khai 60 phút hoặc Phát hành Album/Dự án Âm nhạc đạt chuẩn chuyên nghiệp.",
+  "estimated_minutes": 105,
+  "lessons": [
+    {
+      "lesson_id": "M24_L01",
+      "week": 1,
+      "title": "Chốt Đề cương Capstone & Kiến trúc 60 Phút (A vs B)",
+      "goal": "Hoàn thiện cấu trúc mạch giọng điệu cho Độc tấu 60 phút (Hiệp 1 & Hiệp 2) hoặc Quy trình Tiền kỳ (Pre-production) đạt chuẩn 95/100 cho Album.",
+      "illustration": "stage-5",
+      "steps": [
+        {
+          "id": "M24_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn đến với học phần cuối cùng của toàn bộ giáo trình: M24 Capstone! Tuần 1–6 mình áp dụng Lập kế hoạch Ngược (Reverse Planning): dù chọn Lựa chọn A (Độc tấu Công khai 60 phút chia 2 Hiệp) hay Lựa chọn B (Album 6–10 tracks chuẩn phát hành), mình đều phải vá sạch 100% đoạn yếu ngay từ khâu chuẩn bị!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M24_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra kỷ luật thể lực cho giai đoạn chuẩn bị Capstone quy mô lớn:",
+          "checks": [
+            "Áp dụng triệt để Reverse Chunking và 4 Kênh Ghi nhớ (M15) cho toàn bộ 60 phút chương trình/tracklist.",
+            "Không tập quá tải (> 4–5 giờ/ngày không nghỉ): nghỉ 2 phút mỗi 10 phút tập nặng và nghỉ 15 phút mỗi 60 phút.",
+            "Chốt xong 100% bản đồ tổng thể và toàn bộ Điểm neo phục hồi."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M24_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Với Lựa chọn A (Recital 60 phút): thiết kế Hiệp 1 (30p: Bach WTC làm ấm tay + Beethoven Sonata 15–20p) -> Giải lao 10p -> Hiệp 2 (30p: Debussy/Chopin đổi màu + Liszt/Rachmaninoff kết thúc hoành tráng & Encore). Với Lựa chọn B (Album): tuân thủ nguyên tắc vàng 'Garbage in, garbage out' — ngón tay, voicing và pedal PHẢI đạt chuẩn 95/100 trên đàn thật TRƯỚC KHI bước vào phòng thu!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M24_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe thử Mạch Giọng điệu (Key Continuity): kết nối các bài qua các giọng gần gũi hoặc tương phản có chủ đích (C Major -> A minor -> Eb Major -> G Minor):",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "A4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "C5", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 2, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M24_L01_S05",
+          "type": "play_notes",
+          "text": "Thực hành chuyển tiếp giọng từ Bài 1 (Đô trưởng) sang Bài 2 (La thứ): chơi C4–E4–G4 rồi thả nhẹ tiếp qua A4–C5–E5 như một dòng chảy liên tục:",
+          "expected": ["C4", "E4", "G4", "A4", "C5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 4],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Chơi gọn gàng C4–E4–G4–A4–C5–E5, giữ vai thả lỏng giữa bước chuyển giọng nhé.",
+          "praise": "Bước chuyển giọng cực kỳ tự nhiên và có chủ đích nghệ thuật!"
+        },
+        {
+          "id": "M24_L01_S06",
+          "type": "play_chord",
+          "text": "Chốt lại một hợp âm mở màn đầy kịch tính cho Finale — Sol thứ (G–Bb–D):",
+          "expectedPitchClasses": ["G", "Bb", "D"],
+          "hintOnFail": "Bấm đồng thời G, Bb và D bằng Arm Weight vững chắc nhé.",
+          "praise": "Rất uy lực và chuẩn xác!"
+        },
+        {
+          "id": "M24_L01_S07",
+          "type": "quiz",
+          "question": "Trong quy trình sản xuất Album (Lựa chọn B của M24), nguyên tắc 'Garbage in, garbage out' nhắc nhở điều gì trước khi bước vào phòng thu?",
+          "options": [
+            "Có thể đánh thô chưa sạch rồi nhờ kỹ thuật phòng thu sửa hộ sau",
+            "Phải tập luyện hoàn thiện Voicing, pedal và nhịp độ trên phím đàn thật đạt chuẩn 95/100 TRƯỚC KHI bấm thu âm",
+            "Chỉ cần thu bằng micro điện thoại là đủ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Chất lượng nguồn âm đầu vào trên phím đàn quyết định 90% linh hồn của bản Master."
+        },
+        {
+          "id": "M24_L01_S08",
+          "type": "quiz",
+          "question": "Khi thiết kế thứ tự biểu diễn cho một buổi Độc tấu Công khai 60 phút, tại sao không nên xếp tất cả các tác phẩm nhanh/khó nhất vào đầu chương trình?",
+          "options": [
+            "Vì khán giả cần thời gian làm quen không gian âm thanh, tai sẽ mệt nếu bị dội cao trào liên tục, và nghệ sĩ cần tiết kiệm thể lực đỉnh cao cho tác phẩm kết hoành tráng",
+            "Vì các tác phẩm khó luôn phải đánh lúc tay đã mỏi",
+            "Vì Bach WTC luôn dài 45 phút"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đúng rồi! Đường cong năng lượng hợp lý giúp cả khán giả lẫn nghệ sĩ thăng hoa đến tận giây phút cuối cùng."
+        },
+        {
+          "id": "M24_L01_S09",
+          "type": "timer_practice",
+          "text": "Rà soát toàn bộ danh mục 4–6 tác phẩm/tracks trong Đồ án M24, đánh nối riêng cặp 'Hợp âm Kết bài trước -> Hợp âm Mở bài sau' để kiểm tra Mạch Giọng điệu, rồi dùng Reverse Chunking vá sạch 100% các đoạn yếu còn sót lại.",
+          "minutes": 20,
+          "bpmStart": 68,
+          "bpmTarget": 108,
+          "reminder": "Tập HS trước HT ở những chỗ nhạy cảm theo Luật 3x (+5/-5 BPM) và bảo vệ tay bằng nghỉ 2 phút mỗi 10 phút!"
+        },
+        {
+          "id": "M24_L01_S10",
+          "type": "reflect",
+          "prompt": "Khi đánh nối các hợp âm kết–mở giữa tất cả các bài trong chương trình/album của mình, mạch giọng điệu và năng lượng có tạo được câu chuyện liền mạch chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M24_L02",
+      "week": 7,
+      "title": "Chạy thử Hiệp 2 / Master Tracking & Bảng điểm 90+",
+      "goal": "Rèn sức bền cho Nửa 2 chương trình (phút 30–60), thực hiện Master Tracking không lạm dụng Quantize và đạt >= 90/100 trên Bảng Tự thẩm định 5 Lớp.",
+      "illustration": "recording-review",
+      "steps": [
+        {
+          "id": "M24_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 7–12 mình bước vào giai đoạn Diễn thử Quy mô Nhỏ (2 hiệp x 30 phút) hoặc Thu âm Master Tracking cho Album! Một mẹo luyện tập ngược cực hay của nghệ sĩ hòa nhạc là: TẬP HIỆP 2 TRƯỚC (vào cuối buổi tập khi tay hơi mỏi nhẹ) để cơ thể quen với áp lực phút thứ 45–60!",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M24_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra thể lực cho các hiệp chạy thử 30–60 phút:",
+          "checks": [
+            "Tận dụng triệt để 10 phút giải lao giữa Hiệp 1 và Hiệp 2 để lau khô tay, thả vai và uống ngụm nước ấm.",
+            "Kiểm tra tốc độ ở 3 cột mốc (phút 15, phút 35, phút 55): sai lệch tối đa +/- 4%.",
+            "Với thu âm Album, giữ nguyên hơi thở Rubato tự nhiên chứ không chỉnh máy móc (quantize)."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M24_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao Lựa chọn B cấm lạm dụng Quantize (lượng tử hóa kéo nốt thẳng hàng trên phần mềm)? Vì máy kéo cứng sẽ giết chết toàn bộ Rubato và hơi thở con người của cây đàn piano! Tương tự, với Lựa chọn A, sau khi chạy thử 2 hiệp 30 phút, hãy chấm điểm từng tiết mục theo Bảng 5 Lớp (M19) với tiêu chuẩn tốt nghiệp khắt khe hơn: tối thiểu >= 90/100!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M24_L02_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu kiểm tra sức bền phút thứ 55: nốt đàn ở đoạn cuối Finale vẫn phải vang ấm và tròn tiếng nhờ Arm Weight, không hề bị khô cứng:",
+          "sequence": [
+            { "pitch": "G3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G5", "beats": 1.5, "finger": 5, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 88
+        },
+        {
+          "id": "M24_L02_S05",
+          "type": "play_notes",
+          "text": "Thử chạy cụm điểm neo phút thứ 55 (G3–D4–Bb4–G5–D5–Bb4–G4) khi không lấy đà từ đầu bài, kiểm tra xem vai có thả rơi thoải mái không:",
+          "expected": ["G3", "D4", "Bb4", "G5", "D5", "Bb4", "G4"],
+          "hand": "both",
+          "fingers": [5, 2, 3, 5, 3, 2, 1],
+          "bpm": 88,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý hai tay phối hợp mượt G3–D4 rồi nối sang Bb4–G5–D5–Bb4–G4 nhé.",
+          "praise": "Rất vững vàng và tròn tiếng! Dù vào thẳng giữa cao trào bạn vẫn làm chủ hoàn toàn."
+        },
+        {
+          "id": "M24_L02_S06",
+          "type": "play_chord",
+          "text": "Bấm hợp âm Mi giáng trưởng (Eb–G–Bb) làm điểm thở ấm áp giữa hai chặng nặng:",
+          "expectedPitchClasses": ["Eb", "G", "Bb"],
+          "hintOnFail": "Bấm đồng thời Eb, G và Bb thật êm dịu và thả vai nhé.",
+          "praise": "Rất ấm áp và dễ chịu!"
+        },
+        {
+          "id": "M24_L02_S07",
+          "type": "rhythm_tap",
+          "text": "Bài tập kiểm tra độ ổn định Tempo ở phút 15, 35 và 55 (sai lệch cho phép <= +/- 4%):",
+          "pattern": [1, 1, 1, 1],
+          "bpm": 88,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M24_L02_S08",
+          "type": "quiz",
+          "question": "Tại sao trong Lựa chọn B (Phát hành Album), nghệ sĩ không nên dùng tính năng Quantize kéo thẳng nhịp trên DAW cho bản thu piano biểu cảm?",
+          "options": [
+            "Vì làm vậy sẽ khiến file nhạc nặng hơn",
+            "Vì Quantize cứng làm mất toàn bộ hơi thở Rubato và cảm xúc tự nhiên của con người — nên chọn những lượt thu liền mạch (take) giàu cảm xúc nhất",
+            "Vì phần mềm DAW không hỗ trợ piano"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Một lượt thu liền mạch có hơi thở con người luôn chạm tới trái tim người nghe hơn một bản chỉnh sửa máy móc."
+        },
+        {
+          "id": "M24_L02_S09",
+          "type": "timer_practice",
+          "text": "Thực hiện bài chạy Nửa 2 (Hiệp 2: 30 phút cuối của buổi độc tấu HOẶC các track còn lại của Album) và thu âm lại. Sau đó kiểm tra bản thu ở các cột mốc phút 15/35/55 và chấm theo Bảng 5 Lớp đạt >= 90/100.",
+          "minutes": 25,
+          "bpmStart": 72,
+          "bpmTarget": 112,
+          "reminder": "Nếu phát hiện đoạn nào bị sụt thể lực ở cuối Hiệp 2, dùng Reverse Chunking HS/HT sửa riêng 8 ô nhịp đó bằng Arm Weight và Luật 3x!"
+        },
+        {
+          "id": "M24_L02_S10",
+          "type": "reflect",
+          "prompt": "So sánh phong độ âm thanh ở phút 55 với phút thứ 5 trong bản thu của bạn: sai lệch BPM là bao nhiêu và chất lượng tiếng đàn có giữ được độ tròn ấm không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M24_L03",
+      "week": 13,
+      "title": "Soundcheck Khán phòng / Hậu kỳ Mastering & Bảo vệ Đồ án",
+      "goal": "Thực thi Soundcheck tại hội trường công diễn thật (M22) hoặc kiểm định Master Album trên >= 3 hệ thống loa, đồng thời chuẩn bị bảo vệ nghệ thuật trước Hội đồng.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M24_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 13–18 mình bước vào khâu chuẩn bị cuối cùng trước ngày G: Soundcheck trên cây đàn hòa nhạc tại khán phòng thật (Lựa chọn A) hoặc Giám sát Mixing & Mastering cho Album (Lựa chọn B), cùng phần Bảo vệ Đồ án trước Hội đồng nghệ sĩ/giảng viên!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M24_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tâm lý và âm học khi chuẩn bị bước lên sân khấu/kiểm định Master:",
+          "checks": [
+            "Tách bạch hoàn toàn hai khung giờ: lúc ngồi trên ghế đàn chỉ sống 100% trong Hình tượng Nghệ thuật, không lo về câu hỏi hội đồng.",
+            "Hoàn thành Giao thức Thích nghi Đàn Lạ 15 Phút (M22) tại khán phòng công diễn.",
+            "Nếu xuất Master Album, bảo vệ Dải động (Dynamic Range) thoáng đạt p–ff tự nhiên, không nén âm quá chặt."
+          ],
+          "illustration": "bench-height"
+        },
+        {
+          "id": "M24_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Ba tiêu chuẩn kỹ thuật âm thanh sống còn cho Master Album (Lựa chọn B): (1) Dải tần trầm sạch, không đục mờ 100–250Hz; (2) Độ đồng nhất âm lượng giữa các bài không bị rè vỡ đỉnh (clipping) và giữ nguyên Dynamic Range; (3) Độ chính xác nhịp và cân bằng mix xuyên suốt — kiểm tra trên ít nhất 3 hệ thống nghe (loa kiểm âm, tai nghe cao cấp, loa điện thoại/xe hơi)!",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M24_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu kiểm tra Dải động (Dynamic Range) và dải tần từ trầm đến cao cho Soundcheck / Reference Listening:",
+          "sequence": [
+            { "pitch": "C3", "beats": 1, "finger": 5, "hand": "L" },
+            { "pitch": "G3", "beats": 1, "finger": 2, "hand": "L" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "G5", "beats": 2, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M24_L03_S05",
+          "type": "play_notes",
+          "text": "Thực hành quét dải âm Soundcheck từ C3 lên G5 (kiểm tra độ đều búa đàn và sự hòa quyện từ trầm sang cao):",
+          "expected": ["C3", "G3", "C4", "E4", "G4", "C5", "G5"],
+          "hand": "both",
+          "fingers": [5, 2, 1, 2, 3, 4, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Chơi lần lượt C3, G3 ở tay trái rồi nối mượt sang C4, E4, G4, C5, G5 ở tay phải nhé.",
+          "praise": "Cả quãng trầm lẫn quãng cao đều vang tròn và thống nhất âm sắc!"
+        },
+        {
+          "id": "M24_L03_S06",
+          "type": "play_chord",
+          "text": "Thử hợp âm Abmaj7 (Ab–C–Eb–G) ở 2 mức sắc thái pp và ff để kiểm tra độ thoáng headroom (không rè vỡ ở ff):",
+          "expectedPitchClasses": ["Ab", "C", "Eb", "G"],
+          "hintOnFail": "Bấm đồng thời Ab, C, Eb và G thật êm dịu hoặc thật vang đầy không đập chát nhé.",
+          "praise": "Độ động p–f rất rộng mở và tự nhiên!"
+        },
+        {
+          "id": "M24_L03_S07",
+          "type": "quiz",
+          "question": "Lỗi hậu kỳ Mastering phổ biến nào dễ làm hỏng bản thu Piano Album nhất?",
+          "options": [
+            "Kiểm tra bản Master trên 3 hệ thống loa khác nhau",
+            "Đẩy âm lượng quá to và nén chặt (over-compression) khiến tiếng piano mất hết dải động tự nhiên giữa p và ff",
+            "Giữ khoảng nghỉ im lặng 2–4 giây giữa các track"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Piano cần không gian dải động rộng rãi để những đoạn thì thầm ppp và cao trào ff có đất sống."
+        },
+        {
+          "id": "M24_L03_S08",
+          "type": "quiz",
+          "question": "Nếu Hội đồng nghệ sĩ hỏi bạn tại sao lại chọn tốc độ Rubato hoặc Voicing như vậy ở một đoạn trong buổi thi GATE_5, câu trả lời thuyết phục nhất dựa vào đâu?",
+          "options": [
+            "Vì thích đánh như vậy cho vui",
+            "Dựa trên cấu trúc hòa âm, mạch chuyển giọng và chỉ dẫn gốc Urtext của tác giả (kiến thức M17–M22)",
+            "Vì sao chép từ một video trên mạng"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tuyệt vời! Mọi lựa chọn nghệ thuật gắn chặt với phân tích cấu trúc và văn bản gốc luôn thuyết phục được hội đồng khó tính nhất."
+        },
+        {
+          "id": "M24_L03_S09",
+          "type": "timer_practice",
+          "text": "Chạy kiểm chứng Soundcheck 15 phút (hoặc nghe Reference Listening toàn bộ tracklist Master trên 3 thiết bị) rồi diễn tập phần Bảo vệ Nghệ thuật 5 phút giải thích cấu trúc & lựa chọn hòa âm của chương trình.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) nếu cần tinh chỉnh lại bất kỳ điểm chuyển pedal hay cân bằng tần số nào!"
+        },
+        {
+          "id": "M24_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi kiểm tra bản thu trên loa lớn, tai nghe và loa điện thoại (hoặc tại ghế cuối khán phòng), tiếng đàn của bạn có giữ được độ trong và độ ấm đồng đều ở mọi vị trí không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M24_L04",
+      "week": 19,
+      "title": "Giảm tải Đỉnh Phong độ (7-Day Tapering) & Khoảng lặng 5 Giây",
+      "goal": "Áp dụng quy trình Peak Performance Tapering trong 7 ngày cuối trước giờ G và làm chủ khoảng im lặng 4–6 giây chuyển tiếp trên sân khấu.",
+      "illustration": "rest-break",
+      "steps": [
+        {
+          "id": "M24_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Chỉ còn 7 ngày nữa là tới buổi Công diễn hoặc Phát hành Chính thức! Sai lầm chết người nhiều người mắc trong tuần cuối là chạy hết tốc lực cả chương trình 60 phút mỗi ngày khiến tay rã rời vào đúng ngày diễn. Hôm nay mình học kỹ thuật 'Giảm tải Thông minh' (Peak Performance Tapering) của vận động viên Olympic!",
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M24_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nguyên tắc bảo toàn năng lượng trong tuần cuối trước giờ G:",
+          "checks": [
+            "5 ngày trước diễn: chỉ tập bảo dưỡng sâu ở 60–70% tốc độ kết hợp tập thầm Mental Practice 4 Kênh (M15).",
+            "2 ngày trước diễn: chỉ kiểm tra nhẹ các Điểm neo và làm ấm ngón tối đa 30 phút.",
+            "Tuyệt đối không đánh cố ép tay nếu thấy hơi mỏi; ngủ đủ giấc để hệ thần kinh minh mẫn 100%."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M24_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bên cạnh Tapering, hãy luyện chính xác 'Khoảng im lặng chuyển bài': sau khi kết thúc một tác phẩm, giữ tay lơ lửng 2 giây theo dư âm rồi hạ xuống đùi. Đếm thầm 4–6 giây tĩnh lặng trên sân khấu (hoặc 2–4 giây giữa các track album) để dư âm bài cũ lắng xuống hoàn toàn, thở đều và nghe thầm hợp âm mở đầu của bài mới trong đầu trước khi chạm phím!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M24_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe bài tập Bảo dưỡng Chậm Sâu (Deep Slow Polishing ở 60% tốc độ) — mỗi nốt tròn đầy, cổ tay hoàn toàn thư giãn:",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "A4", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 64
+        },
+        {
+          "id": "M24_L04_S05",
+          "type": "play_notes",
+          "text": "Đánh thật chậm và có ý thức nét nhạc C4–D4–E4–G4–A4–G4–E4–C4 (60% tốc độ) — nghe từng nốt ngân sâu mà vai–cổ tay nhẹ tênh:",
+          "expected": ["C4", "D4", "E4", "G4", "A4", "G4", "E4", "C4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5, 4, 3, 1],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Chậm rãi tận hưởng từng phím chạm xuống C4–D4–E4–G4–A4 rồi quay về nhé.",
+          "praise": "Rất thư thái và tinh khiết! Chính cách tập chậm sâu này giúp trí nhớ sắc bén mà đôi tay vẫn sung sức."
+        },
+        {
+          "id": "M24_L04_S06",
+          "type": "play_chord",
+          "text": "Khép lại bài tập bằng hợp âm Fmaj7 (F–A–C–E) dịu êm rồi giữ tay lắng nghe âm thanh tắt dần vào không gian:",
+          "expectedPitchClasses": ["F", "A", "C", "E"],
+          "hintOnFail": "Bấm đồng thời F, A, C và E thật nhẹ nhàng, lắng nghe dư âm tắt hẳn trước khi thu tay xuống đùi nhé.",
+          "praise": "Khoảng lặng cuối câu cực kỳ sang trọng và chuyên nghiệp!"
+        },
+        {
+          "id": "M24_L04_S07",
+          "type": "rhythm_tap",
+          "text": "Đếm thầm chính xác khoảng im lặng vàng 4–6 giây chuyển tiếp giữa hai tác phẩm trên sân khấu:",
+          "pattern": [1, 1, 1, 1, 1],
+          "bpm": 60,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M24_L04_S08",
+          "type": "quiz",
+          "question": "Trong quy trình Giảm tải Đỉnh Phong độ (Peak Performance Tapering) 7 ngày cuối trước buổi Độc tấu 60 phút, lịch tập nào là tối ưu nhất?",
+          "options": [
+            "Chạy trọn bộ 60 phút ở tốc độ 100% từ 2–3 lần mỗi ngày",
+            "5 ngày trước diễn tập ở 60% tốc độ kết hợp tập thầm 4 Kênh; 2 ngày trước diễn chỉ kiểm tra các Điểm neo và làm ấm ngón nhẹ nhàng 30 phút",
+            "Nghỉ hoàn toàn không chạm phím suốt 14 ngày"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Tapering giúp cơ bắp hồi phục 100% dự trữ năng lượng trong khi trí nhớ 4 Kênh vẫn cực kỳ sắc bén."
+        },
+        {
+          "id": "M24_L04_S09",
+          "type": "timer_practice",
+          "text": "Thực hiện buổi Tập Bảo dưỡng Chậm Sâu 15 phút: tập 8 ô chuyển tiếp giữa Bài 1->2->3 (có 5 giây tĩnh lặng thả tay đếm thầm ở giữa) và chạy 60–70% tốc độ cho các đoạn đòi hỏi độ chính xác tuyệt đối, giữ cổ tay thư giãn hoàn toàn.",
+          "minutes": 15,
+          "bpmStart": 64,
+          "bpmTarget": 100,
+          "reminder": "Tuyệt đối không tăng tốc cố sức trong tuần Tapering! Nếu vấp nhỏ, chỉ tập lại chậm rãi 3 lần liên tiếp bằng 4 Kênh."
+        },
+        {
+          "id": "M24_L04_S10",
+          "type": "reflect",
+          "prompt": "Đôi tay và tinh thần của bạn lúc này có cảm thấy nhẹ nhõm, hưng phấn và sẵn sàng bước lên sân khấu hoặc phòng thu không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M24_L05",
+      "week": 23,
+      "title": "Công diễn / Phát hành GATE_5 & Nghệ sĩ Trọn đời",
+      "goal": "Chinh phục Cổng kiểm duyệt cuối cùng GATE_5 và kích hoạt thói quen bảo trì trọn đời bằng Spaced Repetition Engine & 4 Luật Cơ học.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M24_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi tới bài học cuối cùng — M24_L05 và Cổng Kiểm duyệt Tốt nghiệp GATE_5! Từ những ngày đầu M01 làm quen hai cụm phím đen tới hôm nay đứng trước buổi Độc tấu Công khai 60 phút hoặc Phát hành Album Chuyên nghiệp, đây là một hành trình phi thường!",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M24_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế lần cuối trước giờ Công diễn / Tổng duyệt GATE_5:",
+          "checks": [
+            "Ngồi vững vàng trên ghế, thực hiện Box Breathing 4–6 trong 10 giây và nghe thầm câu mở đầu trong đầu.",
+            "Giữ vững 4 Luật Cơ học gốc suốt cả đời chơi đàn: Arm Weight, Forearm Rotation, Reverse Chunking, Metronome 3x.",
+            "Tin tưởng tuyệt đối vào Hệ thống Ghi nhớ 4 Kênh và các Điểm neo phục hồi của bạn."
+          ],
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M24_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khi hoàn thành GATE_5 (nghiệm thu bởi Hội đồng nghệ sĩ/giảng viên hoặc nghiệm thu thương mại thực tế), hành trình nghệ thuật của bạn mới thực sự mở ra! Hệ thống Kho Bảo trì (Repertoire Vault) với lịch Spaced Repetition (Ngày 1 -> 3 -> 7 -> 14 -> 30) sẽ tiếp tục giúp bạn giữ trọn vốn tiết mục hòa nhạc luôn tươi mới chỉ với 5–10 phút mỗi ngày!",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M24_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi hợp âm rải Đô trưởng bay cao rực rỡ như một tiết mục Encore khép lại buổi công diễn thành công:",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C6", "beats": 2, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 84
+        },
+        {
+          "id": "M24_L05_S05",
+          "type": "play_notes",
+          "text": "Cùng chơi chuỗi hợp âm rải Đô trưởng 2 quãng tám (C4–E4–G4–C5–E5–G5–C6) thật phóng khoáng, tròn tiếng và tự do như một nghệ sĩ thực thụ:",
+          "expected": ["C4", "E4", "G4", "C5", "E5", "G5", "C6"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 5],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Luồn ngón cái thật êm lên C5 rồi mở rộng lên E5–G5–C6 bằng Xoay Cẳng tay nhé.",
+          "praise": "Vang rực và hoàn toàn tự do! Âm thanh từ nốt đầu đến nốt đỉnh C6 tỏa sáng tuyệt đẹp."
+        },
+        {
+          "id": "M24_L05_S06",
+          "type": "play_chord",
+          "text": "Đánh hợp âm kết Cmaj9 (C–E–G–B–D) viên mãn như một lời chào tri ân tới khán giả và chính nỗ lực của bạn:",
+          "expectedPitchClasses": ["C", "E", "G", "B", "D"],
+          "hintOnFail": "Bấm đồng thời C, E, G, B và D — giữ phím ngân vang và thả lỏng toàn thân tận hưởng dư âm nhé.",
+          "praise": "Rất viên mãn và giàu cảm xúc!"
+        },
+        {
+          "id": "M24_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Nhịp khép lại tự tin và vững chãi của tiết mục Encore cuối chương trình (1 – 1 – 2):",
+          "pattern": [1, 1, 2],
+          "bpm": 80,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M24_L05_S08",
+          "type": "quiz",
+          "question": "Sau khi tốt nghiệp GATE_5, hệ thống Spaced Repetition Engine (Ngày 1 -> 3 -> 7 -> 14 -> 30) tiếp tục đóng vai trò gì trong sự nghiệp của bạn?",
+          "options": [
+            "Không còn tác dụng gì nữa",
+            "Giúp giữ toàn bộ vốn tiết mục biểu diễn trong Kho Bảo trì luôn sẵn sàng lên sân khấu chỉ với 5–10 phút mỗi ngày, tự động đặt lại Ngày 1 nếu phát hiện >= 2 chỗ vấp",
+            "Chỉ dùng cho các bài tập ngón cơ bản M01"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Đó là bí quyết giúp các nghệ sĩ hòa nhạc giữ được kho tiết mục đồ sộ suốt nhiều thập kỷ."
+        },
+        {
+          "id": "M24_L05_S09",
+          "type": "timer_practice",
+          "text": "Thực hiện buổi Tổng duyệt Hoàn chỉnh 60 phút (Dress Rehearsal) hoặc Phiên Thẩm định Master Album cuối cùng (bao gồm cả tác phẩm Encore ngắn tặng thêm), tự chấm >= 9/10 về bản lĩnh sân khấu, chất lượng âm thanh và cảm xúc nghệ thuật để chính thức nghiệm thu GATE_5!",
+          "minutes": 25,
+          "bpmStart": 60,
+          "bpmTarget": 120,
+          "reminder": "Giữ nguyên sự bình tĩnh, áp dụng trọn vẹn 4 Luật Cơ học và tận hưởng từng nốt nhạc trong khoảnh khắc tốt nghiệp của bạn!"
+        },
+        {
+          "id": "M24_L05_S10",
+          "type": "reflect",
+          "prompt": "Chúc mừng Nghệ sĩ Piano Chuyên nghiệp! Nhìn lại suốt chặng đường từ M01 đến M24, bài học nào về kỹ thuật hoặc tâm hồn âm nhạc đã thay đổi cách bạn chạm vào phím đàn mãi mãi?"
+        }
+      ]
+    }
+  ]
+}

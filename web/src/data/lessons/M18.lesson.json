@@ -1,0 +1,542 @@
+{
+  "module_id": "M18",
+  "lesson_version": 1,
+  "tutor_intro": "Chào bạn đến với M18 — Màu âm Ấn tượng & Nhịp tự do (Rubato)! Mình sẽ cùng bạn khám phá bảng màu mờ ảo của Claude Debussy qua hai bàn đạp (Una Corda + Half-pedaling) và nghệ thuật co giãn thời gian tinh tế trong kiệt tác Ballade/Scherzo của Chopin.",
+  "estimated_minutes": 110,
+  "lessons": [
+    {
+      "lesson_id": "M18_L01",
+      "week": 1,
+      "title": "Bảng màu Ấn tượng & Una Corda — Debussy 'Clair de lune'",
+      "goal": "Làm chủ cách chạm phần thịt đầu ngón hơi duỗi phẳng (flat-finger touch) kết hợp bàn đạp trái Una Corda trong Debussy Suite Bergamasque.",
+      "illustration": "pedal-foot",
+      "steps": [
+        {
+          "id": "M18_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 1–5 mình bước vào thế giới ánh trăng lấp lánh của Claude Debussy – Suite Bergamasque ('Clair de lune', 72 ô nhịp ở giọng Rê giáng trưởng — Db Major, 5 dấu giáng). Thay vì tiếng gõ búa sắc cạnh, mình sẽ học cách pha màu âm mờ sương như một họa sĩ Ấn tượng!",
+          "illustration": "stage-4"
+        },
+        {
+          "id": "M18_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế hai chân và độ thả lỏng khi đánh cực êm ppp:",
+          "checks": [
+            "Cả hai gót chân tì vững trên sàn: chân trái đặt trên bàn đạp trái (Una Corda), chân phải trên bàn đạp vang (Damper Pedal).",
+            "Điều khiển âm lượng cực nhỏ ppp bằng tốc độ hạ phím chậm rãi chứ KHÔNG gồng cứng bắp tay để kìm lực.",
+            "Thả lỏng hoàn toàn đốt ngón và vai để âm thanh mềm mịn không bị tiếng gõ búa."
+          ],
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M18_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bàn đạp trái ngoài cùng gọi là Una Corda (nghĩa là 'một dây'; ký hiệu nhả ra là 'tre corde'). Trên đàn Grand piano, đạp Una Corda làm bộ máy búa dịch nhẹ sang phải để búa gõ vào ít dây hơn và vào phần nỉ mềm hơn, tạo màu âm mờ như nhìn qua tấm lụa. Kết hợp với chạm phần thịt đầu ngón hơi duỗi phẳng (flat-finger touch) sẽ tạo ra chất âm ánh trăng đích thực!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M18_L01_S04",
+          "type": "show_keys",
+          "text": "Định vị 5 phím đen của giọng Rê giáng trưởng (Db Major: Db, Eb, F, Gb, Ab, Bb, C, Db) trên đàn:",
+          "keys": ["Db4", "Eb4", "F4", "Gb4", "Ab4", "Bb4", "C5", "Db5"],
+          "fingers": [2, 3, 1, 2, 3, 4, 1, 2],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M18_L01_S05",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi gam Db Major thật êm dịu với độ chuyển màu mượt mà:",
+          "sequence": [
+            { "pitch": "Db4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Gb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Db5", "beats": 1.5, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 56
+        },
+        {
+          "id": "M18_L01_S06",
+          "type": "play_notes",
+          "text": "Bạn thử lướt nhẹ thang âm Db Major từ Db4 lên Db5 bằng phần thịt đầu ngón thật êm ái (lưu ý luồn ngón cái lên 2 phím trắng F4 và C5):",
+          "expected": ["Db4", "Eb4", "F4", "Gb4", "Ab4", "Bb4", "C5", "Db5"],
+          "hand": "R",
+          "fingers": [2, 3, 1, 2, 3, 4, 1, 2],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 2–3 lên Db–Eb, ngón 1 lên F, ngón 2–3–4 lên Gb–Ab–Bb và ngón 1 lên C5 nhé.",
+          "praise": "Rất dịu nhẹ và trôi chảy! Tay bạn nằm trên cụm phím đen của Db trưởng rất tự nhiên."
+        },
+        {
+          "id": "M18_L01_S07",
+          "type": "play_chord",
+          "text": "Cảm nhận hợp âm màu sắc mở rộng bậc 9 không cần giải tỏa (Dbmaj9: Db–F–Ab–C–Eb) — màu ánh trăng đặc trưng của Debussy:",
+          "expectedPitchClasses": ["Db", "F", "Ab", "C", "Eb"],
+          "hintOnFail": "Bấm đủ 5 nốt Db, F, Ab, C, Eb bằng cả hai tay thật êm bằng phần thịt ngón nhé.",
+          "praise": "Tuyệt đẹp! Âm thanh lấp lánh như ánh trăng trên mặt nước rồi đấy."
+        },
+        {
+          "id": "M18_L01_S08",
+          "type": "rhythm_tap",
+          "text": "Trước khi thêm Rubato, tập đếm vững nhịp 9/8 (3 phách chấm dôi mỗi ô nhịp) ở 44 BPM để không bị lệch các nốt nối tie ở ô 1–4:",
+          "pattern": [1.5, 1.5, 1.5],
+          "bpm": 44,
+          "timeSignature": "9/8"
+        },
+        {
+          "id": "M18_L01_S09",
+          "type": "quiz",
+          "question": "Khi chơi Debussy với sự kết hợp Una Corda và Damper Pedal, nếu câu giai điệu chính bị mờ lặn mất vào làn sương đệm, bạn cần sửa ngay kỹ thuật nào?",
+          "options": [
+            "Nhả hết toàn bộ hai pedal và đánh staccato",
+            "Tăng cường Voicing (dồn trọng lượng vào ngón giai điệu chính trên đỉnh) — vì Una Corda dùng để đổi màu không khí, không phải để làm mờ giai điệu",
+            "Đập mạnh cả bàn tay trái lên bè trầm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Dù đang đạp Una Corda ở mức p/pp, bè giai điệu trên đỉnh vẫn phải có độ tập trung trọng lượng rõ hơn nền đệm."
+        },
+        {
+          "id": "M18_L01_S10",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Debussy 'Clair de lune' (72 ô nhịp) theo Reverse Chunking: C1 (ô 51–72 tái hiện & tan biến) -> C2 (ô 27–50 sóng arpeggio Un poco mosso) -> C3 (ô 1–26 mở đầu). Tập không pedal hoàn toàn trước để ngón tự tạo độ ngân và cân bằng bè, rồi mới thêm hai pedal.",
+          "minutes": 20,
+          "bpmStart": 38,
+          "bpmTarget": 50,
+          "reminder": "Tập HS trước HT với Luật 3x (+5/-5 BPM). Ở đoạn ô 27–50 giữ tay trái pp bằng Forearm Rotation và dùng Half-pedaling đổi cực sạch theo từng hòa âm!"
+        },
+        {
+          "id": "M18_L01_S11",
+          "type": "reflect",
+          "prompt": "Khi nghe lại 4 ô đầu và đoạn tan biến cuối Clair de lune, bạn có phân biệt rõ sự thay đổi màu âm mượt như nhung khi dùng Una Corda không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M18_L02",
+      "week": 6,
+      "title": "Thang âm Ngũ cung, Toàn cung & Parallel Planing",
+      "goal": "Làm chủ ngôn ngữ hòa âm thế kỷ 20 (Whole-tone, Pentatonic, Quartal, Planing) trong Debussy Preludes Book I và ABRSM Grade 6–8.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M18_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 6–10 mình khám phá tuyển tập Debussy – Preludes Book I (như 'La fille aux cheveux de lin', 'Voiles', và 'La cathédrale engloutie'). Ở đây, Debussy tạm gác vòng V7->I truyền thống để dùng những gam màu mới cực kỳ thú vị của chương trình ABRSM Grade 6–8!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M18_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế trước khi chơi các hợp âm song song (Planing) và tổng phổ 3 khuông:",
+          "checks": [
+            "Bàn tay giữ hình vòm mềm khi trượt nguyên khối hợp âm song song; dùng Arm Weight nhẹ nhàng cho từng bước.",
+            "Khi đọc tổng phổ 3 khuông (3 staves), mắt chia rõ 3 tầng: Bass trầm giữ bằng pedal – Hòa âm giữa – Giai điệu trên.",
+            "Cổ tay không gồng cứng khi giữ thế bàn tay duỗi nhẹ đánh pp."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M18_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "4 công cụ hòa âm Ấn tượng cốt lõi: (1) Whole-tone Scale (Thang âm Toàn cung — 6 nốt cách nhau đúng 1 cung, không có nửa cung nên nghe lơ lửng không trọng lực như mây); (2) Pentatonic Scale (Thang Ngũ cung — 5 nốt như 5 phím đen, trong trẻo thanh bình); (3) Quartal Harmony (Hợp âm chồng quãng 4); và (4) Parallel Planing (Kéo nguyên khối hợp âm trượt song song như tiếng chuông vang vọng).",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M18_L02_S04",
+          "type": "listen_demo",
+          "text": "Nghe Thang âm Toàn cung từ C4 (C–D–E–F#–G#–A#–C) để cảm nhận màu sương mờ không có trọng tâm chủ âm:",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.75, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.75, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.75, "finger": 3, "hand": "R" },
+            { "pitch": "F#4", "beats": 0.75, "finger": 1, "hand": "R" },
+            { "pitch": "G#4", "beats": 0.75, "finger": 2, "hand": "R" },
+            { "pitch": "A#4", "beats": 0.75, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 1.5, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M18_L02_S05",
+          "type": "play_notes",
+          "text": "Bạn đàn thử Thang âm Toàn cung từ C4 lên C5 (nhớ mỗi bước cách đúng 1 cung: 3 phím trắng đầu C–D–E, rồi 3 phím đen F#–G#–A#, về C5):",
+          "expected": ["C4", "D4", "E4", "F#4", "G#4", "A#4", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "C4–D4–E4 bằng 1–2–3, sau đó luồn ngón cái lên F#4 (hoặc 1–2–3 trên F#4–G#4–A#4) rồi ngón 4 lên C5 nhé.",
+          "praise": "Rất bồng bềnh! Đó chính là chất liệu làm nên bản Prelude 'Voiles' huyền ảo của Debussy."
+        },
+        {
+          "id": "M18_L02_S06",
+          "type": "play_notes",
+          "text": "Bây giờ đối chiếu ngay với Thang âm Ngũ cung trên 5 phím đen (F#4–G#4–A#4–C#5–D#5–F#5) — nghe sự chuyển biến sang âm sắc thanh bình mộc mạc:",
+          "expected": ["F#4", "G#4", "A#4", "C#5", "D#5", "F#5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 4],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Chỉ bấm toàn bộ phím đen liên tiếp từ F#4 lên F#5 (bỏ qua B và E nhé).",
+          "praise": "Tuyệt vời! Hai bảng màu Toàn cung và Ngũ cung tương phản rõ rệt ngay dưới ngón tay bạn."
+        },
+        {
+          "id": "M18_L02_S07",
+          "type": "play_chord",
+          "text": "Thử bấm một hợp âm xếp chồng quãng 4 (Quartal Harmony: E–A–D–G) — âm thanh rộng mở, hiện đại kiểu chuông nhà thờ trong 'La cathédrale engloutie':",
+          "expectedPitchClasses": ["E", "A", "D", "G"],
+          "hintOnFail": "Bấm cùng lúc 4 nốt E, A, D và G (mỗi nốt cách nhau đúng quãng 4 đúng) nhé.",
+          "praise": "Cộng hưởng rất vang và rộng! Hợp âm quãng 4 nghe hiện đại và thanh thoát hơn hẳn hợp âm quãng 3 truyền thống."
+        },
+        {
+          "id": "M18_L02_S08",
+          "type": "quiz",
+          "question": "Tại sao Thang âm Toàn cung (Whole-tone Scale) lại tạo cảm giác trôi nổi, không trọng lực cho đôi tai người nghe?",
+          "options": [
+            "Vì nó chỉ có 4 nốt",
+            "Vì mọi bước đều cách đều 1 cung, không có bước nửa cung nào tạo lực hút về chủ âm (leading tone)",
+            "Vì nó luôn phải chơi ở quãng trầm C2"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Khi không có bước nửa cung hay quãng 5 đúng để định hướng, tai mất cảm giác 'về nhà' và rơi vào trạng thái lơ lửng mơ màng."
+        },
+        {
+          "id": "M18_L02_S09",
+          "type": "timer_practice",
+          "text": "Tập Debussy Prelude No. 8 ('La fille aux cheveux de lin' — 39 ô, Gb Major) hoặc No. 2 ('Voiles') / No. 10 ('La cathédrale engloutie') theo Reverse Chunking từ cuối bài lên: giữ âm trầm bằng catch-pedaling trong khi tay trên đặt nhẹ các khối hợp âm ngũ cung/toàn cung.",
+          "minutes": 20,
+          "bpmStart": 44,
+          "bpmTarget": 60,
+          "reminder": "Tập HS không pedal để kiểm tra nối bè sạch, sau đó ghép HT và thêm Half-pedaling + Una Corda theo Luật 3x (+5/-5 BPM)!"
+        },
+        {
+          "id": "M18_L02_S10",
+          "type": "reflect",
+          "prompt": "Khi đọc bản nhạc 6 dấu giáng (Gb Major) hoặc 3 khuông của Debussy hôm nay, bạn có nhận diện nhanh được chỗ nào là Ngũ cung, Toàn cung hay Planing không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M18_L03",
+      "week": 11,
+      "title": "Nghệ thuật Rubato — Chopin Ballade / Scherzo (Phần 1)",
+      "goal": "Điều khiển nhịp tự do Rubato ('mượn và trả thời gian') mà không phá vỡ mạch nhịp ngầm trong các đại tác phẩm kể chuyện của Chopin.",
+      "illustration": "romantic-expression",
+      "steps": [
+        {
+          "id": "M18_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 11–15 mình bước vào kiệt tác quy mô lớn của Frédéric Chopin: Ballade No. 3 Op. 47 (Ab Major — 241 ô), Ballade No. 1 Op. 23, hoặc Scherzo No. 2 Op. 31. Trọng tâm kỹ thuật hôm nay là nghệ thuật Rubato — bí quyết khiến câu nhạc biết 'thở' đầy chất thơ mà không bị rã nhịp.",
+          "illustration": "romantic-expression"
+        },
+        {
+          "id": "M18_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế cơ thể khi thực hành Rubato:",
+          "checks": [
+            "Thân trên và cột sống di chuyển mềm theo hơi thở câu nhạc, không khóa cứng lưng.",
+            "Cổ tay giữ đàn hồi; khi tay phải co giãn câu hát, tay trái vẫn giữ ổn định mạch nhịp nền.",
+            "Vai hạ thấp tự nhiên kể cả ở những bước nhảy cao."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M18_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Rubato trong tiếng Ý nghĩa là 'đánh cắp thời gian'. Quy tắc vàng là: nếu bạn chậm lại một chút để nhấn cảm xúc ở đầu hoặc đỉnh câu (mượn thời gian), bạn phải trả lại nhẹ nhàng bằng cách lướt êm ở nửa sau câu sao cho toàn bộ câu 4–8 ô nhịp vẫn nằm trên một khung thời gian cân đối (+/- 5%). Muốn làm được vậy, phải tập 100% đúng metronome trước khi dùng Rubato!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M18_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu khung sóng 6/8 duyên dáng (kiểu Barcarolle — nhịp chèo thuyền) trong Chopin Ballade No. 3 giọng Ab Major:",
+          "sequence": [
+            { "pitch": "Ab3", "beats": 1, "finger": 5, "hand": "L" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "C4", "beats": 1, "finger": 3, "hand": "L" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "Ab4", "beats": 1.5, "finger": 1, "hand": "L" },
+            { "pitch": "Eb4", "beats": 1.5, "finger": 2, "hand": "L" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M18_L03_S05",
+          "type": "play_notes",
+          "text": "Bạn tập tay trái (hoặc tay phải) lắc đều sóng hợp âm rải Ab Major (Ab3–C4–Eb4–Ab4–Eb4–C4–Ab3) giữ chắc mạch nhịp trước khi thêm Rubato:",
+          "expected": ["Ab3", "C4", "Eb4", "Ab4", "Eb4", "C4", "Ab3"],
+          "hand": "L",
+          "fingers": [5, 3, 2, 1, 2, 3, 5],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý Ab3, C4, Eb4, Ab4 — dùng Xoay Cẳng tay lắc nhịp nhàng không nhấn nặng ngón cái nhé.",
+          "praise": "Rất nhịp nhàng và êm ái! Mạch nhịp ngầm 6/8 rất vững chắc."
+        },
+        {
+          "id": "M18_L03_S06",
+          "type": "play_chord",
+          "text": "Kiểm tra một màu hòa âm Lãng mạn đặc trưng trong ABRSM Grade 8 & Chopin Ballade: hợp âm Neapolitan (bII — Db Major: Db–F–Ab trên nền giọng Đô thứ):",
+          "expectedPitchClasses": ["Db", "F", "Ab"],
+          "hintOnFail": "Bấm đồng thời 3 nốt Db, F và Ab nhé — màu hợp âm trầm ấm bi tráng ngay lập tức hiện ra.",
+          "praise": "Chính xác! Hợp âm Neapolitan tạo màu sắc tự sự cực kỳ sâu lắng trong Ballade No. 1."
+        },
+        {
+          "id": "M18_L03_S07",
+          "type": "rhythm_tap",
+          "text": "Bài tập 'Đèn Metronome im lặng': gõ đúng khung 2 phách lớn mỗi ô nhịp 6/8 (phách 1 và phách 4) để giữ mạch chèo thuyền không bị vỡ khi co giãn giai điệu:",
+          "pattern": [1.5, 1.5, 1.5, 1.5],
+          "bpm": 56,
+          "timeSignature": "6/8"
+        },
+        {
+          "id": "M18_L03_S08",
+          "type": "quiz",
+          "question": "Cách luyện tập nào giúp bạn dùng Rubato trong Chopin Ballade/Scherzo mà không làm người nghe cảm thấy nhịp bị 'say sóng' hay đứt gãy?",
+          "options": [
+            "Không bao giờ dùng metronome ngay từ ngày đầu tập bài",
+            "Tập 100% đúng nhịp với metronome để xây mạch tim ngầm trước, rồi mới co giãn theo hình parabol mượt (+/- 5–10%) và trả lại ở cuối câu",
+            "Dừng hẳn lại 2 giây ở mỗi dấu luyến"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đúng rồi! Tự do thực sự của Rubato chỉ tỏa sáng trên nền tảng nhịp khung vững chắc."
+        },
+        {
+          "id": "M18_L03_S09",
+          "type": "timer_practice",
+          "text": "Mở Chopin Ballade No. 3 (hoặc Ballade No. 1 / Scherzo No. 2) và tập cụm Theme A & Theme B (ô 1–143 ở Ballade No. 3) theo Reverse Chunking (52–143 rồi 1–51): tập thẳng nhịp cùng metronome trước, sau đó thử tắt tiếng loa (chỉ nhìn đèn) ở ô 2–3 để kiểm tra xem ô 5 có về khớp đèn nhấp nháy không!",
+          "minutes": 25,
+          "bpmStart": 54,
+          "bpmTarget": 80,
+          "reminder": "Tập HS trước HT với Luật 3x (+5/-5 BPM). Luôn giữ phách 1 và phách 4 của nhịp 6/8 ổn định như mái chèo!"
+        },
+        {
+          "id": "M18_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu đoạn Rubato của mình và thử gật đầu theo mỗi ô nhịp, cái gật đầu có trôi chảy tự nhiên mà không bị khựng ngã ở chỗ nào không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M18_L04",
+      "week": 14,
+      "title": "Cao trào Kịch tính & Coda — Chopin Ballade / Scherzo (Phần 2)",
+      "goal": "Giải quyết đoạn Phát triển C# minor và Coda rực rỡ bằng gom khối hợp âm, Arm Weight toàn thân và Half-pedaling sạch tiếng.",
+      "illustration": "arm-weight",
+      "steps": [
+        {
+          "id": "M18_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình giải quyết phần bão tố nhất của Chopin Ballade No. 3 (hoặc Ballade No. 1 / Scherzo No. 2): đoạn Phát triển chuyển sang giọng Đô thăng thứ (C# Minor — ô 144–212) và đoạn Coda rực rỡ cuối bài (ô 213–241). Đây là bài kiểm tra trực tiếp khả năng giữ tiếng rõ và thả lỏng tay khi đánh lớn!",
+          "illustration": "stage-4"
+        },
+        {
+          "id": "M18_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra an toàn cơ học cho đoạn Phát triển và Coda:",
+          "checks": [
+            "Dùng Arm Weight thả từ lưng trên kết hợp bật cổ tay mềm cho các hợp âm lớn, tuyệt đối không đập cứng cổ tay.",
+            "Thiết lập Điểm neo phục hồi (Memory Anchors) tại đầu phần Development và đầu Coda.",
+            "Tuân thủ nghiêm ngặt nghỉ 2 phút sau mỗi 10 phút tập đoạn cao trào Coda."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M18_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Sai lầm lớn nhất ở đoạn Phát triển C# minor là đạp quá nhiều pedal làm tiếng chạy tay trái bị chìm thành một màn sương ù đục dưới hợp âm lớn của tay phải. Giải pháp: tập riêng tay trái HS rõ nét ở mức mf bằng Forearm Rotation, dùng Blocking cho các chùm 6 nốt vút lên, và chỉ dùng Half-pedaling đổi theo từng bậc hòa âm!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M18_L04_S04",
+          "type": "show_keys",
+          "text": "Làm quen nhanh với khung hợp âm rải Đô thăng thứ (C#4–E4–G#4–C#5–E5–G#5) cho đoạn chạy bão tố:",
+          "keys": ["C#4", "E4", "G#4", "C#5", "E5", "G#5"],
+          "fingers": [1, 2, 3, 1, 2, 4],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M18_L04_S05",
+          "type": "listen_demo",
+          "text": "Nghe cú vút arpeggio C# minor đi lên một mạch bằng Impulse Grouping rồi xả lực nhẹ trên nốt đỉnh:",
+          "sequence": [
+            { "pitch": "C#4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G#4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C#5", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G#5", "beats": 1.5, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M18_L04_S06",
+          "type": "play_notes",
+          "text": "Bạn chơi chuỗi arpeggio C# minor đi lên như một hơi thở xoay cẳng tay duy nhất (nhớ luồn ngón cái qua C#5 thật mềm không khựng):",
+          "expected": ["C#4", "E4", "G#4", "C#5", "E5", "G#5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 4],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý hai phím đen C# và G#, dùng chuyển động vòng cung nhỏ để sang ngón 1 trên C#5 nhé.",
+          "praise": "Vút lên rất gọn và có lực đẩy tự nhiên! Không hề bị cứng cổ tay."
+        },
+        {
+          "id": "M18_L04_S07",
+          "type": "play_chord",
+          "text": "Chốt lại một hợp âm chuyển tiếp màu sắc căng tràn — Mi bảy (E7: E–G#–B–D) hoặc Eb7 (Eb–G–Bb–Db) dẫn về Coda Ab Major. Hãy bấm Eb7 để mở cửa về Coda:",
+          "expectedPitchClasses": ["Eb", "G", "Bb", "Db"],
+          "hintOnFail": "Bấm đồng thời 4 nốt Eb, G, Bb, Db thật vang bằng toàn bộ trọng lượng cánh tay thả xuống nhé.",
+          "praise": "Rất uy lực và tròn tiếng! Cú giải tỏa về Ab Major ở Coda sẽ vô cùng rực rỡ."
+        },
+        {
+          "id": "M18_L04_S08",
+          "type": "rhythm_tap",
+          "text": "Tập giữ nhịp chùm 6 vút lên hợp âm đỉnh của Coda: lướt đều 4 nốt rồi đáp gọn vào phách mạnh:",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 1, 1],
+          "bpm": 80,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M18_L04_S09",
+          "type": "quiz",
+          "question": "Khi tập đoạn Coda cao trào của Chopin Ballade No. 3 (ô 231–241), tại sao ta nên tập 'Blocking' từng cụm 6 nốt thành hợp âm trụ trước?",
+          "options": [
+            "Để thay đổi nốt nhạc của Chopin",
+            "Để bàn tay định hình sẵn vị trí ngón trên phím, ngăn ngừa trượt phím và tránh căng cổ tay trước khi chạy nhanh",
+            "Để không cần dùng tay trái"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đúng rồi! Blocking giúp não nắm toàn bộ vị trí hợp âm trong một khung hình duy nhất, sau đó rải ra bằng Impulse Grouping sẽ cực kỳ chính xác."
+        },
+        {
+          "id": "M18_L04_S10",
+          "type": "timer_practice",
+          "text": "Áp dụng Reverse Chunking cho nửa sau Chopin Ballade/Scherzo: tập C1 (Coda ô 213–241) trước -> sau đó C2 (Development C# minor ô 144–212). Tập HS tay trái thật rõ nét trước khi ghép HT với Half-pedaling.",
+          "minutes": 25,
+          "bpmStart": 56,
+          "bpmTarget": 84,
+          "reminder": "Tuân thủ Luật 3x (+5/-5 BPM) và BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập đoạn Coda cường độ cao!"
+        },
+        {
+          "id": "M18_L04_S11",
+          "type": "reflect",
+          "prompt": "Sau khi tập tách tay trái HS và dùng Half-pedaling ở đoạn Phát triển C# minor, các nốt chạy trầm của bạn đã nghe rõ ràng tách bạch chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M18_L05",
+      "week": 18,
+      "title": "Thuật ngữ Pháp, Hòa âm Grade 6–8 & Hoàn thiện M18",
+      "goal": "Tổng hợp toàn bộ thuật ngữ biểu cảm Debussy, hòa âm ABRSM Grade 6–8 và trình diễn trọn vẹn bộ đôi Debussy + Chopin.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M18_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 16–20 mình tổng kết toàn bộ kiến thức ABRSM Music Theory Grade 6–8 và ghép hoàn chỉnh bộ đôi Debussy + Chopin của M18. Khi đọc bản nhạc Debussy, việc hiểu đúng các chỉ dẫn tiếng Pháp sẽ giúp đôi tai bạn tự động tìm ra màu âm chuẩn!",
+          "illustration": "stage-4"
+        },
+        {
+          "id": "M18_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế trước buổi tổng duyệt bộ đôi Debussy + Chopin:",
+          "checks": [
+            "Hai chân đặt sẵn sàng trên Una Corda và Damper Pedal, gót chân chạm sàn ổn định.",
+            "Thả lỏng vai và cổ tay khi chuyển đổi từ màu âm mờ sương của Debussy sang sức mạnh Arm Weight của Chopin.",
+            "Nghe thầm màu âm mong muốn trong đầu trước khi chạm nốt đầu tiên."
+          ],
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M18_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Giải mã nhanh 4 thuật ngữ tiếng Pháp hay gặp nhất trong Debussy: 'doux et expressif' (dịu dàng, giàu biểu cảm), 'lointain' (âm thanh vang từ xa xăm — dùng Una Corda!), 'en retenant / cédez' (hãm chậm lại nhẹ nhàng ở cuối câu), và 'sans rigueur' (tự do không gò bó như hơi thở). Hãy liên hệ trực tiếp chúng với cảm giác chạm phím!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M18_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe lại sự đối lập giữa Át âm tăng (Augmented Dominant G7#5 — mang màu sắc giao thoa Lãng mạn & Ấn tượng) giải tỏa nhẹ về hợp âm trưởng:",
+          "sequence": [
+            { "pitch": "G3", "beats": 1, "finger": 5, "hand": "L" },
+            { "pitch": "B3", "beats": 1, "finger": 3, "hand": "L" },
+            { "pitch": "D#4", "beats": 1, "finger": 2, "hand": "L" },
+            { "pitch": "F4", "beats": 1, "finger": 1, "hand": "L" },
+            { "pitch": "E4", "beats": 2, "finger": 2, "hand": "L" }
+          ],
+          "bpm": 60
+        },
+        {
+          "id": "M18_L05_S05",
+          "type": "play_chord",
+          "text": "Thử bấm hợp âm Át âm Tăng G7#5 (G–B–D#–F) để tai làm quen với màu sắc pha trộn giữa Chopin và Debussy:",
+          "expectedPitchClasses": ["G", "B", "D#", "F"],
+          "hintOnFail": "Bấm đồng thời G, B, D# (nốt bậc 5 tăng lên nửa cung) và F nhé.",
+          "praise": "Rất quyến rũ! Nốt D# tạo ra cảm giác mở rộng đầy mơ màng đúng phong cách giao thời."
+        },
+        {
+          "id": "M18_L05_S06",
+          "type": "play_notes",
+          "text": "Chơi một câu ngũ cung mềm mại kiểu 'lointain' (xa xăm) trên 5 phím đen của Gb Major (Gb4–Ab4–Bb4–Db5–Eb5–Db5–Bb4) với phần thịt ngón chạm cực êm:",
+          "expected": ["Gb4", "Ab4", "Bb4", "Db5", "Eb5", "Db5", "Bb4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5, 4, 3],
+          "bpm": 56,
+          "tolerance": "strict",
+          "hintOnFail": "Bấm nhẹ 5 phím đen Gb4, Ab4, Bb4, Db5, Eb5 rồi lướt về Db5, Bb4 thật êm nhé.",
+          "praise": "Âm thanh xa xăm và thanh thoát tuyệt vời! Rất đúng chất 'La fille aux cheveux de lin'."
+        },
+        {
+          "id": "M18_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Tập hãm tốc độ cực kỳ mềm mại ở cuối câu ('cédez') trên khung 4 phách mà vẫn giữ được nhịp rơi cuối câu:",
+          "pattern": [1, 1, 1.25, 1.5],
+          "bpm": 56,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M18_L05_S08",
+          "type": "quiz",
+          "question": "Trong tác phẩm Debussy, khi gặp ký hiệu 'lointain' và 'una corda' đứng cùng nhau, bạn xử lý âm thanh và bàn đạp thế nào?",
+          "options": [
+            "Đạp bàn đạp trái Una Corda, chạm phím phẳng nhẹ sát mặt phím để tạo âm thanh mờ xa như vọng từ chân trời, rồi nhả khi gặp 'tre corde'",
+            "Đạp thật sâu bàn đạp phải và đánh staccato thật gắt",
+            "Không dùng bất kỳ bàn đạp nào"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tuyệt đối chính xác! 'Lointain' là âm thanh xa xăm mờ ảo — Una Corda kết hợp chạm phím phần thịt ngón là công thức hoàn hảo."
+        },
+        {
+          "id": "M18_L05_S09",
+          "type": "timer_practice",
+          "text": "Tổng duyệt trọn vẹn bộ đôi M18: chơi liền mạch Debussy (Clair de lune + 1 Prelude Book I) rồi chuyển sang Chopin Ballade/Scherzo. Thu âm lại 16 ô tiêu biểu của mỗi bài để kiểm tra độ chuyển màu Una Corda và mạch Rubato.",
+          "minutes": 20,
+          "bpmStart": 40,
+          "bpmTarget": 52,
+          "reminder": "Áp dụng Hệ thống 4 Kênh (M15) và kiểm soát các chỗ vấp bằng Reverse Chunking theo Luật 3x!"
+        },
+        {
+          "id": "M18_L05_S10",
+          "type": "reflect",
+          "prompt": "Chúc mừng bạn hoàn thành M18! Khi nghe lại bản thu âm Debussy và Chopin, bạn hài lòng nhất với khoảnh khắc chuyển màu âm thanh hoặc câu Rubato nào của mình?"
+        }
+      ]
+    }
+  ]
+}

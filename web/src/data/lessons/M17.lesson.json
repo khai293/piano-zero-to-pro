@@ -1,0 +1,548 @@
+{
+  "module_id": "M17",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M17 — Bậc thầy Phức điệu & Cấu trúc Sonata Quy mô lớn! Ở học phần này, mình sẽ cùng bạn giải mã tòa kiến trúc Tẩu pháp 3–4 bè trong Bach Well-Tempered Clavier và rèn sức bền thể lực để chơi trọn vẹn 3 chương Beethoven Sonata dài 15–20 phút.",
+  "estimated_minutes": 105,
+  "lessons": [
+    {
+      "lesson_id": "M17_L01",
+      "week": 1,
+      "title": "Giải phẫu Tẩu pháp Bach WTC (Subject, Answer & Stretto)",
+      "goal": "Nắm vững kiến trúc 3 phần của Fugue trong The Well-Tempered Clavier và quy trình tập từng bè -> cặp bè cho BWV 847.",
+      "illustration": "baroque-counterpoint",
+      "steps": [
+        {
+          "id": "M17_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Nếu ở M09 mình tập Invention 2 bè và M13 là Sinfonia 3 bè, thì ở M17 mình sẽ bước lên đỉnh cao phức điệu: J.S. Bach – The Well-Tempered Clavier (WTC Book I & II), trọng tâm là Prelude & Fugue in C Minor BWV 847 (3 dấu giáng: Bb, Eb, Ab).",
+          "illustration": "baroque-counterpoint"
+        },
+        {
+          "id": "M17_L01_S02",
+          "type": "posture_check",
+          "text": "Chuẩn bị tư thế trước khi luyện phức điệu nhiều bè:",
+          "checks": [
+            "Vai hạ thấp, lưng thẳng linh hoạt; không gồng ngón 1–2 khi phải giữ cùng lúc hai bè trên một bàn tay.",
+            "Chuẩn bị bút màu để khoanh Subject, Answer và Stretto trực tiếp trên bản nhạc.",
+            "Sẵn sàng giữ sự tĩnh tâm cho đôi tai ngang (nghe từng đường bè chạy song song)."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M17_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Một bản Fugue (Tẩu pháp) có 5 thuật ngữ cốt lõi bạn cần nhớ bằng tiếng Việt dễ hiểu: Subject (Chủ đề mở đầu), Answer (Đáp đề — bè thứ 2 lặp lại Chủ đề ở giọng Át bậc V; có Real Answer dịch nguyên xi và Tonal Answer chỉnh nhẹ 1–2 nốt đầu cho khớp hòa âm I–V), Countersubject (Đối đề — bè 1 hát câu đối lại trong khi bè 2 hát Answer), Episode (Đoạn chuyển giọng), và Stretto (Chồng sát — bè sau nhảy vào hát Chủ đề trước khi bè trước kịp hát xong!).",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M17_L01_S04",
+          "type": "show_keys",
+          "text": "Mình cùng định vị gam Đô thứ hòa thanh (C Minor harmonic: C, D, Eb, F, G, Ab, B, C) — ngôi nhà của BWV 847:",
+          "keys": ["C4", "D4", "Eb4", "F4", "G4", "Ab4", "B4", "C5"],
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M17_L01_S05",
+          "type": "listen_demo",
+          "text": "Nghe gam Đô thứ hòa thanh đi lên rồi khép lại bằng hợp âm Đô trưởng sáng rực — đây gọi là Picardy Third (Quãng 3 trưởng bất ngờ ở hợp âm kết của một bài giọng thứ thời Baroque):",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Ab4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 1.5, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M17_L01_S06",
+          "type": "play_notes",
+          "text": "Bạn chơi thang âm Đô thứ hòa thanh 1 quãng tám thật đều nét (nhớ nốt B bình dẫn về C5 — đây là đặc trưng hòa âm Baroque của Bach):",
+          "expected": ["C4", "D4", "Eb4", "F4", "G4", "Ab4", "B4", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý Eb4, Ab4 và nốt B4 (không giáng) dẫn về C5 nhé.",
+          "praise": "Rõ nét từng nốt! Bây giờ tai bạn đã quen với màu sắc Đô thứ của BWV 847."
+        },
+        {
+          "id": "M17_L01_S07",
+          "type": "play_chord",
+          "text": "Chơi thử hợp âm kết Picardy Third ở ô cuối Fugue BWV 847: từ giọng Đô thứ (C–Eb–G), Bach bừng sáng lên hợp âm Đô trưởng (C–E–G):",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm cùng lúc C, E bình và G nhé — lắng nghe sự bừng sáng bất ngờ ở cuối bài.",
+          "praise": "Tuyệt đẹp! Âm thanh Picardy Third kết thúc bản Fugue vô cùng viên mãn."
+        },
+        {
+          "id": "M17_L01_S08",
+          "type": "quiz",
+          "question": "Sự khác biệt giữa 'Real Answer' và 'Tonal Answer' trong phần Trình bày (Exposition) của một bản Bach Fugue là gì?",
+          "options": [
+            "Real Answer chơi bằng tay trái, Tonal Answer chơi bằng tay phải",
+            "Real Answer dịch nguyên xi mọi quãng của Chủ đề lên giọng Át (bậc V); Tonal Answer điều chỉnh nhẹ 1–2 quãng đầu để khớp khung hòa âm Chủ–Át",
+            "Tonal Answer chỉ xuất hiện ở đoạn Stretto cuối bài"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Trong BWV 847, Bach dùng Tonal Answer ở giọng Sol thứ để giữ vững trục hòa âm I–V ở bước vào bè thứ hai."
+        },
+        {
+          "id": "M17_L01_S09",
+          "type": "timer_practice",
+          "text": "Mở Fugue BWV 847 (31 ô nhịp) và tập theo Reverse Chunking: Cụm C1 (ô 20–31 Stretto, Pedal Point trên nốt C trầm & Picardy Third) -> Cụm C2 (ô 1–19 Exposition & Episodes). Thực hiện đúng 3 bước: tập từng bè riêng -> ghép từng cặp bè (S+B, S+A, A+B) -> ghép cả 3 bè.",
+          "minutes": 20,
+          "bpmStart": 56,
+          "bpmTarget": 84,
+          "reminder": "Dùng độ chạm sâu legato cho Subject và nhẹ gọn hơn 30% cho Countersubject. Áp dụng Luật 3x (+5/-5 BPM) trên từng cặp bè trước khi ghép 3 bè!"
+        },
+        {
+          "id": "M17_L01_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại 31 ô nhịp Fugue, bạn có phát hiện và làm nổi bật được mọi lần Chủ đề xuất hiện ở cả bè giữa (Alto) lẫn bè trầm (Bass) không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M17_L02",
+      "week": 7,
+      "title": "Bach WTC Prelude BWV 847 & Đổi ngón Âm thầm",
+      "goal": "Làm chủ Prelude BWV 847 bằng gom hợp âm khối (Blocking Chords), Xoay Cẳng tay và kỹ thuật đổi ngón âm thầm trong phức điệu.",
+      "illustration": "baroque-counterpoint",
+      "steps": [
+        {
+          "id": "M17_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Trước khi sang Beethoven Sonata, mình cùng hoàn thiện nửa còn lại của cặp BWV 847 là bản Prelude nổi tiếng (38 ô nhịp chạy 16th-note liên tiếp kết thúc bằng cadenza Presto!). Để không bị cứng cẳng tay ở tốc độ 120 BPM, mình sẽ học cách Blocking hợp âm và gom cụm xung lực.",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M17_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế chống căng cẳng tay khi chạy liên tiếp 27 ô nhịp móc kép:",
+          "checks": [
+            "Cẳng tay xoay nhẹ quanh trục khuỷu (Forearm Rotation) thay vì nhấc ngón gõ thẳng đứng.",
+            "Cổ tay thư giãn, hít thở đều ở mỗi vạch nhịp để tránh nín thở khi chạy Presto.",
+            "Nghỉ 2 phút sau mỗi 10 phút tập đoạn Presto ô 28–33."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M17_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong Prelude BWV 847, 27 ô đầu thực chất là một chuỗi hợp âm đổi màu trên nền âm trì tục Đô (Pedal Point — một nốt trầm giữ xuyên suốt nhiều ô nhịp trong khi các hợp âm phía trên thay đổi). Khi bạn dùng Blocking (bấm chập các nốt của nửa ô nhịp thành hợp âm khối), não và tay sẽ nhớ bài nhanh gấp 3 lần!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M17_L02_S04",
+          "type": "show_staff",
+          "text": "Nhìn hình dáng hợp âm rải Đô thứ (C4–Eb4–G4–C5) đối xứng — chuyển động Xoay Cẳng tay lắc nhẹ qua lại là động cơ giúp bạn đánh nhẹ nhàng không mỏi:",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "C4", "duration": "e", "finger": 1 },
+            { "pitch": "Eb4", "duration": "e", "finger": 2 },
+            { "pitch": "G4", "duration": "e", "finger": 3 },
+            { "pitch": "C5", "duration": "e", "finger": 5 },
+            { "pitch": "G4", "duration": "e", "finger": 3 },
+            { "pitch": "Eb4", "duration": "e", "finger": 2 },
+            { "pitch": "C4", "duration": "q", "finger": 1 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M17_L02_S05",
+          "type": "listen_demo",
+          "text": "Nghe mẫu rải Đô thứ 1 quãng tám thật tròn và đều nhịp trước khi tự đàn:",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 84
+        },
+        {
+          "id": "M17_L02_S06",
+          "type": "play_notes",
+          "text": "Bạn chơi mẫu hợp âm rải Đô thứ lên xuống thật đều bằng động tác xoay nhẹ cẳng tay (không bẻ ngang cổ tay nhé):",
+          "expected": ["C4", "Eb4", "G4", "C5", "G4", "Eb4", "C4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5, 3, 2, 1],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý Eb4 và giữ ngón 1–2–3–5 thật gọn trên phím.",
+          "praise": "Rất đều và thoáng tay! Cảm giác xoay quanh trục cẳng tay giúp bạn không hề mỏi ngón."
+        },
+        {
+          "id": "M17_L02_S07",
+          "type": "play_chord",
+          "text": "Thử bấm hợp âm khối ô nhịp 2 của Prelude BWV 847 (C–D–F–Ab: tạo độ căng trên nền âm trầm C giữ nguyên):",
+          "expectedPitchClasses": ["C", "D", "F", "Ab"],
+          "hintOnFail": "Bấm đồng thời 4 nốt C, D, F và Ab nhé — nghe sự va chạm màu sắc rất thú vị trên nền C.",
+          "praise": "Chính xác! Đó chính là bộ khung hòa âm giúp ô nhịp 2 của Prelude nghe cực kỳ kịch tính."
+        },
+        {
+          "id": "M17_L02_S08",
+          "type": "rhythm_tap",
+          "text": "Gõ nhịp đều 4 nốt móc kép trong một phách ở 84 BPM (tưởng tượng gom 4 nốt vào 1 xung lực thở cổ tay):",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5],
+          "bpm": 84,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M17_L02_S09",
+          "type": "quiz",
+          "question": "Trong phức điệu 3–4 bè của Bach WTC, kỹ thuật 'Đổi ngón âm thầm' (Silent Finger Substitution) dùng để làm gì?",
+          "options": [
+            "Để tạo tiếng staccato giòn hơn",
+            "Để giữ đường bè legato liên tục mà không cần vặn cổ tay hay kéo căng giãn ngón quá tầm",
+            "Để thay thế hoàn toàn bàn đạp vang"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đúng rồi! Đổi ngón nhẹ trên phím đang giữ (không làm phím nảy lên) giúp bạn nối tiếp nốt kế tiếp rất mượt mà không bị căng cơ."
+        },
+        {
+          "id": "M17_L02_S10",
+          "type": "timer_practice",
+          "text": "Tập Prelude BWV 847 (ô 1–38): Blocking toàn bộ 38 ô thành hợp âm khối trước, rồi chạy đoạn Presto (ô 28–33) theo Impulse Grouping 4–8 nốt có điểm thở cổ tay, sau đó nối ngược về ô 1–27.",
+          "minutes": 20,
+          "bpmStart": 76,
+          "bpmTarget": 120,
+          "reminder": "Áp dụng HS trước HT và Luật 3x (+5/-5 BPM). Giữ biên độ xoay cẳng tay thật nhỏ ở đoạn Presto và nghỉ 2 phút sau mỗi 10 phút tập!"
+        },
+        {
+          "id": "M17_L02_S11",
+          "type": "reflect",
+          "prompt": "Sau khi tập Blocking hợp âm rồi mới rải ra, bạn có thấy tay mình nhẹ hơn và nhớ vị trí 38 ô nhịp Prelude BWV 847 dễ dàng hơn không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M17_L03",
+      "week": 13,
+      "title": "Beethoven Sonata Chương 1 — Kiến trúc & Sức bền Tremolo",
+      "goal": "Giải quyết bài toán sức bền tay trái ở Tremolo quãng tám (Op. 13 Pathétique Mvt 1) và phân phối năng lượng theo Dynamic Pacing Chart.",
+      "illustration": "arm-weight",
+      "steps": [
+        {
+          "id": "M17_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Từ tuần 7–12 mình bước vào kiệt tác Beethoven Piano Sonata (như Op. 13 'Pathétique', Op. 27 No. 2 'Moonlight', hoặc Op. 31 No. 2 'Tempest'). Thử thách số 1 ở Chương 1 dài 10–12 trang là giữ tay trái khỏe suốt 311 ô nhịp mà không bị đông cứng ở phút thứ 3!",
+          "illustration": "stage-4"
+        },
+        {
+          "id": "M17_L03_S02",
+          "type": "posture_check",
+          "text": "Checklist chống đông cứng cẳng tay trái trước khi tập Beethoven Chương 1:",
+          "checks": [
+            "Hai vai rơi thấp tự nhiên; không kéo vai lên tai ở các hợp âm nhấn sfz hay Grave.",
+            "Chủ động chèn 'micro-releases' (điểm thả mềm cổ tay 0.1 giây) sau mỗi 2 ô nhịp tại điểm đổi hòa âm.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập tremolo/arpeggio tốc độ cao."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M17_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong Pathétique Op. 13 Chương 1, phần mở đầu chậm Grave (ô 1–10) dùng hợp âm Bảy giảm (dim7) đầy kịch tính; còn phần Allegro dùng Tremolo quãng tám tay trái (đánh luân phiên hai nốt quãng 8 nhanh liên tục). Để không mỏi, bạn dùng Forearm Rotation rung cực nhỏ sát mặt phím và thả mềm cổ tay ở mỗi điểm đổi hợp âm!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M17_L03_S04",
+          "type": "play_chord",
+          "text": "Cảm nhận sức căng mở đầu của Grave Pathétique: hãy bấm hợp âm F#dim7 (F#–A–C–Eb) thật vang đầy bằng Arm Weight nhưng vai vẫn thả mềm:",
+          "expectedPitchClasses": ["F#", "A", "C", "Eb"],
+          "hintOnFail": "Bấm đồng thời 4 nốt F#, A, C và Eb — nhớ đếm chậm từng nốt nhỏ khi tập phần Grave để không bị vội.",
+          "praise": "Rất uy nghiêm và kịch tính! Độ căng của hợp âm dim7 mở ra đúng tinh thần bi tráng của Beethoven."
+        },
+        {
+          "id": "M17_L03_S05",
+          "type": "show_keys",
+          "text": "Bây giờ chuyển sang mẫu Tremolo quãng tám tay trái (C3–C4 luân phiên ngón 5–1) — giữ biên độ lắc cổ tay thật gọn sát mặt phím:",
+          "keys": ["C3", "C4", "C3", "C4", "C3", "C4", "C3", "C4"],
+          "fingers": [5, 1, 5, 1, 5, 1, 5, 1],
+          "hand": "L",
+          "playDemo": true
+        },
+        {
+          "id": "M17_L03_S06",
+          "type": "listen_demo",
+          "text": "Nghe mẫu rung đều tay trái với động tác Xoay Cẳng tay (Forearm Rotation) và điểm thả mềm cổ tay ở cuối cụm:",
+          "sequence": [
+            { "pitch": "C3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "C3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "C3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "C3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "L" }
+          ],
+          "bpm": 92
+        },
+        {
+          "id": "M17_L03_S07",
+          "type": "play_notes",
+          "text": "Bạn thử tay trái đánh chuỗi Tremolo C3–C4 (8 nốt đều) bằng chuyển động xoay cẳng tay như xoay nắm đấm cửa, không nhấc cao ngón:",
+          "expected": ["C3", "C4", "C3", "C4", "C3", "C4", "C3", "C4"],
+          "hand": "L",
+          "fingers": [5, 1, 5, 1, 5, 1, 5, 1],
+          "bpm": 92,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 5 trên C3 và ngón 1 trên C4 rồi lắc nhẹ cẳng tay qua lại đều nhau nhé.",
+          "praise": "Rất đều và tiết kiệm sức! Nhớ thả lỏng cổ tay 0.1 giây sau mỗi 2 ô nhịp khi tập thực tế."
+        },
+        {
+          "id": "M17_L03_S08",
+          "type": "quiz",
+          "question": "Tại sao khi tập Chương 1 Beethoven Sonata dài 311 ô nhịp, ta cần lập biểu đồ âm lượng (Dynamic Pacing Chart 1–10) ngay từ đầu?",
+          "options": [
+            "Để đánh tất cả mọi đoạn đều ở mức 10 cho thật hoành tráng",
+            "Để tránh đốt hết 100% sức lực ở phần Trình bày đầu bài khiến phần Phát triển và Coda bị hụt hơi và mỏi cứng tay",
+            "Để thay thế hoàn toàn máy đếm nhịp"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Phân bổ mức cao trào hợp lý (ví dụ Exposition đạt mức 8, dành mức 10 cho Development/Coda) giúp giữ cả sức bền thể lực lẫn kiến trúc tầm xa."
+        },
+        {
+          "id": "M17_L03_S09",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Chương 1 Beethoven Sonata bạn chọn (Op. 13, Op. 27 No. 2, hoặc Op. 31 No. 2) theo Reverse Chunking: tập từ Coda (ô 296–311 ở Op. 13) -> Recapitulation -> Development -> Exposition -> Grave. Tập riêng tay trái HS chuỗi tremolo/Alberti trước khi ghép HT.",
+          "minutes": 25,
+          "bpmStart": 88,
+          "bpmTarget": 132,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Chia đoạn tremolo thành từng cụm 2–4 ô có micro-releases và BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút!"
+        },
+        {
+          "id": "M17_L03_S10",
+          "type": "reflect",
+          "prompt": "Sau khi chèn các điểm thả mềm vi mô (micro-releases) mỗi 2 ô nhịp và phân bổ Dynamic Pacing Chart, cẳng tay trái của bạn còn giữ được độ dẻo tới cuối đoạn Coda không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M17_L04",
+      "week": 16,
+      "title": "Beethoven Chương 2 Cantabile & Chương 3 Presto",
+      "goal": "Làm chủ Voicing 3 tầng ở Chương 2 (Adagio cantabile) và Impulse Grouping bùng nổ cho Chương 3 (Rondo / Presto agitato).",
+      "illustration": "romantic-expression",
+      "steps": [
+        {
+          "id": "M17_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 13–18 mình chuyển sang hai thái cực tuyệt đẹp của Beethoven Sonata: Chương 2 chậm rãi sâu lắng (như Adagio cantabile Ab Major trong Pathétique) đóng vai trò 'Vùng thở phục hồi', rồi bứt phá sang Chương 3 tốc độ cao (Rondo Allegro hoặc Presto agitato của Moonlight).",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M17_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế chuyển đổi giữa hai chương đối lập:",
+          "checks": [
+            "Ở Chương 2 chậm: thả Arm Weight sâu êm vào ngón 4–5 tay phải, ngón 1–2 đệm thật nhẹ sát phím.",
+            "Ở Chương 3 nhanh: dùng Impulse Grouping vẩy xoay cẳng tay lên đỉnh sfz rồi xả lực ngay sau tiếng vang.",
+            "Hít thở sâu 5 giây khi chuyển đổi trạng thái giữa hai chương."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M17_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong Chương 2 Op. 13 (Ab Major — 4 dấu giáng: Bb, Eb, Ab, Db), tay phải vừa hát giai điệu như đàn cello ở ngón 4–5, vừa đánh chùm đệm móc kép ở ngón 1–2! Hãy dùng Voicing 3 tầng: Giai điệu Soprano hát sâu 100%, Bass trầm ấm 60%, còn lớp đệm ngón giữa chỉ êm 30% pp kết hợp Half-pedaling (nửa pedal) thật sạch.",
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M17_L04_S04",
+          "type": "show_keys",
+          "text": "Ôn lại bản đồ 4 dấu giáng của giọng La giáng trưởng (Ab Major: Ab, Bb, C, Db, Eb, F, G, Ab) — giọng của Chương 2 Pathétique:",
+          "keys": ["Ab4", "Bb4", "C5", "Db5", "Eb5", "F5", "G5", "Ab5"],
+          "fingers": [2, 3, 1, 2, 3, 1, 2, 3],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M17_L04_S05",
+          "type": "listen_demo",
+          "text": "Nghe đường hát cantabile mượt mà ở Ab trưởng (chú ý nối từng nốt liền hơi như tiếng vĩ cầm kéo):",
+          "sequence": [
+            { "pitch": "C5", "beats": 1.5, "finger": 5, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "Eb5", "beats": 1.5, "finger": 5, "hand": "R" },
+            { "pitch": "Db5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 2, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 52
+        },
+        {
+          "id": "M17_L04_S06",
+          "type": "play_notes",
+          "text": "Bạn đàn chậm câu hát bằng các ngón ngoài (5–4–5–4–3) với trọng lượng cánh tay truyền sâu êm từ nốt này sang nốt kia:",
+          "expected": ["C5", "Bb4", "Eb5", "Db5", "C5"],
+          "hand": "R",
+          "fingers": [5, 4, 5, 4, 3],
+          "bpm": 52,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý 3 nốt phím đen Bb4, Eb5, Db5 nằm ở quãng trên C5 nhé.",
+          "praise": "Rất ấm và có chiều sâu hát (cantabile)! Nghe như một giọng cello đang ngân lên."
+        },
+        {
+          "id": "M17_L04_S07",
+          "type": "play_chord",
+          "text": "Chuyển nhanh tâm thế sang cơn bão Chương 3 Moonlight (C# minor) hoặc Pathétique: bấm gọn hợp âm Đô thăng thứ (C#–E–G#):",
+          "expectedPitchClasses": ["C#", "E", "G#"],
+          "hintOnFail": "Bấm đồng thời C#, E và G# nhé — giữ vòm bàn tay chắc và cổ tay thả lỏng.",
+          "praise": "Gọn và sắc nét! Sẵn sàng cho các đợt sóng arpeggio Presto rồi."
+        },
+        {
+          "id": "M17_L04_S08",
+          "type": "rhythm_tap",
+          "text": "Gõ nhịp Impulse Grouping cho một đợt sóng arpeggio vút lên 2 hợp âm nhấn sfz cuối cụm trong Chương 3:",
+          "pattern": [0.5, 0.5, 0.5, 0.5, 1, 1],
+          "bpm": 96,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M17_L04_S09",
+          "type": "quiz",
+          "question": "Khái niệm 'Tính thống nhất Chu kỳ' (Cyclic Unity) qua 3 chương của một bản Beethoven Sonata có nghĩa là gì?",
+          "options": [
+            "Cả 3 chương phải chơi ở cùng một tốc độ BPM",
+            "Các chủ đề/mô-típ cốt lõi và giọng điệu xuyên suốt 3 chương liên kết hữu cơ với nhau như một câu chuyện duy nhất",
+            "Không được phép nghỉ giữa các chương"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Ví dụ trong Moonlight Op. 27 No. 2, mô-típ đi lên ở Chương 1 nở hoa thành cơn bão arpeggio ở Chương 3 tạo nên sự thống nhất kỳ diệu."
+        },
+        {
+          "id": "M17_L04_S10",
+          "type": "timer_practice",
+          "text": "Tập Chương 3 trước (từ Coda lùi về Exposition bằng Impulse Grouping) rồi sang Chương 2 (tách Voicing 3 tầng HS bằng ghosting ngón 1–2 trước khi ghép HT).",
+          "minutes": 25,
+          "bpmStart": 72,
+          "bpmTarget": 104,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Nhớ nghỉ 2 phút sau mỗi 10 phút tập Chương 3 tốc độ cao!"
+        },
+        {
+          "id": "M17_L04_S11",
+          "type": "reflect",
+          "prompt": "Bạn có nghe thấy sự tương phản rõ rệt giữa hơi thở ấm áp của Chương 2 và năng lượng sắc bén không mệt mỏi của Chương 3 chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M17_L05",
+      "week": 21,
+      "title": "Chạy Liên hoàn 20 Phút & Tổng duyệt Kiến trúc M17",
+      "goal": "Thực hiện Endurance Run-through trọn bộ 3 chương Beethoven Sonata + Bach WTC từ trí nhớ 4 Kênh với đường dây kiến trúc thống nhất.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M17_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn bước vào chặng tổng duyệt Tuần 19–24 của M17! Hôm nay mình sẽ rèn kỹ năng 'Chạy liên hoàn sức bền' (Endurance Run-through) 15–20 phút cho trọn bộ Bach WTC và 3 chương Beethoven Sonata — bài tập bản lề chuẩn bị cho buổi độc tấu 30–40 phút ở GATE_4.",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M17_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nghi thức thể lực cho lần chạy liên hoàn dài 20 phút:",
+          "checks": [
+            "Lưng thẳng linh hoạt, nghiêng nhẹ theo chiều tay di chuyển; hai vai không nhún lên ở phút thứ 18.",
+            "Giữa Chương 1–2–3, chủ động buông hai tay nghỉ nhẹ trên đùi 5–8 giây và thở sâu phục hồi oxy.",
+            "Chuẩn bị sẵn 6–8 Điểm neo phục hồi (Memory Anchors) cho trường hợp trượt nốt giữa chừng."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M17_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong âm nhạc Beethoven, ngoài hợp âm dim7, còn một thủ pháp chuyển hướng kịch tính rất hay là Kết Lừa (Deceptive Cadence: V -> VI — tai đang chờ về chủ âm thứ tối hẳn thì bất ngờ mở sang hợp âm trưởng bậc VI sáng rực!). Nhận biết bằng tai các bước ngoặt này giúp trí nhớ 4 Kênh của bạn cực kỳ vững.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M17_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe hiệu ứng Kết Lừa (V7 -> VI trong giọng Đô thứ): G7 giải tỏa bất ngờ sang hợp âm Ab trưởng thay vì về C thứ:",
+          "sequence": [
+            { "pitch": "G3", "beats": 1, "finger": 5, "hand": "L" },
+            { "pitch": "B3", "beats": 1, "finger": 3, "hand": "L" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "L" },
+            { "pitch": "F4", "beats": 1, "finger": 1, "hand": "L" },
+            { "pitch": "Ab3", "beats": 2, "finger": 4, "hand": "L" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M17_L05_S05",
+          "type": "play_chord",
+          "text": "Bạn bấm hợp âm Kết Lừa La giáng trưởng (Ab–C–Eb) — điểm mở sang Chương 2 của Op. 13 Pathétique:",
+          "expectedPitchClasses": ["Ab", "C", "Eb"],
+          "hintOnFail": "Bấm đồng thời Ab, C và Eb để nghe cảm giác mở rộng ánh sáng bất ngờ nhé.",
+          "praise": "Rất giàu kịch tính! Đó chính là cầu nối giọng điệu tuyệt vời từ Chương 1 sang Chương 2 của Pathétique."
+        },
+        {
+          "id": "M17_L05_S06",
+          "type": "play_notes",
+          "text": "Ôn nhanh một Điểm neo phục hồi trên hợp âm rải C# minor (C#4–E4–G#4–C#5–G#4–E4–C#4) với cổ tay hoàn toàn thả lỏng:",
+          "expected": ["C#4", "E4", "G#4", "C#5", "G#4", "E4", "C#4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5, 3, 2, 1],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Giữ đúng C#4, E4, G#4, C#5 bằng Xoay Cẳng tay thật êm nhé.",
+          "praise": "Rất chắc tay và trong trẻo! Bạn đã khóa chặt Điểm neo phục hồi này."
+        },
+        {
+          "id": "M17_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Tập cảm nhận nhịp 2/2 (Alla breve — 2 phách lớn mỗi ô) ở 54 BPM để Chương 1 Moonlight hay Chương 2 không bị lê thê rời rạc:",
+          "pattern": [2, 2],
+          "bpm": 54,
+          "timeSignature": "2/2"
+        },
+        {
+          "id": "M17_L05_S08",
+          "type": "quiz",
+          "question": "Khi đang biểu diễn một bản Fugue 4 bè từ trí nhớ, nếu lỡ bị sẩy tay mất 1 nốt ở bè giữa (Tenor), chiến lược xử lý chuyên nghiệp nhất là gì?",
+          "options": [
+            "Dừng lại ngay lập tức và quay về đầu đoạn Exposition đánh lại",
+            "Giữ vững bè Cao nhất (Soprano), bè Trầm (Bass) và khung nhịp đều để không làm sập cả tòa nhà phức điệu",
+            "Đánh chậm hẳn lại 50% để dò tìm nốt Tenor bị mất"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Trong phức điệu, bè Soprano và Bass là hai bức tường chịu lực chính — giữ vững nhịp và hai bè biên giúp âm nhạc chảy tiếp mượt mà."
+        },
+        {
+          "id": "M17_L05_S09",
+          "type": "timer_practice",
+          "text": "Thực hiện bài test Tổng duyệt M17: chạy liền mạch Bach WTC Prelude & Fugue rồi chuyển tiếp (nghỉ 5–8 giây thả lỏng tay trên đùi) qua trọn bộ 3 chương Beethoven Sonata. Thu âm lại để kiểm tra xem đến phút thứ 18 tay còn sắc nét không.",
+          "minutes": 25,
+          "bpmStart": 56,
+          "bpmTarget": 84,
+          "reminder": "Tận dụng mọi 'Vùng thở phục hồi' trong đoạn p/cantabile để thả vai. Nếu phát hiện >= 2 chỗ vấp, dừng lại sửa bằng Reverse Chunking HS/HT với Luật 3x!"
+        },
+        {
+          "id": "M17_L05_S10",
+          "type": "reflect",
+          "prompt": "Nghe lại 2 phút cuối (Coda) trong bản thu vừa rồi: tiếng đàn của bạn ở phút cuối có giữ được độ vang và sự bình tĩnh ngang bằng với phút đầu tiên không?"
+        }
+      ]
+    }
+  ]
+}

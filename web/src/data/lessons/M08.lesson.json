@@ -1,0 +1,868 @@
+{
+  "module_id": "M08",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn bước vào Giai đoạn 2 — Trung cấp sơ khởi (M08)! Ở học phần bản lề này, mình sẽ cùng bạn giải mã toàn bộ 'Mặt đồng hồ 12 giờ' (Vòng bậc 5) cho cả 12 giọng Trưởng và 12 giọng Thứ, chạy Hợp âm rải 2 quãng tám cực êm bằng Taubman Forearm Rotation và luyện Hanon 1–10 kết hợp Czerny Op. 849 thật an toàn, tuyệt đối chống viêm gân!",
+  "estimated_minutes": 165,
+  "lessons": [
+    {
+      "lesson_id": "M08_L01",
+      "week": 1,
+      "title": "Vòng bậc 5 (Nhánh Thăng C–G–D–A) & Hanon An toàn Chống Viêm gân",
+      "goal": "Nắm quy luật nhánh dấu thăng đầu Vòng bậc 5 (F-C-G-D-A-E-B) và thực hành Hanon Bài 1–3 chậm với Taubman Forearm Rotation + biến tấu tiết tấu.",
+      "illustration": "stage-2",
+      "steps": [
+        {
+          "id": "M08_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào mừng bạn lên Giai đoạn 2! Từ hôm nay, thay vì chỉ chơi quanh 0–2 dấu hóa, bạn sẽ nắm quy luật làm chủ toàn bộ 12 giọng của âm nhạc. Và điều đầu tiên mình cần cam kết cùng nhau là tập Hanon Bài 1–10 hoàn toàn an toàn theo trường phái Taubman!",
+          "illustration": "stage-2"
+        },
+        {
+          "id": "M08_L01_S02",
+          "type": "posture_check",
+          "text": "CẢNH BÁO CHỐNG VIÊM GÂN BẮT BUỘC (Tendinitis Prevention) trước khi tập Hanon & gam 2 quãng tám:",
+          "checks": [
+            "TUYỆT ĐỐI KHÔNG nhấc cao ngón hết cỡ rồi nện mạnh xuống phím với cổ tay giữ bất động (nguyên nhân số 1 gây viêm gân cẳng tay) — luôn thả lỏng vai dùng Trọng lượng Cánh tay (Arm Weight) tự nhiên.",
+            "Áp dụng 100% Taubman Forearm Rotation: mỗi nốt đi kèm một độ xoay cẳng tay cực nhỏ quanh trục khuỷu tay như vặn nhẹ nắm đấm cửa.",
+            "CẢNH BÁO NGHỈ NGƠI: Đặt hẹn giờ nghỉ bắt buộc 2 phút sau MỖI 10 phút tập Hanon/gam; dừng tập ngay lập tức nếu thấy đau nhói, nóng rát hoặc tê bì."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M08_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Vòng bậc 5 (Circle of Fifths) giống mặt đồng hồ 12 giờ: tại 12 giờ là Đô trưởng (0#). Mỗi bước đi thuận chiều kim đồng hồ nhảy lên Quãng 5 đúng sẽ thêm 1 dấu thăng theo thứ tự F - C - G - D - A - E - B: 1 giờ = G (1#: F#), 2 giờ = D (2#: F#, C#), 3 giờ = A (3#: F#, C#, G#). Để chống căng khi tập Hanon Bài 1, luôn tập chậm 60 BPM với biến tấu Dài–Ngắn và Ngắn–Dài!",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M08_L01_S04",
+          "type": "show_keys",
+          "text": "Quan sát ô nhịp đầu tiên của Hanon Bài 1 (tay phải): bước mở nhẹ C4(1) sang E4(2) — tuyệt đối KHÔNG banh căng giữ C4 mà thả lỏng ngón cái trôi theo cánh tay sang E4-F4-G4-A4-G4-F4-E4!",
+          "keys": ["C4", "E4", "F4", "G4", "A4", "G4", "F4", "E4"],
+          "fingers": [1, 2, 3, 4, 5, 4, 3, 2],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M08_L01_S05",
+          "type": "play_notes",
+          "text": "Thực hành ô 1 Hanon Bài 1 chậm ở 60 BPM bằng tay phải: C4(1)-E4(2)-F4(3)-G4(4)-A4(5)-G4(4)-F4(3)-E4(2). Xoay nhẹ cẳng tay ở từng nốt và thu gọn bàn tay ngay khi ngón 1 nhả C4!",
+          "expected": ["C4", "E4", "F4", "G4", "A4", "G4", "F4", "E4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5, 4, 3, 2],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "C4(1) bỏ qua D, bấm E4(2)-F4(3)-G4(4)-A4(5) rồi xuống G4(4)-F4(3)-E4(2).",
+          "praise": "Rất mềm mại! Tay không bị căng kẽ ngón 1–2 chút nào."
+        },
+        {
+          "id": "M08_L01_S06",
+          "type": "rhythm_tap",
+          "text": "Vỗ tay Biến tấu Tiết tấu A (Dài–Ngắn: 'DAÀI-ngắn | DAÀI-ngắn') ở 68 BPM trước khi áp dụng vào Hanon — điểm dừng nốt dài giúp ngón kế tiếp chuẩn bị và cổ tay xả lực!",
+          "pattern": [0.75, 0.25, 0.75, 0.25, 0.75, 0.25, 0.75, 0.25],
+          "bpm": 68,
+          "timeSignature": "2/4"
+        },
+        {
+          "id": "M08_L01_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra điểm 3 giờ trên Vòng bậc 5: Giọng La trưởng (A Major — 3 dấu thăng F#, C#, G#). Bấm thử Hợp âm chủ A Major (A - C# - E)!",
+          "expectedPitchClasses": ["A", "C#", "E"],
+          "hintOnFail": "A, phím đen C# (trên C) và E.",
+          "praise": "Chuẩn xác! La trưởng có âm thanh rất rực rỡ."
+        },
+        {
+          "id": "M08_L01_S08",
+          "type": "play_notes",
+          "text": "Chạy nhanh gam La trưởng (A Major: có F#, C#, G#) 1 quãng tám tay phải đi lên từ A4 tới A5: A4-B4-C#5-D5-E5-F#5-G#5-A5!",
+          "expected": ["A4", "B4", "C#5", "D5", "E5", "F#5", "G#5", "A5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "A4(1)-B4(2)-C#5(3), luồn ngón 1 vào D5(1)-E5(2)-F#5(3)-G#5(4)-A5(5).",
+          "praise": "Ba phím đen C#, F#, G# đều tăm tắp và luồn ngón cái cực êm!"
+        },
+        {
+          "id": "M08_L01_S09",
+          "type": "quiz",
+          "question": "Theo quy tắc an toàn chống viêm gân của giáo trình, khi tập Hanon Bài 1–10 bạn PHẢI tuân thủ nguyên tắc nào?",
+          "options": [
+            "Nhấc cao ngón hết cỡ đập mạnh xuống phím và đẩy tốc độ lên > 120 BPM càng sớm càng tốt",
+            "Tập chậm 60–80 BPM với Forearm Rotation sát phím + biến tấu tiết tấu, nghỉ 2 phút mỗi 10 phút và dừng ngay nếu đau nhói/tê bì",
+            "Khóa cứng cổ tay bất động để chỉ luyện cơ ngón tay",
+            "Tập liên tục 45 phút không nghỉ để tăng sức bền"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lối dạy cũ nhấc cao ngón và khóa cổ tay gây viêm gân rất nguy hiểm. Hanon phải tập chậm, xoay cẳng tay Taubman, dùng biến tấu tiết tấu và nghỉ bắt buộc 2 phút mỗi 10 phút."
+        },
+        {
+          "id": "M08_L01_S10",
+          "type": "timer_practice",
+          "text": "Tập Hanon Bài 1–3 chậm (60–68 BPM, biến tấu Dài–Ngắn / Ngắn–Dài + Forearm Rotation), chạy gam C–G–D–A 2 quãng tám (72–84 BPM) và khởi công Czerny Op. 849 Bài 1 (Reverse Chunking 25–32 -> 17–24 -> 1–16).",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 80,
+          "reminder": "Đặt hẹn giờ nghỉ bắt buộc 2 phút sau 10 phút tập. Luật 3x: đúng 3 lần liên tiếp mới +5 BPM; vấp 2 lần lùi -5 BPM."
+        },
+        {
+          "id": "M08_L01_S11",
+          "type": "reflect",
+          "prompt": "Sau khi tập Hanon Bài 1 với xoay cẳng tay chậm và biến tấu Dài–Ngắn rồi dừng nghỉ 2 phút sau 10 phút, cẳng tay và cổ tay bạn có hoàn toàn thoải mái không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M08_L02",
+      "week": 2,
+      "title": "Nhánh Thăng (E, B, F#) & Hợp âm Rải 2 Quãng tám",
+      "goal": "Làm chủ các giọng 4–6 dấu thăng (đặc biệt thế tay Si trưởng cực êm trên phím đen), tập hợp âm rải 2 quãng tám không banh căng ngón và hoàn thiện Czerny Op. 849 Bài 1.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M08_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 2 rồi! Tin vui cho bạn: càng nhiều phím đen như Si trưởng (B Major — 5#) thì bàn tay càng ôm phím tự nhiên và êm hơn Đô trưởng đấy! Hôm nay mình chinh phục nửa cuối nhánh dấu thăng (E, B, F#) và kỹ thuật Hợp âm rải 2 quãng tám không căng cổ tay nhé.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M08_L02_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi tập Hợp âm rải 2 quãng tám và Czerny Op. 849 Bài 1:",
+          "checks": [
+            "Tuyệt đối không giữ ngón 1/ngón 2 ghì trên phím cũ để cố banh tay với tới quãng 8 tiếp theo — buông ngón cũ ngay để cả cánh tay lướt ngang.",
+            "Dùng Forearm Rotation nhẹ nhàng qua điểm nối ngón cái ở hợp âm rải để tránh tiếng 'bụp'.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập trung kỹ thuật."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M08_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Đi tiếp trên Vòng bậc 5: 4 giờ = Mi trưởng (E: 4# F#, C#, G#, D#); 5 giờ = Si trưởng (B: 5# F#, C#, G#, D#, A# — 3 ngón dài 2-3-4 tự nhiên nằm gọn trên 3 phím đen F#, G#, A#, còn tay trái nhớ bắt đầu bằng ngón 4 ở B!); 6 giờ = Fa# trưởng (6# thêm E#). Khi đánh Hợp âm rải 2 quãng tám, di chuyển cả bàn tay theo vòng cung mềm mại!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M08_L02_S04",
+          "type": "show_keys",
+          "text": "Cảm nhận thế tay Si trưởng (B Major) cực kỳ công thái học: 2 ngón dài bấm C#-D# (cụm 2 phím đen), 3 ngón dài bấm F#-G#-A# (cụm 3 phím đen), ngón cái chỉ chạm 2 phím trắng B và E!",
+          "keys": ["B3", "C#4", "D#4", "E4", "F#4", "G#4", "A#4", "B4"],
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M08_L02_S05",
+          "type": "play_notes",
+          "text": "Chạy thử gam Si trưởng (B Major) 1 quãng tám tay phải: B3(1)-C#4(2)-D#4(3)-E4(1)-F#4(2)-G#4(3)-A#4(4)-B4(5). Cảm nhận tay ôm phím tự nhiên tuyệt đối nhé!",
+          "expected": ["B3", "C#4", "D#4", "E4", "F#4", "G#4", "A#4", "B4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "B3(1) -> cụm 2 phím đen C#4-D#4(2-3) -> luồn ngón 1 vào E4(1) -> cụm 3 phím đen F#4-G#4-A#4(2-3-4) -> B4(5).",
+          "praise": "Quá êm tay đúng không! Đây là gam Chopin khuyên người mới nên tập đầu tiên vì dáng tay rất tự nhiên."
+        },
+        {
+          "id": "M08_L02_S06",
+          "type": "play_notes",
+          "text": "Chú ý đặc biệt ở tay trái gam Si trưởng (B2 lên B3): tay trái bắt đầu bằng NGÓN 4 (không phải ngón 5!) — B2(4)-C#3(3)-D#3(2)-E3(1) -> vắt ngón 4 vào F#3(4)-G#3(3)-A#3(2)-B3(1)!",
+          "expected": ["B2", "C#3", "D#3", "E3", "F#3", "G#3", "A#3", "B3"],
+          "hand": "L",
+          "fingers": [4, 3, 2, 1, 4, 3, 2, 1],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Dãy số ngón tay trái B Major: 4-3-2-1-4-3-2-1 (để ngón 1 luôn rơi vào phím trắng E3 và B3!).",
+          "praise": "Chuẩn xác 100%! Thế ngón 4-3-2-1 giúp ngón cái tay trái không phải trèo lên phím đen."
+        },
+        {
+          "id": "M08_L02_S07",
+          "type": "play_notes",
+          "text": "Bây giờ tập Hợp âm rải 2 quãng tám đầu tiên — Đô trưởng tay phải (C4-E4-G4-C5-E5-G5-C6, ngón 1-2-3-1-2-3-5): buông C4-E4-G4 ngay để cánh tay lướt ngang mượt sang C5 nhé!",
+          "expected": ["C4", "E4", "G4", "C5", "E5", "G5", "C6"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 5],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "C4(1)-E4(2)-G4(3), xoay cẳng tay lướt sang C5(1)-E5(2)-G5(3)-C6(5).",
+          "praise": "Âm thanh nốt nối C5 êm mượt ngang bằng mọi nốt khác, không hề bị tiếng 'bụp'!"
+        },
+        {
+          "id": "M08_L02_S08",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh hợp âm 4 dấu thăng — Mi trưởng (E Major: E - G# - B)!",
+          "expectedPitchClasses": ["E", "G#", "B"],
+          "hintOnFail": "E, phím đen G# và B.",
+          "praise": "Sáng rõ và chắc chắn!"
+        },
+        {
+          "id": "M08_L02_S09",
+          "type": "quiz",
+          "question": "Tại sao khi chạy gam Si trưởng (B Major) 1 quãng tám đi lên, tay trái lại bắt đầu bằng ngón 4 thay vì ngón 5?",
+          "options": [
+            "Vì ngón 5 bị cấm dùng ở mọi gam có dấu thăng",
+            "Để ngón cái (ngón 1) rơi đúng vào phím trắng E và B, còn các ngón dài 2-3-4 nằm tự nhiên trên 5 phím đen",
+            "Vì ngón 4 dài bằng ngón cái",
+            "Để tạo âm lượng to hơn ở nốt B2"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bắt đầu tay trái bằng ngón 4 (4-3-2-1-4-3-2-1) đặt các ngón dài lên hết phím đen và giữ ngón cái ngắn chỉ chạm 2 phím trắng E và B."
+        },
+        {
+          "id": "M08_L02_S10",
+          "type": "timer_practice",
+          "text": "Chạy 6 gam thăng (C, G, D, A, E, B) 2 quãng tám (72–84 BPM), hợp âm rải 2 quãng tám chậm (60–72 BPM) và hoàn thiện Czerny Op. 849 Bài 1 (64 -> 84 BPM).",
+          "minutes": 22,
+          "bpmStart": 64,
+          "bpmTarget": 84,
+          "reminder": "Trong Czerny Op. 849 Bài 1, đừng đập cổ tay xuống đầu mỗi nhóm 4 nốt — giữ cánh tay trôi ngang liền mạch. Nghỉ 2 phút mỗi 10 phút."
+        },
+        {
+          "id": "M08_L02_S11",
+          "type": "reflect",
+          "prompt": "Bạn có bất ngờ khi thấy gam Si trưởng (5 dấu thăng) lại êm và tự nhiên cho bàn tay hơn cả Đô trưởng không? Khi rải C Major 2 quãng tám, bạn đã buông phím cũ kịp thời để không banh căng bàn tay chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M08_L03",
+      "week": 4,
+      "title": "Vòng bậc 5 (Nhánh Giáng F–Bb–Eb–Ab–Db–Gb) & Giọng Đồng âm",
+      "goal": "Thuộc nửa trái Vòng bậc 5 (thứ tự dấu giáng B-E-A-D-G-C-F), chạy các gam giáng theo quy luật ngón cái bấm phím trắng và tập Hanon Bài 4–6.",
+      "illustration": "keyboard-landmarks",
+      "steps": [
+        {
+          "id": "M08_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 4 rồi! Hôm nay mình đi ngược chiều kim đồng hồ trên 'Mặt đồng hồ Vòng bậc 5' để chinh phục toàn bộ 6 giọng dấu giáng (F, Bb, Eb, Ab, Db, Gb) — những giọng rất ấm áp thường dùng trong nhạc Lãng mạn và Jazz!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M08_L03_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây công thái học phím đen cho nhánh dấu giáng & Hanon Bài 4–6:",
+          "checks": [
+            "Đẩy tay tiến sâu vừa phải vào vùng phím đen ngay từ đầu gam Bb, Eb, Ab, Db, Gb.",
+            "Hanon Bài 4–6 tập chậm 64–72 BPM với Forearm Rotation + biến tấu nhịp, tuyệt đối không gồng cổ tay.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập để phòng ngừa viêm gân."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M08_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Nhánh dấu giáng đi ngược chiều kim đồng hồ từ 12 giờ (mỗi bước xuống Quãng 5 / lên Quãng 4): 11 giờ = F (1b: Bb), 10 giờ = Bb (2b: Bb, Eb), 9 giờ = Eb (3b: Bb, Eb, Ab), 8 giờ = Ab (4b: Bb, Eb, Ab, Db), 7 giờ = Db (5b: Bb, Eb, Ab, Db, Gb), 6 giờ = Gb (6b: thêm Cb, trùng phím với F# — gọi là Giọng đồng âm khác tên Enharmonic!). Mẹo nhớ: tên dấu giáng áp chót chính là tên giọng Trưởng (ví dụ 3b Bb-Eb-Ab -> áp chót là Eb)!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M08_L03_S04",
+          "type": "show_keys",
+          "text": "Quy luật vàng cho gam giáng (như Db Major — 5b): ngón cái tay phải CHỈ bấm 2 phím trắng F và C! Quan sát Db4(2)-Eb4(3)-F4(1)-Gb4(2)-Ab4(3)-Bb4(4)-C5(1)-Db5(2).",
+          "keys": ["Db4", "Eb4", "F4", "Gb4", "Ab4", "Bb4", "C5", "Db5"],
+          "fingers": [2, 3, 1, 2, 3, 4, 1, 2],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M08_L03_S05",
+          "type": "play_notes",
+          "text": "Chạy gam Rê giáng trưởng (Db Major — 5b) 1 quãng tám tay phải: Db4(2)-Eb4(3)-F4(1)-Gb4(2)-Ab4(3)-Bb4(4)-C5(1)-Db5(2). Chỉ có ngón cái chạm phím trắng F và C thôi nhé!",
+          "expected": ["Db4", "Eb4", "F4", "Gb4", "Ab4", "Bb4", "C5", "Db5"],
+          "hand": "R",
+          "fingers": [2, 3, 1, 2, 3, 4, 1, 2],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Cụm 2 phím đen Db-Eb (2-3), ngón 1 vào F, cụm 3 phím đen Gb-Ab-Bb (2-3-4), ngón 1 vào C, ngón 2 về Db5.",
+          "praise": "Cực kỳ mượt! Quy luật 'ngón cái giữ phím trắng' làm cho gam 5 dấu giáng trở nên dễ bất ngờ đúng không?"
+        },
+        {
+          "id": "M08_L03_S06",
+          "type": "play_notes",
+          "text": "Thử tay trái gam Mi giáng trưởng (Eb Major — 3b: Bb, Eb, Ab) đi lên 1 quãng tám: Eb3(3)-F3(2)-G3(1)-Ab3(4)-Bb3(3)-C4(2)-D4(1)-Eb4(3)!",
+          "expected": ["Eb3", "F3", "G3", "Ab3", "Bb3", "C4", "D4", "Eb4"],
+          "hand": "L",
+          "fingers": [3, 2, 1, 4, 3, 2, 1, 3],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái Eb Major: 3-2-1 (Eb-F-G), vắt ngón 4 sang Ab-Bb-C-D (4-3-2-1), ngón 3 về Eb4.",
+          "praise": "Chính xác! Tay trái giữ ngón cái êm ái trên phím trắng G và D."
+        },
+        {
+          "id": "M08_L03_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh hợp âm 4 dấu giáng — La giáng trưởng (Ab Major: Ab - C - Eb)!",
+          "expectedPitchClasses": ["Ab", "C", "Eb"],
+          "hintOnFail": "Phím đen Ab, phím trắng C, phím đen Eb.",
+          "praise": "Âm thanh ấm áp tuyệt đẹp!"
+        },
+        {
+          "id": "M08_L03_S08",
+          "type": "quiz",
+          "question": "Một bản nhạc có hóa biểu gồm 4 dấu giáng (Bb, Eb, Ab, Db). Đó là giọng Trưởng nào trên Vòng bậc 5?",
+          "options": [
+            "Mi giáng trưởng (Eb Major)",
+            "La giáng trưởng (Ab Major)",
+            "Rê giáng trưởng (Db Major)",
+            "Si giáng trưởng (Bb Major)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Áp dụng mẹo dấu giáng áp chót (dấu đứng ngay trước dấu cuối cùng trong dãy Bb-Eb-Ab-Db): đó chính là Ab -> La giáng trưởng (Ab Major)!"
+        },
+        {
+          "id": "M08_L03_S09",
+          "type": "timer_practice",
+          "text": "Tập Hanon Bài 4–6 (64–72 BPM với Forearm Rotation & biến tấu nhịp), chạy 6 gam giáng 2 quãng tám và khởi công Czerny Op. 849 Bài 6 (mẫu hợp âm rải đảo thế).",
+          "minutes": 20,
+          "bpmStart": 64,
+          "bpmTarget": 80,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập Hanon và gam 2 quãng tám."
+        },
+        {
+          "id": "M08_L03_S10",
+          "type": "reflect",
+          "prompt": "Mẹo 'tên dấu giáng áp chót = tên giọng Trưởng' và 'ngón cái luôn bấm phím trắng' ở các gam giáng nhiều phím đen có giúp bạn nhớ nhanh toàn bộ 6 giọng giáng không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M08_L04",
+      "week": 5,
+      "title": "Hợp âm Rải 2 Quãng tám (Blocking Chords) & Czerny Bài 8",
+      "goal": "Làm chủ kỹ thuật chập khối hợp âm (Blocking Chords) trước khi rải 2 quãng tám ở các giọng thăng/giáng và mổ xẻ Czerny Op. 849 Bài 8.",
+      "illustration": "reverse-chunking",
+      "steps": [
+        {
+          "id": "M08_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 5 rồi! Hôm nay mình tập trung vào vũ khí lợi hại của Czerny Op. 849 Bài 8 và tiêu chuẩn GATE_2: Hợp âm rải (Arpeggios) qua 2 quãng tám mượt như lụa nhờ phương pháp Blocking Chords!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M08_L04_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi tập hợp âm rải 2 quãng tám:",
+          "checks": [
+            "Buông phím cũ ngay khi nốt mới vang lên — tuyệt đối không cố giữ tay thành thế giãn rộng gây rách cơ, và thả Trọng lượng Cánh tay (Arm Weight) êm ái vào từng nốt rải.",
+            "Dùng Forearm Rotation nhẹ về phía ngón cái ở điểm nối quãng tám để tránh tiếng 'bụp'.",
+            "Nghỉ 2 phút sau mỗi 10 phút tập hợp âm rải và Czerny Bài 8."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M08_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Blocking Chords (Chập khối hợp âm) là bí quyết nhớ thế tay hợp âm rải nhanh gấp 3 lần: trước khi rải từng nốt `1-2-3-1-2-3-5`, hãy bấm CHẬP cả 3 nốt hợp âm cùng lúc tại quãng tám 1, rồi nhấc cả bàn tay trượt ngang bấm CHẬP tại quãng tám 2! Làm vậy tay bạn tự động nhớ chính xác vị trí phím đen/trắng mà không bị khựng.",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M08_L04_S04",
+          "type": "play_chord",
+          "text": "Bước 1 Blocking Chords: bấm chập hợp âm Rê trưởng (D - F# - A) để khóa hình dáng bàn tay có phím đen ở ngón giữa trước khi rải 2 quãng tám!",
+          "expectedPitchClasses": ["D", "F#", "A"],
+          "hintOnFail": "D - F# - A bấm cùng lúc.",
+          "praise": "Hình khối tam giác của D Major đã khóa vào trí nhớ bàn tay rồi!"
+        },
+        {
+          "id": "M08_L04_S05",
+          "type": "play_notes",
+          "text": "Bước 2: Rải mượt 2 quãng tám Rê trưởng đi lên bằng tay phải (D4-F#4-A4-D5-F#5-A5-D6, ngón 1-2-3-1-2-3-5) rồi giữ đều âm lượng ở điểm nối D5 nhé!",
+          "expected": ["D4", "F#4", "A4", "D5", "F#5", "A5", "D6"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 5],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "D4(1)-F#4(2)-A4(3) -> xoay cẳng tay lướt sang D5(1)-F#5(2)-A5(3)-D6(5).",
+          "praise": "Rất đều và mượt! Điểm nối D5 không hề bị sượng chút nào."
+        },
+        {
+          "id": "M08_L04_S06",
+          "type": "play_notes",
+          "text": "Thử hợp âm rải 2 quãng tám tay phải của Si giáng trưởng (Bb Major — bắt đầu bằng phím đen dùng ngón 2, ngón cái chỉ đặt ở phím trắng D!): Bb3(2)-D4(1)-F4(2)-Bb4(4)-D5(1)-F5(2)-Bb5(4)!",
+          "expected": ["Bb3", "D4", "F4", "Bb4", "D5", "F5", "Bb5"],
+          "hand": "R",
+          "fingers": [2, 1, 2, 4, 1, 2, 4],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Bb3(2)-D4(1)-F4(2)-Bb4(4)-D5(1)-F5(2)-Bb5(4) — ngón cái giữ phím trắng D (và F bấm bằng ngón 2)!",
+          "praise": "Xuất sắc! Quy luật ngón cái chỉ bấm phím trắng D áp dụng vào hợp âm rải cũng cực kỳ êm."
+        },
+        {
+          "id": "M08_L04_S07",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi rải 2 quãng tám đi lên và đi xuống của Mi giáng trưởng (Eb Major) ở 76 BPM để tai kiểm tra độ đều giữa các nốt.",
+          "sequence": [
+            { "pitch": "Eb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Eb5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "Bb4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Eb4", "beats": 1, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M08_L04_S08",
+          "type": "quiz",
+          "question": "Tại sao phương pháp Blocking Chords (chập 3 nốt hợp âm cùng lúc trước khi rải) lại khắc phục được lỗi khựng nhịp khi tập Czerny Op. 849 Bài 8?",
+          "options": [
+            "Vì giúp mắt và tay ghi nhớ ngay hình khối phím đen–trắng của cả hợp âm mới trước khi di chuyển",
+            "Vì chập hợp âm giúp ngón tay đập mạnh hơn",
+            "Vì bỏ qua bước tập riêng từng tay",
+            "Vì không cần đếm nhịp"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chập khối giúp não bộ định vị đồng thời cả cụm 3 phím thay vì mò mẫm từng nốt một mỗi khi hòa âm thay đổi."
+        },
+        {
+          "id": "M08_L04_S09",
+          "type": "timer_practice",
+          "text": "Tập Blocking Chords + rải 2 quãng tám cho cả 12 hợp âm trưởng (68–76 BPM) và hoàn thiện Czerny Op. 849 Bài 8 (Reverse Chunking 25–32 -> 13–24 -> 1–12) ở 60–80 BPM.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 80,
+          "reminder": "Tập nối riêng 2 nốt ranh giới giữa quãng tám 1 và quãng tám 2 bằng xoay vòng cung cẳng tay. Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau 10 phút."
+        },
+        {
+          "id": "M08_L04_S10",
+          "type": "reflect",
+          "prompt": "Khi tập nối riêng điểm chuyển quãng tám (ngón 3 sang ngón 1) bằng vòng cung xoay cẳng tay, tiếng 'bụp' ở ngón cái đã biến mất hoàn toàn chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M08_L05",
+      "week": 7,
+      "title": "12 Gam Thứ (Vòng tròn Bên trong) & Hanon Bài 7–10",
+      "goal": "Ghép 12 giọng Thứ song song vào vòng tròn bên trong Vòng bậc 5, chạy 6 gam thứ đầu (Am, Em, Dm, Bm, F#m, C#m) 2 quãng tám và tập Hanon Bài 7–10 an toàn.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M08_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 7 rồi! Hôm nay mình mở vòng tròn bên trong của Vòng bậc 5 — nơi ở của 12 giọng Thứ song song (Relative Minor) — và tiếp tục bộ bài tập ngón Hanon Bài 7–10 với kỹ thuật xoay cẳng tay chuẩn Taubman nhé!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M08_L05_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây chống viêm gân khi tập Hanon Bài 7–10 và 12 gam thứ:",
+          "checks": [
+            "Hanon Bài 7–10 tập ngón 3-4-5 nhiều: giữ tốc độ chậm 68–76 BPM, dùng Forearm Rotation rõ nét để không căng gân duỗi.",
+            "Trong gam thứ hòa thanh 2 quãng tám, đẩy cánh tay vào sâu khi gặp bậc 7 tăng.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập; dừng ngay nếu đau nhói hay tê bì."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M08_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Mỗi giọng Trưởng đều có một giọng Thứ song song nằm thấp hơn nó đúng 3 nửa cung (bậc 6 của gam Trưởng) và dùng chung hóa biểu: C/Am (0), G/Em (1#), D/Bm (2#), A/F#m (3#), E/C#m (4#), B/G#m (5#). Khi chạy dạng Hòa thanh (Harmonic minor), đừng quên nâng bậc 7 lên 1 nửa cung!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M08_L05_S04",
+          "type": "play_chord",
+          "text": "Kiểm tra cặp song song 2 dấu thăng: D Major song song với Si thứ (B minor). Bấm Hợp âm B minor (B - D - F#)!",
+          "expectedPitchClasses": ["B", "D", "F#"],
+          "hintOnFail": "B, D và phím đen F#.",
+          "praise": "Đúng rồi! B minor dùng chung 2 dấu thăng F#, C# với Rê trưởng."
+        },
+        {
+          "id": "M08_L05_S05",
+          "type": "play_chord",
+          "text": "Kiểm tra cặp song song 3 dấu thăng: A Major song song với Fa thăng thứ (F# minor). Bấm Hợp âm F# minor (F# - A - C#)!",
+          "expectedPitchClasses": ["F#", "A", "C#"],
+          "hintOnFail": "Phím đen F#, phím trắng A, phím đen C#.",
+          "praise": "Vang ấm áp và rất chắc!"
+        },
+        {
+          "id": "M08_L05_S06",
+          "type": "play_notes",
+          "text": "Chạy gam Si thứ hòa thanh (B Harmonic Minor — hóa biểu F#, C# + bậc 7 tăng A#!) 1 quãng tám tay phải: B3-C#4-D4-E4-F#4-G4-A#4-B4!",
+          "expected": ["B3", "C#4", "D4", "E4", "F#4", "G4", "A#4", "B4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 70,
+          "tolerance": "strict",
+          "hintOnFail": "B3(1)-C#4(2)-D4(3) -> luồn ngón 1 vào E4(1)-F#4(2)-G4(3)-A#4(4)-B4(5).",
+          "praise": "Chính xác bậc 7 tăng A#4! Dáng tay rất thoải mái."
+        },
+        {
+          "id": "M08_L05_S07",
+          "type": "play_notes",
+          "text": "Rải hợp âm thứ 2 quãng tám cho La thứ tay phải (A3-C4-E4-A4-C5-E5-A5, ngón 1-2-3-1-2-3-5) mượt mà bằng Xoay Cẳng tay!",
+          "expected": ["A3", "C4", "E4", "A4", "C5", "E5", "A5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "A3(1)-C4(2)-E4(3) -> A4(1)-C5(2)-E5(3)-A5(5).",
+          "praise": "Đều nhịp và êm mượt qua cả 2 quãng tám!"
+        },
+        {
+          "id": "M08_L05_S08",
+          "type": "quiz",
+          "question": "Giọng Thứ song song (Relative Minor) của Mi trưởng (E Major — 4 dấu thăng F#, C#, G#, D#) là giọng nào?",
+          "options": [
+            "Mi thứ (E minor)",
+            "Đô thăng thứ (C# minor)",
+            "Sol thăng thứ (G# minor)",
+            "Fa thăng thứ (F# minor)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lùi xuống 3 nửa cung từ E (hoặc lấy bậc 6 của gam E Major: E-F#-G#-A-B-C#) ta được Đô thăng thứ (C# minor)."
+        },
+        {
+          "id": "M08_L05_S09",
+          "type": "timer_practice",
+          "text": "Tập Hanon Bài 7–10 chậm (68–76 BPM với Forearm Rotation & biến tấu nhóm 4 nốt nghỉ phách 1), chạy 6 gam thứ (Am, Em, Dm, Bm, F#m, C#m) 2 quãng tám và luyện Czerny Op. 849 Bài 11–12.",
+          "minutes": 20,
+          "bpmStart": 68,
+          "bpmTarget": 80,
+          "reminder": "Khóa trần tốc độ Hanon ở mức kiểm soát (tối đa 80 BPM), ưu tiên 100% độ mềm cổ tay. Nghỉ 2 phút sau mỗi 10 phút."
+        },
+        {
+          "id": "M08_L05_S10",
+          "type": "reflect",
+          "prompt": "Khi tập Hanon Bài 7–10 chuyên cho ngón 3–4–5 ở tốc độ kiểm soát, việc dừng nghỉ ở phách 1 nhóm 4 nốt và xoay cẳng tay có giúp ngón áp út của bạn bớt bị căng mỏi không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M08_L06",
+      "week": 8,
+      "title": "Nhóm Gam Thứ Dấu giáng (Gm, Cm, Fm, Bbm, Ebm) & Tai nghe",
+      "goal": "Hoàn thiện bộ 12 gam thứ & hợp âm rải 2 quãng tám (tập trung nhóm nhiều dấu giáng) và nghe phân biệt hợp âm rải trưởng/thứ ngay từ 3 nốt đầu.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M08_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 8 rồi! Hôm nay mình chinh phục nửa còn lại của bộ 12 gam thứ — những giọng thứ dấu giáng đầy sâu lắng (Gm, Cm, Fm, Bbm, Ebm, Abm) — và hoàn thành trọn bộ Hanon Bài 1–10 an toàn!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M08_L06_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi tập các gam thứ dấu giáng & Czerny Op. 849 Bài 11–13:",
+          "checks": [
+            "Đẩy tay vào sâu vừa đủ khi chơi các giọng có 3–6 dấu giáng.",
+            "Cẳng tay tịnh tiến ngang mượt qua 2 quãng tám, thân người hơi nghiêng theo hướng tay.",
+            "Nghỉ 2 phút sau mỗi 10 phút tập Hanon và gam tốc độ."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M08_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Các cặp song song nhánh giáng: F/Dm (1b), Bb/Gm (2b), Eb/Cm (3b), Ab/Fm (4b), Db/Bbm (5b), Gb/Ebm (6b). Chú ý trong gam thứ hòa thanh của nhánh giáng, bậc 7 thường được nâng bằng DẤU BÌNH (Natural sign)! Ví dụ ở Fa thứ (Fm: 4b Bb, Eb, Ab, Db), bậc 7 Eb nâng thành E bình (E natural)!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M08_L06_S04",
+          "type": "play_notes",
+          "text": "Thực hành gam Fa thứ hòa thanh (F Harmonic Minor — 4b Bb, Eb, Ab, Db, nhưng bậc 7 nâng lên E bình!) tay phải 1 quãng tám: F4-G4-Ab4-Bb4-C5-Db5-E5-F5!",
+          "expected": ["F4", "G4", "Ab4", "Bb4", "C5", "Db5", "E5", "F5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 1, 2, 3, 4],
+          "bpm": 70,
+          "tolerance": "strict",
+          "hintOnFail": "F4(1)-G4(2)-Ab4(3)-Bb4(4) -> luồn ngón cái vào C5(1)-Db5(2)-E5(3)-F5(4)!",
+          "praise": "Tuyệt vời! Thế ngón 1-2-3-4-1-2-3-4 với bậc 7 E bình nghe cực kỳ bi tráng."
+        },
+        {
+          "id": "M08_L06_S05",
+          "type": "listen_demo",
+          "text": "Nghe phân biệt ngay từ 3 nốt đầu tiên: Hợp âm rải Si giáng trưởng (Bb-D-F-Bb) và Si giáng thứ (Bb-Db-F-Bb).",
+          "sequence": [
+            { "pitch": "Bb3", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Bb4", "beats": 1.5, "finger": 4, "hand": "R" },
+            { "pitch": "Bb3", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Db4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "Bb4", "beats": 1.5, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M08_L06_S06",
+          "type": "play_chord",
+          "text": "Bấm Hợp âm Si giáng thứ (Bb minor: Bb - Db - F) — cả gốc và bậc 3 đều nằm trên phím đen!",
+          "expectedPitchClasses": ["Bb", "Db", "F"],
+          "hintOnFail": "Bb, Db và phím trắng F.",
+          "praise": "Rất trầm ấm và chuẩn xác!"
+        },
+        {
+          "id": "M08_L06_S07",
+          "type": "play_notes",
+          "text": "Rải mượt 2 quãng tám Đô thứ (C minor: C4-Eb4-G4-C5-Eb5-G5-C6) bằng tay phải với Xoay Cẳng tay êm ái ở C5 nhé!",
+          "expected": ["C4", "Eb4", "G4", "C5", "Eb5", "G5", "C6"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 5],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "C4(1)-Eb4(2)-G4(3) -> C5(1)-Eb5(2)-G5(3)-C6(5).",
+          "praise": "Cả 2 quãng tám đều tròn tiếng và cổ tay rất mềm!"
+        },
+        {
+          "id": "M08_L06_S08",
+          "type": "quiz",
+          "question": "Giọng Fa thứ (F minor) có 4 dấu giáng (Bb, Eb, Ab, Db). Khi chơi gam Fa thứ hòa thanh, nốt bậc 7 là phím nào?",
+          "options": [
+            "Eb (giữ nguyên hóa biểu)",
+            "E bình (nâng Eb lên nửa cung bằng dấu bình)",
+            "E# (phím F)",
+            "F#"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nâng bậc 7 (Eb) lên 1 nửa cung ta được nốt E bình (E natural), nằm ngay dưới chủ âm F."
+        },
+        {
+          "id": "M08_L06_S09",
+          "type": "timer_practice",
+          "text": "Chạy 6 gam thứ nhóm giáng (Gm, Cm, Fm, Bbm, Ebm, Abm) 2 quãng tám (76–88 BPM), hoàn thành Hanon Bài 1–10 ở 68–76 BPM và tập Czerny Op. 849 Bài 11–13.",
+          "minutes": 20,
+          "bpmStart": 68,
+          "bpmTarget": 84,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) và nghỉ bắt buộc 2 phút sau mỗi 10 phút tập Hanon/gam."
+        },
+        {
+          "id": "M08_L06_S10",
+          "type": "reflect",
+          "prompt": "Tai bạn đã nhận diện ngay chất Trưởng hay Thứ chỉ từ 3 nốt đầu của một hợp âm rải nhiều phím đen (như Eb, F#m, Bbm) chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M08_L07",
+      "week": 10,
+      "title": "Czerny Op. 849 Bài 14–15 & Thị tấu Grade 2–3 Đa giọng",
+      "goal": "Tăng tốc độ đều ngón (jeu perlé sơ khởi) trong Czerny Op. 849 Bài 14–15 lên 88–96 BPM và thị tấu Grade 2–3 có tối đa 3–4 dấu hóa ở 76 BPM.",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M08_L07_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 10 rồi! Mình đang bước vào chặng tăng tốc của M08: kết hợp chạy thang âm nhanh và hợp âm rải đối đáp trong Czerny Op. 849 Bài 14–15, đồng thời rèn phản xạ đọc bản nhạc có 3–4 dấu hóa ngay từ lần nhìn đầu tiên!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M08_L07_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi đẩy Czerny Op. 849 Bài 14–15 lên 88–96 BPM:",
+          "checks": [
+            "Cánh tay trôi ngang liền mạch trên chuỗi móc kép, không đập cổ tay xuống đầu mỗi nhóm 4 nốt.",
+            "Vai hạ thấp hoàn toàn, tay trái đệm gọn nhẹ bằng 40% lực tay phải.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút chạy tốc độ; dừng ngay nếu mỏi cẳng tay."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M08_L07_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khi thị tấu một đoạn nhạc mới có 3–4 dấu hóa (ví dụ A Major 3# hoặc Eb Major 3b): trong 30 giây quét mắt chuẩn bị, hãy làm nghi thức 'Rà phím đen' — đặt nhẹ các ngón tay lên những phím đen thuộc hóa biểu (không bấm kêu tiếng) để bàn tay nhớ ngay địa hình trước khi bắt đầu đếm nhịp!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M08_L07_S04",
+          "type": "show_staff",
+          "text": "Thử thách đọc thị tấu nhanh trong giọng La trưởng (3#: F#, C#, G#): xác định nhanh vị trí phím đen trước khi chơi 6 nốt A4-C#5-E5-F#5-G#5-A5!",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "A4", "duration": "q", "finger": 1 },
+            { "pitch": "C#5", "duration": "q", "finger": 2 },
+            { "pitch": "E5", "duration": "q", "finger": 3 },
+            { "pitch": "F#5", "duration": "e", "finger": 4 },
+            { "pitch": "G#5", "duration": "e", "finger": 5 },
+            { "pitch": "A5", "duration": "h", "finger": 5 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M08_L07_S05",
+          "type": "play_notes",
+          "text": "Đánh liền mạch câu trên ở 76 BPM mà không cúi nhìn tay quá lâu: A4 - C#5 - E5 - F#5 - G#5 - A5!",
+          "expected": ["A4", "C#5", "E5", "F#5", "G#5", "A5"],
+          "hand": "R",
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Hợp âm rải A4-C#5-E5 rồi bước tiếp F#5-G#5-A5.",
+          "praise": "Rất nhạy! Nghi thức 'rà phím đen' trước khi đánh giúp bạn trúng 100% không khựng."
+        },
+        {
+          "id": "M08_L07_S06",
+          "type": "rhythm_tap",
+          "text": "Kiểm tra biến tấu nhóm 4 nốt nhấn trọng âm nhẹ ở đầu nhóm để làm đều tiếng chạy móc kép Czerny Op. 849 ở 88 BPM!",
+          "pattern": [0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25],
+          "bpm": 88,
+          "timeSignature": "2/4"
+        },
+        {
+          "id": "M08_L07_S07",
+          "type": "play_notes",
+          "text": "Luyện nhanh một mẫu kết hợp chạy thang âm + hợp âm rải kiểu Czerny Op. 849 Bài 14 ở 84 BPM: C4-D4-E4-F4-G4-E4-C4!",
+          "expected": ["C4", "D4", "E4", "F4", "G4", "E4", "C4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5, 3, 1],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Đi lên C4-D4-E4-F4-G4 rồi rải xuống E4-C4.",
+          "praise": "Tròn đều từng nốt và chuyển đổi từ bước thang âm sang rải rất gọn!"
+        },
+        {
+          "id": "M08_L07_S08",
+          "type": "quiz",
+          "question": "Khi chạy chuỗi 16th-note nhanh trong Czerny Op. 849 Bài 14–15, lỗi nào khiến câu chạy bị khựng cục bộ và nhanh mỏi cẳng tay?",
+          "options": [
+            "Để cánh tay trôi ngang liền mạch",
+            "Gõ ấn cổ tay xuống mạnh ở mỗi đầu nhóm 4 nốt (accent bằng cổ tay cứng)",
+            "Tập biến tấu tiết tấu có điểm dừng xả cơ ở bước chậm",
+            "Nghỉ 2 phút mỗi 10 phút"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nhấn bằng cách đập cổ tay xuống đầu mỗi nhóm 4 nốt tạo va chạm gân liên tục và ngắt mạch trôi ngang của cánh tay."
+        },
+        {
+          "id": "M08_L07_S09",
+          "type": "timer_practice",
+          "text": "Hoàn thiện Czerny Op. 849 Bài 14–15 lên 88–96 BPM (<= 2 lỗi) theo Reverse Chunking và đọc 1 đoạn thị tấu mới 8–12 ô nhịp có 3–4 dấu hóa ở 76 BPM.",
+          "minutes": 20,
+          "bpmStart": 76,
+          "bpmTarget": 96,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Giữ nhịp nghỉ bắt buộc 2 phút sau mỗi 10 phút chạy tốc độ."
+        },
+        {
+          "id": "M08_L07_S10",
+          "type": "reflect",
+          "prompt": "Khi đọc thị tấu ở các giọng có 3–4 dấu hóa hôm nay, thói quen rà nhẹ các phím đen trong 30 giây chuẩn bị có giúp bạn giữ nhịp 76 BPM trôi chảy không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M08_L08",
+      "week": 12,
+      "title": "Tổng duyệt Chuẩn Kỹ thuật GATE_2 (96 BPM Gam / 80 BPM Arpeggio)",
+      "goal": "Đạt trọn vẹn ngưỡng kỹ thuật GATE_2: toàn bộ 12 gam trưởng 2 tay 2 quãng tám ở 96 BPM, 12 hợp âm rải ở 80 BPM và thuộc lòng Vòng bậc 5.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M08_L08_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi tới Tuần 12 của M08! Hôm nay mình sẽ tổng duyệt toàn bộ 'bộ giáp kỹ thuật' cho Cổng Kiểm duyệt GATE_2: 12 gam trưởng 2 tay 2 quãng tám ở 96 BPM và 12 hợp âm rải tương ứng ở 80 BPM!",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M08_L08_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây kiểm tra cơ học trước bài thi tốc độ GATE_2:",
+          "checks": [
+            "Hai vai hạ thấp hoàn toàn khi cánh tay kéo qua 2 quãng tám.",
+            "Trục cổ tay thẳng mềm, tuyệt đối không vặn cổ tay ở điểm luồn ngón cái 96 BPM.",
+            "Nghỉ 2 phút sau mỗi 10 phút chạy bộ 12 gam và hợp âm rải."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M08_L08_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trước khi thi thử trên đàn, hãy nhẩm lại nhanh mặt đồng hồ Vòng bậc 5 trong dưới 2 phút: Nhánh thăng (F-C-G-D-A-E-B): C(0), G(1), D(2), A(3), E(4), B(5), F#(6). Nhánh giáng (B-E-A-D-G-C-F): F(1), Bb(2), Eb(3), Ab(4), Db(5), Gb(6) — kèm 12 giọng thứ song song tương ứng!",
+          "illustration": "stage-2"
+        },
+        {
+          "id": "M08_L08_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu tốc độ chuẩn GATE_2: chạy 1 quãng tám ở 96 BPM và hợp âm rải ở 80 BPM để tai bắt đúng nhịp độ trước khi chạy thực tế.",
+          "sequence": [
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F#5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "G5", "beats": 1.5, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 96
+        },
+        {
+          "id": "M08_L08_S05",
+          "type": "play_notes",
+          "text": "Kiểm tra đại diện nhánh Thăng ở 96 BPM — chạy gam Mi trưởng (E Major — 4#: F#, C#, G#, D#) tay phải 1 quãng tám!",
+          "expected": ["E4", "F#4", "G#4", "A4", "B4", "C#5", "D#5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 96,
+          "tolerance": "strict",
+          "hintOnFail": "E4(1)-F#4(2)-G#4(3) -> A4(1)-B4(2)-C#5(3)-D#5(4)-E5(5).",
+          "praise": "Rất tốc độ, tròn tiếng và 4 phím đen chuẩn không trượt!"
+        },
+        {
+          "id": "M08_L08_S06",
+          "type": "play_notes",
+          "text": "Kiểm tra đại diện nhánh Giáng & Hợp âm rải 2 quãng tám ở 80 BPM — rải La giáng trưởng (Ab Major: Ab3-C4-Eb4-Ab4-C5-Eb5-Ab5) tay phải!",
+          "expected": ["Ab3", "C4", "Eb4", "Ab4", "C5", "Eb5", "Ab5"],
+          "hand": "R",
+          "fingers": [2, 1, 2, 4, 1, 2, 4],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "Ab3(2)-C4(1)-Eb4(2)-Ab4(4)-C5(1)-Eb5(2)-Ab5(4) — ngón cái ở phím trắng C!",
+          "praise": "Quá mượt mà ở 80 BPM! Chuyển động xoay cẳng tay cực kỳ thanh thoát."
+        },
+        {
+          "id": "M08_L08_S07",
+          "type": "play_chord",
+          "text": "Chốt nhanh câu hỏi Vòng bậc 5: Bấm hợp âm chủ của giọng Trưởng có 5 dấu thăng (Si trưởng)!",
+          "expectedPitchClasses": ["B", "D#", "F#"],
+          "hintOnFail": "Si trưởng = B - D# - F#.",
+          "praise": "Chính xác!"
+        },
+        {
+          "id": "M08_L08_S08",
+          "type": "quiz",
+          "question": "Ngưỡng tốc độ chuẩn GATE_2 cho 12 gam trưởng và 12 hợp âm rải (2 tay, 2 quãng tám) là bao nhiêu?",
+          "options": [
+            "Gam 80 BPM và Hợp âm rải 60 BPM",
+            "Gam 96 BPM và Hợp âm rải 80 BPM",
+            "Gam 120 BPM và Hợp âm rải 100 BPM",
+            "Chỉ cần chạy 1 tay 1 quãng tám ở 72 BPM"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tiêu chuẩn GATE_2 yêu cầu chạy trọn bộ 12 gam trưởng 2 tay 2 quãng tám ở 96 BPM và hợp âm rải tương ứng ở 80 BPM."
+        },
+        {
+          "id": "M08_L08_S09",
+          "type": "timer_practice",
+          "text": "Tổng duyệt 12 gam trưởng 2 tay 2 quãng tám ở 96 BPM, 12 hợp âm rải ở 80 BPM và Czerny Op. 849 Bài 1, 8, 14–15 ở 88–96 BPM (<= 2 lỗi).",
+          "minutes": 25,
+          "bpmStart": 80,
+          "bpmTarget": 96,
+          "reminder": "Tự thu âm kiểm tra độ tròn đều qua các điểm luồn ngón. Áp dụng Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau mỗi 10 phút."
+        },
+        {
+          "id": "M08_L08_S10",
+          "type": "reflect",
+          "prompt": "Trong toàn bộ 12 giọng của Vòng bậc 5 hôm nay, những gam và hợp âm rải nào đã đạt chuẩn 96 BPM / 80 BPM êm mượt, và giọng nào bạn muốn dành thêm 5 phút đầu mỗi buổi tập M09 để bảo trì?"
+        }
+      ]
+    }
+  ]
+}

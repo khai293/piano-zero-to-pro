@@ -1,0 +1,587 @@
+{
+  "module_id": "M09",
+  "stage_id": "STAGE_2",
+  "title": "Phức điệu 2 bè (Two-Part Counterpoint)",
+  "abrsm_equivalent": "Grade 3-5",
+  "estimated_weeks": 16,
+  "canonical_sources": [
+    {
+      "book_title": "J.S. Bach – Two-Part Inventions",
+      "section": "No. 1 in C Major BWV 772, No. 4 in D Minor BWV 775, No. 8 in F Major BWV 779"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 25,
+    "read": 15,
+    "theory": 15,
+    "ear": 10,
+    "rep": 35
+  },
+  "learning_outcomes": {
+    "tech": "Kiểm soát độc lập tuyệt đối hai tuyến giai điệu ngang hàng nhau ở hai tay: biết chủ động làm nổi bật Chủ đề (Subject — nét nhạc chính xuất hiện luân phiên ở tay phải rồi xuống tay trái) bằng Arm Weight sâu hơn trong khi tay kia lùi xuống nền nhẹ hơn; đánh mượt các nốt láy Baroque (trill/mordent) bằng Xoay cẳng tay rung nhẹ không gồng cổ tay.",
+    "read": "Đọc thông thạo bản nhạc phức điệu 2 bè chuẩn Urtext (nhận diện tức thì sự xuất hiện của Chủ đề, Chủ đề đảo ngược — Inversion, các đoạn Chuyển tiếp — Episode và các chuỗi mô phỏng đuổi nhau — Sequence/Canon ở cả khóa Sol và khóa Fa).",
+    "theory": "Hiểu cấu trúc Phức điệu 2 bè của J.S. Bach trong Two-Part Inventions: phân biệt rõ phần Chủ đề (Subject), Đối đề (Countersubject), Đoạn chuyển tiếp (Episode), Đảo ảnh giai điệu (Inversion — lật ngược hướng đi của chủ đề) và các bước chuyển giọng về Bậc V (Dominant) và Giọng Song song (Relative Major/Minor).",
+    "ear": "Phát triển đôi tai đa tuyến (polyphonic ear): thực hiện thành thạo bài tập tách bè (voice-separation drills) và vừa đánh một bè trên đàn vừa hát chuẩn cao độ bè còn lại (sing one voice while playing the other) xuyên suốt cả bản Invention.",
+    "rep": "Trình diễn hoàn chỉnh và thuyết phục tối thiểu 2–3 bản Two-Part Inventions (BWV 772 No. 1 C Major, BWV 775 No. 4 D Minor, BWV 779 No. 8 F Major), đạt chuẩn thi GATE_2 cho ít nhất 1 bản Invention hoàn chỉnh đúng tốc độ chỉ định (68–84 BPM theo từng tác phẩm) với <= 2 lỗi và tách bè rõ ràng."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–4",
+      "theme": "Bản Đồ Phức điệu & Hoàn thiện Bach Invention No. 1 (BWV 772 — C Major)",
+      "focus_by_pillar": {
+        "TECH": "Tập kỹ thuật tách bè (Voice-separation drills): chơi Chủ đề 7 nốt đầu của BWV 772 bằng tay phải to rõ (mf/f) với Arm Weight chắc, rồi lặp lại chủ đề đó ở tay trái rõ nét khi tay phải lùi về làm nền (p); thực hành lắc nhẹ Forearm Rotation cho các chuỗi 16th-note và dấu láy (trill) ở ô 19–21.",
+        "READ": "Khoanh màu trên bản nhạc BWV 772 (22 ô nhịp, 4/4) toàn bộ các lần xuất hiện của Chủ đề gốc (nguyên dạng và đảo ngược — lật ngược hướng lên thành xuống ở ô 3–6).",
+        "THEORY": "Phân tích cấu trúc 3 phần của BWV 772: (1) Ô 1–6 giọng Đô trưởng -> sang Sol trưởng; (2) Ô 7–14 qua Rê thứ & La thứ; (3) Ô 15–22 hồi quy về Đô trưởng.",
+        "EAR": "BÀI TẬP BẮT BUỘC — Hát một bè khi đánh bè còn lại (Sing one voice while playing the other): chơi tay trái ô 1–10 và hát to giai điệu tay phải; sau đó đổi ngược chơi tay phải và hát đường bass tay trái.",
+        "REP": "Mổ xẻ toàn bộ 22 ô nhịp của BWV 772 theo Reverse Chunking (ô 15–22 -> 11–14 -> 7–10 -> 1–6) với HS trước HT từ 52 BPM lên 72–76 BPM (4 nốt móc kép/phách hoặc đếm 8 móc đơn)."
+      },
+      "week_milestone": "Hoàn thành BWV 772 (No. 1 in C Major) ở 72–76 BPM với <= 2 lỗi; hát được bè này trong khi đánh bè kia suốt bài."
+    },
+    {
+      "week_range": "Tuần 5–8",
+      "theme": "Chinh phục Nhịp 3/8 & Dấu Láy Dài: Invention No. 4 (BWV 775 — D Minor)",
+      "focus_by_pillar": {
+        "TECH": "Tập chạy mượt các câu 16th-note liên tiếp ở nhịp 3/8 (BWV 775, 52 ô nhịp) bằng Forearm Rotation và luyện nốt láy dài (long trill) ở ô 19–21 và 29–33: giữ nhịp láy đều theo số chẵn (16th/32nd) kết hợp rung cẳng tay cực nhẹ, tuyệt đối không khóa cứng cổ tay.",
+        "READ": "Đọc mượt nhịp 3/8 (mỗi ô nhịp là 1 xung lớn gồm 3 phách móc đơn, đọc 6 nốt móc kép như một cụm sóng liền mạch) trong BWV 775.",
+        "THEORY": "Phân tích chuyển giọng của BWV 775: Rê thứ (ô 1–18) -> Fa trưởng song song (ô 19–28) -> La thứ (ô 29–37) -> quay về Rê thứ (ô 38–52).",
+        "EAR": "Luyện nghe và hát bè đối đáp (Voice-separation + Singing drill): giữ đều tiếng hát ở bè có nốt dài ngân (như đoạn có trill ở tay kia) để không bị lệch nhịp khi tay kia láy nốt.",
+        "REP": "Mổ xẻ BWV 775 theo Reverse Chunking (ô 38–52 -> 26–37 -> 15–25 -> 1–14) từ 96 BPM (cho nốt móc đơn) lên 120–132 BPM (hoặc 40–46 BPM cho phách chấm dôi cả ô nhịp)."
+      },
+      "week_milestone": "Đánh trôi chảy BWV 775 (52 ô nhịp) không bị rối nhịp ở đoạn có trill dài; hát chuẩn bè kia trong khi tay còn lại đánh."
+    },
+    {
+      "week_range": "Tuần 9–12",
+      "theme": "Canon Đối đáp Năng động: Invention No. 8 (BWV 779 — F Major)",
+      "focus_by_pillar": {
+        "TECH": "Tập chuyển động nảy gọn (non-legato Baroque cho các bước nhảy hợp âm rải mở đầu của chủ đề) kết hợp liền tiếng mượt mà (legato cho các bước đi liền bậc móc kép tiếp theo) trong BWV 779 (31 ô nhịp, 3/4).",
+        "READ": "Đọc mô hình Canon đuổi nhau sát nút (ô 1 tay phải vào chủ đề, ô 2 tay trái vào y hệt chủ đề đuổi theo sau chỉ cách đúng 1 ô nhịp) xuyên suốt BWV 779.",
+        "THEORY": "Hiểu kỹ thuật Mô phỏng Canon (Strict imitation) trong ô 1–7 và cách chuyển tiếp qua các đoạn Episode đối xứng hai tay ở ô 16–25.",
+        "EAR": "Thực hành bài tập Hát bè vào đuổi theo (Sing the following voice): vừa đánh tay phải ô 1–8 vừa hát bắt nhịp bè tay trái vào trễ hơn 1 ô nhịp ở ô 2 để rèn não tách đôi thời gian.",
+        "REP": "Mổ xẻ BWV 779 theo Reverse Chunking (ô 24–31 -> 16–23 -> 8–15 -> 1–7) bằng HS trước HT từ 64 BPM lên 88–96 BPM (nhịp 3/4)."
+      },
+      "week_milestone": "Chơi mượt mà và giàu năng lượng BWV 779 (No. 8 in F Major) ở 88–96 BPM, giữ rõ cấu trúc Canon đuổi nhau."
+    },
+    {
+      "week_range": "Tuần 13–16",
+      "theme": "Tinh chỉnh Đa tuyến Cấp độ Biểu diễn & Chuẩn GATE_2",
+      "focus_by_pillar": {
+        "TECH": "Tập kỹ thuật 'Đánh dấu Trọng tâm Chủ đề' (Dynamic spotlighting): bất kỳ tay nào đang cầm Chủ đề thì chơi nổi trội hơn (Arm Weight sâu hơn 25%), tay đang đánh Đối đề/nền lùi nhẹ hơn.",
+        "READ": "Thị tấu hàng ngày các đoạn trích 2 bè Baroque đơn giản hơn (từ Anna Magdalena Bach hoặc Little Preludes) ở 76 BPM không dừng.",
+        "THEORY": "Hoàn thành phân tích bằng văn bản/ký hiệu toàn bộ các điểm Chủ đề, Episode và Chuyển giọng của ít nhất 1 bản Invention chọn thi GATE_2.",
+        "EAR": "Kiểm tra trực tiếp toàn bài: tự thu âm và chấm điểm tách bè — nghe lại không cần nhìn bản nhạc xem có phân biệt được khi nào Chủ đề ở tay trái vs tay phải không.",
+        "REP": "Chạy tổng duyệt tác phẩm thi GATE_2 (chọn 1 trong 3 bản BWV 772, BWV 775 hoặc BWV 779) đạt đúng tốc độ chuẩn với <= 2 lỗi và 0 chỗ vấp nhịp."
+      },
+      "week_milestone": "Hoàn thành xuất sắc ít nhất 2 bản Bach Two-Part Inventions, trong đó 1 bản đạt 100% chuẩn thi GATE_2."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Tách bè Đa tuyến (Voice Separation via Differential Arm Weight): Ở nhạc phức điệu Bach, hai tay không chơi cùng một mức âm lượng. Tay đang giữ Chủ đề (Subject) thả Trọng lượng cánh tay (Arm Weight) vào đáy phím sâu hơn một chút để tạo âm thanh hát vang rõ (mf); tay đang chơi phần đệm đối đề (Countersubject) chỉ dùng trọng lượng bàn tay nhẹ hơn (p) và chạm phím gọn hơn. 2) Cơ học Đánh Nốt Láy Baroque (Trills in BWV 772 & BWV 775) bằng Forearm Rotation: Đừng bao giờ cố dùng 2 ngón (như 2-3 hoặc 3-4) để gõ nhanh lên xuống khi cổ tay bị khóa cứng (làm vậy sau 2 giây sẽ kẹt ngón). Hãy dùng động tác xoay cẳng tay rung nhanh qua lại cực nhỏ quanh trục giữa hai ngón (Forearm Rotation oscillation), đồng thời để đầu ngón tay giữ tiếp xúc sát mặt phím. 3) Thả lỏng cổ tay giữa các cụm nốt móc kép: Không dùng pedal vang trong Bach Invention; tạo độ vang tự nhiên bằng cách giữ ngón tay vừa đủ độ sâu (finger-legato) cho các bước đi liền bậc và nhấc thả nhẹ nhàng (non-legato) cho các bước nhảy quãng 4–8.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Đoạn có chuỗi nốt láy dài (long trill) 2–3 ô nhịp liên tục trong BWV 775 (Invention No. 4) hoặc chuỗi 16th-note không nghỉ của BWV 772 rất dễ khiến người học nín thở và gồng cứng cổ tay. BẮT BUỘC giữ hơi thở đều, nghỉ 2 phút sau mỗi 10 phút tập tách bè cường độ cao và dừng ngay lập tức nếu thấy tê hoặc đau nhói cẳng tay.",
+    "posture_checklist": [
+      "Giữ trục thẳng từ khuỷu tay đến cổ tay; hai vai hoàn toàn thả lỏng dù não đang phải chia đôi theo dõi 2 bè.",
+      "Khi tay này đánh nốt láy (trill), kiểm tra tay kia không bị gồng cứng hay đánh giật cục theo nhịp rung của nốt láy.",
+      "Không đạp pedal vang để rèn sự sạch sẽ tuyệt đối của đầu ngón tay trên từng đường bè.",
+      "Thân người giữ vững trung tâm, ánh mắt bao quát cùng lúc cả khuông khóa Sol và khóa Fa."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và lặp lại ngay trước mỗi lượt chạy Hanon, hợp âm rải 2 quãng tám hoặc Czerny Op. 849.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai hoàn toàn tự nhiên; không nhún vai khi kéo cánh tay sang hai đầu bàn phím trong gam 2 quãng tám hoặc hợp âm rải."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay di chuyển tự do theo chiều ngang của đàn để dẫn bàn tay luôn nằm thẳng hàng với phím đang bấm; dùng Xoay Cẳng tay (Forearm Rotation) thay cho lực ngón."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay mềm dẻo, không khóa cứng khi đánh Alberti bass hay Hanon; giữ thẳng trục cẳng tay – mu bàn tay khi luồn ngón cái qua hợp âm rải."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Giữ vòm bàn tay cong tự nhiên, không ép thẳng căng ngón tay hoặc nhấc ngón cao hết cỡ rồi đập xuống phím."
+        },
+        {
+          "body_part": "Cảnh báo Viêm gân & Nghỉ 2 phút (Tendinitis Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập Hanon, Czerny Op. 849 hoặc hợp âm rải; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Phức điệu 2 bè (Two-Part Counterpoint / Polyphony)**: Khác với lối viết một tay hát giai điệu còn tay kia đệm hợp âm, trong *J.S. Bach – Two-Part Inventions* (*No. 1 Đô trưởng BWV 772*, *No. 4 Rê thứ BWV 775*, *No. 8 Fa trưởng BWV 779*), hai tay là **hai nghệ sĩ ngang hàng nhau** cùng dệt nên hai đường giai điệu độc lập. Nếu bạn chỉ để ý tay phải, bài Bach sẽ trở nên cụt ngủn và thiếu sức sống.\n2) **Từ điển 4 khái niệm vàng để đọc hiểu một bản Bach Invention**:\n   - **Chủ đề (Subject / Motif):** Một 'câu khẩu hiệu âm nhạc' ngắn gọn, rất dễ nhớ mở đầu bản nhạc (ví dụ trong *Invention No. 1 BWV 772*: câu 7 nốt `C4-D4-E4-F4-D4-E4-C4-G4` dài chưa tới 1 ô nhịp; trong *Invention No. 8 BWV 779*: câu nhảy rải đi lên đầy hứng khởi `F4-A4-C5-F5-E5-G5...`).\n   - **Bắt chước (Imitation):** Ngay khi tay phải vừa hát xong Chủ đề, tay trái lập tức bước vào **nhại lại y hệt Chủ đề đó** ở quãng thấp hơn (thường thấp hơn 1 quãng tám).\n   - **Đối đề (Countersubject):** Trong lúc tay trái đang bắt chước Chủ đề, tay phải không nghỉ mà lập tức hát một đường nét tương phản (thường đi ngược hướng hoặc giữ nốt ngân dài hơn) để làm nền tôn lên tay trái đang vào Chủ đề.\n   - **Chuỗi mô phỏng (Sequence) & Đảo ngược (Inversion):** *Sequence* là khi một mẫu hình ngắn được lặp lại liên tiếp ở các bậc cao hơn hoặc thấp hơn (giống bước cầu thang đi lên hoặc đi xuống từng bậc, rất rõ ở *Invention No. 4 BWV 775* ô 7–14). *Inversion* là lật ngược hình dáng Chủ đề như soi gương (ví dụ câu gốc đi lên thì bản đảo ngược đi xuống cùng số quãng — xuất hiện ngay ô nhịp 3–4 của *Invention No. 1 BWV 772*).\n3) **Quy tắc Sư phạm Bắt buộc — Hát một bè trong khi đánh bè còn lại (Sing-One-Voice, Play-the-Other):** Đây là 'máy chụp X-quang' kiểm tra xem bạn có thật sự nghe được cả hai bè trong đầu hay chỉ đang dựa vào trí nhớ cơ bắp của ngón tay. Khi miệng bạn hát được bè tay trái trong lúc tay phải chơi bè trên (và ngược lại), não bộ của bạn đã chính thức tách đôi thành công hai kênh độc lập!",
+    "why_it_matters": "Không có nhạc công piano nào biểu diễn thuyết phục được nhạc Bach (hoặc thi đậu `GATE_2`) nếu hai tay đánh đều đều không biết bè nào đang nói Chủ đề. Khi nhận diện được Chủ đề, Bắt chước và Chuỗi mô phỏng (*Sequence*), bạn biết chính xác lúc nào tay trái cần 'nói to hơn' (`mf`) để giới thiệu Chủ đề và lúc nào tay phải cần 'lùi nhẹ về sau' (`mp`) nhường sân khấu, giúp phần biểu diễn có chiều sâu đối thoại trí tuệ và không bao giờ bị rối quên bài giữa chừng.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Tách bè + Hát một bè, đánh bè còn lại cho BWV 772, 775, 779):\n- Phút 1 (Nghe và đánh dấu Chủ đề *BWV 772 Đô trưởng*): Chơi riêng tay phải ô nhịp 1 (`C4-D4-E4-F4-D4-E4-C4-G4`), nghe rõ dấu ấn của 7 nốt Chủ đề. Tiếp theo chơi riêng tay trái ô nhịp 1–2 (`lặng nửa phách -> C3-D3-E3-F3-D3-E3-C3-G3`), nghe thấy tay trái nhại lại y hệt.\n- Phút 2 (Bài tập cốt lõi — Đánh tay trái, HÁT tay phải trên *BWV 772* ô 1–2): Bật metronome 56 BPM. Tay trái chơi chậm ô nhịp 1–2 trong khi miệng bạn hát (đọc tên nốt hoặc 'la-la-la') đúng giai điệu tay phải từ phách 1. Lúc đầu sẽ thấy não hơi khựng ở chỗ tay trái bước vào — giữ bình tĩnh tập 4 lần liền.\n- Phút 3 (Đảo ngược — Đánh tay phải, HÁT tay trái trên *BWV 772* ô 1–2): Tay phải chơi giai điệu ô 1–2 thật mềm, miệng hát rõ tiếng Chủ đề của tay trái vừa bước vào ở nửa sau ô nhịp 1 (`C-D-E-F-D-E-C-G`).\n- Phút 4 (Tách bè & Hát trên *BWV 779 Fa trưởng* ô 1–4): Tay phải đánh rải `F4-A4-C5-F5` gọn nhẹ rồi đi xuống 16ths; ở ô nhịp 2 tay trái nhảy vào `F3-A3-C4-F4`. Thực hành đánh tay phải và hát to cú nhảy `Fa - La - Đô - Fa` của tay trái đúng khoảnh khắc ô nhịp 2.\n- Phút 5 (Cảm nhận *Sequence* trong *BWV 775 Rê thứ* ô 1–6): Chơi chậm từng cặp 2 ô nhịp đi lên/xuống bậc thang, giữ ngón tay thả lỏng theo Luật Xoay Cẳng tay khi lướt các chùm 3 nốt móc kép ở nhịp 3/8.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tách não & Tiết tấu đa tuyến): Hát một bè trong khi đánh bè còn lại (BWV 772 & BWV 779)",
+        "instructions": "Đây là bài tập bắt buộc của `M09`. Bật metronome ở 54–60 BPM và thực hiện theo đúng 4 bước tuần tự trên 4 ô nhịp đầu của *Bach Two-Part Invention No. 1 (BWV 772)* và *Invention No. 8 (BWV 779)*:\n- **Bước 1 (Gõ tiết tấu 2 tay trên bàn):** Tay phải gõ nét tiết tấu bè trên, tay trái gõ nét tiết tấu bè dưới (chú ý trong *BWV 772*, khi tay trái đang đánh chùm 16ths thì tay phải đánh nốt móc đơn chậm hơn để tạo khoảng trống).\n- **Bước 2 (Chơi tay PHẢI + Hát tay TRÁI):** Tay phải chơi chậm 4 ô nhịp trên đàn, miệng hát thành tiếng (theo cao độ thật hoặc ngân 'đa-đa-đa') đường giai điệu của tay trái — đặc biệt nhấn rõ khoảnh khắc tay trái cất lên Chủ đề ở ô 1.5 (*BWV 772*) và ô 2 (*BWV 779*).\n- **Bước 3 (Chơi tay TRÁI + Hát tay PHẢI):** Đổi ngược lại — tay trái chơi trên đàn, miệng hát đường giai điệu tay phải.\n- **Bước 4 (Hỏi-Đáp âm lượng):** Ghép 2 tay thật chậm: bất cứ tay nào đang giữ Chủ đề thì nhấn sâu trọng lượng cánh tay hơn một chút (`mf`), tay đang giữ Đối đề đệm nhẹ hơn (`mp`).",
+        "self_check_answer": "Cách tự chấm: Ghi âm 2 đoạn: (a) Đoạn bạn chơi tay phải + hát bè trái; (b) Đoạn bạn chơi tay trái + hát bè phải. Nghe lại đối chiếu với bản tổng phổ: (1) Giọng hát của bạn có vào đúng nửa phách khi Chủ đề tay trái xuất hiện không hay bị hát trễ theo tay phải?; (2) Tay đang chơi đàn có bị khựng hoặc ngập ngừng mỗi lần miệng cất tiếng hát vào Chủ đề mới không? Đạt chuẩn khi hoàn thành liền mạch cả Bước 2 và Bước 3 cho 4 ô nhịp đầu của ít nhất 2 bản Invention (*BWV 772* và *BWV 779*) ở 56–60 BPM."
+      },
+      {
+        "drill_name": "Bài tập 2 (Tai nghe Đa tuyến): Nghe nhận diện Lối vào Chủ đề, Chuỗi mô phỏng (Sequence) và Đảo ngược (Inversion)",
+        "instructions": "Mở bản thu âm (hoặc tự thu riêng từng bè rồi ghép lại) của *BWV 772 (C Major)*, *BWV 775 (D Minor)* và *BWV 779 (F Major)* và thực hiện 6 câu kiểm tra nghe:\n1. Trong 4 ô nhịp đầu của *BWV 772*, tai bạn nghe thấy Chủ đề 7 nốt xuất hiện ở tay trái bao nhiêu lần trước khi câu nhạc chuyển sang hướng khác?\n2. Ở ô nhịp 3–4 của *BWV 772*, tay phải chơi nét chạy đi xuống thay vì đi lên như ô 1 — đó là kỹ thuật gì?\n3. Trong *BWV 779 (Fa trưởng)* ô 1–4, tay trái vào trễ hơn tay phải đúng 1 ô nhịp với nét chạy y hệt ở quãng thấp hơn — tai nghe có cảm giác giống gì nhất (đối đáp đuổi nhau *Canon/Imitation* hay đánh đồng âm)?\n4. Trong *BWV 775 (Rê thứ)* đoạn giữa (ô 7–14), một mẫu hình ngắn lặp lại nhiều lần và bước xuống từng bậc liên tiếp — hãy giơ tay mỗi lần nghe thấy nấc thang hạ xuống một bậc.\n5. Khi nghe một đoạn 2 bè bất kỳ trong *Invention*, làm sao nhận biết bằng tai đoạn nào là **Kết đoạn (Cadence)**?\n6. Nghe một trích đoạn tự ghi âm 8 ô nhịp của chính bạn: tai có phân biệt rõ hai bè đang trò chuyện (một bè nổi lên khi vào Chủ đề) hay hai bè đang gào to bằng nhau?",
+        "self_check_answer": "Đáp án chuẩn:\n1. Ở ô 1–2: Chủ đề xuất hiện ở tay trái **2 lần** (lần 1 ở C3 ngay sau nửa ô nhịp 1; lần 2 dịch lên G3 ở nửa sau ô nhịp 2 — hoặc ngay từ đầu ô 3 chuyển sang đảo ngược).\n2. **Đảo ngược chủ đề (Inversion)**: hình dáng nét nhạc bị lật ngược chiều lên/xuống.\n3. Cảm giác **Đuổi bắt / Bắt chước nghiêm ngặt (Canon / Strict Imitation)** — tay trái đuổi sát sau tay phải đúng 1 ô nhịp y hệt hình dáng giai điệu.\n4. Đó là **Chuỗi mô phỏng đi xuống (Descending Sequence)** — mỗi bậc thang hạ thấp dần tạo sức căng rồi dẫn về hợp âm kết.\n5. Đoạn **Cadence (Kết câu/kết đoạn)** thường có âm rung/nốt hoa mỹ nhẹ ở giọng dẫn (`trill` ở bậc 7 hoặc nốt kéo dài về nốt chủ âm của giọng mới như Sol trưởng ở giữa *BWV 772*), sau đó câu nhạc tạm thở nhẹ trước khi Chủ đề mới bắt đầu.\n6. Đạt chuẩn khi nghe lại bản thu của mình tách biệt được 2 tuyến âm lượng rõ ràng và chỉ ra chính xác từng điểm Chủ đề xuất hiện ở cả hai tay."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M09): Kiến thức Phức điệu & Kỹ năng Phân tích Tách bè",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không mở tài liệu):\n1. Nêu tên 3 bản *Bach Two-Part Inventions* thuộc giáo trình bắt buộc của `M09` và hóa biểu của từng bản.\n2. Phân biệt nhanh bằng lời đơn giản giữa **Chủ đề (Subject)** và **Đối đề (Countersubject)**.\n3. Tại sao trong nhạc Baroque hai bè, người chơi không được dùng Pedal vang (Damper Pedal) giữ dài qua nhiều phách như nhạc Lãng mạn?\n4. **Chuỗi mô phỏng (Sequence)** là gì và tại sao nhận ra Sequence giúp giảm một nửa thời gian học thuộc lòng một bản Invention?\n5. Trong *Invention No. 4 in D Minor (BWV 775)*, nhịp chỉ định là `3/8`. Vậy mỗi ô nhịp có mấy phách và nốt nào tương đương 1 đơn vị đếm nhỏ?\n6. Trong *Invention No. 8 in F Major (BWV 779)*, khi tay phải chạy nhóm 16ths đi xuống ở ô nhịp 2–3 trong lúc tay trái đang vào Chủ đề nhảy quãng `F3-A3-C4-F4`, tay nào nên được ưu tiên nghe rõ nét hơn?\n7. Nếu trong lúc tập ghép 2 tay, bạn cứ bị quên mất tay trái đang làm gì mỗi khi tập trung nhìn tay phải, bài tập sửa lỗi nhanh nhất của `M09` là gì?\n8. Giữa *Invention No. 1 (BWV 772)*, giọng nào là giọng tạm chuyển sang ở đoạn kết Phần 1 (ô nhịp 7 — nửa đầu bản nhạc)?\n9. Khi gặp các nốt lặp nhanh hoặc nét chạy móc kép dài trong *BWV 772 / 775*, luật cơ học nào giúp cổ tay không bị cứng đơ?\n10. Kiểm chứng thực hành: Mở metronome 56–60 BPM, tự chơi 4 ô nhịp đầu của 1 bản *Bach Two-Part Invention* bạn đang học: 1 lần đánh tay phải + hát tay trái, 1 lần đánh tay trái + hát tay phải, 1 lần ghép 2 tay tách rõ độ nổi Chủ đề.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 7 và câu 10 là điều kiện bắt buộc của Batch 3):\n1. *No. 1 in C Major BWV 772* (0 dấu hóa); *No. 4 in D Minor BWV 775* (1 dấu giáng `Bb`, hay xuất hiện `C#` bậc 7); *No. 8 in F Major BWV 779* (1 dấu giáng `Bb`).\n2. **Chủ đề (Subject)** là câu giai điệu chính ngắn gọn mở đầu và lặp lại xuyên suốt bài; **Đối đề (Countersubject)** là đường giai điệu phụ đi song hành làm nền tôn Chủ đề lên khi tay kia đang bắt chước Chủ đề.\n3. Vì pedal vang làm các đường giai điệu hai bè bị dính chồng vào nhau mất đi sự trong trẻo, sắc nét của phức điệu (chỉ dùng rất hạn chế nếu cần tô màu ở chỗ nối cực nhẹ, gần như chơi hoàn toàn bằng kỹ thuật ngón *legato/non-legato* sạch).\n4. *Sequence* là mẫu giai điệu giống hệt nhau được dịch chuyển lên/xuống từng bậc. Khi thuộc 1 mẫu (ví dụ 1 ô nhịp), bạn chỉ cần nhớ 'dịch xuống 1 phím mỗi ô' thay vì đọc lại từ đầu.\n5. Nhịp `3/8` có **3 phách móc đơn** trong một ô nhịp (thường đếm 3 tiếng `1-2-3` khi tập chậm, và cảm nhận 1 nhịp lớn lướt trôi ở tốc độ nhanh).\n6. **Tay trái** phải nổi bật hơn (`mf`) vì đang giới thiệu Chủ đề, còn tay phải lùi nhẹ (`mp`) làm Đối đề.\n7. Dừng ghép tay ngay, thực hiện bài tập **Hát một bè trong khi đánh bè còn lại** (Sing-one-voice, play-the-other) cho đúng 2–4 ô nhịp bị rối.\n8. Giọng **Sol trưởng (G Major — bậc V)** (thể hiện qua việc xuất hiện nốt `F#` ở ô 5–7 dẫn về hợp âm G).\n9. **Luật Xoay Cẳng tay (Taubman Forearm Rotation)** kết hợp **Trọng lượng cánh tay (Arm Weight)** và chia cụm *Reverse Chunking* 2–4 ô nhịp.\n10. Đạt câu 10 khi ghi âm kiểm tra nghe rõ cả tiếng hát đúng cao độ của bè kia và tiếng đàn giữ vững khung nhịp không ngập ngừng."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "J.S. Bach – Two-Part Invention No. 1 in C Major BWV 772 (Ứng viên Tác phẩm Thi GATE_2)",
+      "total_measures": 22,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major — chuyển qua Sol trưởng, Rê thứ, La thứ trước khi hồi quy Đô trưởng)",
+      "hs_before_ht_protocol": "BẮT BUỘC áp dụng quy trình Tách bè & Hát đối âm: (1) Tập riêng tay phải HS + thuộc lòng dấu ngón; (2) Tập riêng tay trái HS + thuộc lòng dấu ngón; (3) Đánh tay trái và HÁT to bè tay phải ở 56 BPM; (4) Đánh tay phải và HÁT to bè tay trái ở 56 BPM; (5) Ghép HT từng cụm 2–4 ô nhịp theo Reverse Chunking từ 52 BPM lên 72–76 BPM (nốt đen) theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "15-22 (Phần Tái hiện mở rộng & Đoạn Kết — bao gồm Trill ở tay phải)",
+          "practice_order": 1,
+          "bpm_start": 52,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập ngược từ cụm kết 15–22 (Reverse Chunking): chú ý tay phải giữ chuỗi móc kép luyến mượt trong khi tay trái nhảy quãng trầm về Đô và nốt láy (trill) trên Rê kết về Đô ở ô 21–22. Thực hành bài tập đánh tay trái và hát giai điệu tay phải ở ô 19–22.",
+          "common_traps_and_fixes": "Bẫy 1 (Bị rối nhịp ở ô 19–21 khi tay phải đánh trill/chuỗi nốt nhanh trên nền tay trái đi nốt móc đơn/đen): Cách sửa: Tập bỏ qua trill trước để khóa khung nhịp 2 tay chuẩn xác, sau đó mới thay thế bằng trill 4 hoặc 8 nốt chia chẵn khớp từng móc kép của tay trái bằng Forearm Rotation."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "11-14 (Đoạn phát triển qua Rê thứ & La thứ)",
+          "practice_order": 2,
+          "bpm_start": 52,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> Hát bè -> HT cụm 11–14: lúc này Chủ đề xuất hiện ở dạng đảo ngược (Inversion) liên tiếp giữa hai tay trên nền giọng thứ. Nối C2 -> C1 (ô 11–22).",
+          "common_traps_and_fixes": "Bẫy 2 (Đánh đều bằng phẳng cả hai tay khiến người nghe không nhận ra Chủ đề đảo ngược đang nằm ở tay nào): Cách sửa: Khoanh bút dạ quang vào 7 nốt Chủ đề đảo ngược ở ô 11–14; tập đánh nổi tay có Chủ đề (Arm Weight sâu hơn) và giảm lực tay kia xuống 50%."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "7-10 (Phần Giữa — Chuyển sang Sol trưởng & Đảo ngược Chủ đề)",
+          "practice_order": 3,
+          "bpm_start": 52,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> Hát bè -> HT cụm 7–10: tay phải mở Chủ đề ở giọng Sol trưởng (có Fa#) rồi tay trái đáp lại, tiếp theo là chuỗi mô phỏng đi xuống (sequence). Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Quên thế ngón chuẩn khi chuỗi mô phỏng đi xuống ở ô 9–10 khiến ngón bị kẹt giữa đường): Cách sửa: Ghi cố định thế ngón 5-4-3-2 / 1-2-3-4 cho từng mắt xích của chuỗi sequence và không thay đổi thế ngón giữa chừng."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-6 (Phần Trình bày Chủ đề & Vào Đuổi nhau)",
+          "practice_order": 4,
+          "bpm_start": 52,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> Hát bè -> HT cụm 1–6: ô 1 tay trái nghỉ nửa phách rồi tay phải vào 7 nốt Chủ đề (C-D-E-F-D-E-C), phách 3 ô 1 tay trái vào Chủ đề y hệt trong khi tay phải chạy tiếp móc kép đối đề. Ghép toàn bài C4 -> C3 -> C2 -> C1 lên 72–76 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 4 (Tay trái vào trễ hoặc đánh chìm nghỉm khi Chủ đề xuất hiện ở phách 3 ô 1 và ô 2): Cách sửa: Khi tay phải chuyển sang đánh chuỗi móc kép đối đề ở phách 3 ô 1, lập tức hạ âm lượng tay phải xuống nhẹ nhàng để nhường sân khấu cho 7 nốt Chủ đề của tay trái vang lên rõ ràng."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đánh bằng phẳng hai tay như máy chữ, làm chìm mất Chủ đề khi nó chuyển xuống tay trái: khắc phục bằng bài tập tách bè & nổi bật Chủ đề (Dynamic spotlighting).",
+        "Rối nhịp khi tay này giữ nốt láy trill mà tay kia vẫn đi đều: khắc phục bằng chia số nốt trill chẵn khớp theo xung nhịp của tay đối diện và xoay cẳng tay nhẹ.",
+        "Không theo dõi được đường bass khi không nhìn phím: khắc phục bằng bài tập bắt buộc 'đánh tay phải và hát đường bass tay trái' (và ngược lại).",
+        "Thay đổi thế ngón ngẫu hứng mỗi lần tập lại làm trí nhớ cơ bắp loạn: khắc phục bằng chốt cố định số ngón ngay từ tuần đầu."
+      ]
+    },
+    {
+      "piece_name": "J.S. Bach – Two-Part Invention No. 4 in D Minor BWV 775",
+      "total_measures": 52,
+      "time_signature": "3/8",
+      "key_or_position": "Rê thứ (D Minor — 1 dấu giáng Sib, chuyển qua Fa trưởng và La thứ trước khi về Rê thứ)",
+      "hs_before_ht_protocol": "Tập tách tay HS từng đoạn 8–12 ô nhịp ở 84 BPM (tính theo nốt móc đơn), áp dụng bài tập hát bè kia trong khi đánh bè này ở các đoạn đối đáp chính (ô 1–18 và ô 38–52), sau đó ghép HT chậm lên 120–132 BPM (móc đơn) theo Luật 3x.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "38-52 (Đoạn hồi quy & Kết Rê thứ)",
+          "practice_order": 1,
+          "bpm_start": 80,
+          "bpm_target": 126,
+          "hs_before_ht": "Tập ngược từ cụm 38–52: chú ý sự quay trở lại của Chủ đề Rê thứ và hợp âm kết dứt khoát ở ô 52.",
+          "common_traps_and_fixes": "Bẫy 1 (Quên dấu Do# bất thường ở các câu đi lên dẫn về Rê thứ đoạn kết): Cách sửa: Tô nhẹ dấu Do# và Sib để mắt nhận diện trước 1 ô nhịp."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "19-37 (Đoạn Trill Dài ở Tay Phải rồi Tay Trái)",
+          "practice_order": 2,
+          "bpm_start": 80,
+          "bpm_target": 126,
+          "hs_before_ht": "Tập HS -> HT cụm 19–37: ở ô 19–21 tay phải giữ nốt láy dài 3 ô liên tục trong khi tay trái chạy chủ đề 16th-note (rồi ở ô 29–33 vai trò đảo ngược). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Gồng cứng cổ tay dẫn đến đứng máy giữa chừng ở đoạn trill kéo dài 3–4 ô nhịp): Cách sửa: Tập giữ trill với tốc độ đều vừa (2 nốt láy trên mỗi nốt móc đơn) bằng rung Forearm Rotation cực nhẹ, thả lỏng vai hoàn toàn."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-18 (Phần Trình bày Rê thứ & Chuỗi nối đi xuống)",
+          "practice_order": 3,
+          "bpm_start": 80,
+          "bpm_target": 126,
+          "hs_before_ht": "Tập HS -> Hát bè -> HT cụm 1–18: ô 1–2 tay phải đánh Chủ đề 6 nốt móc kép, ô 3–4 tay trái vào Canon đuổi ngay dưới. Ghép toàn bài C3 -> C2 -> C1 theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Đánh nặng phách 1 quá đà thành nhịp quay vòng đều đều mất hơi thở câu dài): Cách sửa: Đếm theo cụm 2 ô nhịp (cảm nhận nhịp 3/8 trôi nhẹ mỗi ô 1 phách lớn) để câu nhạc liền mạch 4–6 ô."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đơ cứng cổ tay khi đánh trill kéo dài ở ô 19–21 và 29–33: khắc phục bằng Forearm Rotation nhẹ và chia nhịp trill chẵn.",
+        "Đánh nặng nề từng ô 3/8 làm gãy câu dài: khắc phục bằng hát liền hơi 4–6 ô nhịp cùng lúc.",
+        "Quên dấu Do# và Sib khi đổi giọng liên tục: khắc phục bằng tập riêng phần 19–37 với tô dấu hóa rõ."
+      ]
+    },
+    {
+      "piece_name": "J.S. Bach – Two-Part Invention No. 8 in F Major BWV 779 (Ứng viên Tác phẩm Thi GATE_2)",
+      "total_measures": 31,
+      "time_signature": "3/4",
+      "key_or_position": "Fa trưởng (F Major — 1 dấu giáng Sib, chuyển qua Đô trưởng và Rê thứ)",
+      "hs_before_ht_protocol": "Tập tách tay HS rõ ràng sự tương phản giữa nốt nhảy hợp âm rải tách gọn (non-legato) và chuỗi chạy bậc thang liền tiếng (legato); thực hiện bài tập 'hát bè tay trái đuổi theo sau 1 ô nhịp khi đánh tay phải' (và ngược lại) ở 64 BPM trước khi ghép HT lên 88–96 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "24-31 (Đoạn Kết thúc hân hoan tại Fa trưởng)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập ngược từ cụm kết 24–31: kiểm soát đoạn đối đáp sát nhau cuối bài và hai nốt kết dứt khoát tại ô 31.",
+          "common_traps_and_fixes": "Bẫy 1 (Tăng tốc mất kiểm soát khi thấy sắp hết bài ở ô 26–30): Cách sửa: Giữ chặt nhịp với metronome, thả nhẹ Arm Weight ở phách 1 mỗi ô để neo nhịp."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "12-23 (Phần giữa Đô trưởng -> Rê thứ -> Si giáng trưởng)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập HS -> Hát bè -> HT cụm 12–23; chú ý hai tay bước qua các đoạn chuỗi mô phỏng (sequence) ở ô 16–20. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị đánh trật ngón trong đoạn chạy 16th-note song song/ngược chiều ở ô 16–20): Cách sửa: Tập Blocking từng cụm hòa âm ngầm ẩn dưới chuỗi 16th-note và khóa cứng số ngón chuẩn."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-11 (Phần Trình bày Canon đuổi 1 ô nhịp)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 92,
+          "hs_before_ht": "Tập HS -> Hát bè -> HT cụm 1–11: ô 1 tay phải bật lên hợp âm rải F-A-C-F nảy gọn rồi chạy mượt 16th-note xuống ô 2; đúng lúc đó tay trái vào y hệt F-A-C-F đuổi theo. Ghép toàn bài C3 -> C2 -> C1 đạt 88–96 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Đánh dính hợp âm rải mở đầu ô 1–2 thành legatissimo nhòe tiếng, hoặc đánh quá nặng ở nốt F cao): Cách sửa: Dùng động tác bật cổ tay mềm gọn (non-legato Baroque) cho các nốt móc đơn nhảy quãng ở ô 1, giữ nốt móc kép đi liền bậc ở ô 2–3 mượt legato."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhầm lẫn chạm phím khiến toàn bài bị dính đều hoặc gõ cứng: khắc phục bằng tách rõ non-legato (bước nhảy hợp âm) vs legato (chạy liền bậc).",
+        "Rối loạn nhịp Canon khi tay trái vào đuổi theo ở ô 2: khắc phục bằng bài tập hát bè đuổi theo trong khi đánh bè đầu.",
+        "Chạy vội tốc độ ở các chuỗi mô phỏng đoạn giữa: khắc phục bằng tuân thủ Luật 3x từ 64 BPM lên 92 BPM."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tài liệu đọc mới 2 bè Baroque đơn giản (các trích đoạn ngắn chưa học từ Notebook for Anna Magdalena Bach / bài tập 2 bè chuẩn Grade 2–3)",
+    "level_note": "Mức dễ hơn Bach Two-Part Inventions từ 1–2 cấp (dùng 2 bè nốt móc đơn/đen đơn giản) để rèn mắt bao quát đồng thời hai đường giai điệu độc lập.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn 8–12 ô nhịp 2 bè: dành 30 giây theo dõi đường đi lên/xuống của riêng tay trái trước rồi mới quét tay phải. Đánh một mạch ở 68–76 BPM không dừng.",
+    "target_metrics": {
+      "bpm": "68-76 BPM",
+      "max_errors": "<= 2 lỗi/12 ô nhịp",
+      "reading_speed_limit": "Không dừng để sửa nốt"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Thực hiện Checklist tư thế 30 giây. Chạy duy trì các gam & hợp âm rải liên quan đến M09 (Đô trưởng, Rê thứ, Fa trưởng) 2 tay 2 quãng tám ở 80-96 BPM (hợp âm rải 80 BPM) kết hợp tập chạm phím tách bè: một tay chơi Legato đậm nét, tay kia chơi Non-legato nhẹ trong trẻo theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu mỏi cẳng tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lướt cấu trúc đối đáp hai bè của Bach Two-Part Invention No. 1 in C Major (BWV 772) ở tốc độ chậm 52 BPM: dùng bút chì đánh dấu mọi lần Chủ đề (Subject — mô-típ 7 nốt móc kép mở đầu) xuất hiện ở tay phải và tay trái để mắt nhận diện trước điểm vào bè."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Bach Invention No. 1 in C Major (BWV 772) bằng bài tập TÁCH BÈ và Reverse Chunking: chia bài làm 3 phần (ô 15-22 kết bài -> ô 8-14 đoạn phát triển -> ô 1-7 mở đầu). Tập riêng từng tay (HS) hoàn hảo phần kết (ô 15-22) ở 56-72 BPM (3x đúng), kiểm soát Xoay Cẳng tay cho các chùm móc kép và nốt hoa mỹ (mordent/trill sơ khởi nếu dùng), rồi mới ghép hai tay (HT) cực chậm ở 52-64 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành bài tập bắt buộc của M09 — HÁT MỘT BÈ TRONG KHI ĐÁNH BÈ CÒN LẠI trên 7 ô đầu của BWV 772: đánh tay phải và hát to đường bè tay trái; sau đó đảo ngược đánh tay trái và hát to giai điệu tay phải ở 56 BPM để tai nghe tách bạch hoàn toàn hai tuyến âm thanh ngang hàng."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Czerny Op. 849 (Bài 15 — M08) ở 88 BPM: <= 1 lỗi nhỏ -> thăng Mốc Ngày 7; >= 2 vấp -> đặt lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Tập 1 bài Hanon chậm (Bài 3 hoặc 5) với Xoay Cẳng tay và kiểm soát lực độc lập (nhấn nhẹ ngón cái/ngón út tạo giọng nổi cho 1 bè) ở 64-74 BPM + chạy 4 gam trưởng theo Vòng bậc 5 (G, D, A, E) 2 quãng tám ở 84-96 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu tách bè: đọc và đánh trực tiếp riêng bè tay trái của BWV 772 (ô 1-14) trong khi mắt đồng thời theo dõi sự xuất hiện của tay phải trên dòng trên tại 56 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tiếp tục BWV 772 (ô 8-14 và ô 1-7) bằng Reverse Chunking: tập HS thật kỹ những chỗ Chủ đề bị đảo ngược (Inversion — mô-típ đi xuống thay vì đi lên ở ô 3-6 và ô 11-14), bảo đảm giữ chuẩn số ngón cố định qua từng lần lặp (58-74 BPM, Luật 3x), rồi ghép HT nối liền cả bản BWV 772 ở 58-70 BPM (chủ động làm nổi Chủ đề bất kể nó nằm ở tay nào)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích kỹ thuật Đảo chiều Chủ đề (Inversion) và Chuyển giọng lên Bậc V (Sol trưởng ở ô 7) trong Bach BWV 772. Tiếp tục bài tập HÁT MỘT BÈ – ĐÁNH BÈ CÒN LẠI cho đoạn giữa (ô 7-14) ở 58 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 30 cho Minuet in G Major BWV Anh. 114 (M05) ở 86 BPM và rà lại 8 ô cuối của BWV 772 ở 66 BPM."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Chạy gam & hợp âm rải 2 quãng tám giọng Rê thứ hòa thanh và Fa trưởng (liên quan đến BWV 775 và BWV 779) + 4 gam dấu giáng (Bb, Eb, Ab, Db trưởng) ở 80-96 BPM (hợp âm rải 80 BPM) theo Luật 3x (+5/-5 BPM) với cổ tay hoàn toàn thả lỏng."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lướt cấu trúc nhịp 3/8 (3 phách móc đơn mỗi ô, cảm giác lướt theo từng cụm 1 phách lớn) của Bach Two-Part Invention No. 4 in D Minor (BWV 775) ở 60 BPM (tính theo nốt móc đơn), đánh dấu mọi vị trí Chủ đề ở hai tay."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Bach Invention No. 4 in D Minor (BWV 775). Áp dụng Reverse Chunking từ đoạn kết (ô 38-52) -> đoạn cao trào có chuỗi ngân rung dài (trill/pedal point ô 19-37) -> mở đầu (ô 1-18): tập HS tay trái trước các câu chạy 16th-note giọng Rê thứ ở 64-84 BPM (tính theo móc đơn, 3x đúng) bằng Xoay Cẳng tay, tập HS tay phải, rồi ghép HT ở 62-76 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành bài tập HÁT MỘT BÈ – ĐÁNH BÈ CÒN LẠI cho 12 ô đầu của Bach Invention No. 4 (BWV 775): đánh tay trái và hát Chủ đề Rê thứ ở tay phải, rồi đổi ngược đánh tay phải – hát tay trái. Phân tích câu đối đáp đuổi nhau (Canon/Imitation) giữa hai tay."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Bach Invention No. 1 (BWV 772) từ Ngày 1-2 ở 68-72 BPM, chú ý hai tay đối thoại rõ nét không lấn nhau."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "82-96",
+            "task": "Tập bài Hanon (Bài 6 hoặc 8) tốc độ chậm với Xoay Cẳng tay để giữ đều ngón trong các đoạn giữ nốt ngân dài ở BWV 775 + chạy nhóm gam B, F# trưởng và hợp âm rải 2 quãng tám ở 80-96 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút sau block kỹ thuật để bảo vệ gân cổ tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu hai bè chậm cho đoạn mở đầu Bach Two-Part Invention No. 8 in F Major (BWV 779 — nhịp 3/4, Chủ đề hợp âm rải đi lên rất rộn ràng) ở 60 BPM, phân biệt rõ bước nhảy hợp âm rải (non-legato nhẹ) và câu nối móc kép (legato mượt)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập song song đoạn khó giữa của BWV 775 (ô 19-37 — xử lý độ độc lập khi một tay giữ chuỗi ngân hoặc câu đối dài trong khi tay kia chạy liên tục) và mở đầu BWV 779 (ô 1-16). Dùng Reverse Chunking: tập HS cụm 4 ô nhịp đạt 68-88 BPM (3x đúng) với số ngón cố định tuyệt đối, rồi ghép HT ở 66-80 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành bài tập HÁT MỘT BÈ – ĐÁNH BÈ CÒN LẠI trên đoạn canon đuổi 2 tay của Bach Invention No. 8 (BWV 779 ô 1-12): nhận ra tay trái lặp lại y hệt tay phải trễ hơn 1 ô nhịp. Tập nghe bản tự đánh xem cả hai bè có vang rõ khi đuổi nhau không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 7 cho Czerny Op. 849 (Bài 15) ở 90 BPM và chạy lại đoạn kết của BWV 775 ở 76 BPM (móc đơn)."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-96",
+            "task": "Chạy liên hoàn toàn bộ 12 gam trưởng ở 92-96 BPM và 12 hợp âm rải ở 80 BPM (duy trì chuẩn GATE_2) kết hợp bài tập độc lập 2 tay (tay phải chạy Staccato, tay trái chạy Legato và đổi chiều) theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu đoạn giữa và cuối của Bach Invention No. 8 (BWV 779 ô 17-34) hoặc một bài phức điệu 2 bè ngắn mức Grade 3 ở 62 BPM, rèn kỹ năng đọc song song hai bè cùng lúc mà không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ trọn vẹn Bach Invention No. 8 in F Major (BWV 779) từ cuối lên đầu (ô 26-34 -> ô 17-25 -> ô 1-16) bằng Reverse Chunking: tập HS sạch nốt và rõ đối lập giữa hợp âm rải nảy nhẹ với chuỗi móc kép mượt ở 72-92 BPM (3x đúng), sau đó ghép HT ở 72-86 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "So sánh cấu trúc đối âm của cả 3 bản Inventions (BWV 772 mô-típ nối tiếp liền bậc, BWV 775 nhịp 3/8 có câu nối dài, BWV 779 canon đuổi rộn ràng). Tiếp tục bài tập HÁT MỘT BÈ – ĐÁNH BÈ CÒN LẠI trên phần đoạn cuối của BWV 779."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho BWV 775 ở 80-88 BPM (tính theo móc đơn) và Mốc Ngày 7 cho BWV 772 ở 72-76 BPM."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-96",
+            "task": "Tập chậm Hanon (Bài 9-10) bằng Xoay Cẳng tay (66 BPM) + ôn chạy nhanh các gam khó (B, F#, Db, Eb trưởng) ở 94-96 BPM và hợp âm rải ở 80 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút bắt buộc sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Luyện đọc lại bản tổng phổ không nhìn tay cho cả 2 bản Bach Invention đã chọn chuẩn bị GATE_2 (ví dụ BWV 772 và BWV 779) ở 68 BPM, kiểm tra mọi vị trí chuyển thế ngón."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tổng hợp và đánh bóng cả 3 bản Bach Two-Part Inventions (BWV 772, 775, 779), chọn 1 bản chủ lực để hoàn thiện chuẩn biểu diễn GATE_2 (ví dụ BWV 779 ở 92-104 BPM hoặc BWV 772 ở 76-84 BPM). Áp dụng Reverse Chunking sửa 2 chỗ hay trượt trí nhớ nhất bằng cách tập bắt đầu trực tiếp từ các điểm neo giữa bài (HS rồi HT, Luật 3x)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thu âm lại bản Bach Invention chủ lực vừa tập, sau đó nghe lại và dùng bút màu gạch chân xem ở từng đoạn, tai người nghe có nhận ra Chủ đề ở tay trái nổi rõ không hay bị tay phải lấn át. Làm thêm bài kiểm tra hát bè bass trong khi chơi bè trên."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho BWV 779 ở 84-90 BPM và Mốc Ngày 14 cho Czerny Op. 849 (Bài 15)."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-96",
+            "task": "Kiểm tra duy trì bộ 12 gam trưởng ở 96 BPM và 12 hợp âm rải ở 80 BPM + 2 phút khởi động tách bè Legato/Non-legato theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 12 ô nhịp 2 bè mức Grade 3 (không nhìn phím) ở 66 BPM, giữ mạch nhịp liên tục và đọc rõ tuyến bass."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra trọn vẹn ít nhất 2 bản Bach Two-Part Inventions (trong nhóm BWV 772, 775, 779) ở tốc độ chuẩn (ví dụ BWV 772 ở 76-84 BPM; BWV 779 ở 92-100 BPM) với <= 2 lỗi nhỏ và hai bè nổi rõ ràng. Nếu vấp, dừng đánh lại cả bài và áp dụng Reverse Chunking sửa cụm 2-4 ô đó bằng HS trước khi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Kiểm tra năng lực tách bè bằng tai: (1) Hát một bè – đánh bè còn lại 8 ô nhịp không vấp; (2) Gọi tên chính xác mọi lần Chủ đề xuất hiện và điểm chuyển giọng trong bản Invention đã chọn."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang soi vai/cổ tay khi chơi câu móc kép liên hoàn trong BWV 779/772. Đưa BWV 772, BWV 775 và BWV 779 vào Repertoire Vault theo chu kỳ Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập gam/hợp âm rải theo giọng của bản Bach đang học (96 BPM / 80 BPM) kết hợp 1 tay Legato – 1 tay Non-legato.",
+        "READ": "5 phút: Đọc tách bè 4-8 ô nhịp của BWV 772, 775 hoặc 779 ở 56-62 BPM.",
+        "REP": "15 phút: Tập trung đúng 1 cụm 4 ô nhịp theo Reverse Chunking cho bản Invention trọng tâm (8 phút HS cố định thế ngón + 7 phút HT chậm).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 đánh dấu Chủ đề & chuyển giọng; Ngày 2, 4, 6 thực hành bài tập hát 1 bè – đánh bè còn lại."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy nhanh 6 gam & hợp âm rải trong Vòng bậc 5.",
+        "READ": "5 phút: Thị tấu 8 ô nhịp 2 bè mức Grade 3.",
+        "REP": "10 phút: Chạy trọn vẹn 1 bản Bach Invention (BWV 772 hoặc BWV 779) ở tốc độ chuẩn (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Hát một bè – đánh bè còn lại 8 ô nhịp kiểm tra tách não.",
+        "REVIEW": "5 phút: Ôn Czerny Op. 849 (M08) và soi video tư thế tay."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Hanon chậm bằng Xoay Cẳng tay (5 phút) + chạy 12 gam trưởng (96 BPM) & 12 hợp âm rải (80 BPM) kết hợp bài tập chạm phím tách bè (8 phút) + 2 phút nghỉ chống viêm gân.",
+        "READ": "10 phút: Thị tấu tách từng bè rồi 2 bè cùng lúc qua các đoạn của BWV 772, 775, 779.",
+        "REP": "40 phút: Tập sâu cùng lúc 2 bản Bach Two-Part Inventions bằng Reverse Chunking (20 phút HS khóa chặt số ngón và độ tách bè + 20 phút HT làm rõ đối thoại hai bè), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Thực hành đầy đủ bài tập hát bè trên – đánh bè dưới và hát bè dưới – đánh bè trên cho cả đoạn dài, kèm thu âm tự kiểm tra độ cân bằng bè.",
+        "REVIEW": "10 phút: Ôn bài Czerny Op. 849 M08 (5 phút) và ôn các bản Invention đầu tuần (5 phút) theo Spaced Repetition."
+      }
+    }
+  },
+  "stage_2_execution_notes": {
+    "biomechanics_and_tendinitis_lock": [
+      "Trong Giai đoạn 2, người học tiếp xúc với Hanon (1-10), Czerny Op. 849 (1-30), hợp âm rải 2 quãng tám và các câu chạy tốc độ trung bình-nhanh của Clementi/Kuhlau. Nguy cơ lớn nhất là căng gân (Tendinitis) do cố nhấc cao ngón hoặc banh rộng bàn tay.",
+      "TUYỆT ĐỐI tuân thủ Luật Xoay Cẳng tay (Forearm Rotation — trường phái Taubman) cho mọi bài Hanon, Alberti bass và hợp âm rải 2 quãng tám; không khóa cứng cổ tay rồi rướn ngón.",
+      "Bắt buộc nghỉ giải lao tối thiểu 2 phút sau mỗi 10 phút tập Hanon, Czerny hoặc hợp âm rải tốc độ; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì cẳng tay.",
+      "Với Bach Two-Part Inventions (M09), tập tách riêng từng bè và thường xuyên thực hành bài tập hát 1 bè trong khi đánh bè còn lại để não bộ nghe được hai tuyến độc lập mà không dồn lực cơ học.",
+      "Với M11 (Đệm hát Lead sheet), dùng kỹ thuật đảo hợp âm (Chord Inversions) để tay trái hoặc tay phải giữ vùng phím gọn gàng, tránh nhảy xa đột ngột gây gồng vai."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm đã đạt chuẩn từ Giai đoạn 1 (GATE_1: Minuet in G Major BWV Anh. 114 và Burgmüller Op. 100 No. 2 Arabesque) được duy trì ở Mốc Ngày 14 và Ngày 30 trong Repertoire Vault song song với việc nạp liên tục các tác phẩm đạt chuẩn của M08, M09, M10, M11 theo chuỗi Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30."
+  },
+  "glossary_first_use_vietnamese": {
+    "Circle of Fifths (Vòng bậc 5)": "Sơ đồ sắp xếp 12 giọng âm nhạc theo chiều tăng dần quãng 5 đúng (C -> G -> D -> A -> E -> B -> F#...), giúp ghi nhớ số lượng dấu thăng/giáng của mọi gam.",
+    "Arpeggio (Hợp âm rải)": "Đánh lần lượt từng nốt của một hợp âm đi lên và đi xuống qua 2 quãng tám, bắt buộc dùng Xoay Cẳng tay (Forearm Rotation) và dịch cánh tay ngang thay vì kéo căng banh ngón.",
+    "Rhythmic Variations (Biến tấu tiết tấu)": "Cách chia nhóm các nốt đều nhau trong bài Hanon/Czerny thành nhịp Dài-Ngắn, Ngắn-Dài hoặc nhóm 4 nốt dừng nghỉ ở nốt đầu để não và ngón tay đạt độ đều chính xác mà không gồng cứng.",
+    "Tendinitis (Viêm gân cẳng tay/cổ tay)": "Chấn thương do lặp lại động tác gồng cứng quá lâu hoặc banh ngón quá mức; phòng ngừa bằng cách tập chậm, xoay cẳng tay và nghỉ bắt buộc 2 phút sau mỗi 10 phút.",
+    "Two-Part Counterpoint (Phức điệu 2 bè)": "Phong cách viết nhạc trong đó hai tay chơi hai đường giai điệu độc lập ngang hàng nhau, đối thoại qua lại thay vì một tay giai điệu – một tay đệm.",
+    "Subject / Motif (Chủ đề / Mô-típ)": "Câu nhạc ngắn đặc trưng mở đầu bản Bach Invention, sau đó lặp lại luân phiên ở tay trái, tay phải và các giọng khác nhau.",
+    "Jeu perlé (Tiếng đàn tròn như ngọc trai)": "Kỹ thuật đánh các câu chạy nhanh sao cho từng nốt vang tròn, sáng rõ, tách bạch và đều đặn như những hạt ngọc xếp cạnh nhau nhờ đầu ngón chắc và cổ tay thả lỏng.",
+    "Sonatina Form (Hình thức Sonatina)": "Cấu trúc 3 phần chuẩn của nhạc Cổ điển: Exposition (Trình bày 2 chủ đề), Development (Phát triển biến tấu ngắn), và Recapitulation (Tái hiện đưa chủ đề 2 về giọng chính).",
+    "Alberti Bass (Đệm rải Alberti)": "Mẫu đệm tay trái cổ điển đánh rải hợp âm theo thứ tự Thấp - Cao - Giữa - Cao (ví dụ C - G - E - G), phải thực hiện bằng Xoay Cẳng tay quanh trục khuỷu tay.",
+    "Functional Harmony (Hòa âm Công năng I-IV-V-vi)": "Hệ thống vai trò của các hợp âm trong giọng: I (chủ âm ổn định), IV (hạ át mở rộng), V (át tạo lực hút về I), vi (thứ song song tạo màu trữ tình).",
+    "Chord Inversions (Đảo hợp âm)": "Thay đổi thứ tự nốt dưới cùng của hợp âm (thế gốc C-E-G, đảo 1 E-G-C, đảo 2 G-C-E) để chuyển giữa các hợp âm I-IV-V-vi với quãng di chuyển bàn tay ngắn nhất.",
+    "Lead Sheet (Bản nhạc Ký hiệu hợp âm)": "Bản nhạc hiện đại chỉ ghi 1 dòng giai điệu chính kèm tên hợp âm viết phía trên (như C, Am, F, G7), đòi hỏi người chơi tự sáng tạo mẫu đệm tay trái."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn Bach Two-Part Invention (GATE_2 core)",
+      "threshold": "Chơi trọn vẹn ít nhất 1 bản Bach Two-Part Invention (BWV 772 ở 72–76 BPM, BWV 775 ở 120–132 BPM móc đơn, hoặc BWV 779 ở 88–96 BPM) với <= 2 lỗi, tách bạch rõ Chủ đề hai tay."
+    },
+    {
+      "metric": "Năng lực Tách bè & Hát đối âm",
+      "threshold": "Chơi trọn vẹn tay phải và hát đúng bè tay trái (và ngược lại) suốt tối thiểu 16 ô nhịp liên tục của bản Invention chọn thi."
+    },
+    {
+      "metric": "Phân tích Cấu trúc Phức điệu",
+      "threshold": "Chỉ ra chính xác mọi điểm xuất hiện Chủ đề (Subject), Đảo ảnh (Inversion) và Chuyển giọng trong bản nhạc."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 3 (Hanon xoay cẳng tay & chống viêm gân M08; tách bè & hát bè còn lại M09; Jeu perlé & Hình thức Sonatina M10; cầu nối Cổ điển sang Lead sheet M11)."
+  }
+}

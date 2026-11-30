@@ -1,0 +1,582 @@
+{
+  "module_id": "M16",
+  "stage_id": "STAGE_4",
+  "title": "Kỹ thuật Siêu việt (Virtuoso Mechanics)",
+  "abrsm_equivalent": "Grade 8 - Diploma",
+  "estimated_weeks": 20,
+  "canonical_sources": [
+    {
+      "book_title": "Czerny Op. 740 (The Art of Finger Dexterity)",
+      "section": "Các bài luyện quãng tám cổ tay, quãng đôi & bước nhảy rộng chọn lọc"
+    },
+    {
+      "book_title": "Alfred Cortot – Rational Principles of Pianoforte Technique",
+      "section": "Chương III (Quãng đôi), Chương IV (Giãn thế tay) & Chương V (Kỹ thuật cổ tay & hợp âm)"
+    },
+    {
+      "book_title": "Chopin Etudes",
+      "section": "Chọn lọc bước đệm: Op. 10 No. 3, Op. 25 No. 1, Op. 25 No. 2"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 20,
+    "read": 10,
+    "theory": 10,
+    "ear": 10,
+    "rep": 50
+  },
+  "learning_outcomes": {
+    "tech": "Làm chủ các kỹ thuật siêu việt cốt lõi theo chuẩn an toàn chống chấn thương tuyệt đối: chạy quãng tám liên tiếp bằng cổ tay dẻo (wrist octaves — nảy đàn hồi từ khớp cổ tay mềm kết hợp xả Arm Weight theo nhóm xung lực, tuyệt đối không khóa cứng cổ tay), đánh quãng 3 đôi và quãng 6 đôi liền tiếng (legato double thirds/sixths — dùng Xoay cẳng tay và chuyển ngón mượt trên giọng trên/dưới), và nhảy khoảng cách rộng chính xác cao trên phím đàn (wide leaps — kỹ thuật vận chuyển cánh tay vòng cung thấp và chạm định vị trước khi bấm); tuân thủ nghiêm ngặt nghỉ 2 phút sau mỗi 10 phút tập.",
+    "read": "Đọc và giải mã nhanh các hợp âm dày 4–6 nốt, chuỗi quãng đôi chằng chịt dấu hóa và bước nhảy hai tay chéo nhau nhiều quãng tám trong Czerny Op. 740 và Chopin Etudes (Op. 10 No. 3, Op. 25 No. 1, Op. 25 No. 2).",
+    "theory": "Rút gọn mọi hoa văn chạy nốt phức tạp của Etude thành khung hòa âm cốt lõi (harmonic reduction — ví dụ nhìn ra chùm 6 nốt dập dìu trong Chopin Op. 25 No. 1 thực chất chỉ là các hợp âm rải vòng hòa âm thanh thoát) để đọc, nhớ và chỉnh lực chuẩn xác.",
+    "ear": "Nghe phân biệt độ sạch của quãng 3 đôi và quãng 6 đôi (hai nốt phải vang đồng thời không rải 'tạch-tạch', bè trên nổi rõ hơn bè dưới); kiểm soát bằng tai điểm hạ cánh của các bước nhảy rộng để âm thanh mềm mại hoặc uy lực đúng ý đồ.",
+    "rep": "Trình diễn hoàn chỉnh tối thiểu 2 bài chọn lọc từ Czerny Op. 740, các bài tập chuẩn hóa từ Alfred Cortot – Rational Principles, và tối thiểu 2 trong 3 Chopin Etudes bước đệm (Op. 10 No. 3, Op. 25 No. 1, Op. 25 No. 2) đạt tốc độ chuẩn biểu diễn với <= 2 lỗi và 0 dấu hiệu căng mỏi cổ tay."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–5",
+      "theme": "Cơ học Cổ tay Dẻo cho Quãng tám (Wrist Octaves) & Nhảy Rộng (Cortot Ch. IV–V)",
+      "focus_by_pillar": {
+        "TECH": "Thực hành các bài tập Alfred Cortot Chương V (Wrist Technique) và bước đệm quãng 8 ở nhịp chậm -> nhanh: thả Arm Weight xuống quãng tám thứ 1 rồi dùng độ bật đàn hồi cổ tay mềm cho 3–4 quãng tám nhẹ tiếp theo (nhóm 4 nốt trong 1 xung lực thở), tuyệt đối không gồng cứng ngón 1–5 giữ cố định hình quãng 8 giữa không trung. Tập bài nhảy quãng rộng (wide leaps) bằng quy tắc 'Bay nhanh – Hạ cánh nhẹ' (move fast, arrive early, drop softly).",
+        "READ": "Đọc nhanh hình dáng quãng 8 và các hợp âm nhảy rộng trong Czerny Op. 740 (các bài chuyên về cổ tay & bước nhảy).",
+        "THEORY": "Phân tích bộ khung hòa âm và đường bass của các chuỗi quãng tám chạy liền bậc hoặc nhảy quãng để mắt chỉ cần đọc nốt đỉnh hoặc nốt đáy.",
+        "EAR": "Nghe kiểm tra 2 nốt của quãng tám có rơi đồng thanh tuyệt đối và sắc nét ở giọng trên (ngón 5/4) hay bị mờ nhòe.",
+        "REP": "Tập hoàn chỉnh hệ thống bài Cortot Ch. IV–V và 1 bài Czerny Op. 740 chuyên về Wrist Octaves & Chords theo Reverse Chunking từ 72 BPM lên 108–120 BPM (nghỉ 2 phút mỗi 10 phút)."
+      },
+      "week_milestone": "Chạy được chuỗi quãng tám liên tiếp 2 quãng tám ở 104–112 BPM với cổ tay hoàn toàn mềm dẻo, không mỏi bả vai hay cổ tay."
+    },
+    {
+      "week_range": "Tuần 6–10",
+      "theme": "Quãng 3 Đôi & Quãng 6 Đôi Liền tiếng (Legato Double Thirds/Sixths — Cortot Ch. III & Czerny Op. 740)",
+      "focus_by_pillar": {
+        "TECH": "Thực hành Alfred Cortot Chương III (Double Notes): tách riêng bè trên (chơi liền tiếng legato hoàn toàn bằng ngón 3-4-5) và bè dưới (chơi tách nhẹ ngón 1-2 hoặc luồn đổi ngón) để tạo ảo giác cả hai bè đều legato mượt mà không cần gồng cứng bàn tay; áp dụng Taubman Forearm Rotation nghiêng nhẹ sang bè trên làm nổi giai điệu. Kết hợp luyện các bài double-notes trong Czerny Op. 740.",
+        "READ": "Đọc nhanh các chuỗi quãng 3 đôi/quãng 6 đôi song song và ngược chiều, chốt cố định thế ngón chuẩn (ví dụ 1/3 - 2/4 - 3/5 hoặc 1/4 - 2/5) để không bị rối ngón.",
+        "THEORY": "Xác định quy luật kết hợp phím trắng – phím đen trong chuỗi quãng 3 đôi và quãng 6 đôi ở các giọng trưởng/thứ phổ biến.",
+        "EAR": "Nghe kiểm tra 2 nốt của từng cặp quãng đôi rơi đồng thời 100%, trong đó nốt trên hát nổi bật hơn nốt dưới 20–30%.",
+        "REP": "Hoàn thành chuỗi bài Cortot Ch. III và 1 bài Czerny Op. 740 về quãng đôi/tốc độ ngón ở 88–104 BPM."
+      },
+      "week_milestone": "Chơi trôi chảy thang âm quãng 3 đôi và quãng 6 đôi 1–2 quãng tám liền tiếng mượt mà, bè trên hát sáng rõ."
+    },
+    {
+      "week_range": "Tuần 11–15",
+      "theme": "Chopin Etude Op. 10 No. 3 ('Tristesse') — Voicing Đỉnh cao & Bước nhảy Quãng 6 Đôi",
+      "focus_by_pillar": {
+        "TECH": "Tập Voicing 2 tầng trong cùng bàn tay phải cho phần A trữ tình (giai điệu E major hát sâu ở ngón 4–5 trên nền hòa âm nốt lót ngón 1–2); giải quyết đoạn giữa (con bravura — ô 38–54) gồm các chuỗi quãng 6 đôi và hợp âm giảm 7 nhảy chéo rộng bằng Wrist Octaves + Forearm Rotation + thả lỏng Arm Weight sau mỗi cú nhảy.",
+        "READ": "Đọc mượt các bước nhảy quãng 6 đôi, quãng 3 đôi nối tiếp và chuyển giọng liên tục ở đoạn giữa (ô 22–54) của Chopin Op. 10 No. 3 (77 ô nhịp, E Major).",
+        "THEORY": "Phân tích cấu trúc A–B–A' và đường dây căng thẳng hòa âm từ E major qua C# minor lên chuỗi hợp âm giảm 7 (diminished 7th) ở cao trào giữa bài.",
+        "EAR": "Nghe kiểm soát toàn bộ bài Op. 10 No. 3: giữ được giọng hát ngọt ngào ở đoạn A và chuyển sang bùng nổ sắc nét không chát ở đoạn B.",
+        "REP": "Mổ xẻ trọn vẹn Chopin Etude Op. 10 No. 3 theo Reverse Chunking (ô 55–77 -> ô 38–54 -> ô 22–37 -> ô 1–21) đạt tốc độ chuẩn biểu diễn với <= 2 lỗi."
+      },
+      "week_milestone": "Hoàn thành Chopin Etude Op. 10 No. 3 (bao gồm cả đoạn nhảy quãng 6 đôi giữa bài) không bị căng cổ tay."
+    },
+    {
+      "week_range": "Tuần 16–20",
+      "theme": "Chopin Etudes Bước đệm Vận tốc: Op. 25 No. 1 ('Aeolian Harp') & Op. 25 No. 2 ('The Bees')",
+      "focus_by_pillar": {
+        "TECH": "Với Op. 25 No. 1 (45 ô, Ab Major): dùng chuyển động xoay vòng cung liên tục của cẳng tay và thả lỏng ngón giữa để toàn bộ sóng hợp âm rải 6 nốt kêu nhỏ êm như gió thổi trong khi ngón 5 tay phải hát nổi rõ giai điệu chính (Voicing). Với Op. 25 No. 2 (80 ô, F Minor): dùng Forearm Rotation siêu nhỏ kết hợp cảm nhận đa tiết tấu 3:2/6:4 nhẹ nhàng như lướt trên mặt phím.",
+        "READ": "Đọc nhanh khung hợp âm ẩn dưới lớp nốt rải 6 nốt của Op. 25 No. 1 và mẫu đường cong 3 nốt đối 2 nốt của Op. 25 No. 2.",
+        "THEORY": "Thực hành Harmonic Reduction (rút gọn hợp âm) cho toàn bộ 45 ô nhịp Op. 25 No. 1 và 80 ô nhịp Op. 25 No. 2.",
+        "EAR": "Nghe lại bản thu Op. 25 No. 1: chỉ nghe thấy 1 đường giai điệu bay cao phía trên làn sóng nền mờ ảo (không bị lộ tiếng từng nốt đệm giữa); với Op. 25 No. 2, nghe độ mượt lụa là của nhịp 2/2 nhanh.",
+        "REP": "Hoàn thiện Op. 25 No. 1 và/hoặc Op. 25 No. 2 theo Reverse Chunking đạt tốc độ ổn định với <= 2 lỗi và 0 đau mỏi cơ."
+      },
+      "week_milestone": "Hoàn thiện trọn vẹn M16: làm chủ wrist octaves, double thirds/sixths, wide leaps an toàn và ít nhất 2 Chopin Etudes bước đệm."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Quãng tám Cổ tay Dẻo (Wrist Octaves — Chống Khóa Khớp): Sai lầm nguy hiểm nhất khi chạy quãng tám nhanh là giữ ngón 1 và ngón 5 căng cứng thành hình càng cua cố định rồi nện cả cẳng tay xuống phím. Cách làm an toàn chuẩn mực: (a) Thả Arm Weight xuống quãng tám đầu tiên trong cụm 4 nốt, sau đó cho cổ tay bật đàn hồi mềm lên xuống nhẹ nhàng (như đập bóng rổ sát mặt đất) cho 3 quãng tám tiếp theo; (b) Khoảnh khắc ngón 1–5 rời phím giữa không trung, hãy hơi thu nhẹ bàn tay vào 10% để gân mu bàn tay được nghỉ trong tích tắc rồi mới mở ra đúng quãng 8 trước khi chạm phím kế tiếp; (c) Dùng ngón 4 thay cho ngón 5 trên các phím đen của quãng tám (ví dụ Gb, Ab, Bb) để giữ cổ tay thẳng và ít phải vươn bàn tay. 2) Cơ học Quãng 3 đôi & Quãng 6 đôi Liền tiếng (Legato Double Notes): Không thể giữ nối legato cơ học tuyệt đối cho cả 2 bè cùng lúc mà không gây căng cơ tay. Hãy ưu tiên nối legato thật mượt ở bè trên (bằng ngón 3-4-5 + xoay nhẹ cẳng tay về phía bè trên), còn bè dưới (ngón 1-2) chuyển nhanh gọn kết hợp giữ độ vang bằng pedal rất nhẹ hoặc ngón bám sát phím. 3) Cơ học Nhảy Rộng (Wide Leaps): Áp dụng kỹ thuật 'Aim-Before-Drop' (Nhắm trước khi rơi): dùng cánh tay trên chuyển bàn tay bay thật nhanh theo đường vòng cung thấp tới vị trí hợp âm mới, dừng chạm hờ lên mặt phím mới trong 1 phần mười giây để xác định cảm giác xúc giác rồi mới thả Arm Weight xuống.",
+    "safety_warning": "CẢNH BÁO CHỐNG CHẤN THƯƠNG TỐI CAO (HIGH-RISK MECHANICS LOCK): M16 chứa các kỹ thuật có nguy cơ gây chấn thương cao nhất trên đàn piano (quãng tám liên tiếp, quãng 3/6 đôi, bước nhảy rộng và Etude Chopin/Czerny Op. 740). BẮT BUỘC đặt hẹn giờ nghỉ tối thiểu 2 phút sau MỖI 10 phút tập trung quãng tám/quãng đôi/Etude tốc độ cao; tuyệt đối KHÔNG khóa cứng cổ tay (zero wrist locking), KHÔNG cố kéo giãn ngón vượt sức cho người có bàn tay nhỏ (dùng Arpeggiate nhẹ nếu gặp hợp âm vượt quãng 8–9 ở đoạn khác). Dừng tập ngay lập tức nếu xuất hiện bất kỳ dấu hiệu đau nhói, căng tức mu bàn tay hay tê bì cẳng tay.",
+    "posture_checklist": [
+      "Cổ tay giữ mềm dẻo đàn hồi trong mọi chuỗi wrist octaves; tuyệt đối không khóa cứng cổ tay thành một khối gỗ.",
+      "Khi đánh quãng 8 trên phím đen, luân phiên dùng ngón 1–4 thay vì cố ép ngón 1–5 vặn cổ tay.",
+      "Trong Chopin Op. 25 No. 1, khuỷu tay và cổ tay vẽ vòng xoay liên tục, vai hạ thấp hoàn toàn.",
+      "Tuân thủ 100% quy tắc nghỉ 2 phút sau mỗi 10 phút tập kỹ thuật cường độ cao."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp quãng tám, quãng 3 đôi, Beethoven tremolo hoặc chạy recital one-take.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai hoàn toàn; kiểm tra vai không bị kéo lên tai khi đánh quãng tám nhanh, nhảy xa hoặc trong các đoạn cao trào ff của Beethoven/Chopin."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay mở linh hoạt dẫn bàn tay bay thấp theo đường vòng cung khi nhảy quãng rộng; cẳng tay xoay nhẹ quanh trục (Forearm Rotation) trong quãng 3/6 đôi và arpeggio rộng của Chopin."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi như lò xo mềm trong quãng tám cổ tay (Wrist Octaves); buông thả áp lực tức thì sau mỗi nốt chạm đáy phím, tuyệt đối không khóa cứng."
+        },
+        {
+          "body_part": "Ngón tay & Lòng bàn tay (Fingers & Arch)",
+          "check": "Khi đánh quãng tám hoặc bước giãn rộng, thu hẹp nhanh vòm bàn tay ngay khi nhấc phím để giải phóng cơ liên cốt; các ngón trong Chopin Op. 25 No. 1/2 giữ độ cong tự nhiên."
+        },
+        {
+          "body_part": "Cảnh báo Chống Chấn thương 10 phút (M16-M18 Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập quãng tám, quãng 3 đôi, Czerny Op. 740 hoặc Cortot; dừng tập ngay lập tức nếu thấy nóng rát, đau nhói hoặc tê bì cẳng tay/cổ tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Rút gọn Hòa âm của Hình thái Etude (*Harmonic Reduction* — Phương pháp *Alfred Cortot*)**: Khi nhìn vào một trang *Chopin Etude* (như *Op. 25 No. 1 'Aeolian Harp'*, *Op. 25 No. 2 'The Bees'*, hoặc *Op. 10 No. 3*) hay *Czerny Op. 740*, hàng trăm nốt móc kép hoặc chùm ba nối đuôi nhau dễ khiến bạn choáng ngợp và chỉ lo chạy ngón máy móc. Thực chất bên dưới lớp sương rải nốt dày đặc đó là một **bộ khung hợp âm 4 bè di chuyển rất chậm**! Theo *Cortot*, trước khi tập nhanh, bạn phải gộp các nốt rải trong từng phách thành **hợp âm khối** để đôi tai nghe được đường đi hòa âm (*Harmonic progression*) và các bước chuyển nửa cung (*chromatic voice leading*). Khi tai đã dẫn đường, bàn tay tự nhiên biết xoay về vị trí hợp âm kế tiếp.\n2) **Định vị Thính giác trước khi Nhảy quãng rộng (*Auditory Aiming for Wide Leaps*)**: Khi tay phải hoặc tay trái phải nhảy qua 2–3 quãng tám với tốc độ cao, mắt chỉ kịp nhìn điểm đáp trong tích tắc; yếu tố quyết định độ chính xác là **nghe trước cao độ đích trong đầu** và thả lỏng cổ tay theo hình vòng cung mềm dựa trên **Trọng lượng cánh tay (Arm Weight)**.\n3) **Quãng 3 đôi, Quãng 6 đôi (*Double Thirds/Sixths*) & Quãng 8 Cổ tay (*Wrist Octaves*) An toàn Cơ học:**\n   - **Tách tầng trong Quãng 3 đôi / Quãng 6 đôi:** Tai luôn nghe **bè trên cùng** như một sợi chỉ hát liền tiếng (*legato*), trong khi nốt dưới của từng cặp đi nhẹ hơn và có thể nhấc khẽ để bàn tay không bị căng cứng.\n   - **Quãng 8 Cổ tay dẻo (*Flexible Wrist Octaves*):** Tuyệt đối **không khóa cứng cổ tay** hay gồng ngón cái và ngón út hết cỡ trong suốt chuỗi quãng 8! Cổ tay đóng vai trò lò xo đàn hồi cực nhẹ kết hợp **Xoay Cẳng tay (Forearm Rotation)** và **Arm Weight** thả rơi.\n**Cảnh báo an toàn bắt buộc:** Nghỉ giải lao **2 phút sau mỗi 10 phút** tập quãng tám, quãng 3 đôi hoặc *Czerny Op. 740*; dừng ngay lập tức nếu thấy đau nhói, nóng rát hoặc tê bì ở cẳng tay/cổ tay.",
+    "why_it_matters": "Sự khác biệt giữa một bản Etude kỹ thuật khô khan và một màn trình diễn Chopin cấp độ Diploma nằm ở chỗ người nghe chỉ thấy 'giai điệu hát bay lên từ biển âm thanh' chứ không nghe thấy tiếng chạy ngón nặng nề. Rút gọn hòa âm giúp bạn thuộc bài siêu tốc, phân biệt rõ từng chuyển đổi màu sắc hòa âm trong *Op. 25 No. 1* và *Op. 10 No. 3*, đồng thời giữ đôi tay an toàn tuyệt đối trước cường độ luyện tập cao.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Rút gọn Hòa âm *Cortot* + Tách tầng Quãng 3 đôi + Quãng 8 Cổ tay dẻo — nghỉ 2 phút nếu mỏi):\n- Phút 1 (Rút gọn Hòa âm *Chopin Op. 25 No. 1* ô 1–4): Bỏ toàn bộ nốt rải 6 nốt/phách. Chơi thật chậm ở 54 BPM chỉ bằng **khối hợp âm** của mỗi nửa ô nhịp: Tay phải bấm nhẹ `Ab4-C5-Eb5-Ab5` (nhấn riêng nốt đỉnh `Ab5` hát rõ!) nối sang các khối kế tiếp cùng tay trái `Ab2-Eb3-C4`. Tai nghe rõ giọng hát Soprano trên đỉnh các khối hợp âm.\n- Phút 2 (Tách tầng Quãng 3 đôi *Double Thirds*): Đặt tay phải lên cặp `C4-E4` (`1-3`), `D4-F4` (`2-4`), `E4-G4` (`3-5`). Chơi chậm chuỗi đi lên 3 cặp đó với yêu cầu: **ngón trên (`E4-F4-G4`) nối *legato* rõ tiếng `mf`**, còn ngón dưới (`C4-D4-E4`) chạm cực nhẹ `pp` và được phép nhấc sớm nửa phần nhịp để thả lỏng lòng bàn tay.\n- Phút 3 (Quãng 8 Cổ tay nảy đàn hồi — *Wrist Octaves*): Đặt tay phải trên quãng 8 `C4-C5` (`1-5`). Tập chuỗi 4 nốt nhanh + 1 nốt dừng thả lỏng: bật nhẹ `C-D-E-F` và đáp thả lỏng rũ cổ tay trên `G` (ngón tay chỉ mở rộng vừa chạm phím khi rơi xuống rồi thu nhẹ lại ở nốt nghỉ để xả lực căng gân).\n- Phút 4 (Định vị thính giác cho Nhảy quãng rộng): Bấm `C3` trầm ở tay trái, giữ mắt nhìn sang phím hợp âm đích `E4-G4-C5`, **nghe thầm cao độ hợp âm đích trong đầu trước 1 giây**, rồi phóng tay theo đường vòng cung thấp và đáp nhẹ bằng Arm Weight.\n- Phút 5 (Thử thách Rút gọn *Chopin Op. 10 No. 3* đoạn giữa hoặc *Op. 25 No. 2*): Bấm chậm 4 ô nhịp đầu của *Op. 25 No. 2 (F minor)* thành các cặp hợp âm rút gọn (`Fm -> C7/E -> Fm -> Bbm`) để tai nắm chặt mạch chuyển màu thứ–át–chủ.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu Cortot & Đa nhịp Etude): Biến tấu nhóm nhịp & Ổn định cổ tay trên Czerny Op. 740 / Chopin",
+        "instructions": "Áp dụng *Nguyên tắc Cortot* lên 4 ô nhịp đầu của một bài *Czerny Op. 740* hoặc *Chopin Op. 25 No. 1/2* cùng metronome 66 BPM:\n- **Vòng 1 (Nhóm 4 có điểm dừng thả lỏng — *Cortot Stop-and-Relax*):** Đánh cực nhanh 4 nốt (hoặc 6 nốt theo nhóm chùm) và **dừng nghỉ hẳn 2 phách** trên nốt thứ 5 để vai và cổ tay mềm hoàn toàn.\n- **Vòng 2 (Đảo nhịp Dài–Ngắn và Ngắn–Dài qua từng cặp nốt):** Lần 1 giữ dài nốt lẻ, lướt nhẹ nốt chẵn; Lần 2 lướt nhẹ nốt lẻ, giữ dài nốt chẵn (phát hiện ngay lập tức mọi ngón tay yếu bị trượt nhịp).\n- **Vòng 3 (Chơi nguyên bản kiểm soát *Polyrhythm* nhẹ):** Trong *Op. 25 No. 1*, giữ tay trái chùm 6 đều mượt trong khi tai nghe giai điệu chính ở ngón 5 tay phải bước đi theo khung phách lớn `4/4` không bị cuốn vội theo nốt rải.",
+        "self_check_answer": "Cách tự chấm: Thu âm Vòng 2 và Vòng 3. Khi nghe lại Vòng 3: (1) Chuỗi nốt rải nền phải nghe mượt như tiếng gió thổi qua dây đàn hạc không bị lồi lõm giật nốt ngón cái; (2) Giai điệu trên cùng của *Op. 25 No. 1* (hoặc đường nét chính của *Op. 740*) vang rõ như một tiếng hát riêng biệt không bị nốt đệm nhấn chìm; (3) Kết thúc 10 phút tập phải nghỉ 2 phút để kiểm tra cẳng tay không hề căng mỏi."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Etude): Nghe nhận diện Khung Hòa âm Ẩn, Bè trên Quãng 3 đôi & Độ chính xác Nhảy quãng",
+        "instructions": "Thực hiện 3 bài kiểm tra nghe chuyên sâu cấp độ Grade 8:\n- **Phần A (Bắt khung hòa âm dưới lớp nốt rải):** Nghe bản thu âm 8 ô nhịp đầu của *Chopin Etude Op. 25 No. 1* (`Ab Major`) hoặc *Op. 25 No. 2* (`F minor`). Vừa nghe vừa bấm nhẹ bằng 1 ngón ở tay trái **chỉ các nốt Bass thay đổi qua từng ô nhịp** (nghe và tìm đúng cao độ nốt gốc).\n- **Phần B (So sánh Voicing Quãng 3 đôi):** Tự thu 2 lượt chạy quãng 3 đôi `C-E -> D-F -> E-G -> F-A -> G-B -> A-C`: Lượt 1 đánh đều lực cả hai nốt; Lượt 2 tách nổi rõ bè trên (`E-F-G-A-B-C`) `mf` và bè dưới `pp`. Nhắm mắt nghe lại xem lượt nào tạo được cảm giác giai điệu liền mượt.\n- **Phần C (Nghe lỗi nhảy quãng & Khóa cổ tay ở Quãng 8):** Thu âm một chuỗi 8 nốt quãng 8 đi lên/xuống nhanh ở tốc độ mục tiêu. Nghe lại bằng tai xem hai nốt của từng quãng 8 có vang **cùng một tích tắc** không hay bị 'rải vấp' (một nốt xuống trước một nốt xuống sau do cổ tay cứng).",
+        "self_check_answer": "Đáp án chuẩn:\n- Phần A: Trong *Op. 25 No. 1* ô 1–4, đường Bass hòa âm chính chuyển qua `Ab -> Eb (trên nền Ab pedal) -> F -> Bb -> Eb -> Ab`; trong *Op. 25 No. 2*, khung 4 ô đầu xoay quanh `F minor -> C7 -> F minor -> Db/Bbm`.\n- Phần B: Lượt 2 nghe sáng, thanh thoát và hát thành một đường giai điệu rõ rệt ở tầng trên; Lượt 1 nghe nặng nề và dễ lộ khe hở đứt quãng giữa các cặp quãng 3.\n- Phần C: Nếu nghe tiếng 'rải tách đôi' (`bập-bùng` nhỏ) ở quãng 8 hoặc một bên nốt ngón 1/5 bị mất tiếng -> chứng tỏ cổ tay đang khóa cứng hoặc đầu ngón yếu không giữ vững hình khung vòm bàn tay."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M16): Rút gọn Hòa âm, Kỹ thuật Đôi & An toàn Chấn thương",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau:\n1. Phương pháp **Rút gọn Hòa âm (*Harmonic Reduction*)** của *Alfred Cortot* biến một đoạn Etude chạy nhanh thành hình thái gì để tai và não học trước?\n2. Trong *Chopin Etude Op. 25 No. 1 (Aeolian Harp)*, ngón tay nào của tay phải chịu trách nhiệm hát giai điệu chính, và các ngón còn lại xử lý âm lượng ra sao?\n3. Khi chơi chuỗi **Quãng 3 đôi (*Double Thirds*)** liền tiếng (*legato*), tại sao chỉ cần ưu tiên nối liền hoàn toàn bè trên còn bè dưới có thể nhấc nhẹ sớm hơn một chút?\n4. Tại sao khóa cứng cổ tay khi đánh **Quãng 8 liên tiếp (*Wrist Octaves*)** lại gây chấn thương nhanh hơn các bài chạy ngón đơn?\n5. Nhắc lại quy định nghỉ giải lao và tín hiệu dừng khẩn cấp khi tập *Czerny Op. 740* và *Chopin Etudes*.\n6. Khi thực hiện cú **nhảy quãng rộng 2–3 quãng tám**, đường đi của bàn tay nên đi theo quỹ đạo nào (đập thẳng từ trên cao xuống hay lướt vòng cung thấp sát phím) và mắt nên nhìn đi đâu?\n7. Trong *Chopin Etude Op. 10 No. 3 (Tristesse)* phần giữa đầy kịch tính, kỹ thuật chạy quãng 6/quãng giảm song song đòi hỏi cơ chế cánh tay nào để không bị đập chói tai?\n8. Nêu tên 3 tác phẩm/tài liệu chuẩn của `M16` theo đúng đặc tả giáo trình.\n9. Nếu khi tập biến tấu *Cortot* Dài–Ngắn, một ngón tay luôn bị hụt tiếng ở nhịp ngắn, bạn cần làm gì ngay lập tức?\n10. Kiểm chứng thực hành: Chọn 8 ô nhịp của một bài *Czerny Op. 740* hoặc *Chopin Etude Op. 25 No. 1/2*, thực hiện trôi chảy: (a) chơi bản rút gọn khối hợp âm hát rõ bè trên, (b) chơi nguyên bản ở tốc độ tập kiểm soát kèm nghỉ tay 2 phút sau 10 phút.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 4, 5, 10 là điều kiện bắt buộc của `M16`):\n1. Biến thành các **khối hợp âm thẳng đứng (*blocked chords*)** theo từng phách/ô nhịp để tai nghe rõ mạch hòa âm và bàn tay định hình sẵn vị trí ngón.\n2. **Ngón 5** (hoặc ngón 4–5 trên đỉnh) hát giai điệu chính ở `mf/mp`; các ngón trong (`1-2-3`) rải cực nhẹ `pp` bằng chuyển động xoay cẳng tay mượt mà.\n3. Vì tai người nghe định hướng giai điệu theo đường cao nhất (*Soprano*); việc thả nhẹ ngón dưới giúp giải phóng lòng bàn tay khỏi sự căng giãn của hai cặp ngón đánh song song liên tiếp.\n4. Vì đánh quãng 8 đòi hỏi bàn tay mở rộng liên tục; nếu cổ tay khóa cứng, toàn bộ lực phản hồi từ mặt phím dội thẳng vào gân cổ tay và cẳng tay gây viêm gân cấp tính.\n5. Bắt buộc **nghỉ ít nhất 2 phút sau mỗi 10 phút tập** và **dừng ngay lập tức** nếu cảm thấy đau nhói, căng tức hoặc tê bì.\n6. Quỹ đạo **vòng cung thấp sát mặt phím** kết hợp mở rộng tầm nhìn mắt **nhìn sẵn tới vị trí phím đích trước khi tay di chuyển** và hình dung cao độ đích trong đầu.\n7. Kết hợp **Trọng lượng cánh tay (Arm Weight)** và **Xoay Cẳng tay (Forearm Rotation)** chuyển lực linh hoạt giữa hai bàn tay mà không gồng vai.\n8. *Czerny Op. 740 (The Art of Finger Dexterity)*; *Alfred Cortot – Rational Principles of Pianoforte Technique*; *Chopin Etudes* bước đệm (*Op. 10 No. 3, Op. 25 No. 1, Op. 25 No. 2*).\n9. Giảm tốc độ xuống mức chậm hơn (`-10 BPM`) và kiểm tra xem có bị khóa cổ tay khiến ngón yếu không lấy được đà xoay cẳng tay hay không.\n10. Đạt câu 10 khi khối hợp âm rút gọn vang đẹp rõ bè đỉnh và bản nguyên bản giữ được sự mềm mại vai/cổ tay."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Alfred Cortot – Rational Principles & Czerny Op. 740 (Tổ hợp Wrist Octaves, Double Thirds/Sixths & Wide Leaps)",
+      "total_measures": 32,
+      "time_signature": "4/4 & 2/4",
+      "key_or_position": "Thực hành các mẫu quãng tám cổ tay, quãng 3/6 đôi và bước nhảy rộng đa giọng",
+      "hs_before_ht_protocol": "BẮT BUỘC tập riêng từng tay (HS) theo nhóm xung lực 4 nốt (dừng xả 100% lực ở nốt thứ 4) đạt 3 lần đúng liên tiếp ở 84 BPM trước khi ghép hai tay (HT) lên 108–120 BPM. Nghỉ 2 phút sau mỗi 10 phút.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Nhóm Bài tập Bước nhảy rộng (Wide Leaps — Czerny Op. 740 & Cortot Ch. IV)",
+          "practice_order": 1,
+          "bpm_start": 64,
+          "bpm_target": 108,
+          "hs_before_ht": "Tập ngược từ bài nhảy quãng rộng bằng kỹ thuật 'Bay nhanh – Dừng chạm hờ – Thả xuống' (Aim-Before-Drop): mắt nhìn trước điểm hạ cánh nửa phách trước khi tay xuất phát.",
+          "common_traps_and_fixes": "Bẫy 1 (Đập thô bạo và vồ trượt phím khi nhảy qua 2 quãng tám ở tốc độ cao): Cách sửa: Chuyển từ tư duy 'nhảy thẳng từ trên xuống' sang 'lướt cánh tay vòng cung thấp cực nhanh tới vị trí phím đích, chạm nhẹ mặt phím để xác nhận rồi mới ấn xuống'."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Nhóm Bài tập Quãng 3 Đôi & 6 Đôi Liền tiếng (Cortot Ch. III & Czerny Op. 740)",
+          "practice_order": 2,
+          "bpm_start": 64,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập tách riêng từng bè bằng đúng thế ngón quãng đôi (ví dụ chơi riêng bè trên bằng 3-4-5, rồi chơi riêng bè dưới bằng 1-2, rồi chơi cả hai nhưng ngón dưới đánh nhẹ ma — ghosting). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Hai nốt của quãng 3/6 đôi bị rải lệch nhau hoặc cổ tay gồng cứng khi chuyển ngón 3/5 sang 2/4): Cách sửa: Bấm chập thử từng cặp chuyển tiếp ở tốc độ chậm 56 BPM để kiểm tra độ rơi đồng thời và thả lỏng hoàn toàn sau mỗi cặp."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Nhóm Bài tập Wrist Octaves (Cortot Ch. V & Czerny Op. 740)",
+          "practice_order": 3,
+          "bpm_start": 72,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập chuỗi quãng tám chạy liền bậc bằng chuyển động nảy đàn hồi cổ tay mềm (1 cổ tay thả Arm Weight -> 3 cổ tay bật nhẹ), dùng ngón 1–4 cho phím đen và thu nhẹ bàn tay giữa không trung. Nối trọn C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Đau cứng cẳng tay và ngón 1–5 chỉ sau 8 ô nhịp quãng tám): Cách sửa: Dừng ngay kiểm tra xem bạn có đang gồng ngón 1–5 giữ cố định khoảng cách quãng 8 không; tập thả buông nhẹ bàn tay giữa mỗi nhịp nảy và nghỉ 2 phút đúng quy định."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Khóa cứng cổ tay và giữ căng khung quãng 8 trên không: khắc phục bằng bật cổ tay mềm (wrist bounce) và thu nhẹ bàn tay giữa các nhịp.",
+        "Căng cơ khi cố nối legato cơ học cả hai bè của quãng 3/6 đôi: khắc phục bằng ưu tiên legato bè trên và tách tập từng bè.",
+        "Vồ trượt và đập mạnh khi nhảy rộng: khắc phục bằng kỹ thuật Aim-Before-Drop (bay nhanh, chạm hờ định vị rồi thả Arm Weight)."
+      ]
+    },
+    {
+      "piece_name": "Chopin Etude Op. 10 No. 3 in E Major ('Tristesse' — Bước đệm Voicing & Bước nhảy Quãng 6 Đôi)",
+      "total_measures": 77,
+      "time_signature": "2/4",
+      "key_or_position": "Mi trưởng (E Major — 4 dấu thăng: Fa#, Do#, Sol#, Rê#) — Cấu trúc A (1–21) – B (22–61) – A' (62–77)",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) tách Voicing 2 tầng ở đoạn A (ngón 4–5 hát sâu, ngón 1–2 gõ cực nhẹ đều đặn) và tập riêng từng tay ở đoạn B nhảy quãng 6 đôi/giảm 7 (bằng kỹ thuật Aim-Before-Drop + Blocking Chords); chỉ ghép HT khi từng đoạn đạt Luật 3x từ chậm lên tốc độ biểu diễn.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "62-77 (Đoạn A' Tái hiện & Lắng đọng cuối bài)",
+          "practice_order": 1,
+          "bpm_start": 44,
+          "bpm_target": 58,
+          "hs_before_ht": "Tập ngược từ đoạn kết 62–77: phục hồi hơi thở tĩnh lặng sau cơn bão đoạn giữa, giữ Voicing tay phải thật ngọt ngào và tan dần về hợp âm Mi trưởng pp ở ô 77.",
+          "common_traps_and_fixes": "Bẫy 1 (Đoạn tái hiện bị run tay và đánh to mất kiểm soát sau đoạn giữa kịch tính): Cách sửa: Hít sâu một hơi nhẹ ở ô 61 (điểm chuyển về đoạn A'), đặt đầu ngón chạm sát phím ở ô 62 và hạ Arm Weight thật êm."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "38-54 (Cao trào Đoạn B — Chuỗi Quãng 6 Đôi & Hợp âm Giảm 7 Nhảy Chéo)",
+          "practice_order": 2,
+          "bpm_start": 48,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT đoạn khó nhất của bài (ô 38–54 con bravura): đây là bài kiểm tra trực tiếp kỹ thuật nhảy rộng (wide leaps) và quãng 6 đôi của M16. Tập Blocking hợp âm ở từng vị trí nhảy rồi tập bay nhanh giữa hai điểm neo của tay trái và tay phải. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Đánh trượt nốt và căng cứng cổ tay liên hoàn trong các cú nhảy ngược chiều hai tay ở ô 46–53): Cách sửa: Tập siêu chậm theo nhịp 'Dừng định vị trước khi đánh' (bay nhanh tới hợp âm tiếp theo -> đứng im chạm mặt phím 1 giây kiểm tra ngón -> mới thả Arm Weight)."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-37 (Đoạn A Trữ tình & Chuyển tiếp Đoạn B)",
+          "practice_order": 3,
+          "bpm_start": 44,
+          "bpm_target": 58,
+          "hs_before_ht": "Tập HS -> HT cụm 1–37: chú ý Voicing 2 tầng trong cùng bàn tay phải ở ô 1–21 (ngón 4–5 hát giai điệu dài liền hơi, ngón 1–2 giữ nhịp móc kép đệm nhẹ pp như tiếng tim đập) và Half-pedaling cực sạch. Nối toàn bài C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Ngón 1–2 tay phải đánh phần đệm móc kép bị to hơn hoặc giật cục làm đứt câu hát ngón 4–5): Cách sửa: Tập tay phải HS chơi ngón 4–5 thật vang (f) và ngón 1–2 chỉ chạm mặt phím không phát tiếng (ghosting) trong 3 lượt trước khi đánh nhỏ (pp)."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Phần đệm móc kép cùng tay phải ở đoạn A lấn át câu hát: khắc phục bằng tập ghosting ngón 1–2 và dồn Arm Weight vào ngón 4–5.",
+        "Trượt phím hàng loạt trong đoạn nhảy quãng 6 đôi & hợp âm giảm 7 (ô 38–54): khắc phục bằng Blocking + Aim-Before-Drop.",
+        "Mất kiểm soát cảm xúc sau cao trào: khắc phục bằng hít thở lấy nhịp tại ô 61 trước khi vào tái hiện."
+      ]
+    },
+    {
+      "piece_name": "Chopin Etude Op. 25 No. 1 in Ab Major ('Aeolian Harp') & Op. 25 No. 2 in F Minor ('The Bees')",
+      "total_measures": 46,
+      "time_signature": "4/4 (Op. 25 No. 1) / 2/2 (Op. 25 No. 2)",
+      "key_or_position": "La giáng trưởng (Ab Major — 4b) / Fa thứ (F Minor — 4b)",
+      "hs_before_ht_protocol": "Áp dụng Harmonic Reduction (rút gọn hợp âm) và tập Voicing riêng ngón 5 tay phải (Op. 25 No. 1) hoặc tách luyện đa tiết tấu 3:2/6:4 nhẹ (Op. 25 No. 2) bằng Taubman Forearm Rotation trước khi ghép hai tay từ 60 BPM lên tốc độ mục tiêu.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Ô 25-46 (Cao trào & Coda sóng rải tan biến — Op. 25 No. 1)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập ngược từ đoạn kết 25–46: giữ giai điệu chính ở đỉnh sóng (ngón 5 tay phải) vang rõ trong khi các nốt rải phía dưới lướt êm đều và tan dần về ppp ở ô 44–46.",
+          "common_traps_and_fixes": "Bẫy 1 (Bị căng đau kẽ ngón tay phải và tay trái khi phải rải liên tục các hợp âm rộng 10–11 bậc): Cách sửa: Tuyệt đối KHÔNG giữ phím cũ để căng bàn tay; dùng chuyển động Xoay cẳng tay (Forearm Rotation) vẽ vòng tròn mềm đưa bàn tay lướt từ dưới lên đỉnh rồi quay về."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Ô 1-24 (Phần mở đầu & Phát triển sóng đàn hạc — Op. 25 No. 1)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập HS -> HT cụm 1–24: thực hành bài tập 'Đánh giai điệu riêng + Đánh nền ma' (chơi rõ nốt đỉnh ngón 5 và lướt nhẹ 5 nốt rải phía dưới chỉ ở mức pp). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị lồi âm thanh ở ngón cái tay phải mỗi khi tay rải quay đầu xuống): Cách sửa: Thả nhẹ ngón cái chạm cạnh ngoài thật êm, chỉ dồn trọng lượng sâu khi ngón 5 chạm đỉnh giai điệu."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Bổ trợ Vận tốc Siêu nhẹ (Op. 25 No. 2 in F Minor — 80 ô nhịp)",
+          "practice_order": 3,
+          "bpm_start": 76,
+          "bpm_target": 112,
+          "hs_before_ht": "Áp dụng cho Op. 25 No. 2: tập riêng tay phải HS theo Impulse Grouping 6 nốt (xoay cẳng tay vi mô qua lại liên tục sát phím), tập tay trái HS giữ chùm liên ba nốt đen lắc nhẹ, sau đó ghép HT ở độ nhẹ nhàng leggiero.",
+          "common_traps_and_fixes": "Bẫy 3 (Tay phải bị kẹt cứng ở tốc độ cao trong Op. 25 No. 2 do cố gõ từng nốt bằng ngón tay): Cách sửa: Giảm âm lượng xuống mức p/pp khi tập tốc độ, biến đường chạy thành những vòng xoay cổ tay nhỏ liên tiếp như sợi tơ mượt."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Căng cơ bàn tay khi rải rộng trong Op. 25 No. 1: khắc phục bằng buông phím cũ ngay và lướt vòng cung xoay cẳng tay.",
+        "Tiếng nốt đệm ở ngón 1–2–3 lấn át giai điệu ngón 5: khắc phục bằng tập riêng Voicing ngón 5 + đệm ma pp.",
+        "Cứng cẳng tay ở tốc độ cao Op. 25 No. 2: khắc phục bằng Impulse Grouping và chơi thật nhẹ sát mặt phím."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tài liệu đọc mới trình độ Grade 6–7 (trích đoạn có quãng tám cổ tay, quãng 3 đôi ngắn và nhiều dấu hóa)",
+    "level_note": "Mức Grade 6–7 (dễ hơn Chopin Etudes 1–2 cấp) để luyện đọc nhanh hợp âm dày và bước nhảy rộng mà không nhìn tay.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 12–16 ô nhịp: 30 giây quét tìm khung hợp âm (Harmonic Reduction) và các bước nhảy rộng lớn nhất. Chơi một mạch ở 72–80 BPM không dừng.",
+    "target_metrics": {
+      "bpm": "72-80 BPM",
+      "max_errors": "<= 2 lỗi/16 ô nhịp",
+      "reading_speed_limit": "Đọc theo khung hợp âm giảm gọn không dừng"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-84",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện Quãng tám cổ tay dẻo (Wrist Octaves) theo Alfred Cortot – Rational Principles of Pianoforte Technique: đặt quãng tám trên phím C-C, thả Trọng lượng Cánh tay xuống rồi nảy nhẹ cổ tay lên và lập tức thu hẹp bàn tay thư giãn trên không (zero wrist locking), tập nhóm 2 quãng tám -> 4 quãng tám với biến tấu nghỉ giữa nhóm ở 60-84 BPM theo Luật 3x (+5/-5 BPM). CẢNH BÁO AN TOÀN: nghỉ bắt buộc 2 phút sau 10 phút tập, dừng ngay nếu đau nhói hoặc tê bì."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh 16 ô nhịp mức Grade 6-7 chứa các hợp âm quãng 6/quãng 8 và cấu trúc rải rộng ở 68 BPM, tập đọc hình khối khoảng cách quãng tám trên khuông nhạc không nhìn tay."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Chopin Etude Op. 10 No. 3 (phần giữa kịch tính chứa các quãng 6 đôi và quãng 4-6 trượt chromatic) và Czerny Op. 740 (bài mở đầu độ khéo ngón). Áp dụng Reverse Chunking: chia phần giữa Op. 10 No. 3 thành cụm 2-4 ô nhịp từ cao trào quay về chủ đề đầu; tập HS từng tay thật chậm bằng Xoay Cẳng tay (Forearm Rotation) để chuyển giao êm ái các quãng đôi ở 56-72 BPM (3x đúng), sau đó ghép HT ở 54-68 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích rút gọn hòa âm (Harmonic Reduction) của đoạn giữa Chopin Etude Op. 10 No. 3: tách các quãng đôi trượt bán cung ra thành khung hợp âm gốc (diminished 7th & dominant 7th) để hiểu hướng dẫn căng-giải. Nghe phân biệt sự trong trẻo của quãng đôi nối liền tiếng (legato) so với bị đứt quãng."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 30 cho 1 tác phẩm thi GATE_3 (Bach Sinfonia / Mozart K. 545 / Chopin Nocturne hoặc Jazz Arrangement) trong Repertoire Vault ở tốc độ chuẩn: <= 1 lỗi nhỏ -> duy trì kho; >= 2 vấp -> đặt lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "58-80",
+            "task": "Luyện Quãng 3 đôi & Quãng 6 đôi liền tiếng (Legato Double Thirds/Sixths) theo Alfred Cortot – Rational Principles of Pianoforte Technique: tập luân phiên cặp ngón (1-3, 2-4, 3-5) bằng chuyển giao Trọng lượng Cánh tay và Xoay Cẳng tay rất nhỏ, giữ bè trên thật mượt mà trước khi ghép hai nốt cùng lúc ở 58-80 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu các mẫu chạy rải rộng qua 2 bàn tay trong Chopin Etude Op. 25 No. 1 ('Aeolian Harp' — giọng La giáng trưởng Ab Major) ở 60 BPM, mắt tách rõ nốt giai điệu ngón 5 tay phải ra khỏi chùm 6 nốt rải nền."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Chopin Etude Op. 25 No. 1 và Czerny Op. 740 (bài tập ngón độc lập & rải rộng). Áp dụng Reverse Chunking cho Op. 25 No. 1 (từ đoạn Coda kết bài lùi về đoạn phát triển giữa bài rồi mở đầu): tập HS bằng phương pháp gom hợp âm khối (chords blocking — bấm cả cụm 6 nốt thành 1 hợp âm gọn để giải phóng cổ tay và học vị trí phím) rồi mới rải ra bằng Xoay Cẳng tay từ 64 lên 84 BPM (3x đúng), ghép HT chú trọng ngón 5 hát nổi ở 66-82 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành rút gọn hòa âm toàn bộ trang đầu của Chopin Etude Op. 25 No. 1 (nghe bản chất chuỗi hòa âm Ab -> Eb7/G -> Fm -> Db6 chuyển màu êm mượt dưới nét rải) và luyện tai nghe tách bạch giai điệu ngón út trên nền hợp âm rải pp."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập đoạn giữa kịch tính của Chopin Etude Op. 10 No. 3 từ Ngày 1 ở 66 BPM, kiểm tra cổ tay không bị cứng khi chuyển quãng đôi."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "62-88",
+            "task": "Luyện Bước nhảy khoảng cách rộng (Wide Leaps) theo Alfred Cortot: tập 'bay sát mặt phím' theo hình vòng cung thấp từ hợp âm trầm lên nốt cao (và ngược lại) với mắt khóa trước điểm đến 1 phách, chạm nhẹ phím đích rồi mới thả Trọng lượng Cánh tay ở 62-88 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi vai."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh 16 ô nhịp từ một bài Czerny Op. 740 chưa học (mức Grade 6-7) ở 72 BPM, đọc theo hình dáng rải và quãng nhảy."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Chopin Etude Op. 25 No. 2 ('The Bees' — giọng Fa thứ, đa tiết tấu ngầm 3:2 giữa tay phải chùm 3 liên móc đơn và tay trái chùm 3 liên nốt đen hoặc ngược lại) kết hợp Czerny Op. 740 (bài chạy tốc độ tay phải). Áp dụng Reverse Chunking từ phần kết bài Op. 25 No. 2: tập HS tay phải bằng chia nhóm xung lực và Xoay Cẳng tay cực nhẹ (như gió lướt, không nhấn ngón nặng) ở 72-104 BPM (3x đúng), rồi ghép HT khớp tỷ lệ 3:2 ở 72-96 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích cấu trúc hòa âm giọng Fa thứ trong Chopin Op. 25 No. 2 và bài tập tai nghe đa tiết tấu 3:2 ở tốc độ nhanh: kiểm tra xem hai tay có vô tình dính vào nhau thành nhịp chẵn thay vì duy trì hai dòng sóng độc lập mượt mà không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Chopin Etude Op. 25 No. 1 và Czerny Op. 740 từ Ngày 1-2 ở 76-82 BPM."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-96",
+            "task": "Tổng hợp bài tập Alfred Cortot cho Quãng tám cổ tay (chạy gam C và Eb trưởng bằng quãng tám mềm mại) + Quãng 3 đôi trượt chromatic chậm rãi bằng Xoay Cẳng tay ở 68-96 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau 10 phút tập để bảo vệ gân cổ tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu 12-16 ô nhịp các trích đoạn có bước nhảy rộng tay trái (kiểu đệm Waltz/Nocturne nhảy quãng 12-15) ở 68 BPM không nhìn xuống tay quá lâu."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện phần chủ đề hát và kết nối toàn bài Chopin Etude Op. 10 No. 3 (kết hợp đoạn A cantabile với đoạn B bão tố quãng đôi) và Czerny Op. 740. Áp dụng Reverse Chunking: tập HS phần cao trào đoạn B lùi dần lên đoạn A ở 60-76 BPM (3x đúng), kiểm soát chuyển giao lực ngón ở đoạn A (nốt giữ và nốt hát cùng nằm trong tay phải) rồi ghép HT toàn bài ở 60-72 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành bài tập Nghe quãng nhảy rộng & Độ chính xác cao độ: tự nhắm mắt đánh một nốt gốc ở quãng trầm rồi nghe thầm trong đầu nốt đích cách quãng 10 hoặc quãng 12 trước khi di chuyển tay nhảy tới bấm kiểm tra."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Chopin Etude Op. 25 No. 2 (đoạn giữa và đoạn kết) ở 92-100 BPM, kiểm tra tay phải thật nhẹ bay."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-104",
+            "task": "Tập tốc độ có kiểm soát cho Czerny Op. 740 (chọn bài tập chạy ngón tay phải và tay trái đổi lượt) bằng biến tấu dừng nghỉ mỗi ô nhịp + chạy chuỗi quãng tám nhảy quãng bằng cổ tay đàn hồi ở 72-104 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút bắt buộc sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh 16 ô nhịp mức Grade 7 có đa giọng, quãng 3 đôi và nhiều dấu hóa bất thường ở 70 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Nâng tốc độ chuẩn cho Chopin Etude Op. 25 No. 1 và Op. 25 No. 2. Áp dụng Reverse Chunking: tập HS những ô có bước rải rộng nhất của tay trái ở Op. 25 No. 1 (dùng Xoay Cẳng tay mượt mà không giật vai) ở 76-96 BPM (3x đúng), sau đó ghép HT bảo đảm tiếng nền rải cực êm như hơi thở dưới nét giai điệu trong trẻo ở 78-92 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thu âm cả 2 bản Chopin Etude bước đệm (Op. 25 No. 1 và Op. 25 No. 2), sau đó nghe lại để kiểm tra: (1) ở Op. 25 No. 1, người nghe có chỉ nghe thấy 1 đường giai điệu hát bay bổng trên nền sóng âm êm dịu không; (2) ở Op. 25 No. 2, câu chạy 3 liên có đều như lụa không bị gãy khớp không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Czerny Op. 740 và Mốc Ngày 3 cho Chopin Etude Op. 10 No. 3."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-108",
+            "task": "Tổng ôn 3 trụ cột cơ học của Alfred Cortot: (1) Quãng tám cổ tay dẻo; (2) Quãng 3 đôi/6 đôi liền tiếng; (3) Bước nhảy rộng chính xác ở 76-108 BPM theo Luật 3x (+5/-5 BPM), luôn giải phóng cổ tay tức thì sau mỗi nốt. Nghỉ 2 phút bắt buộc."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc rà soát các bài tập kỹ thuật trong Czerny Op. 740 và kiểm tra sự chính xác của các nốt hóa biểu trong 3 bản Chopin Etude đã học."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Đánh bóng trọn bộ chương trình M16 (Czerny Op. 740 + Chopin Etudes Op. 10 No. 3, Op. 25 No. 1, Op. 25 No. 2). Dùng Reverse Chunking dọn sạch mọi vị trí hay trượt ngón khi nhảy quãng rộng ở Op. 10 No. 3 hoặc sai nốt nền ở Op. 25 No. 1 bằng HS trước khi chạy ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện rút gọn hòa âm tức thời (sight-harmonic reduction): nhìn một đoạn 8 ô nhịp của Chopin Etude và đánh ra ngay bộ khung hợp âm đơn giản của nó để củng cố trí nhớ cấu trúc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Chopin Op. 25 No. 1 và Op. 25 No. 2 ở tốc độ tiệm cận biểu diễn."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-104",
+            "task": "Kiểm tra cuối tuần các bài tập Alfred Cortot (quãng tám cổ tay, quãng 3/6 đôi liền tiếng, bước nhảy rộng) và 1 bài Czerny Op. 740 ở 80-104 BPM theo Luật 3x (+5/-5 BPM), bảo đảm hoàn toàn không căng cứng cổ tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 16 ô nhịp mức Grade 7 có quãng đôi và nhảy khoảng cách rộng ở 72 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra trình diễn trọn vẹn 2 trong 3 Chopin Etudes bước đệm (ví dụ Op. 25 No. 1 ở 88-96 BPM và Op. 25 No. 2 ở 100-112 BPM hoặc Op. 10 No. 3 trọn bài) cùng 1 bài Czerny Op. 740 (<= 2 lỗi nhỏ). Nếu vấp cụm nào, dừng ngay và dùng Reverse Chunking tập HS sửa lại cụm đó trước khi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự test tổng kết M16: (1) Đánh rút gọn hòa âm 8 ô nhịp của Etude; (2) Nghe bản thu tự kiểm tra độ liền tiếng của quãng đôi và độ nổi của giai điệu trong Op. 25 No. 1 đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang khi đánh quãng tám cổ tay và quãng 3 đôi (kiểm chứng zero wrist locking, vai thả lỏng). Nạp Czerny Op. 740 và Chopin Etudes Op. 10 No. 3, Op. 25 No. 1, Op. 25 No. 2 vào Repertoire Vault theo lịch Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập 1 trong 3 kỹ thuật Cortot (Quãng tám cổ tay / Quãng 3-6 đôi / Bước nhảy rộng) với Trọng lượng Cánh tay và Xoay Cẳng tay (60-96 BPM), nghỉ 1 phút nếu căng.",
+        "READ": "5 phút: Thị tấu 8-12 ô mức Grade 6-7 có quãng đôi và bước nhảy.",
+        "REP": "15 phút: Áp dụng Reverse Chunking cho 1 cụm 4 ô nhịp của Chopin Etude (Op. 10 No. 3 / Op. 25 No. 1 / Op. 25 No. 2) hoặc Czerny Op. 740 (8 phút HS + 7 phút HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 rút gọn hòa âm đoạn Etude đang tập; Ngày 2, 4, 6 nghe bản thu kiểm tra độ êm của nền rải và độ nổi giai điệu."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Kiểm tra nhanh quãng tám cổ tay & quãng 3 đôi ở 84-96 BPM.",
+        "READ": "5 phút: Thị tấu 12 ô mức Grade 7.",
+        "REP": "10 phút: Chạy trọn vẹn 1 Chopin Etude bước đệm hoặc 1 bài Czerny Op. 740 (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Tự kiểm tra nghe quãng nhảy và độ đều quãng đôi.",
+        "REVIEW": "5 phút: Ôn kho bài GATE_3 và soi video góc ngang cổ tay chống khóa cứng."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Tập đủ bộ 3 bài Alfred Cortot (4 phút quãng tám cổ tay + 4 phút quãng 3/6 đôi + 5 phút bước nhảy rộng) ở 60-108 BPM theo Luật 3x + bắt buộc 2 phút nghỉ chống viêm gân sau phút thứ 10.",
+        "READ": "10 phút: Thị tấu 2 trích đoạn Grade 6-7 giàu quãng đôi, bước nhảy và hóa biểu nhiều dấu.",
+        "REP": "40 phút: Tập sâu Czerny Op. 740 (15 phút) + Chopin Etudes Op. 10 No. 3 / Op. 25 No. 1 / Op. 25 No. 2 (25 phút Reverse Chunking HS/HT với chord blocking), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Rút gọn hòa âm toàn bài Etude trên phím đàn và thu âm nghe phân tích cân bằng âm thanh.",
+        "REVIEW": "10 phút: Vận hành Spaced Repetition cho kho bài GATE_3 (5 phút) và các bài Czerny/Chopin đầu tuần M16 (5 phút)."
+      }
+    }
+  },
+  "stage_4_execution_notes": {
+    "anti_injury_and_endurance_guidance": [
+      "M16 (Quãng tám, quãng 3/6 đôi, Czerny Op. 740, Cortot, Chopin Etudes) là vùng có nguy cơ quá tải cơ học cao nhất: BẮT BUỘC thả lỏng hoàn toàn cổ tay ngay sau mỗi lần chạm phím (release), áp dụng Xoay Cẳng tay (Forearm Rotation) và nghỉ tối thiểu 2 phút sau mỗi 10 phút tập trung kỹ thuật. Dừng ngay lập tức nếu xuất hiện đau nhói hoặc tê bì.",
+      "Với các bàn tay kích thước vừa/nhỏ khi tập quãng tám hoặc hợp âm rộng trong M16-M18, luôn chọn vị trí gần mép ngoài phím trắng và tuyệt đối không giữ căng ngón 1-5 ở trạng thái kéo giãn khi chưa đến lúc bấm.",
+      "M17 (Bach WTC & Beethoven Sonatas 15-20 phút) đòi hỏi chiến lược tiết kiệm sức (Endurance Pacing): tập theo chuỗi 3 chương liền mạch nhưng cài sẵn các điểm 'thở vai' (micro-release) ở mọi dấu lặng hoặc hợp âm kết câu.",
+      "M18 (Debussy & Chopin Ballade/Scherzo) kết hợp chân trái (Una corda) và chân phải (Damper pedal half/flutter) phải giữ gót hai chân đặt chắc trên sàn để thân trên không bị mất thăng bằng.",
+      "M19 (Mock Recital) rèn phản xạ phục hồi bằng Memory Anchors dưới áp lực nhịp tim cao (ví dụ chạy cầu thang hoặc nhảy nhẹ 30 giây trước khi ngồi vào đàn mô phỏng adrenaline sân khấu)."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm đã chuẩn bị từ Stage 3 (GATE_3) duy trì ở Mốc Ngày 30 trong Repertoire Vault, trong khi các Etude, Fugue, chương Sonata và tác phẩm Lãng mạn/Ấn tượng của M16-M19 bước vào chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30 để hướng tới buổi độc tấu 30-40 phút ở GATE_4."
+  },
+  "glossary_first_use_vietnamese": {
+    "Wrist Octaves (Quãng tám cổ tay dẻo)": "Kỹ thuật đánh chuỗi quãng tám liên tiếp bằng sự đàn hồi mềm mại của cổ tay kết hợp Trọng lượng Cánh tay thả rơi theo nhóm 2-4 quãng tám, tuyệt đối không khóa cứng cổ tay hay căng banh ngón 1-5.",
+    "Double Thirds / Sixths (Quãng 3 đôi / Quãng 6 đôi liền tiếng)": "Kỹ thuật đánh hai nốt song song cùng một bàn tay nối liền tiếng (legato) bằng chuyển giao Trọng lượng Cánh tay và Xoay Cẳng tay thay vì dùng lực ép từng cặp ngón.",
+    "Wide Leaps (Bước nhảy khoảng cách rộng)": "Kỹ thuật di chuyển bàn tay qua quãng rộng trên bàn phím theo quỹ đạo vòng cung thấp sát mặt phím, mắt nhìn trước điểm hạ cánh trước khi tay rời phím cũ.",
+    "Fugue (Tẩu pháp)": "Hình thức phức điệu đỉnh cao trong Bach WTC gồm Chủ đề (Subject), Đáp đề (Answer) và Đối đề (Countersubject) đan xen qua 3 đến 4 bè độc lập.",
+    "Endurance Pacing (Quản lý sức bền thể lực)": "Kỹ thuật phân phối năng lượng cơ bắp và tận dụng các khoảnh khắc thả lỏng vi mô (micro-rests) tại điểm ngắt câu để chơi trọn vẹn tác phẩm dài 15–20 phút mà không kiệt sức.",
+    "Rubato (Nhịp tự do tinh tế)": "Kỹ thuật co giãn thời gian biểu cảm (vay và trả nhịp) trên giai điệu trong khi khung mạch chung (macro-pulse) bên dưới vẫn giữ vững không bị vỡ cấu trúc.",
+    "Una Corda (Pedal trái)": "Bàn đạp ngoài cùng bên trái làm dịch nhẹ bộ búa (hoặc làm mềm âm thanh trên piano điện), tạo màu âm mờ ảo, mỏng nhẹ như sương khói trong nhạc Debussy và Chopin.",
+    "Mock Recital Protocol (Quy trình Mô phỏng Biểu diễn)": "Kịch bản diễn tập giả lập áp lực sân khấu thật (đi ra chào, kiểm soát nhịp tim/adrenaline, quay one-take 30-40 phút không được dừng lại sửa lỗi).",
+    "One-take (Ghi hình một mạch)": "Thu hình liên tục từ phút đầu đến phút cuối buổi độc tấu 30-40 phút không cắt ghép, không đánh lại nếu lỡ vấp nhỏ."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Kỹ thuật Cổ tay Quãng tám & Quãng đôi",
+      "threshold": "Chạy quãng tám cổ tay dẻo ở 108–120 BPM và thang âm quãng 3/6 đôi liền tiếng mượt mà ở 88–100 BPM với 0 dấu hiệu căng khóa cổ tay."
+    },
+    {
+      "metric": "Trình diễn Chopin Etudes Bước đệm & Czerny Op. 740",
+      "threshold": "Chơi hoàn chỉnh tối thiểu 2 Chopin Etudes (chọn từ Op. 10 No. 3, Op. 25 No. 1, Op. 25 No. 2) và 2 bài Czerny Op. 740 đạt tốc độ chuẩn với <= 2 lỗi."
+    },
+    {
+      "metric": "Tuân thủ An toàn Chống chấn thương",
+      "threshold": "Video quay 60 giây quãng tám & quãng đôi cho thấy cổ tay đàn hồi mềm dẻo, vai thấp hoàn toàn và duy trì nghỉ 2 phút mỗi 10 phút."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 5 (quãng 8 cổ tay & quãng đôi an toàn M16; sức bền Beethoven Sonata & WTC Fugue M17; una corda & rubato M18; kịch bản Mock Recital & bảng chấm thu âm M19)."
+  }
+}

@@ -1,0 +1,545 @@
+{
+  "module_id": "M18",
+  "stage_id": "STAGE_4",
+  "title": "Màu âm Ấn tượng & Nhịp tự do (Rubato)",
+  "abrsm_equivalent": "Grade 8 - Diploma",
+  "estimated_weeks": 20,
+  "canonical_sources": [
+    {
+      "book_title": "Chopin Ballade No. 1/3 hoặc Scherzo No. 2",
+      "section": "Toàn bộ tác phẩm (ví dụ Ballade No. 3 Op. 47, hoặc Ballade No. 1 Op. 23 / Scherzo No. 2 Op. 31)"
+    },
+    {
+      "book_title": "Debussy – Suite Bergamasque",
+      "section": "Chọn lọc (trọng tâm No. 3 Clair de lune & Prélude/Menuet)"
+    },
+    {
+      "book_title": "Debussy – Preludes Book I",
+      "section": "Chọn lọc (ví dụ No. 8 La fille aux cheveux de lin, No. 10 La cathédrale engloutie, No. 2 Voiles)"
+    },
+    {
+      "book_title": "ABRSM Music Theory Grade 6–8",
+      "section": "Hòa âm nâng cao, thang âm toàn cung/ngũ cung, điệu thức hiện đại và phân tích phong cách"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 20,
+    "read": 10,
+    "theory": 10,
+    "ear": 10,
+    "rep": 50
+  },
+  "learning_outcomes": {
+    "tech": "Điều khiển nhịp tự do Rubato (từ gốc nghĩa là 'đánh cắp thời gian' — giai điệu tay phải linh hoạt co giãn chậm lại rồi tăng nhẹ bù vào trong khi khung mạch chung bên dưới vẫn giữ nguyên sự ổn định không vỡ nhịp); tạo ra đa dạng các lớp màu âm mờ ảo (Impressionist tone colors) bằng cách phối hợp tinh tế giữa Pedal trái (una corda — dịch chuyển bộ máy búa sang đánh ít dây hơn hoặc chạm vùng nỉ mềm hơn để đổi sắc thái âm thanh chứ không chỉ làm nhỏ tiếng) và Pedal vang (half-pedaling, flutter pedaling, catch pedaling).",
+    "read": "Đọc thông thạo tổng phổ 3 khuông (three-staff notation thường thấy trong Debussy Preludes như La cathédrale engloutie), ký hiệu pedal tinh vi, các chùm nốt chia phức tạp (5, 7, 9) và bản nhạc dài kịch tính của Chopin Ballade/Scherzo (240+ ô nhịp).",
+    "theory": "Hoàn thành toàn bộ kiến thức ABRSM Music Theory Grade 6–8: phân tích thang âm ngũ cung (pentatonic), thang âm toàn cung (whole-tone scale tạo cảm giác bồng bềnh không trọng lực trong Debussy), hợp âm chồng quãng 4 (quartal harmony), hợp âm song song (planing) và các chuyển giọng kịch tính trong Chopin Ballade/Scherzo.",
+    "ear": "Luyện đôi tai màu sắc (timbral ear): nghe phân biệt ngay âm sắc ấm áp mờ sương khi dùng una corda kết hợp half-pedaling với âm sắc trong sáng khi mở hoàn toàn bàn đạp; cảm nhận được 'dây chun đàn hồi' của rubato để khi kéo chậm một câu thì câu kế tiếp trả lại cân đối mà không làm người nghe bị say sóng mất nhịp.",
+    "rep": "Trình diễn hoàn chỉnh và giàu chất thơ tối thiểu 2 tác phẩm trường phái Ấn tượng Debussy (như Clair de lune từ Suite Bergamasque và 1–2 bài từ Preludes Book I) CÙNG 1 tác phẩm quy mô lớn của Chopin (Ballade No. 3 Op. 47, Ballade No. 1 Op. 23 hoặc Scherzo No. 2 Op. 31) đạt chuẩn biểu diễn GATE_4."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–5",
+      "theme": "Bảng Màu Ấn tượng & Una Corda: Debussy Suite Bergamasque ('Clair de lune')",
+      "focus_by_pillar": {
+        "TECH": "Luyện cách chạm phím ngang trượt nhẹ (flat-finger / fleshy pad touch — đặt phần thịt đầu ngón hơi duỗi phẳng hơn bình thường để búa gõ vào dây đàn êm mượt không có tiếng gõ búa) kết hợp phối hợp hai chân: chân trái đạp Una Corda đổi màu âm ở các đoạn ppp/dolce, chân phải dùng Half-pedaling và Catch pedaling (giữ lại âm trầm trước khi chuyển tay lên cao).",
+        "READ": "Đọc mượt các chùm nốt chia 2, 3 và 5 trên nền 9/8 trong Clair de lune (72 ô nhịp, Db Major — 5 dấu giáng).",
+        "THEORY": "Học ABRSM Grade 6–8: hòa âm màu sắc đầu thế kỷ 20 (hợp âm 9, 11, 13 không cần giải quyết, hợp âm song song planing) và phân tích cấu trúc Clair de lune (mở đầu 1–14 -> rubato 15–26 -> un poco mosso 27–50 -> tái hiện 51–65 -> tan biến 66–72).",
+        "EAR": "Nhắm mắt nghe sự thay đổi màu âm (chất giọng) giữa lúc KHÔNG đạp Una Corda và lúc CÓ đạp Una Corda ở cùng một mức âm lượng nhỏ p.",
+        "REP": "Mổ xẻ và hoàn thiện Debussy 'Clair de lune' (72 ô nhịp) theo Reverse Chunking (ô 51–72 -> 27–50 -> 1–26) đạt chuẩn chất âm Ấn tượng."
+      },
+      "week_milestone": "Chơi hoàn chỉnh Debussy 'Clair de lune' với phối hợp hai pedal (una corda + half/flutter damper pedal) tạo màn sương âm thanh trong trẻo không bị đục."
+    },
+    {
+      "week_range": "Tuần 6–10",
+      "theme": "Hòa âm Ngũ cung / Toàn cung: Debussy Preludes Book I ('La fille aux cheveux de lin' & Chọn lọc)",
+      "focus_by_pillar": {
+        "TECH": "Tập kỹ thuật phân tầng 3 lớp cộng hưởng trong Preludes Book I (như 'La fille aux cheveux de lin' — 39 ô, Gb Major; hoặc 'La cathédrale engloutie' / 'Voiles'): giữ âm nền trầm bằng pedal trễ trong khi tay trên đặt nhẹ nhàng các hợp âm ngũ cung/toàn cung không làm gãy nhịp.",
+        "READ": "Đọc thành thạo bản nhạc 6 dấu giáng (Gb Major) và ký hiệu 3 khuông nhạc (3 staves) của Debussy Preludes Book I.",
+        "THEORY": "Thực hành ABRSM Music Theory Grade 6–8: phân tích thang âm Ngũ cung (Pentatonic — 5 nốt giống cụm phím đen), thang âm Toàn cung (Whole-tone — 6 nốt cách đều 1 cung) và hợp âm chồng quãng 4.",
+        "EAR": "Nghe nhận diện tức thì màu sắc thang âm Ngũ cung (mộc mạc, êm dịu) và thang âm Toàn cung (mờ ảo, không có tâm hút chủ âm).",
+        "REP": "Hoàn thiện Debussy Prelude No. 8 ('La fille aux cheveux de lin' — 39 ô nhịp) và thêm 1 Prelude chọn lọc (No. 2 Voiles hoặc No. 10 La cathédrale engloutie)."
+      },
+      "week_milestone": "Hoàn thành 2 bài Debussy Preludes Book I với kiểm soát màu âm pedal trái + pedal phải tinh tế."
+    },
+    {
+      "week_range": "Tuần 11–15",
+      "theme": "Nghệ thuật Rubato & Kiến trúc Kể chuyện: Chopin Ballade (No. 3 / No. 1) hoặc Scherzo No. 2 (Phần 1)",
+      "focus_by_pillar": {
+        "TECH": "Tập Rubato đúng nguyên tắc 'Nền giữ mạch – Giai điệu co giãn': luyện tập trước với máy đếm nhịp thật chuẩn 100% để xây khung mạch cốt lõi; sau đó mới bỏ metronome và thực hành co giãn rubato nhẹ nhàng (+/- 10% thời gian trong một câu 4 ô nhịp, mượn ở nửa đầu thì trả ở nửa sau) mà không làm gãy cấu trúc.",
+        "READ": "Đọc bản đồ 241+ ô nhịp của Chopin Ballade No. 3 Op. 47 (Ab Major -> F Major -> C# Minor -> Ab Major) hoặc Scherzo No. 2 Op. 31.",
+        "THEORY": "Phân tích hòa âm Lãng mạn cấp độ ABRSM Grade 8 (hợp âm Neapolitan bII6, hợp âm tăng 6, chuyển giọng đẳng âm xa trong Chopin Ballade/Scherzo).",
+        "EAR": "Thu âm thử các câu rubato của bản thân và tự kiểm tra bằng cách vỗ tay theo khung phách lớn xem mạch đập âm nhạc có bị gãy vụn hay trôi chảy tự nhiên.",
+        "REP": "Mổ xẻ nửa sau tác phẩm Chopin (từ đoạn Coda kịch tính & Development ngược về Chủ đề B) bằng Reverse Chunking và HS trước HT."
+      },
+      "week_milestone": "Làm chủ phần kỹ thuật khó nhất (Development & Coda) của Chopin Ballade No. 3 (hoặc Ballade No. 1 / Scherzo No. 2)."
+    },
+    {
+      "week_range": "Tuần 16–20",
+      "theme": "Hoàn thiện Tác phẩm Lớn Chopin & Tổng ôn ABRSM Theory Grade 6–8",
+      "focus_by_pillar": {
+        "TECH": "Ghép toàn bộ câu chuyện dài 8–11 phút của Chopin Ballade / Scherzo với sự chuyển tiếp mượt mà giữa các phân đoạn Rubato trữ tình (una corda + flutter pedal) và các cao trào bão tố (Arm Weight toàn thân + wrist octaves).",
+        "READ": "Ôn tập toàn bộ các Điểm neo phục hồi (Memory Anchors) cho cả Debussy và Chopin theo chuẩn M15.",
+        "THEORY": "Hoàn thành bài tổng ôn ABRSM Music Theory Grade 6–8 (hòa âm phức tạp, phân tích tổng phổ và phong cách) tự chấm đạt >= 85%.",
+        "EAR": "Nghe phân tích toàn bộ sắc thái, màu pedal và độ cân bằng rubato của bộ đôi tác phẩm Debussy + Chopin.",
+        "REP": "Trình diễn hoàn chỉnh Chopin Ballade No. 3 (hoặc No. 1 / Scherzo No. 2) và tổ hợp Debussy đạt chuẩn biểu diễn GATE_4 với <= 2 lỗi."
+      },
+      "week_milestone": "Hoàn thiện trọn vẹn M18: làm chủ Rubato tinh tế, màu âm Una Corda + Damper Pedal và các kiệt tác Chopin/Debussy."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Tạo Màu âm Ấn tượng (Flat-Finger Touch + Hai Pedal): Ở nhạc Cổ điển, đầu ngón tay cong gọn chạm phím để âm thanh sáng rõ; nhưng ở nhạc Ấn tượng (Debussy Clair de lune / La fille aux cheveux de lin), hãy duỗi nhẹ đốt ngón đầu tiên thêm một chút để phần thịt mềm rộng của đầu ngón trượt vuốt ngang qua phím với tốc độ chìm phím cực kỳ chậm rãi và kiểm soát. Kết hợp chân trái đạp Una Corda (trên đàn cơ làm cả dàn búa dịch sang phải gõ vào 2 dây thay vì 3 dây và chạm phần nỉ mềm ít bị nén hơn, tạo ra tiếng đàn mờ sương như nhìn qua tấm lụa) cùng chân phải giữ Half-pedaling hoặc Flutter pedaling để các lớp âm hòa quyện mà không bị chói gắt. 2) Cơ học Rubato Không Vỡ Nhịp: Rubato không phải là muốn nhanh thì chạy bừa, muốn chậm thì đứng hẳn lại! Hãy tập luyện tác phẩm 100% đúng nhịp với metronome trước để cơ thể ghi nhớ 'mạch tim ngầm' (inner pulse). Khi biểu diễn với rubato, vai và thân trên thở theo đường cong câu nhạc: hơi chồm nhẹ giữ nốt đỉnh biểu cảm (chậm nhẹ lại 1 chút) rồi dùng Forearm Rotation lướt trả lại phần thời gian đã mượn ở nửa sau câu nhạc sao cho toàn bộ câu 4–8 ô nhịp vẫn đứng vững trên một khung thời gian tổng thể tự nhiên.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Mặc dù nhạc Debussy nghe êm dịu nhưng việc giữ bàn tay duỗi nhẹ đánh cực nhỏ (ppp) ở tốc độ chậm dễ khiến người học vô thức gồng căng các cơ giữ ngón (static tension) để kìm lực; ngược lại, Coda của Chopin Ballade/Scherzo chứa hợp âm dày và quãng tám tốc độ cao. BẮT BUỘC thả mềm cổ tay và vai liên tục, giữ nguyên quy tắc nghỉ 2 phút sau mỗi 10 phút tập đoạn Coda nặng và dừng ngay nếu đau mỏi.",
+    "posture_checklist": [
+      "Hai chân đặt ổn định trên hai bàn đạp (chân trái sẵn sàng cho Una Corda, chân phải cho Damper Pedal) với cả hai gót chân tì vững trên sàn.",
+      "Khi đánh cực nhỏ ppp trong Debussy, vai và khuỷu tay hoàn toàn thả lỏng — điều khiển âm lượng nhỏ bằng tốc độ hạ phím chậm chứ không kìm cứng bắp tay.",
+      "Khi biểu diễn Rubato, chuyển động cơ thể nhẹ nhàng theo hơi thở âm nhạc để tránh khóa cứng cột sống.",
+      "Trong Coda Chopin Ballade/Scherzo, sử dụng Arm Weight thả rơi kết hợp bật cổ tay mềm cho các hợp âm lớn."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp quãng tám, quãng 3 đôi, Beethoven tremolo hoặc chạy recital one-take.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai hoàn toàn; kiểm tra vai không bị kéo lên tai khi đánh quãng tám nhanh, nhảy xa hoặc trong các đoạn cao trào ff của Beethoven/Chopin."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay mở linh hoạt dẫn bàn tay bay thấp theo đường vòng cung khi nhảy quãng rộng; cẳng tay xoay nhẹ quanh trục (Forearm Rotation) trong quãng 3/6 đôi và arpeggio rộng của Chopin."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi như lò xo mềm trong quãng tám cổ tay (Wrist Octaves); buông thả áp lực tức thì sau mỗi nốt chạm đáy phím, tuyệt đối không khóa cứng."
+        },
+        {
+          "body_part": "Ngón tay & Lòng bàn tay (Fingers & Arch)",
+          "check": "Khi đánh quãng tám hoặc bước giãn rộng, thu hẹp nhanh vòm bàn tay ngay khi nhấc phím để giải phóng cơ liên cốt; các ngón trong Chopin Op. 25 No. 1/2 giữ độ cong tự nhiên."
+        },
+        {
+          "body_part": "Cảnh báo Chống Chấn thương 10 phút (M16-M18 Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập quãng tám, quãng 3 đôi, Czerny Op. 740 hoặc Cortot; dừng tập ngay lập tức nếu thấy nóng rát, đau nhói hoặc tê bì cẳng tay/cổ tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Ngôn ngữ Hòa âm Ấn tượng của *Debussy* (*Suite Bergamasque*, *Preludes Book I* & *ABRSM Music Theory Grade 6–8*)**: Ở thời kỳ Cổ điển và Lãng mạn, âm nhạc luôn có cảm giác 'đi tìm đường về nhà' (`V7 -> I`). Nhưng trường phái **Ấn tượng (*Impressionism*)** của *Claude Debussy* dùng âm thanh như họa sĩ vẽ ánh sáng và sương mù bằng 4 công cụ hòa âm đặc biệt:\n   - **Thang âm Toàn cung (*Whole-Tone Scale*):** Gồm 6 nốt cách đều nhau đúng **1 cung** (`C - D - E - F# - G# - A# - C`, hoặc `Db - Eb - F - G - A - B`). Vì không có bước nửa cung nào tạo âm dẫn nên tai người nghe mất phương hướng trọng lực — tạo cảm giác trôi lơ lửng như mây hay mặt nước (*Voiles* trong *Preludes Book I*).\n   - **Thang âm Ngũ cung (*Pentatonic Scale*):** Gồm 5 nốt không có quãng nửa cung (`C - D - E - G - A`, hoặc 5 phím đen trên đàn!). Âm thanh trong trẻo, bay bổng, thanh thoát (*La fille aux cheveux de lin*).\n   - **Hợp âm Quãng 4 (*Quartal Harmony*) & Di chuyển Song song (*Parallel Planing*):** Thay vì xếp hợp âm bằng quãng 3 (`C-E-G`), Debussy xếp bằng quãng 4 (`D-G-C-F`) hoặc bê nguyên một khối hợp âm 7/9 đi trượt song song lên xuống cùng một hướng (*La Cathédrale engloutie* — tiếng chuông nhà thờ vang vọng dưới đáy biển).\n   - **Hợp âm Màu sắc Mở rộng (`9, 11, 13`) không cần giải tỏa (*Non-functional Extended Chords*):** Như hợp âm mở đầu *Clair de Lune* (*Suite Bergamasque*) — từng làn sóng quãng 3 nối tiếp êm dịu tạo ánh trăng lấp lánh.\n2) **Kết hợp Pedal Trái (*Una Corda*) + Pedal Vang (*Damper Pedal*):** Bàn đạp **bên trái ngoài cùng (*Una corda* — nghĩa là 'một dây')** dịch chuyển nhẹ bộ máy búa đàn để búa đánh vào ít dây hơn (hoặc vào phần nỉ mềm hơn trên đàn điện cao cấp), không chỉ giúp nhỏ tiếng mà tạo ra **một lớp màu âm mờ sương hoàn toàn khác**! Kết hợp *una corda* với *half-pedaling/flutter pedaling* là bí quyết vẽ sương khói trong *Debussy* và những đoạn thì thầm huyền ảo của *Chopin Ballade/Scherzo*.\n3) **Nghệ thuật *Rubato* ('Đánh cắp và Trả lại thời gian'):** Trong *Chopin Ballade No. 1/3* hay *Scherzo No. 2*, *Tempo rubato* không phải là thích đánh nhanh hay chậm tùy tiện! Quy tắc cổ điển là: nếu bạn mượn thêm chút thời gian (chậm lại một tí để nhấn cảm xúc ở đỉnh câu), bạn phải trả lại nhẹ nhàng ở cuối câu sao cho **khung mạch nhịp ngầm bên dưới không bị vỡ vụn**.",
+    "why_it_matters": "Nhạc Ấn tượng của *Debussy* và các tác phẩm Lãng mạn lớn của *Chopin* là bài kiểm tra tối cao về **đôi tai tinh tế** (`M18` & `GATE_4`). Hiểu cấu tạo *Whole-tone*, *Pentatonic*, *Parallel Planing* (`ABRSM Grade 6–8`) giúp bạn đọc các bản *Debussy* đầy dấu hóa bất thường một cách dễ dàng, kiểm soát *una corda* để tạo ra ít nhất 4–5 sắc thái màu âm khác nhau, và sử dụng *rubato* đầy thuyết phục mà không phá vỡ cấu trúc tác phẩm.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Bảng pha màu Ấn tượng + Pedal đôi + Đồng hồ Rubato):\n- Phút 1 (Thang âm Toàn cung *Whole-Tone* & Ngũ cung *Pentatonic*): Đánh chậm thang toàn cung `C-D-E-F#-G#-A#-C` (màu sương mờ trôi nổi) rồi chuyển ngay sang 5 phím đen *Pentatonic* `F#-G#-A#-C#-D#-F#` (màu trong veo phương Đông). Nghe sự đối lập cực kỳ rõ giữa hai bảng màu.\n- Phút 2 (Hợp âm Quãng 4 & *Parallel Planing*): Đặt tay phải và tay trái bấm các hợp âm xếp quãng 4 (`E3-A3-D4` và `G4-C5-F5`) rồi bê nguyên khối trượt song song đi lên theo phím trắng trong khi giữ pedal vang nhẹ — cảm nhận âm vang rộng lớn như chuông ngân trong *La Cathédrale engloutie*.\n- Phút 3 (Thử nghiệm màu âm *Una Corda*): Chơi 4 ô nhịp đầu *Clair de Lune* (*Suite Bergamasque*) 2 lần: Lần 1 không dùng *una corda* (chỉ đánh `p` bình thường); Lần 2 đạp **Pedal trái (*una corda*)** kết hợp **Pedal vang** thay sạch nhẹ nhàng theo từng hợp âm. Lắng nghe sự biến đổi từ 'nhỏ tiếng' sang 'có lớp sương mờ huyền ảo'.\n- Phút 4 (Đo lường *Rubato* bằng Metronome thầm): Bật metronome 60 BPM. Chơi một câu 4 ô nhịp giai điệu Lãng mạn (*Chopin Ballade* hoặc *Clair de Lune*): tắt tiếng loa metronome (chỉ nhìn đèn nhấp nháy) ở ô 2–3 để hơi giãn nhẹ lúc lên cao trào rồi đẩy nhẹ lại ở ô 4 — kiểm tra xem đầu ô nhịp 5 có khớp đúng vào đèn nhấp nháy phách 1 hay không!\n- Phút 5 (Lớp Voicing dưới ánh trăng *Clair de Lune*): Tập thả mềm ngón 4–5 tay phải hát đường trên cùng của các cặp quãng 3 trong *Clair de Lune* với sắc thái `pp con sordino` (rất êm dịu) trong khi chân giữ pedal nửa hành trình.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Kiểm soát Nhịp Rubato): Bài tập 'Đèn Metronome im lặng' cho Chopin Ballade / Scherzo & Debussy",
+        "instructions": "Tải/mở ứng dụng metronome có chế độ phát đèn nhấp nháy (hoặc tự quay video có đồng hồ bấm giây bên cạnh) ở tốc độ chuẩn của câu nhạc (ví dụ `56–60 BPM` cho đoạn trữ tình của *Chopin Ballade No. 1/3* hoặc *Clair de Lune*):\n- **Bước 1 (Ô nhịp 1–2):** Chơi cùng tiếng metronome bình thường để chốt vững mạch nhịp gốc trong cơ thể.\n- **Bước 2 (Ô nhịp 3–6 — Tắt tiếng metronome, chỉ mở lại ở ô nhịp 7 hoặc tự kiểm tra bằng đồng hồ bấm giờ):** Thực hiện câu nhạc với *rubato* tự nhiên (hơi chùng lại 1 chút ở bước nhảy lên nốt cao nhất để 'hít sâu' cảm xúc, sau đó lướt nhẹ mềm xuống cuối câu).\n- **Bước 3 (Kiểm chứng thời gian tổng):** Kiểm tra xem tổng thời gian chơi 4 ô nhịp có *rubato* đó có xấp xỉ gần bằng tổng thời gian khi đánh thẳng nhịp (sai lệch cho phép chỉ khoảng `+/- 5%`, tuyệt đối không bị kéo dài lê thê thành `6` ô nhịp!).",
+        "self_check_answer": "Cách tự chấm: Nghe lại bản thu âm đoạn *rubato* của chính bạn sau 1 ngày (khi đã quên cảm giác lúc đánh): (1) Hãy thử gật đầu theo nhịp lớn (mỗi ô nhịp 1 cái gật) xem cái gật đầu của bạn có bị khựng ngã ngựa ở chỗ nào không; (2) Các câu tăng giảm tốc độ phải đi theo đường cong parabol mượt mà (`hơi nhanh dần vào giữa -> hơi hãm êm ở đỉnh -> thả lỏng về nhịp gốc`), tuyệt đối không đột ngột phanh gấp làm đứt mạch câu."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm ABRSM Grade 6–8 & Màu âm Ấn tượng): Nhận diện Whole-Tone, Pentatonic, Quartal Planing & Una Corda",
+        "instructions": "Phần A — Nghe phân biệt 4 màu sắc hòa âm đặc trưng của *Debussy* (nhắm mắt nghe từng mẫu và gọi tên chuẩn):\n1) Chuỗi `C4-D4-E4-F#4-G#4-A#4-C5`.\n2) Chuỗi `Db4-Eb4-F4-Ab4-Bb4-Db5` (toàn phím đen).\n3) Chuỗi khối hợp âm 3 nốt đi trượt song song toàn bộ các ngón cùng hướng (`C-E-G -> D-F-A -> E-G-B -> F-A-C`) có pedal vang.\n4) Chuỗi hợp âm xếp chồng quãng 4 (`C4-F4-Bb4` -> `D4-G4-C5`).\n5) Hợp âm `Dbmaj9` (`Db-F-Ab-C-Eb`) mở ra nhẹ nhàng rồi trượt xuống bậc dưới không theo vòng `V7->I`.\n6) Hợp âm `G7#5` (át âm tăng có chứa bộ nốt của thang toàn cung) dẫn vào màu mơ màng.\nPhần B — Phân biệt bằng tai **Tách tầng *Una Corda***: Tự thu âm 8 ô nhịp của *Clair de Lune* (hoặc đoạn giữa *Chopin Ballade*) 1 lần không *una corda* (chỉ đánh `pp`) và 1 lần có *una corda*, nghe lại xem tai bạn nhận ra sự khác biệt về độ sắc nét của âm bội (*overtones*) như thế nào.",
+        "self_check_answer": "Đáp án chuẩn:\n- Phần A:\n  1) **Thang âm Toàn cung (*Whole-Tone Scale*)** — không trọng lực, trôi nổi huyền bí.\n  2) **Thang âm Ngũ cung (*Pentatonic Scale*)** — trong sáng, thanh bình, không có căng thẳng nửa cung.\n  3) **Hợp âm Song song (*Parallel Planing*)** — hiệu ứng chuông đồng và khối màu dịch chuyển kiểu *La Cathédrale engloutie*.\n  4) **Hòa âm Quãng 4 (*Quartal Harmony*)** — âm thanh rộng mở, hiện đại, thoát khỏi khuôn mẫu quãng 3 truyền thống.\n  5) **Hợp âm Mở rộng bậc 9 không giải tỏa truyền thống** — màu ánh trăng đặc trưng của *Suite Bergamasque*.\n  6) **Át âm Tăng (`7#5` / *Augmented Dominant*)** — mang hương vị giao thoa giữa Lãng mạn Chopin/Liszt và Ấn tượng Debussy.\n- Phần B: Khi dùng *una corda*, âm thanh không chỉ nhỏ hơn mà **mềm cạnh, ít tiếng búa gõ sắc, âm bội mượt như nhung mờ** so với tiếng `pp` gõ đủ 3 dây."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M18): Hòa âm Grade 6–8, Debussy, Una Corda & Rubato",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không mở sách *ABRSM Music Theory Grade 6–8*):\n1. Viết ra 6 nốt (từ `D4` đi lên) của **Thang âm Toàn cung (*Whole-Tone Scale*)**.\n2. Viết ra 5 nốt (từ `G4` đi lên) của **Thang âm Ngũ cung Trưởng (*Major Pentatonic*)** (công thức bậc `1 - 2 - 3 - 5 - 6` của gam Trưởng).\n3. Giải thích hiện tượng **Parallel Planing** trong nhạc của *Claude Debussy* và tại sao nó phá vỡ luật hòa âm cổ điển (cấm quãng 5/quãng 8 song song).\n4. Bàn đạp **Una Corda** nằm ở vị trí nào (Trái, Giữa, hay Phải) và cơ chế vật lý bên trong đàn đại dương cầm (*Grand piano*) tạo nên sự đổi màu âm như thế nào?\n5. Trong bản nhạc, ký hiệu nào yêu cầu người chơi nhấn pedal trái và ký hiệu nào yêu cầu nhả pedal trái?\n6. Ý nghĩa chính xác nhất của thuật ngữ ***Tempo rubato*** trong các bản *Chopin Ballade* và *Scherzo* là gì?\n7. Nêu tên tuyển tập chứa tác phẩm *Clair de Lune* và tuyển tập chứa *Voiles / La fille aux cheveux de lin / La Cathédrale engloutie* của *Debussy*.\n8. Nếu khi chơi *Debussy* với sự kết hợp *una corda* và *damper pedal*, câu giai điệu bị lặn mất vào làn sương đệm, bạn phải sửa ngay kỹ thuật nào?\n9. Thực hành phân tích màu âm: Trong 4 ô nhịp đầu *Chopin Ballade No. 1* (mở đầu *Largo* giọng Neapolitan `C-Eb-Ab`!) hoặc *Scherzo No. 2* (mở đầu hỏi đáp `pp` -> `ff`), làm sao tạo tương phản màu âm mà không làm gãy nhịp?\n10. Kiểm chứng thực hành: Chơi 16 ô nhịp của một tác phẩm *Debussy* (*Suite Bergamasque / Preludes Book I*) hoặc *Chopin Ballade/Scherzo*, thu âm kiểm tra: (a) nghe rõ lớp màu chuyển đổi giữa *una corda* và *tre corde*; (b) giữ vững mạch nhịp chung dù có dùng *rubato* tinh tế.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 4, 6, 10 là điều kiện bắt buộc của `M18`):\n1. **`D - E - F# - G# - A# - C - (D)`** (mỗi bước cách đúng 1 cung).\n2. **`G - A - B - D - E`** (bỏ bậc 4 `C` và bậc 7 `F#` để loại bỏ mọi nửa cung).\n3. *Planing* là kéo nguyên khối hợp âm giống nhau di chuyển song song lên/xuống như một vệt màu cọ; Debussy cố tình dùng để tạo **màu âm thanh thuần túy** thay vì dẫn dắt hai bè độc lập kiểu Cổ điển.\n4. Nằm ở **bên Trái ngoài cùng**. Trên đàn Grand piano, đạp *una corda* dịch chuyển toàn bộ bàn phím và bộ búa sang phải một chút để búa chỉ gõ vào 2 dây thay vì 3 dây (và gõ bằng phần nỉ mềm ít bị chai cứng hơn), tạo âm sắc dịu mờ đặc biệt.\n5. **`una corda`** (hoặc *u.c.*) để nhấn pedal trái; **`tre corde`** (nghĩa là 'ba dây' — hoặc *tutte le corde*) để nhả pedal trái trở lại bình thường.\n6. 'Thời gian bị đánh cắp' — co giãn tốc độ cực kỳ tinh tế trong một câu nhạc để diễn tả hơi thở cảm xúc nhưng vẫn bảo toàn mạch nhịp tổng thể và cấu trúc cân đối.\n7. *Clair de Lune* nằm trong ***Suite Bergamasque***; *Voiles, La fille aux cheveux de lin, La Cathédrale engloutie* nằm trong ***Preludes Book I***.\n8. Tăng cường **Voicing** (dồn trọng lượng vào ngón giai điệu chính) ngay cả khi đang đạp *una corda* — *una corda* dùng để đổi màu không khí, không phải lý do để đánh nhòa mờ giai điệu.\n9. Giữ tâm lý bình tĩnh chuẩn bị âm sắc trong đầu trước khi chạm phím, dùng *Arm Weight* sâu đầy nhưng thả lỏng cho câu hỏi trầm ấm và dùng quãng nghỉ im lặng đúng giá trị nhịp để tạo kịch tính.\n10. Đạt câu 10 khi bản thu âm thể hiện rõ độ mờ ảo của *una corda*, pedal vang sạch sẽ không bùn âm thanh và đường đi *rubato* tự nhiên như hơi thở."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Debussy – Suite Bergamasque: No. 3 'Clair de lune' & Preludes Book I: 'La fille aux cheveux de lin'",
+      "total_measures": 72,
+      "time_signature": "9/8 (Clair de lune) / 3/4 (La fille aux cheveux de lin)",
+      "key_or_position": "Rê giáng trưởng (Db Major — 5b) / Sol giáng trưởng (Gb Major — 6b)",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) chạm phím bằng phần thịt đầu ngón duỗi nhẹ (flat-finger touch) để tạo âm thanh mềm mịn không có tiếng gõ búa; tập riêng tay trái (HS) kiểm soát sóng arpeggio 'un poco mosso' (ô 27–50 Clair de lune) bằng Forearm Rotation đều như mặt nước; ghép HT và tinh chỉnh phối hợp hai bàn đạp (una corda + half/flutter damper pedal).",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "51-72 (Đoạn tái hiện cao vút & Tan biến — Clair de lune)",
+          "practice_order": 1,
+          "bpm_start": 40,
+          "bpm_target": 52,
+          "hs_before_ht": "Tập ngược từ đoạn kết 51–72: kiểm soát hợp âm rải bay rộng của tay trái nâng đỡ giai điệu ở quãng cao lấp lánh tay phải; kết thúc bằng Una Corda + Catch pedaling giữ hơi ấm hợp âm Db Major đến lúc tắt hẳn.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh các nốt cao ở ô 51–60 bị chói lanh lảnh như thủy tinh vỡ thay vì ánh trăng dịu): Cách sửa: Giữ đầu ngón hơi duỗi phẳng, chạm phím từ sát mặt phím và đạp Una Corda nhẹ nhàng để làm dịu màu sắc cao tần."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "27-50 (Un poco mosso — Sóng arpeggio lưu chuyển)",
+          "practice_order": 2,
+          "bpm_start": 44,
+          "bpm_target": 60,
+          "hs_before_ht": "Tập HS -> HT cụm 27–50: tay trái chạy sóng arpeggio liên tục 24 ô nhịp không được gồng cổ tay (Forearm Rotation), tay phải hát câu giai điệu lướt qua trên đầu sóng; sử dụng Half-pedaling đổi cực sạch ở mỗi lần hòa âm chuyển sắc. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Tay trái bị lộ tiếng 'bụp' ở mỗi nốt chuyển quãng và làm nhòe cả đoạn Un poco mosso vì không chịu đổi pedal): Cách sửa: Tập tay trái chạy thật nhỏ ở mức pp, bỏ ngón cái cực êm và thực hành Half-pedaling mỗi phách hòa âm đổi."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-26 (Mở đầu Andante très expressif & Tempo Rubato)",
+          "practice_order": 3,
+          "bpm_start": 38,
+          "bpm_target": 50,
+          "hs_before_ht": "Tập HS -> HT cụm 1–26: đếm thật chuẩn nhịp 9/8 (3 phách chấm dôi mỗi ô) trước khi thả Rubato tinh tế từ ô 15–26; tập chuyển tiếp hợp âm đôi tay phải êm ái bằng ngón trượt nhẹ. Ghép toàn bài C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Đánh lệch nhịp ở ô 1–4 do đếm sai các nốt nối tie qua vạch nhịp của nhịp 9/8): Cách sửa: Tập đếm to đủ 9 nốt móc đơn (1-2-3 / 4-5-6 / 7-8-9) ở tốc độ chậm cùng metronome trước khi áp dụng Rubato."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Âm thanh bị chói gắt hoặc có tiếng gõ búa cứng ở đoạn cao trào êm: khắc phục bằng chạm phím phần thịt ngón hơi duỗi + Una Corda.",
+        "Đếm sai trường độ nhịp 9/8 ở các nốt nối tie mở đầu: khắc phục bằng chia 9 móc đơn đều cùng metronome trước khi thêm Rubato.",
+        "Hợp âm rải tay trái đoạn giữa (ô 27–50) bị đục nhòe: khắc phục bằng Half-pedaling và Forearm Rotation êm mượt."
+      ]
+    },
+    {
+      "piece_name": "Chopin Ballade No. 3 in Ab Major Op. 47 (hoặc Ballade No. 1 Op. 23 / Scherzo No. 2 Op. 31)",
+      "total_measures": 241,
+      "time_signature": "6/8",
+      "key_or_position": "La giáng trưởng (Ab Major — 4b) — chuyển qua F Major, F Minor, C# Minor và kết rực rỡ tại Ab Major",
+      "hs_before_ht_protocol": "Với quy mô 241 ô nhịp (~8 phút), chia thành 4 đại đoạn (Coda 213–241, Development bão tố 144–212, Theme B/C 52–143, Theme A 1–51). Tập ngược từ Coda lùi về mở đầu với HS trước HT từng cụm 8–16 ô nhịp, kết hợp hệ thống Điểm neo phục hồi của M15.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "213-241 (Tái hiện Chủ đề 1 Uy nghiêm & Coda Rực rỡ)",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập ngược từ Coda 213–241: tay trái giữ những hợp âm rải trầm ầm ầm như sóng biển nâng đỡ hợp âm và chuỗi chạy tay phải; đòi hỏi Arm Weight chắc chắn và cổ tay xả lực liên tục để không hụt sức ở phút thứ 8.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh hụt các chùm hợp âm rải vút ngược của tay trái và tay phải ở ô 231–241): Cách sửa: Tập Blocking từng cụm 6 nốt thành hợp âm trụ trước, sau đó dùng Impulse Grouping lướt nhanh lên nốt đích."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "144-212 (Development C# Minor — Bão tố Kỹ thuật & Chuyển giọng)",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT đoạn Phát triển kịch tính nhất bài (chuyển sang C# minor với chuỗi chạy tay trái nhanh và hợp âm nhảy chéo dữ dội). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị sụp độ rõ của câu chạy tay trái dưới lớp hợp âm lớn tay phải ở ô 180–205): Cách sửa: Tập riêng tay trái HS ở mức mf rõ nét bằng Forearm Rotation trước khi ghép tay phải, đảm bảo không dùng full pedal che lấp nốt chạy."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-143 (Theme A Trữ tình, Theme B Barcarolle & Theme C Lấp lánh)",
+          "practice_order": 3,
+          "bpm_start": 54,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập cụm 52–143 trước rồi tới 1–51: điều khiển Rubato tinh tế cho câu hỏi-đáp mở đầu (ô 1–8) và nét nhảy duyên dáng nhịp 6/8 của Theme B (F Major -> F Minor). Nối toàn bài C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Quá lạm dụng Rubato làm vỡ mất nhịp nhảy Barcarolle 6/8 thanh thoát ở ô 52–100): Cách sửa: Giữ phách 1 và phách 4 của nhịp 6/8 lắc nhẹ đều như mái chèo thuyền, chỉ nới nhẹ cực nhỏ ở cuối câu 4 hoặc 8 ô nhịp."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Lạm dụng Rubato làm rã rời mạch nhịp 6/8 kể chuyện: khắc phục bằng tập giữ khung phách 1–4 đều đặn trước khi thêm co giãn nhẹ cuối câu.",
+        "Ù đục toàn bộ đoạn Phát triển C# minor và Coda: khắc phục bằng Half-pedaling theo từng bậc hòa âm và tách tập tay trái HS.",
+        "Quên đường rẽ khi tái hiện các biến thể chủ đề trong 241 ô nhịp: khắc phục bằng bản đồ 6 Điểm neo phục hồi M15."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tài liệu đọc mới trình độ Grade 7–8 & ABRSM Grade 6–8 (các bản nhạc có thay đổi màu sắc âm thanh, ký hiệu una corda và đa dạng nhịp lẻ/phức)",
+    "level_note": "Mức Grade 7 (dễ hơn Chopin Ballade / Debussy khó 1–2 cấp), tập trung đọc nhanh 5–6 dấu hóa và ứng biến Half-pedaling ngay lần đầu.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 12–16 ô nhịp (nhiều dấu hóa hoặc 3 khuông nhạc ngắn): 30 giây quét tìm thang âm ẩn (ngũ cung/toàn cung/trưởng-thứ) và điểm đổi pedal. Chơi một mạch ở 60–72 BPM.",
+    "target_metrics": {
+      "bpm": "60-72 BPM",
+      "max_errors": "<= 2 lỗi/16 ô nhịp",
+      "reading_speed_limit": "Giữ màu âm và pedal trong trẻo không dừng"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "52-72",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện kỹ thuật phối hợp HAI PEDAL (Una corda chân trái + Damper pedal chân phải nửa/sâu) để tạo các lớp màu âm sương khói của Debussy: giữ gót hai chân vững trên sàn, tập bấm hợp âm chùm màu Ấn tượng thật chậm với Trọng lượng Cánh tay thả lún êm (không gõ vào đầu phím) ở 52-72 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản nhạc Debussy – Suite Bergamasque (ví dụ Clair de Lune / Passepied) hoặc Preludes Book I (ví dụ La fille aux cheveux de lin / Voiles) ở 54 BPM, chú ý kỹ thuật đọc 3 khuông nhạc (3 staves — thường gặp trong Debussy để phân tách rõ 3 tầng âm thanh trầm-trung-cao)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ tác phẩm Debussy đã chọn (Suite Bergamasque hoặc Preludes Book I). Áp dụng Reverse Chunking từ đoạn cuối tan biến (morendo — lịm dần vào không gian) lùi về phần giữa giàu màu sắc và phần mở đầu: tập HS hoàn toàn không pedal trước để đầu ngón tự tạo độ ngân và cân bằng tầng âm thanh ở 54-70 BPM (3x đúng), sau đó ghép HT và thêm dần Una corda + Half-pedaling."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học lý thuyết hòa âm Ấn tượng theo ABRSM Music Theory Grade 6-8: Thang âm Ngũ cung (Pentatonic), Thang âm Toàn cung (Whole-tone scale — đặc trưng trong Debussy Voiles) và Hợp âm chồng quãng 4/quãng 5 (Quartal harmony). Nghe phân biệt màu âm mở rộng mờ ảo của Whole-tone với giọng Trưởng/Thứ truyền thống."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Bach WTC & Beethoven Sonata (M17) trong Repertoire Vault: <= 1 lỗi nhỏ -> thăng Mốc Ngày 14; >= 2 vấp -> quay lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "56-76",
+            "task": "Luyện kỹ thuật Nhịp tự do (Rubato) không làm vỡ khung mạch chung: bật Metronome gõ chậm theo nhịp lớn 1 phách mỗi ô (ví dụ 56 BPM), tập tay trái giữ nhịp đệm đều đặn ổn định trong khi tay phải co giãn tự do nhẹ nhàng câu giai điệu ('vay thời gian ở đầu câu và trả lại đúng điểm rơi cuối ô nhịp') theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lướt bản nhạc tác phẩm lớn Chopin (Ballade No. 1, Ballade No. 3 hoặc Scherzo No. 2 — hoặc tác phẩm tương đương) ở 56 BPM, phân chia các chương đoạn tự sự (chủ đề mở đầu nhẹ nhàng -> chủ đề 2 trữ tình -> phát triển kịch tính -> Coda)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ các đoạn trữ tình và các đoạn chuyển kỹ thuật của Chopin Ballade No. 1/3 hoặc Scherzo No. 2. Áp dụng Reverse Chunking từ phần Coda/đoạn chuyển về chủ đề 2 trữ tình trước: tập HS các bước chạy chromatic, arpeggio rộng hoặc hợp âm chớp bằng Xoay Cẳng tay và Trọng lượng Cánh tay ở 60-84 BPM (3x đúng), sau đó ghép HT kết hợp Rubato tinh tế ở 60-76 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích nghệ thuật Rubato chuẩn phong cách Chopin theo ABRSM Music Theory Grade 6-8: phân biệt Rubato tinh tế (chỉ co giãn 5-10% nhịp thở tự nhiên nhưng mạch lớn vẫn đi tiếp) với lối đánh tùy tiện làm đứt gãy nhịp điệu. Thu âm 8 ô nhịp đánh có Rubato rồi bật metronome nghe kiểm chứng."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập đoạn đầu và đoạn kết của Debussy (Suite Bergamasque / Preludes Book I) ở 60 BPM, kiểm tra phối hợp chân trái Una corda."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-84",
+            "task": "Luyện kiểm soát 4 tầng màu âm trên cùng hai pedal (đạp sâu cả 2 pedal cho tiếng vang sâu nhưng mờ; chỉ dùng Una corda không pedal phải cho tiếng khô thanh; dùng Half-pedal chuyển tầng; nhả pedal trái ngay trước khi bùng nổ f) kết hợp chạy hợp âm rải mượt của Debussy/Chopin ở 60-84 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu trực tiếp 12-16 ô nhịp nhạc Ấn tượng hoặc Lãng mạn (mức Grade 6-7) có nhiều ký hiệu tiếng Pháp/Ý (như doux, lointain, cédez, rubato, una corda, tre corde) ở 60 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tiếp tục mổ xẻ các đoạn cao trào đòi hỏi sức mạnh và kỹ thuật của Chopin Ballade No. 1/3 hoặc Scherzo No. 2 cùng phần giữa của Debussy. Áp dụng Reverse Chunking: tập HS những đoạn hợp âm nhảy rộng hay chùm nốt nối dài ở 64-92 BPM (3x đúng) với cổ tay hoàn toàn không khóa cứng, nghỉ 2 phút nếu thấy mỏi, rồi ghép HT chú ý giữ độ ấm của âm bass."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Giải mã toàn bộ hệ thống thuật ngữ biểu cảm tiếng Pháp của Debussy (doux et expressif = dịu dàng biểu cảm; lointain = xa xăm; en retenant = hãm chậm lại; sans rigueur = tự do không gò bó) theo ABRSM Grade 6-8 và thử nghiệm ngay trên phím đàn để tai nhận ra sự đổi màu âm thanh."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho các đoạn trữ tình của Chopin Ballade/Scherzo từ Ngày 2."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-92",
+            "task": "Tập kỹ thuật tạo âm vang dày không bị chát (Deep Arm Weight Release — thả trọng lượng từ lưng và vai vào phím chậm hơn một phần nghìn giây để tiếng đàn tròn đầy sâu lắng cho hợp âm lớn của Debussy La cathédrale engloutie hoặc Chopin Ballade) ở 64-92 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu mỏi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản nhạc phần cao trào Coda của Chopin Ballade No. 1/3 hoặc Scherzo No. 2 (tốc độ đọc chậm 60 BPM) để ghi nhớ chính xác từng nhóm hợp âm chuyển giọng liên tiếp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập trung giải quyết phần Coda kịch tính của Chopin Ballade No. 1/3 hoặc Scherzo No. 2. Áp dụng Reverse Chunking từ 8 ô nhịp cuối cùng lùi dần lên đầu Coda: tập HS bằng phương pháp nhóm xung lực và gom hợp âm (chord blocking) ở 68-96 BPM (3x đúng), bảo đảm cổ tay luôn đàn hồi rồi mới ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành nghe phân biệt giữa 'chơi đều không hồn' (metronomic), 'chơi Rubato quá đà vỡ nhịp' và 'chơi Rubato có kiểm soát' trên cùng 8 ô nhịp của Chopin Ballade/Scherzo hoặc Debussy Clair de Lune."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho tác phẩm Debussy (Suite Bergamasque / Preludes Book I) với đầy đủ hai pedal."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-96",
+            "task": "Luyện chuyển đổi nhanh giữa màu âm thì thầm có Una corda (pp-ppp) sang màu âm vang rực rỡ có tre corde (nhả pedal trái) + chạy chuỗi hợp âm rải mượt qua 2 tay ở 64-96 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu 16 ô nhịp mức Grade 7 có chuyển đổi nhịp linh hoạt và hòa âm màu sắc (nhạc đầu thế kỷ 20 / cuối thế kỷ 19) ở 64 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Ghép nối toàn bộ cấu trúc lớn của Chopin Ballade/Scherzo và tác phẩm Debussy. Dùng Reverse Chunking sửa những đoạn chuyển tiếp giữa tốc độ nhanh và đoạn chậm Rubato bằng HS rồi HT để không bị sụp nhịp đột ngột."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Ôn tập các hợp âm nâng cao theo ABRSM Music Theory Grade 6-8 (hợp âm Neapolitan 6th, Augmented 6th, hợp âm màu Debussy) ngay trên tác phẩm đang chơi và thu âm 2 phút đoạn phối hợp Una corda + Half-pedal để tai kiểm tra độ tinh khiết của màu âm."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho Beethoven Sonata (M17) và kiểm tra lại phần Coda Chopin Ballade/Scherzo."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-88",
+            "task": "Khởi động kỹ thuật 2 pedal (Una corda + Damper half/flutter) và tập thả trọng lượng sâu không gồng cho các hợp âm lớn của Chopin/Debussy ở 60-88 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc kiểm tra lại toàn bộ ký hiệu pedal, sắc thái và thuật ngữ biểu cảm trên cả tác phẩm Debussy và Chopin đã chọn."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy hoàn chỉnh từ đầu đến cuối tác phẩm Debussy (Suite Bergamasque / Preludes Book I) và tác phẩm Chopin (Ballade No. 1/3 hoặc Scherzo No. 2) thuộc lòng 4 kênh. Áp dụng Reverse Chunking sửa nhanh 1-2 chỗ còn chệch pedal hoặc hơi gượng Rubato bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe lại bản thu trọn vẹn tác phẩm Debussy và Chopin, tập trung chấm điểm sự tinh tế của màu âm (tone color), tính tự nhiên của Rubato và độ cân bằng khi đạp/nhả Una corda."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Chopin Ballade/Scherzo và Mốc Ngày 14 cho Bach WTC (M17)."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-84",
+            "task": "Khởi động nhẹ các lớp màu âm Una corda + Damper pedal và bài tập kiểm soát Rubato giữ khung mạch chung ở 60-84 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 16 ô nhịp mức Grade 7 giàu màu sắc hòa âm và ký hiệu pedal phức hợp ở 64 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra trình diễn hoàn chỉnh tác phẩm Debussy (Suite Bergamasque / Preludes Book I) và Chopin (Ballade No. 1/3 hoặc Scherzo No. 2) thuộc lòng không bản nhạc (<= 2 lỗi nhỏ, màu âm phong phú, Rubato không vỡ khung nhịp). Nếu đoạn nào bị vấp, áp dụng Reverse Chunking sửa HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự kiểm tra kiến thức ABRSM Music Theory Grade 6-8 (nhận diện thang âm toàn cung, ngũ cung, hợp âm màu và phân tích Rubato trên bản thu vừa chơi) đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang soi phối hợp cả hai bàn chân trên Una corda + Damper pedal và vai/cổ tay mềm ở đoạn cao trào Chopin. Đưa tác phẩm Debussy và Chopin vào Repertoire Vault theo lịch Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập phối hợp 2 pedal (Una corda + Half-pedal) hoặc bài kiểm soát Rubato giữ khung mạch chung (54-80 BPM).",
+        "READ": "5 phút: Đọc tổng phổ 3 khuông nhạc Debussy hoặc đoạn mới của Chopin Ballade/Scherzo.",
+        "REP": "15 phút: Áp dụng Reverse Chunking cho 1 đoạn của Debussy hoặc Chopin (8 phút HS sạch nốt không pedal + 7 phút HT thêm màu âm & Rubato).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 học thang âm toàn cung/ngũ cung & hợp âm ABRSM Grade 6-8; Ngày 2, 4, 6 thu âm kiểm tra tính tự nhiên của Rubato."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động 2 pedal & màu âm trên hợp âm.",
+        "READ": "5 phút: Thị tấu 12 ô nhịp mức Grade 7.",
+        "REP": "10 phút: Chạy hoàn chỉnh tác phẩm Debussy hoặc trích đoạn lớn Chopin Ballade/Scherzo.",
+        "THEORY_EAR": "5 phút: Tự kiểm tra nhận diện màu âm và Rubato trên bản thu.",
+        "REVIEW": "5 phút: Ôn Beethoven Sonata / Bach WTC (M17) và kiểm tra video chân pedal."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Luyện 4 tầng màu âm kết hợp Una corda + Half/Flutter pedal (7 phút) + tập Rubato giữ khung mạch và Deep Arm Weight release (6 phút) + 2 phút nghỉ thả lỏng.",
+        "READ": "10 phút: Thị tấu tổng phổ 3 khuông Debussy và các ký hiệu biểu cảm tiếng Pháp/Ý.",
+        "REP": "40 phút: Tập sâu tác phẩm Debussy (15 phút HS/HT hoàn thiện màu âm) + 25 phút tập sâu Chopin Ballade No. 1/3 hoặc Scherzo No. 2 (đặc biệt Coda và các đoạn chuyển Rubato), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Thực hành lý thuyết ABRSM Music Theory Grade 6-8 (Whole-tone, Pentatonic, Augmented 6th) + thu âm phân tích Rubato và màu pedal.",
+        "REVIEW": "10 phút: Ôn kho bài Bach WTC & Beethoven Sonata M17 (5 phút) và tác phẩm M18 đầu tuần (5 phút) theo Spaced Repetition."
+      }
+    }
+  },
+  "stage_4_execution_notes": {
+    "anti_injury_and_endurance_guidance": [
+      "M16 (Quãng tám, quãng 3/6 đôi, Czerny Op. 740, Cortot, Chopin Etudes) là vùng có nguy cơ quá tải cơ học cao nhất: BẮT BUỘC thả lỏng hoàn toàn cổ tay ngay sau mỗi lần chạm phím (release), áp dụng Xoay Cẳng tay (Forearm Rotation) và nghỉ tối thiểu 2 phút sau mỗi 10 phút tập trung kỹ thuật. Dừng ngay lập tức nếu xuất hiện đau nhói hoặc tê bì.",
+      "Với các bàn tay kích thước vừa/nhỏ khi tập quãng tám hoặc hợp âm rộng trong M16-M18, luôn chọn vị trí gần mép ngoài phím trắng và tuyệt đối không giữ căng ngón 1-5 ở trạng thái kéo giãn khi chưa đến lúc bấm.",
+      "M17 (Bach WTC & Beethoven Sonatas 15-20 phút) đòi hỏi chiến lược tiết kiệm sức (Endurance Pacing): tập theo chuỗi 3 chương liền mạch nhưng cài sẵn các điểm 'thở vai' (micro-release) ở mọi dấu lặng hoặc hợp âm kết câu.",
+      "M18 (Debussy & Chopin Ballade/Scherzo) kết hợp chân trái (Una corda) và chân phải (Damper pedal half/flutter) phải giữ gót hai chân đặt chắc trên sàn để thân trên không bị mất thăng bằng.",
+      "M19 (Mock Recital) rèn phản xạ phục hồi bằng Memory Anchors dưới áp lực nhịp tim cao (ví dụ chạy cầu thang hoặc nhảy nhẹ 30 giây trước khi ngồi vào đàn mô phỏng adrenaline sân khấu)."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm đã chuẩn bị từ Stage 3 (GATE_3) duy trì ở Mốc Ngày 30 trong Repertoire Vault, trong khi các Etude, Fugue, chương Sonata và tác phẩm Lãng mạn/Ấn tượng của M16-M19 bước vào chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30 để hướng tới buổi độc tấu 30-40 phút ở GATE_4."
+  },
+  "glossary_first_use_vietnamese": {
+    "Wrist Octaves (Quãng tám cổ tay dẻo)": "Kỹ thuật đánh chuỗi quãng tám liên tiếp bằng sự đàn hồi mềm mại của cổ tay kết hợp Trọng lượng Cánh tay thả rơi theo nhóm 2-4 quãng tám, tuyệt đối không khóa cứng cổ tay hay căng banh ngón 1-5.",
+    "Double Thirds / Sixths (Quãng 3 đôi / Quãng 6 đôi liền tiếng)": "Kỹ thuật đánh hai nốt song song cùng một bàn tay nối liền tiếng (legato) bằng chuyển giao Trọng lượng Cánh tay và Xoay Cẳng tay thay vì dùng lực ép từng cặp ngón.",
+    "Wide Leaps (Bước nhảy khoảng cách rộng)": "Kỹ thuật di chuyển bàn tay qua quãng rộng trên bàn phím theo quỹ đạo vòng cung thấp sát mặt phím, mắt nhìn trước điểm hạ cánh trước khi tay rời phím cũ.",
+    "Fugue (Tẩu pháp)": "Hình thức phức điệu đỉnh cao trong Bach WTC gồm Chủ đề (Subject), Đáp đề (Answer) và Đối đề (Countersubject) đan xen qua 3 đến 4 bè độc lập.",
+    "Endurance Pacing (Quản lý sức bền thể lực)": "Kỹ thuật phân phối năng lượng cơ bắp và tận dụng các khoảnh khắc thả lỏng vi mô (micro-rests) tại điểm ngắt câu để chơi trọn vẹn tác phẩm dài 15–20 phút mà không kiệt sức.",
+    "Rubato (Nhịp tự do tinh tế)": "Kỹ thuật co giãn thời gian biểu cảm (vay và trả nhịp) trên giai điệu trong khi khung mạch chung (macro-pulse) bên dưới vẫn giữ vững không bị vỡ cấu trúc.",
+    "Una Corda (Pedal trái)": "Bàn đạp ngoài cùng bên trái làm dịch nhẹ bộ búa (hoặc làm mềm âm thanh trên piano điện), tạo màu âm mờ ảo, mỏng nhẹ như sương khói trong nhạc Debussy và Chopin.",
+    "Mock Recital Protocol (Quy trình Mô phỏng Biểu diễn)": "Kịch bản diễn tập giả lập áp lực sân khấu thật (đi ra chào, kiểm soát nhịp tim/adrenaline, quay one-take 30-40 phút không được dừng lại sửa lỗi).",
+    "One-take (Ghi hình một mạch)": "Thu hình liên tục từ phút đầu đến phút cuối buổi độc tấu 30-40 phút không cắt ghép, không đánh lại nếu lỡ vấp nhỏ."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn Debussy (Ấn tượng & Una Corda)",
+      "threshold": "Chơi hoàn chỉnh từ trí nhớ Clair de lune và 1–2 bài từ Debussy Preludes Book I với <= 2 lỗi, phối hợp mượt Una Corda và Half/Flutter pedaling."
+    },
+    {
+      "metric": "Trình diễn Tác phẩm Lớn Chopin (Rubato & Kịch tính)",
+      "threshold": "Chơi hoàn chỉnh từ trí nhớ Chopin Ballade No. 3 (hoặc Ballade No. 1 / Scherzo No. 2) với <= 2 lỗi, nhịp Rubato tinh tế không vỡ khung mạch."
+    },
+    {
+      "metric": "ABRSM Music Theory Grade 6–8",
+      "threshold": "Đạt >= 85% bài kiểm tra lý thuyết Grade 6–8 (hòa âm nâng cao, thang âm ngũ cung/toàn cung, phân tích tổng phổ)."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 5 (quãng 8 cổ tay & quãng đôi an toàn M16; sức bền Beethoven Sonata & WTC Fugue M17; una corda & rubato M18; kịch bản Mock Recital & bảng chấm thu âm M19)."
+  }
+}

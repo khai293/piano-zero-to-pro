@@ -1,0 +1,514 @@
+{
+  "module_id": "M23",
+  "stage_id": "STAGE_5",
+  "title": "Chuyển hóa Năng lực Chuyên môn",
+  "abrsm_equivalent": "Concert / Pro (Career Specialization)",
+  "estimated_weeks": 16,
+  "canonical_sources": [
+    {
+      "book_title": "Hệ thống Thực hành Nghề nghiệp Chuyên môn 3 Hướng (Theo Đặc tả GĐ 5 M23)",
+      "section": "Hướng 1: Biểu diễn Hòa nhạc (Concert Performance); Hướng 2: Sư phạm Piano Bài bản (Systematic Piano Pedagogy); Hướng 3: Sản xuất & Chuyển soạn Âm nhạc Thương mại (Commercial Music Production / Arrangement)"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 15,
+    "read": 5,
+    "theory": 10,
+    "ear": 10,
+    "rep": 60
+  },
+  "learning_outcomes": {
+    "tech": "Duy trì phong độ kỹ thuật đỉnh cao trong điều kiện lịch trình làm việc chuyên nghiệp thực tế (với nghệ sĩ biểu diễn: giữ tay khỏe qua lịch lưu diễn/tập dượt dày; với giảng viên: thị phạm tức thời mọi kỹ thuật cơ học an toàn từ Stage 0–4 bằng hai tay; với nhà sản xuất/chuyển soạn: thu âm trực tiếp mượt mà các track piano biểu cảm và MIDI chuẩn xác vào phần mềm thu âm DAW).",
+    "read": "Đọc nhanh các tài liệu chuyên ngành theo hướng nghề nghiệp chọn lọc (Lập trình chương trình hòa nhạc/Program Notes cho Hướng 1; Giáo trình phân tầng & Sửa lỗi bản nhạc học viên cho Hướng 2; Tổng phổ phối khí/MIDI Piano Roll & Lead sheet thương mại cho Hướng 3).",
+    "theory": "Chuyển hóa kiến thức lý thuyết thành công cụ nghề nghiệp thực tế: xây dựng trục kịch tính chương trình recital 60 phút (Hướng 1); thiết kế lộ trình chẩn đoán và phân luồng học viên theo 5 trụ cột & 4 Luật cơ học (Hướng 2); ứng dụng hòa âm hiện đại, phối khí lớp nhạc cụ (strings/synth/bass/drums) và kỹ thuật âm thanh phòng thu (Hướng 3).",
+    "ear": "Đạt khả năng nghe chẩn đoán chuyên nghiệp: tự thẩm định chất lượng phòng hòa nhạc (Hướng 1); nghe phát hiện ngay lập tức lỗi căng cổ tay/sai pedal/lệch nhịp của học viên để đưa ra bài tập sửa lỗi tức thời (Hướng 2); nghe kiểm tra độ cân bằng tần số EQ, độ động (dynamics) và sự hòa quyện trong bản phối đa nhạc cụ (Hướng 3).",
+    "rep": "Hoàn thành xuất sắc Dự án Thực hành Nghề nghiệp thuộc ít nhất 1 trong 3 hướng (hoặc kết hợp 1 hướng chính + 1 hướng phụ): (1) Hồ sơ & Buổi biểu diễn thử nghiệm Biểu diễn Hòa nhạc; (2) Bộ giáo án mẫu & 3 buổi dạy thị phạm chẩn đoán chống chấn thương; hoặc (3) Một bản thu âm/phối khí sản xuất hoàn chỉnh đạt chuẩn thương mại."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–4",
+      "theme": "Định vị Con đường Chuyên môn & Khởi tạo Dự án Thực tế (3 Hướng)",
+      "focus_by_pillar": {
+        "TECH": "Luyện tập bài kiểm tra tốc độ thích nghi kỹ thuật theo từng hướng: Hướng 1 (xây dựng bài khởi động di động 15 phút không cần đàn trước khi lên sân khấu); Hướng 2 (thị phạm trực tiếp 4 Luật Cơ học cho học viên ở cả tay trái và tay phải); Hướng 3 (luyện thu âm piano một mạch giữ chuẩn nhịp click-track hoặc nhịp tự do sạch sẽ trên DAW).",
+        "READ": "Nghiên cứu tài liệu chuyên môn của hướng đã chọn (Thiết kế Program Notes cho Hướng 1; Giáo trình từ Stage 0–3 cho Hướng 2; Bản phối đa lớp / Lead sheet sản xuất cho Hướng 3).",
+        "THEORY": "Xây dựng cấu trúc khung cho sản phẩm nghề nghiệp (Cấu trúc đêm diễn 60 phút cho Hướng 1; Khung đánh giá Placement Test & Sửa lỗi cho Hướng 2; Bảng phân lớp hòa âm & phối khí cho Hướng 3).",
+        "EAR": "Thực hành bài nghe chẩn đoán chuyên sâu: nghe phân tích lỗi cơ học qua âm thanh (Hướng 2) hoặc nghe phân tích dải tần/cân bằng bản phối (Hướng 3) hoặc nghe đánh giá trường âm (Hướng 1).",
+        "REP": "Khởi công sản phẩm nghề nghiệp chuyên môn (Lên danh mục tiết mục Recital 60 phút / Lên giáo án dạy thử nghiệm / Phác thảo demo sản xuất âm nhạc)."
+      },
+      "week_milestone": "Chốt hướng nghề nghiệp chính và hoàn thành bản đề cương/bản demo khung cho Dự án Thực tế M23."
+    },
+    {
+      "week_range": "Tuần 5–8",
+      "theme": "Thực chiến Hướng 1 (Biểu diễn) & Hướng 2 (Sư phạm Chẩn đoán)",
+      "focus_by_pillar": {
+        "TECH": "Hướng 1: Luyện sức bền chạy liền 45–60 phút kết hợp quản lý thể lực du lịch/lưu diễn; Hướng 2: Thực hành tay mẫu (demo) cực chuẩn các kỹ thuật khó (luồn ngón, xoay cẳng tay Hanon, Half-pedaling, 3:2 polyrhythm) và học cách quan sát cơ thể học viên phát hiện dấu hiệu căng vai/khóa cổ tay.",
+        "READ": "Hướng 1: Viết Program Notes chuyên sâu cho từng tác phẩm trong chương trình; Hướng 2: Chấm sửa lỗi ký hiệu/số ngón trên bản nhạc mẫu của học viên giả định.",
+        "THEORY": "Thiết kế bài giảng 3 bước (Giải thích đời thường -> Tại sao cần -> Thực hành 5 phút) cho 3 chủ đề khó nhất của người học piano.",
+        "EAR": "Chẩn đoán qua băng ghi âm: nghe 3 bản thu có lỗi ẩn (cứng cổ tay, nhòe pedal, mất cân bằng bè) và kê toa bài tập sửa đúng gốc rễ.",
+        "REP": "Thực hiện Buổi Thực hành Nghề nghiệp Giai đoạn 1 (Chạy thử bộ khung 60 phút cho Hướng 1; hoặc Dạy thử 2 tiết học thực tế/ghi hình thị phạm sư phạm cho Hướng 2)."
+      },
+      "week_milestone": "Hoàn thành thành thạo năng lực thực hành của Hướng 1 và Hướng 2 (hoặc áp dụng phối hợp)."
+    },
+    {
+      "week_range": "Tuần 9–12",
+      "theme": "Thực chiến Hướng 3 (Sản xuất & Chuyển soạn Âm nhạc Thương mại)",
+      "focus_by_pillar": {
+        "TECH": "Luyện kỹ năng thu âm phòng thu (Studio Piano Tracking): kiểm soát độ sạch tuyệt đối khi thu cận micro (không tiếng móng tay gõ phím, không tiếng chân đạp pedal sột soạt, giữ đều động lực học khi thu đè nhiều lớp nhạc cụ MIDI/Audio).",
+        "READ": "Đọc và biên tập bản nhạc thương mại sạch đẹp (Notation/Lead sheet chuẩn cho ca sĩ và ban nhạc phòng thu).",
+        "THEORY": "Ứng dụng kỹ thuật Phối khí & Hòa âm Thương mại: cách giữ dải tần số trung-trầm của piano sạch sẽ để nhường chỗ cho giọng hát (Vocal) và tiếng Bass/Trống, kỹ thuật comping Pop/R&B/Cinematic hiện đại.",
+        "EAR": "Nghe kiểm tra bản thu thô và bản mix sơ bộ trên loa kiểm âm/tai nghe tham chiếu: phát hiện ngay chỗ piano bị xung đột tần số với vocal hoặc bass.",
+        "REP": "Sản xuất hoàn chỉnh 1 bản thu âm/phối khí thương mại (Piano + Vocal/Nhạc cụ hoặc Solo Piano chuẩn phát hành kỹ thuật số)."
+      },
+      "week_milestone": "Hoàn thành sản phẩm demo sản xuất/phối khí thương mại đạt độ sạch âm thanh phòng thu."
+    },
+    {
+      "week_range": "Tuần 13–16",
+      "theme": "Nghiệm thu Dự án Chuyên môn & Bàn đạp Bước Vào Capstone M24",
+      "focus_by_pillar": {
+        "TECH": "Hoàn thiện kỹ thuật ổn định nhất cho định hướng Capstone M24 (chốt lựa chọn: Độc tấu Công khai 60 phút HOẶC Dự án Album/Âm nhạc Chuyên nghiệp).",
+        "READ": "Hoàn tất mọi tài liệu đi kèm (Hồ sơ nghệ sĩ/Program Notes, Giáo trình/Phiếu chẩn đoán sư phạm, hoặc Tổng phổ/Project file sản xuất).",
+        "THEORY": "Đánh giá tính nhất quán chuyên môn và tiêu chuẩn thương mại/học thuật của dự án.",
+        "EAR": "Thực hiện vòng kiểm định âm thanh/chuyên môn cuối cùng cùng cố vấn hoặc cộng đồng chuyên ngành.",
+        "REP": "Nghiệm thu hoàn thành Dự án M23 và chính thức phê duyệt đề cương Capstone M24."
+      },
+      "week_milestone": "Hoàn thành chuyển hóa năng lực chuyên môn M23, sẵn sàng bước vào Đồ án Tốt nghiệp Capstone M24."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Đảm bảo Sự nghiệp Bền vững (Career-Long Longevity Mechanics): Ở cấp độ chuyên nghiệp, dù bạn đi theo hướng Biểu diễn (tập 3–4 tiếng/ngày), Sư phạm (ngồi thị phạm liên tục cho nhiều ca học viên) hay Sản xuất phòng thu (thu đi thu lại nhiều lượt track trong phòng máy lạnh), rủi ro lớn nhất là chấn thương tích lũy mãn tính (Repetitive Strain Injury). Hãy duy trì 4 nguyên tắc vàng: (a) Luôn khởi động cơ thể 5 phút trước khi chạm phím bằng các động tác thả Arm Weight chậm và Xoay cẳng tay (Forearm Rotation) không gắng sức; (b) Trong sư phạm (Hướng 2), tuyệt đối chỉ dạy và thị phạm các tư thế an toàn (vai thấp, cổ tay thẳng mềm, tuyệt đối cấm ép học viên gõ mạnh bằng ngón hay khóa cổ tay); (c) Trong phòng thu (Hướng 3), đặt ghế đúng chuẩn ergonomics ngay trước bàn điều khiển MIDI/đàn piano để không phải vặn cột sống sang màn hình máy tính trong lúc thu âm; (d) Giữ nguyên kỷ luật nghỉ 2 phút sau mỗi 10 phút tập đoạn kỹ thuật nặng.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Trong công việc giảng dạy (Hướng 2) hoặc thu âm kéo dài tại phòng thu (Hướng 3), người làm nghề thường quên nghỉ ngơi hoặc ngồi sai tư thế khi vừa đánh đàn vừa nhìn màn hình máy tính/học viên. BẮT BUỘC đặt ghế xoay ngang hợp lý, nghỉ giải lao vận động vai–cổ tay mỗi 45–50 phút làm việc liên tục và dừng ngay nếu đau nhói cổ tay/cột sống.",
+    "posture_checklist": [
+      "Hướng 1 (Biểu diễn): Giữ bài khởi động tay không gây mệt trước giờ diễn, vai–lưng linh hoạt truyền Arm Weight.",
+      "Hướng 2 (Sư phạm): Ngồi lệch góc quan sát học viên mà không vặn xoắn thắt lưng; luôn làm mẫu đúng 4 Luật Cơ học.",
+      "Hướng 3 (Sản xuất/Studio): Sắp xếp đàn MIDI/Piano và màn hình máy tính thẳng hàng mắt để không vẹo cổ khi thu âm.",
+      "Duy trì kiểm tra sức khỏe gân cơ định kỳ và nghỉ 2 phút sau mỗi 10 phút tập cường độ cao."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập, trước mỗi lần thử một cây đàn hòa nhạc lạ, và trước khi chạy chương trình 60 phút.",
+      "items": [
+        {
+          "body_part": "Vai & Lưng trên (Shoulders & Upper Back)",
+          "check": "Thả rơi vai tự do; lực đánh các hợp âm lớn của Rachmaninoff/Liszt truyền từ lưng trên và thân người qua cánh tay xuống phím, tuyệt đối không gồng cứng cơ cầu vai."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) trong mọi chuỗi rải rộng, hợp âm vỡ và quãng nhảy kép; khuỷu tay dẫn hướng linh hoạt sát mặt phím."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi linh hoạt như bộ giảm xóc tự nhiên, hạ nhẹ để hấp thụ lực khi chạm hợp âm dày và lập tức trở về trạng thái trung tính thư giãn."
+        },
+        {
+          "body_part": "Ngón tay & Vòm bàn tay (Fingers & Arch)",
+          "check": "Khớp gốc bàn tay vững vàng chịu được trọng lượng lớn mà không sụp vòm; thả lỏng nhanh các ngón giữa mỗi bước nhảy rộng để tránh căng cơ liên cốt."
+        },
+        {
+          "body_part": "Quy tắc Bảo toàn Gân khớp Hòa nhạc (Pro Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao Liszt/Rachmaninoff; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "Ở `M23`, năng lực piano đạt chuẩn chuyên nghiệp được chuyển hóa thành giá trị nghề nghiệp thực tế theo **1 trong 3 hướng chuyên sâu** (mỗi hướng đòi hỏi một kỹ năng nghe – phân tích riêng biệt):\n1) **Hướng 1 — Biểu diễn Hòa nhạc (*Concert Performance*):** Rèn đôi tai kiến trúc tổng thể cho một buổi diễn dài, kỹ năng giao tiếp sân khấu, chọn lựa chương trình (*Programming*) tạo sự tương phản giọng điệu/thời kỳ thu hút khán giả từ đầu đến cuối.\n2) **Hướng 2 — Sư phạm Piano Bài bản (*Systematic Piano Pedagogy*):** Phát triển **Đôi tai Chẩn đoán Sư phạm (*Diagnostic Ear-Teaching*)** — không chỉ nghe xem học trò đánh 'hay hay dở', mà **nghe ra ngay nguyên nhân cơ học hoặc nhạc lý ẩn sau tiếng đàn sai**: ví dụ nghe tiếng đàn mỏng cứng -> đoán ngay học trò đang gồng cổ tay thiếu *Arm Weight*; nghe hợp âm rải bị vấp nốt giữa -> phát hiện thiếu *Forearm Rotation*; nghe học trò đọc sai nốt lặp lại -> biết ngay học trò đang đếm dòng kẻ thay vì đọc theo khoảng quãng.\n3) **Hướng 3 — Sản xuất & Chuyển soạn Âm nhạc Thương mại (*Commercial Music Production & Arrangement*):** Phát triển **Đôi tai Phòng thu (*Studio Critical Listening*)**:\n   - **Tránh Tắc nghẽn Dải tần (*Frequency Masking* / Low-Interval Limit):** Trong sản xuất âm nhạc (khi piano đi cùng Bass, Trống, Giọng hát), nếu tay trái bấm quãng 3 quá thấp dưới `C3`, âm thanh bị ù đục phá hỏng bản mix! Chuyên gia chuyển sang **Open Voicings** (bấm quãng 5, quãng 8, quãng 10 sạch sẽ ở vùng trầm) và nhường vùng `C3–G4` thông thoáng cho ca sĩ.\n   - **Kiểm soát Nhịp Phòng thu (*Timing Pocket & Velocity Dynamics*):** Hiểu cách đánh piano khớp khít *groove/pocket* với trống và bass trên DAW, giữ dải lực (*Velocity*) tinh tế không làm quá tải *headroom* khi thu âm.",
+    "why_it_matters": "Giỏi chơi đàn một mình trong phòng tập chưa đủ để sống khỏe bằng nghề âm nhạc. Dù bạn chọn đứng trên sân khấu (*Concert*), đứng lớp giảng dạy (*Pedagogy*), hay ngồi bàn thu âm sản xuất (*Production*), đôi tai chuyên môn biết chẩn đoán lỗi, điều phối dải tần và thiết kế trải nghiệm âm thanh chính là 'vũ khí kiếm tiền' bền vững nhất.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Thực hành qua lăng kính cả 3 hướng nghề nghiệp):\n- Phút 1–2 (Lăng kính Hướng 2 — Sư phạm Chẩn đoán): Tự đóng vai học trò mắc lỗi rồi dùng tai tự sửa: (a) Đánh thử 1 câu bằng ngón tay gồng cứng cổ tay -> nghe tiếng gõ chát -> lập tức chuyển sang thả *Arm Weight* cho học viên nghe thấy sự thay đổi âm sắc tức thì; (b) Đánh thử mẫu *Alberti bass* bị nhấn mạnh ngón cái -> tự chỉ ra lỗi và sửa bằng xoay cẳng tay nhẹ.\n- Phút 3–4 (Lăng kính Hướng 3 — Sản xuất / Phòng thu): Chơi cùng một vòng hợp âm `C - G/B - Am7 - Fmaj9` theo 2 cách: Cách A bấm dày đặc vùng trầm (`C2-E2-G2` ở tay trái + hợp âm thấp ở tay phải -> nghe ù đục); Cách B giãn rộng **Low-Interval Limit** (tay trái chỉ đánh quãng 5/quãng 10 mở `C2-G2` hoặc `C2-E3`, tay phải đánh *voicing* thoáng ở quãng `G3–G4` -> nghe sáng sạch chuẩn phòng thu!).\n- Phút 5 (Lăng kính Hướng 1 — Lập chương trình Hòa nhạc): Chơi 20 giây kết thúc một bản *Bach Fugue* giọng Đô trưởng, nghỉ đúng 4 giây lắng đọng, rồi chuyển ngay sang 20 giây mở đầu một tác phẩm Lãng mạn giọng La thứ/Rê thứ — kiểm tra bằng tai xem bước chuyển giọng giữa hai bài trên sân khấu có mượt và tạo kịch tính không.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Phòng thu & Chuyển soạn — Hướng 3): Làm sạch Dải tần Trầm (Low-Interval Limit) & Kiểm soát Timing Pocket",
+        "instructions": "Bật metronome hoặc một nhịp trống điện tử đơn giản ở 80 BPM (nhịp Pop/R&B hoặc Lo-fi) và thu âm 2 phiên bản của vòng `Fmaj9 -> Em7 -> Dm9 -> Cmaj9`:\n- **Phiên bản 1 (Lỗi phổ biến khi chơi solo đưa vào phòng thu):** Tay trái đánh hợp âm 3–4 nốt dày ở vùng dưới `C3`, tay phải đánh liên tục cả 4 phách chiếm hết quãng giữa `C4–C5`.\n- **Phiên bản 2 (Chuẩn Mix Phòng thu chuyên nghiệp):** Tay trái chỉ đánh nốt gốc/quãng 5 hoặc quãng 10 mở ở vùng trầm; tay phải xếp *open/rootless voicings* gọn sạch ở vùng `A3–E5` với khoảng thở nhịp rõ ràng khớp chính xác vào tiếng trống kick/snare (*in the pocket*).",
+        "self_check_answer": "Cách tự chấm: Mở bản thu bằng tai nghe kiểm âm (hoặc loa tốt) và thử hát một giai điệu giọng nam/nữ lên trên cả 2 phiên bản. Ở Phiên bản 1, tiếng hát bị nghẹt và tiếng trầm nghe bùng nhùng mờ đục (`200–350 Hz` bị ứ); ở Phiên bản 2, tiếng trống, đường bass và giọng hát nổi lên cực kỳ thoáng đãng, sắc nét và đúng nhịp *pocket*."
+      },
+      {
+        "drill_name": "Bài tập 2 (Chẩn đoán Sư phạm — Hướng 2): Nghe âm thanh nhận diện 6 Lỗi Cơ học & Lý thuyết của Học viên",
+        "instructions": "Đóng vai giảng viên chấm bài qua file thu âm (hoặc tự thu mô phỏng 6 lỗi kinh điển rồi nghe đối chiếu): với mỗi hiện tượng âm thanh dưới đây, hãy **gọi tên lỗi cơ học/nhạc lý gốc** và **chọn đúng bài tập sửa lỗi từ giáo trình M01–M22**:\n1. Tiếng *Czerny* nghe nhanh nhưng đều chát như gõ đũa lên bàn gỗ, nốt thứ 1 và 4 không mượt.\n2. Khi chạy gam Sol trưởng, cứ đến nốt C5 (ngón cái tay phải luồn vào) là tiếng bị giật to bất ngờ và lệch nhẹ nhịp.\n3. Khi chơi *Burgmüller La Candeur*, hai hợp âm liên tiếp bị hòa vào nhau nghe đục ngầu.\n4. Khi chơi *Bach Invention No. 1*, tay phải đánh đều tăm tắp nhưng cứ mỗi khi tay trái bước vào Chủ đề thì nhịp tổng thể bị khựng lại.\n5. Học viên chơi xong đoạn kết của bài *Chopin Nocturne* mà tay vẫn giữ nguyên lực ấn, vai nhô cao tới tận mang tai.\n6. Học viên đọc thị tấu Grade 1 cứ đánh được 2 ô lại dừng 3 giây dò từng nốt.",
+        "self_check_answer": "Đáp án chuẩn 6 tình huống chẩn đoán sư phạm:\n1. **Lỗi khóa cổ tay & đánh bằng cơ ngón tay thiếu Arm Weight/Forearm Rotation** -> Sửa bằng bài thả rơi *Arm Weight* chậm và chia cụm xung lực (`M01, M12`).\n2. **Lỗi vặn cổ tay khi luồn ngón cái** -> Sửa bằng chuẩn bị ngón cái sớm dưới lòng bàn tay giữ cổ tay thẳng (`M04`).\n3. **Lỗi đạp pedal cùng lúc hoặc trước khi bấm phím** -> Sửa bằng *Syncopated Pedaling* (`Bấm phím -> Nhấc -> Đạp`, `M06`).\n4. **Lỗi chưa tách độc lập nhận thức 2 bè** -> Sửa bằng bài tập bắt buộc **Hát một bè trong khi đánh bè còn lại** (`M09`).\n5. **Lỗi gồng vai & không xả lực sau khi chạm đáy phím** -> Sửa bằng Checklist 30 giây chống chấn thương và bài tập *Release* trên phím (`M01, M20`).\n6. **Lỗi đọc từng nốt lẻ thay vì đọc Quãng 2–5 và Đường nét giai điệu** -> Sửa bằng đọc mốc + nhìn trước 1 ô nhịp (`M02, M07`)."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M23): Chuyển hóa Chuyên môn qua 3 Hướng Nghề nghiệp",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra tổng hợp cả 3 hướng nghề nghiệp (người học chọn sâu 1 hướng nhưng bắt buộc hiểu nền tảng cả 3):\n1. Trong sản xuất/chuyển soạn âm nhạc thương mại, **Giới hạn Quãng Trầm (*Low-Interval Limit*)** cảnh báo điều gì khi xếp hợp âm ở tay trái?\n2. Khi thu âm hoặc phối khí một bản Pop/Ballad có giọng hát chính và trống bass, vai trò của cây đàn piano cần tránh làm điều gì?\n3. Trong Sư phạm piano, nếu một học viên trưởng thành bị đau mỏi cẳng tay sau 15 phút tập *Hanon* hoặc hợp âm rải, giảng viên phải kiểm tra và chỉnh sửa ngay 3 yếu tố nào?\n4. Tại sao phương pháp **Reverse Chunking** lại hiệu quả hơn gấp nhiều lần so với việc giao cho học viên 'về nhà đánh lại từ đầu đến cuối 10 lần'?\n5. Trong lập chương trình Biểu diễn Hòa nhạc (*Concert Programming*), quy tắc sắp xếp các tác phẩm về **Giọng điệu (Key relationships)** và **Nhịp độ/Năng lượng** là gì?\n6. Nếu bạn chọn Hướng 2 (Sư phạm), làm sao để hướng dẫn cho một người mới hoàn toàn hiểu khái niệm *Arm Weight* mà không dùng thuật ngữ học thuật khó hiểu?\n7. Nếu bạn chọn Hướng 3 (Sản xuất âm nhạc), cách biến một vòng hợp âm `I - V - vi - IV` nhàm chán thành đoạn điệp khúc giàu chiều sâu trong 10 giây là gì?\n8. Nếu bạn chọn Hướng 1 (Biểu diễn Hòa nhạc), khi chuẩn bị giới thiệu tác phẩm bằng lời ngắn gọn cho khán giả phổ thông trước khi chơi, nội dung hay nhất nên nhấn vào điểm nào?\n9. Khi làm việc chuyên nghiệp (dù là thu âm trả file cho khách, dạy học 1-1 hay biểu diễn có cát-xê), tiêu chuẩn tối thiểu về độ tin cậy (*Reliability*) của người nghệ sĩ là gì?\n10. Kiểm chứng thực hành theo hướng bạn chọn: (Hướng 1) Thiết kế & chơi thử chuyển tiếp giữa 2 bài tương phản trong thực đơn hòa nhạc; (Hướng 2) Thu âm 1 đoạn hướng dẫn 3 phút chẩn đoán và sửa 1 lỗi cơ học cụ thể kèm thị phạm trên đàn; (Hướng 3) Thu âm/xuất 1 bản chuyển soạn 16 ô nhịp sạch dải tần trầm với *open voicings* và *groove* chắc nhịp.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 3, 5, 10 là điều kiện bắt buộc của `M23`):\n1. Tránh xếp các quãng hẹp (quãng 2, quãng 3) dưới khoảng `C3–E3` vì tần số sóng âm chồng lấn dày đặc gây ù đục, mất độ rõ cao độ; ở quãng trầm chỉ nên dùng quãng 5, quãng 8, hoặc quãng 10.\n2. Tránh đánh dày đặc liên tục chiếm hết dải tần trung của ca sĩ và tránh đánh trùng vào phách bass/trống gây xung đột nhịp *pocket*.\n3. Kiểm tra: (1) Cổ tay có bị khóa cứng hoặc gập lệch không; (2) Học viên có đang áp dụng **Xoay cẳng tay** thay vì cố banh giãn ngón không; (3) Học viên có tuân thủ **nghỉ 2 phút mỗi 10 phút tập** hay không.\n4. Vì đánh từ đầu đến cuối chỉ làm thuộc đoạn đầu dễ nhất trong khi đoạn cuối khó nhất luôn bị yếu và vấp; *Reverse Chunking* giải quyết ngay điểm khó nhất khi đầu óc còn tỉnh táo nhất và nối xuôi vào phần đã chắc.\n5. Tạo sự **tương phản đa dạng** (không xếp 3 bài cùng giọng trầm buồn chậm rãi cạnh nhau), sắp xếp đường cong năng lượng tăng dần tới cao trào giữa/cuối mỗi hiệp và chọn các giọng chuyển tiếp hài hòa tai người nghe.\n6. Giải thích bằng hình ảnh đời thường: *\"Hãy tưởng tượng cánh tay như túi gạo nặng mềm treo từ vai, đầu ngón tay cong vững như chân bàn; thả cho túi gạo rơi tự nhiên xuống phím chứ không gồng ngón đập xuống.\"*.\n7. Mở rộng *Open voicings* tay trái lên quãng 10, thêm màu bậc 9 (*add9 / maj9*), dùng đảo hợp âm/bass đi liền bậc (`G/B` hoặc *Tritone sub* trước hợp âm đích) và thay đổi mật độ tiết tấu dày hơn ở điệp khúc.\n8. Chia sẻ một hình ảnh/câu chuyện ngắn về bối cảnh cảm xúc hoặc một mô-típ âm thanh dễ nhận ra ('hãy lắng nghe tiếng chuông ngân ở tay trái...') giúp tai khán giả biết cách thưởng thức ngay lập tức.\n9. Giữ vững phong độ ổn định (`>= 95%` chính xác ngay từ lượt thu/diễn đầu tiên), đúng giờ, làm chủ tốc độ và chuẩn bị sẵn phương án xử lý mọi sự cố kỹ thuật/tâm lý.\n10. Đạt câu 10 khi sản phẩm thực hành của hướng bạn chọn đạt chuẩn chuyên nghiệp tự kiểm định được bằng tai nghe khách quan."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Hướng 1 & Hướng 2: Dự án Biểu diễn Hòa nhạc & Sư phạm Chẩn đoán Cơ học (Concert & Pedagogy Tracks)",
+      "total_measures": 32,
+      "time_signature": "Hệ thống Thực hành Nghề nghiệp (Phân tích Chương trình 60 Phút & Ca Dạy Thị phạm)",
+      "key_or_position": "Chuyển hóa toàn diện kiến thức Stage 0–4 thành năng lực trình diễn chuyên nghiệp và truyền đạt sư phạm chuẩn xác",
+      "hs_before_ht_protocol": "Chia dự án thành từng module công việc rõ ràng (Reverse Planning từ ngày nghiệm thu lùi về tuần đầu): chuẩn bị giáo án/chương trình -> chạy thử kiểm chứng thực tế -> thu âm/ghi hình rà soát -> tinh chỉnh hoàn thiện.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Dự án Hướng 2: 3 Ca Dạy Thị phạm & Sửa lỗi Cơ học (Diagnostic Teaching)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Thực hành dạy thử (hoặc quay video giảng dạy 20 phút/chủ đề) giải quyết 3 bài toán kinh điển cho học viên: (1) Sửa tật vặn cổ tay khi luồn ngón cái M04; (2) Dạy đạp pedal trễ M06; (3) Hướng dẫn đa tiết tấu 3:2 M13 bằng 3 bước sư phạm dễ hiểu.",
+          "common_traps_and_fixes": "Bẫy 1 (Giảng dạy quá hàn lâm dùng thuật ngữ khó hiểu khiến học viên mới bị choáng ngợp và gồng tay theo): Cách sửa: Áp dụng công thức 3 bước của giáo trình (Giải thích đời thường -> Tại sao cần -> Thực hành 5 phút trên đàn) và tập trung sửa đúng 1 lỗi lớn nhất mỗi lúc."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Dự án Hướng 1: Thiết kế Chương trình Độc tấu 60 Phút & Hồ sơ Nghệ sĩ (Recital Programming)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Sắp xếp danh mục tác phẩm dài 60 phút có đường dây tương phản giọng, thời kỳ và phân bổ thể lực hợp lý (mở đầu Baroque -> Sonata Cổ điển/Beethoven -> Giải lao 10 phút -> Ấn tượng Debussy -> Liszt/Rachmaninoff kết thúc rực rỡ) kèm Program Notes. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Xếp tất cả các tác phẩm nặng kỹ thuật nhất liên tiếp nhau ở nửa cuối làm nghệ sĩ kiệt sức trước bài kết): Cách sửa: Xen kẽ các tác phẩm lắng dịu (như Debussy hoặc chương chậm) ngay sau/trước các bài đốt sức lực (Liszt/Rachmaninoff) để tay và tai khán giả được thở."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Xếp chương trình biểu diễn quá nặng dồn sức ở cuối gây kiệt lực: khắc phục bằng phân bổ xen kẽ tác phẩm nặng và tác phẩm trữ tình.",
+        "Giảng dạy sư phạm dùng từ ngữ phức tạp hoặc bỏ qua kiểm tra an toàn cổ tay học viên: khắc phục bằng Checklist 30 giây và công thức 3 bước.",
+        "Thiếu bài kiểm tra chẩn đoán đầu vào chuẩn cho học viên mới: khắc phục bằng áp dụng Diagnostic Placement Test 5 bước."
+      ]
+    },
+    {
+      "piece_name": "Hướng 3: Dự án Sản xuất & Chuyển soạn Âm nhạc Thương mại Phòng thu (Commercial Production & Studio Arrangement)",
+      "total_measures": 32,
+      "time_signature": "Quy trình Sản xuất 1 Bản thu / Bản phối Thương mại Chuẩn Phát hành",
+      "key_or_position": "Thực hiện trong môi trường phòng thu / DAW (Digital Audio Workstation) kết hợp đàn piano thực hoặc VST cao cấp",
+      "hs_before_ht_protocol": "Hoàn thiện phần chuyển soạn và hòa âm sạch sẽ trên piano trước khi bấm nút thu âm; thu riêng từng phần (Structure -> Piano Foundation -> Overdubs/Layers -> Mix Balance Check) để đạt độ chính xác phòng thu.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Giai đoạn 2: Thu âm Sạch (Clean Tracking) & Kiểm tra Cân bằng Phối khí",
+          "practice_order": 1,
+          "bpm_start": 70,
+          "bpm_target": 110,
+          "hs_before_ht": "Thu hoàn chỉnh phần Piano trong bản phối thương mại: kiểm soát độ động MIDI/Audio (Velocity consistency), không để tiếng pedal cơ khí hay móng tay lọt vào micro, và cắt gọn dải trầm dưới 100Hz (khi có nhạc cụ bass) để bản mix trong trẻo.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh Piano quá dày đặc nốt và giữ pedal quá dài trong một bản phối Pop/Cinematic có nhiều nhạc cụ khác làm cả bản thu bị ù nghẹt): Cách sửa: Áp dụng quy tắc 'Ít hơn là Nhiều hơn' (Less is more) — rút gọn voicing tay trái lên dải trung và sử dụng Half-pedaling gọn gàng."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Giai đoạn 1: Phối khí Đa lớp & Dẫn dắt Hòa âm Thương mại (Arrangement & Reharmonization)",
+          "practice_order": 2,
+          "bpm_start": 70,
+          "bpm_target": 110,
+          "hs_before_ht": "Viết bản chuyển soạn hoàn chỉnh (Intro – Verse – Chorus – Bridge – Outro) với các kỹ thuật hòa âm màu sắc (add9, sus4, maj7, slash chords, modulation lên nửa cung/1 cung ở điệp khúc cuối). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bản phối nghe đều đều từ đầu đến cuối thiếu điểm bùng nổ thương mại): Cách sửa: Thiết kế biểu đồ mật độ nhạc cụ và chuyển giọng cao trào (key change modulation) hợp lý ở Chorus cuối cùng."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đánh Piano quá dày đặc trong bản phối nhiều nhạc cụ gây đụng tần số: khắc phục bằng tối giản voicing và giữ dải trầm thoáng.",
+        "Lộ tạp âm cơ học (tiếng đạp pedal, gõ móng tay) khi thu micro cận cảnh: khắc phục bằng cắt móng tay sát và kiểm soát chân pedal êm.",
+        "Bản phối thiếu cao trào cấu trúc: khắc phục bằng phân tầng mật độ và kỹ thuật hòa âm nâng tone."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tài liệu đọc thực chiến chuyên ngành (Lead sheet thương mại, Tổng phổ phòng thu, hoặc Chẩn đoán nhanh bài học viên)",
+    "level_note": "Đọc nhanh và xử lý tức thời các văn bản âm nhạc thực tế theo đúng hướng nghề nghiệp đã chọn.",
+    "daily_protocol": "Mỗi ngày dành 10 phút đọc mới 1 tài liệu thực tế (1 bản Lead sheet chưa biết để đệm thu ngay, hoặc 1 bài thi Grade 1–8 để chấm lỗi nhanh dưới góc độ giảng viên). Giữ tốc độ chuẩn không dừng.",
+    "target_metrics": {
+      "bpm": "72-88 BPM",
+      "max_errors": "<= 1 lỗi nhỏ; 0 lần dừng nhịp",
+      "reading_speed_limit": "Phản xạ thị phạm hoặc thu âm ngay lần đầu (First-take readiness)"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Thực hiện Checklist tư thế 30 giây. Khởi động cơ học đa năng dành cho người làm nghề chuyên nghiệp (5 phút Trọng lượng Cánh tay & Xoay Cẳng tay giữ sức khỏe xương khớp dài hạn + 5 phút chạy ngẫu nhiên các mẫu gam/hợp âm rải/voicing theo yêu cầu) ở 72-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu phục vụ chuyên môn: đọc nhanh bản nhạc hoặc Lead sheet ở 3 cấp độ khác nhau (một bài sơ cấp để thị phạm sư phạm, một bài đệm hát/phối khí thương mại, và một trích đoạn hòa nhạc)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành chuyên sâu Hướng 1 — BIỂU DIỄN HÒA NHẠC (Concert Performance): áp dụng Reverse Chunking để bảo trì song song 2 chương trình biểu diễn khác nhau (ví dụ Chương trình A từ M17/M18 và Chương trình B từ M20/M21), rèn kỹ năng 'lấy phong độ sau 1 ngày di chuyển lưu diễn' bằng cách chỉ tập HS rồi HT các Điểm neo cốt lõi của từng chương trình trong đúng 25 phút."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện tai nghề nghiệp Hướng 1: thiết kế thứ tự tiết mục hợp lý về giọng điệu và cảm xúc (Program Ordering — chuyển tông tự nhiên giữa các bài tránh đụng độ giọng gây chói tai khán giả) và nghe kiểm tra cân bằng âm lượng trong không gian biểu diễn."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho các tác phẩm M22 trong Repertoire Vault để giữ độ tươi mới cho kho bài chuyên nghiệp."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-96",
+            "task": "Thực hành Hướng 2 — SƯ PHẠM PIANO BÀI BẢN (Systematic Piano Pedagogy): luyện kỹ năng 'Thị phạm Chậm Siêu chuẩn' (Demo Slow-Motion) và 'Thị phạm Sai để Sửa' (cố tình mô phỏng lỗi nhún vai, khóa cổ tay hay đánh không Reverse Chunking để học viên nhìn thấy rõ sự khác biệt âm thanh trước/sau khi thả Trọng lượng Cánh tay) ở 60-96 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc chẩn đoán giáo trình các cấp độ (từ Faber/Alfred/Beyer/Bartók đến Burgmüller/Bach/Clementi) để chuẩn bị giáo án phân tích lỗi sai thường gặp của học viên ở từng giai đoạn."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mô phỏng một buổi dạy thực tế 25 phút trên 2 tác phẩm kinh điển học viên hay vấp (như Bach Minuet in G Major BWV Anh. 114 và Burgmüller Arabesque Op. 100 No. 2 hoặc Clementi Op. 36): thực hành chia cụm Reverse Chunking tại chỗ cho học viên, chỉ rõ cách tập HS trước HT bằng ngôn ngữ bình dân dễ hiểu và sửa tư thế tay ngay trên đàn."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện tai Sư phạm Chẩn đoán (Diagnostic Ear Training): bật một đoạn ghi âm có lỗi cố ý (như pedal bị nhòe, tay trái quá to, hoặc gõ ngón cứng chát tiếng) và tập chỉ ra chính xác nguyên nhân cơ học trong vòng 15 giây kèm giải pháp khắc phục."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập lại checklist bảo trì kho bài Biểu diễn từ Ngày 1 (kiểm tra 4 Điểm neo lớn của Chương trình A)."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-120",
+            "task": "Thực hành Hướng 3 — SẢN XUẤT & CHUYỂN SOẠN THƯƠNG MẠI (Commercial Music Production / Arrangement): luyện đánh chính xác tuyệt đối với lưới nhịp Click-track (Micro-timing Lock — độ lệch <= 10 mili-giây khi thu MIDI/Audio trong DAW) kết hợp các mẫu comping Pop/Jazz/Cinematic và Xoay Cẳng tay ở 76-120 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc nhanh bản Lead sheet / Chord chart thương mại của một dự án đặt hàng giả lập (bao gồm yêu cầu cấu trúc Intro - Verse - Pre-chorus - Chorus - Bridge - Outro và đổi giọng lên nửa/một cung cuối bài)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành quy trình Chuyển soạn & Thu âm một ca khúc thương mại hoặc nhạc nền (Soundtrack) dài 2-3 phút từ Lead sheet: áp dụng Reverse Chunking tập phần điệp khúc cao trào và phần chuyển tông trước (HS các lớp bè đệm String/Pad/Bass giả lập trên phím -> HT thu âm sạch sẽ trên 1-2 track) đạt độ mượt hoàn hảo theo click-track."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện tai Sản xuất Âm nhạc (Studio Critical Listening): nghe lại bản thu MIDI/Audio vừa thực hiện để tinh chỉnh vận tốc phím (velocity curves), tránh hiện tượng các nốt đệm ở quãng trầm trùng tần số làm đục giọng hát hoặc tiếng bass điện tử."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho bộ giáo án thị phạm sư phạm từ Ngày 2."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Tập chuyển đổi đa năng (tùy chọn trọng tâm theo hướng nghề nghiệp chính của học viên: Biểu diễn, Sư phạm hay Sản xuất, đồng thời giữ vững 2 hướng còn lại) với các bài tập Xoay Cẳng tay và Trọng lượng Cánh tay ở 72-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh một bản nhạc đệm ca sĩ/nhạc cụ hoặc một bản nhạc thính phòng mới ở 72 BPM (kỹ năng kiếm sống thực tế hàng đầu của nghệ sĩ piano chuyên nghiệp)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành bài tập 'Nhận đề bài Chuyên môn Thực tế trong 25 phút': chia thời gian theo Reverse Chunking (HS rồi HT) để xử lý trọn vẹn 1 sản phẩm thuộc hướng nghề nghiệp đã chọn — (1) Chuẩn bị chương trình mini-recital 15 phút, (2) Hoàn thiện video hướng dẫn kỹ thuật 5 phút cho học viên, hoặc (3) Hoàn thiện bản phối piano cover/commercial demo."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích và phản biện chuyên môn bản thu của chính mình từ 3 góc nhìn: Khán giả nghe nhạc (cảm xúc), Học viên (sự rõ ràng), và Kỹ sư phòng thu (độ sạch âm thanh & nhịp độ)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập dự án chuyển soạn thương mại từ Ngày 3 và kiểm tra tiến độ kho Repertoire Vault."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-116",
+            "task": "Khởi động kỹ thuật bảo trì độ bền xương khớp dành cho người chơi piano 4-6 tiếng/ngày (giãn nhẹ cổ tay, Xoay Cẳng tay không tải, rồi vào các mẫu gam/hợp âm rải chuyên sâu) ở 76-116 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản thảo kịch bản Đồ án Tốt nghiệp M24 (chương trình Độc tấu công khai 60 phút HOẶC danh sách track & bản phối cho Album/Dự án âm nhạc chuyên nghiệp)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Lập kế hoạch và tập thử các mảnh ghép đầu tiên cho Đồ án Tốt nghiệp M24 theo hướng nghề nghiệp đã chọn (ứng dụng triệt để Reverse Chunking, HS trước HT cho mọi đoạn khó mới phát sinh và kiểm tra khả năng đáp ứng tiêu chuẩn chuyên nghiệp)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thiết kế bộ tiêu chí nghiệm thu thực tế cho hướng nghề nghiệp đã chọn (ví dụ Rubric chấm trình diễn sân khấu cho Hướng 1, Rubric đánh giá tiến bộ học viên cho Hướng 2, hoặc Checklist chất lượng mastering/phối khí cho Hướng 3)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho các tác phẩm chuẩn bị đưa vào danh mục Đồ án M24."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Tập tổng hợp kỹ năng thị phạm cơ học + thu âm đúng click-track + duy trì sức bền ngón ở 72-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu trực tiếp 16 ô nhịp ở 2 phong cách tương phản (1 đoạn Cổ điển và 1 đoạn Pop/Jazz Lead sheet) ở 76 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tổng duyệt thử sản phẩm chuyên môn đại diện của M23 (một tiểu phẩm biểu diễn chuẩn + một đoạn giảng dạy/phối khí hoàn chỉnh) dùng Reverse Chunking sửa mọi điểm chưa mượt bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự thẩm định sản phẩm chuyên môn vừa tạo theo tiêu chuẩn nghề nghiệp thực tế (tính thuyết phục sân khấu / tính sư phạm dễ hiểu / chất lượng thương mại)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 14 cho các tác phẩm M21-M22 trong Repertoire Vault."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Khởi động nhẹ nhàng duy trì độ nhạy cảm xúc và kiểm tra Checklist tư thế chống chấn thương nghề nghiệp ở 72-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Kiểm tra năng lực đọc thị tấu thực chiến 20 phút rút gọn trong 10 phút (đọc và đệm ngay 1 bản mới làm mẫu sư phạm hoặc demo phòng thu)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Nghiệm thu sản phẩm thực hành M23 (trình diễn hoàn thiện hoặc xuất bản demo giảng dạy/chuyển soạn thương mại) đạt chuẩn chuyên nghiệp (<= 2 lỗi nhỏ). Nếu cần chỉnh sửa, áp dụng Reverse Chunking HS/HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hoàn tất hồ sơ định hướng Đồ án M24 (chốt lựa chọn: Độc tấu 60 phút công khai HOẶC Phát hành Album/Dự án âm nhạc chuyên nghiệp) và tự đánh giá năng lực 3 hướng nghề nghiệp đạt >= 85%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Cập nhật toàn bộ tác phẩm/bản phối của M23 vào Repertoire Vault với chu kỳ Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập theo hướng nghề nghiệp trong ngày (bảo trì đàn hòa nhạc / thị phạm sư phạm chậm / thu click-track chuẩn xác).",
+        "READ": "5 phút: Đọc nhanh tài liệu chuyên môn (tổng phổ biểu diễn, giáo trình học viên, hoặc Lead sheet thương mại).",
+        "REP": "15 phút: Thực hành sản phẩm chuyên môn bằng Reverse Chunking (8 phút HS + 7 phút HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 lập kế hoạch & phân tích cấu trúc; Ngày 2, 4, 6 luyện tai chẩn đoán lỗi hoặc kiểm tra mix studio."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động bảo toàn xương khớp nghề nghiệp.",
+        "READ": "5 phút: Đọc kiểm tra bản kế hoạch Đồ án M24.",
+        "REP": "10 phút: Trình diễn hoặc xuất bản sản phẩm demo đại diện của M23.",
+        "THEORY_EAR": "5 phút: Tự nghiệm thu sản phẩm theo tiêu chuẩn chuyên môn.",
+        "REVIEW": "5 phút: Ôn kho bài M22 trong Repertoire Vault."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Chạy đủ 3 bài tập nghề nghiệp (bảo trì thể lực hòa nhạc 5 phút + thị phạm sư phạm chậm 4 phút + khóa nhịp click-track 4 phút) + 2 phút nghỉ thả lỏng.",
+        "READ": "10 phút: Thị tấu thực chiến tổng phổ biểu diễn, giáo trình các cấp độ và Lead sheet dự án.",
+        "REP": "40 phút: Thực hành chuyên sâu hướng nghề nghiệp chính đã chọn (25 phút Reverse Chunking HS/HT) + 15 phút luyện hướng nghề nghiệp bổ trợ, nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Thực hành Diagnostic Ear Training & Studio Critical Listening trên bản thu thực tế.",
+        "REVIEW": "10 phút: Vận hành Spaced Repetition cho toàn bộ kho tác phẩm nền tảng chuẩn bị bước vào Đồ án Tốt nghiệp M24."
+      }
+    }
+  },
+  "stage_5_execution_notes": {
+    "pro_biomechanics_and_sustainability": [
+      "Ở Giai đoạn 5 (M20-M24), cường độ cơ học của Liszt Transcendental Etudes và Rachmaninoff Etudes-Tableaux/Preludes rất lớn. Tuyệt đối không dùng lực cổ tay khóa cứng để đánh hợp âm dày; phải huy động Trọng lượng Cánh tay kết hợp lực đẩy vững từ cơ lưng trên (latissimus/core) và giải phóng cơ tức thì ngay sau khi phím chạm đáy.",
+      "Với M20, bắt buộc giữ quy tắc nghỉ 2 phút sau mỗi 10 phút tập đoạn kỹ thuật cường độ cao; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì ở cẳng tay.",
+      "Với M21 (Hòa tấu / Chuyển soạn), rèn kỹ năng vừa chơi vừa ngẩng mắt nhìn điểm vào bè của đối tác (hoặc nghe track nền khi thu âm/chuyển soạn) mà không bị khựng tay.",
+      "Với M22 (Heinrich Neuhaus – The Art of Piano Playing), tập trung điều chỉnh tốc độ hạ phím (key-descent speed) và độ sâu pedal để tạo ra tiếng đàn 'hát' (singing tone) trên mọi loại đàn lạ.",
+      "Với M23-M24, phân bổ thời gian luyện tập như một nghệ sĩ/chuyên gia thực thụ: cân bằng giữa chuẩn bị chương trình 60 phút (hoặc dự án album) với bảo trì sức khỏe cơ xương khớp dài hạn."
+    ],
+    "spaced_repetition_vault_flow": "Toàn bộ kho tác phẩm trọng điểm từ GATE_0 đến GATE_4 được quản lý tập trung trong Repertoire Vault với chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30, đồng thời nạp toàn bộ danh mục 60 phút của M20-M24 để duy trì trạng thái sẵn sàng biểu diễn bất kỳ lúc nào."
+  },
+  "glossary_first_use_vietnamese": {
+    "Concert Virtuosity (Kỹ thuật Hòa nhạc Đỉnh cao)": "Năng lực xử lý các bài toán cơ học khắc nghiệt nhất của Liszt và Rachmaninoff (hợp âm dày nhiều tầng, quãng nhảy cực rộng, chuỗi liên ba/liên sáu tốc độ cao) gắn liền với biểu đạt cảm xúc mãnh liệt mà vẫn an toàn tuyệt đối cho gân khớp.",
+    "Orchestral Reduction (Tổng phổ rút gọn Dàn nhạc)": "Bản chuyển soạn phần đệm của cả dàn nhạc giao hưởng lên 2 khuông đàn piano để nghệ sĩ đọc hiểu đường dây nhạc cụ và tập hòa tấu Concerto.",
+    "Ensemble Cueing (Bắt tín hiệu Hòa tấu)": "Kỹ năng giao tiếp bằng hơi thở, chuyển động vai/đầu nhẹ và lắng nghe chéo để khớp nhịp chính xác với dàn nhạc dây, nhạc cụ độc tấu khác hoặc nhạc trưởng.",
+    "Acoustic Calibration (Hiệu chỉnh Âm học Tại chỗ)": "Quy trình thử đàn 10–15 phút trên một cây đàn cơ/hòa nhạc hoàn toàn lạ để đánh giá độ nặng búa (action weight), độ nảy phím, độ sâu của pedal và độ vang dội âm học (reverberation) của khán phòng.",
+    "Overtones / Acoustic Resonance (Hòa âm bội / Cộng hưởng Âm học)": "Những tầng âm sắc tinh tế ngân vang tự nhiên của dây đàn theo nguyên lý Heinrich Neuhaus – The Art of Piano Playing giúp tiếng đàn có chiều sâu và độ ngân như giọng hát.",
+    "Interpretive Signature (Bản sắc Nghệ thuật Cá nhân)": "Cách xử lý nhịp thở, phân tầng âm thanh và màu sắc riêng biệt nhưng vẫn tôn trọng tuyệt đối văn bản của tác giả.",
+    "Diagnostic Pedagogy (Sư phạm Chẩn đoán Cơ học)": "Kỹ năng quan sát nhanh tư thế vai, cổ tay, góc khuỷu tay và lắng nghe âm sắc của học viên để chỉ ra gốc rễ lỗi kỹ thuật thay vì sửa lỗi ngọn.",
+    "Capstone Project (Đồ án Tốt nghiệp Chuyên nghiệp)": "Dự án nghệ thuật quy mô lớn cuối khóa (một buổi độc tấu công khai 60 phút hoặc một album/dự án âm nhạc phát hành đạt chuẩn thương mại) do hội đồng nghệ sĩ hoặc thị trường nghiệm thu."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Hoàn thành Dự án Chuyên môn Theo Hướng Chọn",
+      "threshold": "Nộp trọn vẹn sản phẩm nghề nghiệp (Hồ sơ & Demo Recital 60p cho Hướng 1; 3 Video dạy thị phạm + giáo án chẩn đoán cho Hướng 2; hoặc 1 Bản thu/Phối khí thương mại hoàn chỉnh đạt chuẩn phát hành cho Hướng 3)."
+    },
+    {
+      "metric": "Năng lực Chẩn đoán & Thẩm định Chuyên nghiệp",
+      "threshold": "Chứng minh khả năng phát hiện và khắc phục triệt để lỗi cơ học, lỗi pedal, hoặc lỗi cân bằng âm thanh ở cấp độ chuyên gia."
+    },
+    {
+      "metric": "Đề cương Capstone M24 Được Phê duyệt",
+      "threshold": "Xây dựng hoàn chỉnh kịch bản và danh mục cho Đồ án Tốt nghiệp M24."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 6 (Liszt/Rachmaninoff an toàn cơ học M20; Concerto/Chamber & chuyển soạn đa phong cách M21; triết lý âm thanh Neuhaus & hiệu chuẩn đại dương cầm M22; 3 nhánh nghề nghiệp M23; Capstone 60 phút / Album M24)."
+  }
+}

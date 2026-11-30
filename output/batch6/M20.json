@@ -1,0 +1,536 @@
+{
+  "module_id": "M20",
+  "stage_id": "STAGE_5",
+  "title": "Đỉnh cao Kỹ thuật & Sức bền Hòa nhạc",
+  "abrsm_equivalent": "Concert / Pro Level",
+  "estimated_weeks": 24,
+  "canonical_sources": [
+    {
+      "book_title": "Franz Liszt – Transcendental Etudes / Three Concert Etudes",
+      "section": "Chọn lọc Concert Etudes (như Un sospiro, La leggierezza) và Transcendental Etudes"
+    },
+    {
+      "book_title": "Sergei Rachmaninoff – Etudes-Tableaux Op. 33/39 hoặc Preludes Op. 23/32",
+      "section": "Chọn lọc (trọng tâm Prelude Op. 23 No. 5 in G Minor, Prelude Op. 32 No. 12 in G# Minor & Etudes-Tableaux)"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 15,
+    "read": 5,
+    "theory": 10,
+    "ear": 10,
+    "rep": 60
+  },
+  "learning_outcomes": {
+    "tech": "Giải quyết các bài toán kỹ thuật khắc nghiệt nhất của nghệ thuật piano hòa nhạc (chuyển tay đan chéo tốc độ cao trong Liszt Un sospiro, chuỗi chạy bay bổng siêu nhẹ La leggierezza, hợp âm hành khúc dày đặc và bước nhảy rộng trong Rachmaninoff Prelude Op. 23 No. 5 / Etudes-Tableaux) bằng Trọng lượng cánh tay (Arm Weight) toàn thân, Xoay cẳng tay (Forearm Rotation) và quản lý điểm xả cơ vi mô tuyệt đối an toàn.",
+    "read": "Đọc nhanh các tổng phổ 3 khuông nhạc (3-staff notation trong Liszt Concert Etudes), các tầng hòa âm dày đặc nhiều dấu hóa kép (double sharps/double flats) và thay đổi nhịp linh hoạt của Rachmaninoff.",
+    "theory": "Phân tích hòa âm Lãng mạn muộn (hòa âm sắc màu nửa cung, chuyển giọng đẳng âm xa, hợp âm cộng hưởng chồng tầng) gắn trực tiếp với ý đồ biểu cảm kịch tính của Liszt và Rachmaninoff.",
+    "ear": "Kiểm soát hoàn toàn bè hát nội tâm (inner-voice cantabile — như giọng hát ẩn sâu giữa hợp âm dày của Rachmaninoff hay giai điệu chuyển tay liên tục qua lại giữa trái-phải như một nghệ sĩ độc nhất trong Liszt Un sospiro).",
+    "rep": "Trình diễn hoàn chỉnh từ trí nhớ tối thiểu 2 kiệt tác hòa nhạc đỉnh cao (1 tác phẩm Liszt Concert/Transcendental Etude + 1 tác phẩm Rachmaninoff Prelude Op. 23/32 hoặc Etude-Tableau Op. 33/39) đạt chuẩn sân khấu chuyên nghiệp."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–6",
+      "theme": "Kiến trúc Hòa âm & Cơ học Đan tay Bay bổng: Liszt Concert Etude ('Un sospiro' / 'La leggierezza')",
+      "focus_by_pillar": {
+        "TECH": "Tập kỹ thuật đan chéo tay mượt mà (hand-crossing arpeggios) trong Liszt 'Un sospiro' (86 ô, Db Major): dùng cổ tay và cánh tay bay vòng cung rộng nhẹ như hơi thở (Arm Weight cực êm) trong khi nền arpeggio chia đều hai tay chạy lướt mịn không bị gồ ghề phách; hoặc kỹ thuật bay nhẹ 'leggierezza' bằng Forearm Rotation siêu linh hoạt.",
+        "READ": "Đọc thông thạo bản in 3 khuông nhạc của Liszt 'Un sospiro' (tách rõ đường giai điệu nằm giữa hai làn sóng arpeggio).",
+        "THEORY": "Phân tích kiến trúc biến thể chủ đề và chuỗi chuyển giọng màu sắc của Liszt (Db Major -> B Minor/D Major -> Db Major).",
+        "EAR": "Nghe lại bản thu Un sospiro để đảm bảo đường giai điệu chuyển giao giữa tay trái và tay phải nối liền thành một giọng hát liên tục không lộ vết nối.",
+        "REP": "Mổ xẻ Liszt 'Un sospiro' (hoặc 'La leggierezza') theo Reverse Chunking (Cadenza & Kết 65–86 -> Cao trào 45–64 -> Mở đầu 1–44) từ chậm 60% lên tốc độ biểu diễn."
+      },
+      "week_milestone": "Hoàn thành Liszt Concert Etude ('Un sospiro' hoặc 'La leggierezza') với chất âm bay bổng và không lộ dấu vết chuyển tay."
+    },
+    {
+      "week_range": "Tuần 7–12",
+      "theme": "Uy lực Giao hưởng & Bè Hát Nội tâm: Rachmaninoff Prelude Op. 23 No. 5 (G Minor)",
+      "focus_by_pillar": {
+        "TECH": "Giải quyết đoạn Alla marcia (ô 1–34 và 51–64) của Rachmaninoff Op. 23 No. 5: dùng Arm Weight toàn thân kết hợp cổ tay bật đàn hồi (wrist bounce) cho các hợp âm nhảy rộng (tuyệt đối không khóa cứng cổ tay hay đập cẳng tay gây chấn thương); ở đoạn giữa Poco meno mosso (Eb Major, ô 35–50), tách mượt bè hát nội tâm (inner-voice cantabile) trên nền sóng hợp âm rải tay trái rộng.",
+        "READ": "Đọc mượt các bước chuyển nhịp bất thường (4/4 sang 2/4 ở các ô nối) và mật độ hợp âm dày đặc trong Rachmaninoff Op. 23 No. 5 (64 ô nhịp).",
+        "THEORY": "Phân tích tương phản cấu trúc A (G Minor hành khúc kịch tính) – B (Eb Major trữ tình nhiều bè) – A' (G Minor hồi quy tắt lịm về pianissimo).",
+        "EAR": "Nghe cân bằng 3 tầng âm thanh ở đoạn giữa Poco meno mosso: bè trầm cộng hưởng 60%, bè hát nội tâm 100%, nền rải đệm 35%.",
+        "REP": "Mổ xẻ toàn bộ Rachmaninoff Prelude Op. 23 No. 5 theo Reverse Chunking (ô 51–64 -> ô 35–50 -> ô 1–34) bằng HS trước HT."
+      },
+      "week_milestone": "Chơi hoàn chỉnh Rachmaninoff Op. 23 No. 5 không kiệt sức tay ở đoạn hành khúc và tách rõ bè nội tâm ở đoạn giữa."
+    },
+    {
+      "week_range": "Tuần 13–18",
+      "theme": "Mở rộng Tác phẩm Hòa nhạc: Rachmaninoff Op. 32 No. 12 / Etudes-Tableaux & Liszt Transcendental",
+      "focus_by_pillar": {
+        "TECH": "Tập tác phẩm thứ 2 của Rachmaninoff (như Prelude Op. 32 No. 12 in G# Minor — 48 ô, nhịp 3/8 với sóng 16th-note tay phải mượt mà như tuyết rơi trên nền giai điệu tay trái vang trầm; hoặc một bài Etude-Tableau Op. 33/39) và chuẩn hóa kỹ thuật chịu tải cho chương trình dài.",
+        "READ": "Đọc nhanh hóa biểu 5 dấu thăng (G# Minor) và các dấu thăng kép (F##, C##) thường gặp trong Rachmaninoff.",
+        "THEORY": "Phân tích nghệ thuật viết đối âm ẩn (hidden counterpoint) và hợp âm chuông nhà thờ Nga đặc trưng của Rachmaninoff.",
+        "EAR": "Thu âm và kiểm soát sắc thái chuyển từ hùng tráng sang thì thầm ppp mà vẫn giữ nguyên độ rung âm học của phím.",
+        "REP": "Hoàn thiện Rachmaninoff Prelude Op. 32 No. 12 (hoặc Etude-Tableau Op. 33/39 chọn lọc) đạt chuẩn biểu diễn."
+      },
+      "week_milestone": "Hoàn thành ít nhất 2 kiệt tác Rachmaninoff và 1–2 kiệt tác Liszt với khả năng làm chủ hoàn toàn cơ học hòa nhạc."
+    },
+    {
+      "week_range": "Tuần 19–24",
+      "theme": "Rèn Sức bền Hòa nhạc & Kiểm chứng An toàn Cấp độ Concert",
+      "focus_by_pillar": {
+        "TECH": "Chạy liên hoàn tổ hợp các Etude/Prelude (Liszt + Rachmaninoff) trong cùng một phiên 20–25 phút để kiểm tra sức bền gân cơ và khả năng xả lực tức thì giữa các câu cao trào.",
+        "READ": "Rà soát bản đồ Điểm neo phục hồi cho toàn bộ tác phẩm M20.",
+        "THEORY": "Hoàn thiện bản thuyết minh cấu trúc hòa âm nâng cao cho toàn bộ tiết mục M20.",
+        "EAR": "Áp dụng Bảng Tự Thẩm định 5 Lớp (M19) nghe kiểm tra lại bản thu Liszt & Rachmaninoff ở chuẩn nghệ sĩ chuyên nghiệp (>= 90/100).",
+        "REP": "Tổng duyệt trình diễn từ trí nhớ bộ tác phẩm M20 không lỗi cấu trúc và 0 đau mỏi cơ."
+      },
+      "week_milestone": "Vượt qua toàn bộ chuẩn kỹ thuật và sức bền hòa nhạc M20 an toàn, sẵn sàng phối hợp hòa tấu ở M21."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) An toàn Giải phẫu cho Hợp âm Rộng Rachmaninoff (Chống Ép Giãn Quá Tầm): Rachmaninoff nổi tiếng có bàn tay khổng lồ (với được quãng 12–13), nên một số hợp âm tay trái/phải trong Op. 23/32 và Etudes-Tableaux trải rộng quãng 9–10. Người chơi có bàn tay trung bình TUYỆT ĐỐI KHÔNG bao giờ được cố gồng căng gân cổ tay để bấm chập cùng lúc các hợp âm vượt quãng 8! Thay vào đó, áp dụng 2 giải pháp chuẩn quốc tế: (a) Rải cực nhanh gọn (Quick rolled/broken chord) từ nốt trầm lên đỉnh bằng một cú xoay cẳng tay (Forearm Rotation) khớp đúng nốt đỉnh rơi vào phách mạnh; hoặc (b) Chia sẻ bớt 1 nốt cho tay kia (hand redistribution) khi có thể. 2) Cơ học Đan tay & Hợp âm Hành khúc (Liszt Un sospiro & Rachmaninoff Op. 23 No. 5): Khi hai tay đan chéo qua lại (Un sospiro), tay đi phía trên vẽ đường vòng cung thấp êm ái, tay ở dưới giữ sát mặt phím nhường không gian. Với các hợp âm hành khúc nhảy nhanh của Rachmaninoff, sử dụng Arm Weight thả rơi kết hợp cổ tay bật đàn hồi nhẹ và lập tức thu hẹp bàn tay thư giãn 10% khi bay giữa không trung.",
+    "safety_warning": "CẢNH BÁO CHỐNG CHẤN THƯƠNG CẤP HÒA NHẠC: Tác phẩm Liszt và Rachmaninoff có mật độ va chạm phím và tốc độ cao gấp nhiều lần các cấp trước. BẮT BUỘC nghỉ tối thiểu 2 phút sau MỖI 10 phút tập trung đoạn kỹ thuật nặng (quãng tám/hợp âm hành khúc/cadenza); tuyệt đối KHÔNG khóa cứng cổ tay và KHÔNG cố giãn tay vượt quá quãng 8. Dừng tập ngay lập tức trong ngày nếu xuất hiện đau nhói, nóng rát hoặc tê bì.",
+    "posture_checklist": [
+      "Tận dụng sức nặng toàn thân trên (lưng, vai, cánh tay) truyền qua Arm Weight vào các hợp âm giao hưởng lớn thay vì dùng cơ cổ tay gõ đập.",
+      "Áp dụng rải nhanh xoay cẳng tay hoặc chia sẻ giữa hai tay cho mọi hợp âm vượt quá tầm tay tự nhiên (> quãng 8).",
+      "Thả mềm cổ tay ngay tích tắc sau mỗi cú nhảy hợp âm mạnh để tránh tích tụ căng thẳng.",
+      "Tuân thủ nghiêm ngặt chu kỳ nghỉ 2 phút sau mỗi 10 phút tập cường độ cao."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập, trước mỗi lần thử một cây đàn hòa nhạc lạ, và trước khi chạy chương trình 60 phút.",
+      "items": [
+        {
+          "body_part": "Vai & Lưng trên (Shoulders & Upper Back)",
+          "check": "Thả rơi vai tự do; lực đánh các hợp âm lớn của Rachmaninoff/Liszt truyền từ lưng trên và thân người qua cánh tay xuống phím, tuyệt đối không gồng cứng cơ cầu vai."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) trong mọi chuỗi rải rộng, hợp âm vỡ và quãng nhảy kép; khuỷu tay dẫn hướng linh hoạt sát mặt phím."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi linh hoạt như bộ giảm xóc tự nhiên, hạ nhẹ để hấp thụ lực khi chạm hợp âm dày và lập tức trở về trạng thái trung tính thư giãn."
+        },
+        {
+          "body_part": "Ngón tay & Vòm bàn tay (Fingers & Arch)",
+          "check": "Khớp gốc bàn tay vững vàng chịu được trọng lượng lớn mà không sụp vòm; thả lỏng nhanh các ngón giữa mỗi bước nhảy rộng để tránh căng cơ liên cốt."
+        },
+        {
+          "body_part": "Quy tắc Bảo toàn Gân khớp Hòa nhạc (Pro Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao Liszt/Rachmaninoff; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Hòa âm Bán cung & Chuyển giọng Đồng âm khác tên Hậu Lãng mạn (*Late-Romantic Chromatic & Enharmonic Harmony* — *Liszt Transcendental Etudes / Three Concert Etudes* & *Rachmaninoff Etudes-Tableaux Op. 33/39 / Preludes Op. 23/32*)**: Ở thời kỳ Hậu Lãng mạn, âm nhạc không còn chuyển giọng theo các bậc gần quen thuộc như `I -> V` mà thường 'dịch chuyển tức thời' sang các giọng rất xa thông qua:\n   - **Chuyển giọng Đồng âm khác tên (*Enharmonic Pivot*):** Một nốt hoặc một hợp âm giữ nguyên vị trí phím đàn nhưng đổi tên gọi ngữ pháp để mở cửa sang một giọng mới hoàn toàn (ví dụ dùng `G#` biến thành `Ab` làm bậc 3 của hợp âm Fa thứ hoặc làm đỉnh hợp âm giảm `dim7`).\n   - **Hòa âm Bậc 6 Hạ (*Chromatic Mediant / bVI*) & Nốt Gốc Kéo Dài (*Pedal Point*):** Như tiếng chuông trầm sâu kéo dài nhiều ô nhịp trong *Rachmaninoff Preludes* trong khi các tầng hợp âm bên trên trượt bán cung đầy bi tráng.\n2) **Giai điệu Ẩn Ở Bè Giữa (*Inner-Voice Cantabile* — 'Tiếng hát giữa bão tố')**: Đặc trưng đỉnh cao của *Rachmaninoff* và *Liszt* là cùng một bàn tay phải vừa tạo sóng hợp âm rải rền vang ở ngón `4-5` hoặc `1-2`, vừa làm nổi bật một đường giai điệu hát sâu thẳm nằm kẹp ở ngón cái hoặc ngón trỏ giữa đàn. Tai người chơi phải tách biệt được **3 tầng âm thanh giao hưởng**: Tầng 1 (*Bass* sâu vững như đàn Contrabass), Tầng 2 (*Giai điệu ẩn* hát ấm áp như Cello/Viola), và Tầng 3 (*Lớp bọt sóng hòa âm* lấp lánh êm dịu không lấn át).\n3) **An toàn Sinh cơ học ở Cường độ Hòa nhạc:** Mọi đoạn nhảy quãng, hợp âm dày và chạy chuỗi tốc độ cao trong *Liszt/Rachmaninoff* đều phải đặt trên nền **Arm Weight** và **Forearm Rotation**, **nghỉ ít nhất 2 phút sau mỗi 10 phút tập cường độ cao**, dừng ngay lập tức nếu thấy đau nhói hoặc tê bì.",
+    "why_it_matters": "Không có nhạc công nào trụ nổi kỹ thuật của *Liszt* và *Rachmaninoff* bằng sức cơ ngón tay thuần túy — cố đánh to bằng lực tay cứng sẽ dẫn đến chấn thương ngay lập tức và tiếng đàn bị vỡ gắt. Khi nghe thấu cấu trúc hòa âm bán cung/đồng âm và tách rõ tầng *Inner-Voice Cantabile*, bạn dùng chính bộ não và đôi tai điều hướng bàn tay đến đúng trọng tâm cộng hưởng của cây đàn, vừa giữ sức bền hòa nhạc vừa tạo tiếng đàn sâu thẳm đẳng cấp nghệ sĩ.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Tách 3 tầng giao hưởng *Rachmaninoff* + Rút gọn Cadenza *Liszt* — nghỉ 2 phút nếu thấy mỏi):\n- Phút 1 (Neo Bass sâu + Hát Bè Giữa bằng Ngón cái): Chọn 4 ô nhịp của *Rachmaninoff Prelude* hoặc *Etude-Tableau* có giai điệu ở bè giữa (ví dụ ngón 1 tay phải hoặc ngón 1 tay trái). Chơi thật chậm **chỉ 2 yếu tố**: Nốt trầm Bass (`p–mf` ngân bằng pedal) + Nốt giai điệu bè giữa hát rõ `f` mượt mà, bỏ toàn bộ các nốt rải phụ.\n- Phút 2 (Ghép thêm Lớp Sóng Đệm `pp` không lấn át): Giữ nguyên độ nổi của Giai điệu bè giữa như Phút 1, thêm các nốt rải/hợp âm xung quanh bằng thao tác chạm phím nông cực nhẹ (`pp`) nhờ xoay cẳng tay mượt mà.\n- Phút 3 (Rút gọn Hòa âm các đoạn *Liszt Cadenza*): Bỏ qua chuỗi chạy 16–32 nốt, chỉ bấm các **hợp âm cột mốc** mà chuỗi cadenza đó nối tới (ví dụ chuỗi chuyển `dim7` -> hợp âm trưởng xa), nghe tai nhận ra hướng chuyển giọng trước khi thả tay chạy lướt.\n- Phút 4 (Xả lực tức thì giữa hai hợp âm `ff` *Rachmaninoff*): Bấm một hợp âm dày `ff` bằng toàn bộ trọng lượng cánh tay buông xuống đầu ngón vững, ngay lập tức sau khi âm vang lên thì **rũ mềm cổ tay** trên phím ở trạng thái giữ nhẹ, tuyệt đối không tiếp tục ấn đè xuống đáy gỗ.\n- Phút 5 (Chuyển giọng *Chromatic Mediant* `I -> bVI -> I`): Chơi chuỗi `C Major -> Ab Major -> E Major -> C Major` bằng khối hợp âm đầy, nghe sự biến đổi ánh sáng kỳ ảo khi giữ lại một nốt chung (`C` giữ chung từ `C` sang `Ab`; `G#/Ab` giữ chung sang `E`; `E` giữ chung về `C`).",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Sức bền Nhịp điệu & Đa tiết tấu Hậu Lãng mạn): Giữ mạch ngầm qua Cadenza và Cross-Accents",
+        "instructions": "Thực hiện bài luyện kiểm soát mạch nhịp trong bối cảnh mật độ nốt dày đặc của *Liszt* và *Rachmaninoff*:\n- **Phần A (Nhấn trọng âm chéo — *Cross-Accents* trên mẫu rải đều 16ths):** Đặt tay vào một mẫu chạy rải 4 nốt/phách ở 72 BPM. Lần 1 giữ trọng âm tự nhiên theo nhóm 4 (`1-2-3-4 | 1-2-3-4`); Lần 2 giữ tay chạy y hệt nhưng tai và trọng lượng nhấn theo nhóm 3 (`1-2-3 | 1-2-3 | 1-2-3...`) để phát hiện ngay điểm mất kiểm soát nhịp.\n- **Phần B (Kiểm soát nhịp *Rubato* trong *Cadenza* kiểu Liszt):** Khi gặp một chuỗi hoa mỹ nhỏ không có nhịp cố định (*senza tempo / cadenza*), chia chuỗi đó thành 3 chặng (`Khởi đầu chậm -> Tăng tốc dồn vào giữa -> Hạ tốc lắng đáp vào phách 1 mới`), thu âm và nghe xem cú hạ cánh vào phách 1 mới có đúng trọng tâm nhịp hay bị rơi hụt.",
+        "self_check_answer": "Cách tự chấm: Nghe lại bản thu Phần A và Phần B. Đạt chuẩn khi ở Phần A các nốt không mang trọng âm vẫn giữ đều tăm tắp không bị dính dấp; ở Phần B chuỗi *cadenza* nghe tự nhiên như một làn sóng dâng và đáp đúng trọng tâm hòa âm mới. Bắt buộc nghỉ 2 phút sau 10 phút tập liên tục."
+      },
+      {
+        "drill_name": "Bài tập 2 (Tai nghe 3 Tầng Giao hưởng & Chuyển giọng Đồng âm): Bắt Bè Ẩn & Màu âm Chromatic Mediant",
+        "instructions": "Thực hiện 2 bài kiểm tra nghe chuyên sâu:\n- **Nhiệm vụ A (Nghe tách *Inner-Voice Cantabile*):** Mở bản thu âm chuẩn (hoặc bản tự thu) một *Rachmaninoff Prelude/Etude-Tableau* hoặc *Liszt Concert Etude* (*Un Sospiro*, *La Leggierezza*). Nhắm mắt và **hát to đường giai điệu ẩn** đang chuyển động ở quãng giữa (thường do ngón cái chuyền qua lại giữa hai tay), bỏ qua tiếng vang chùm nốt rải phía trên.\n- **Nhiệm vụ B (Phân biệt 4 kiểu chuyển hợp âm Hậu Lãng mạn bằng tai):** Nghe 4 cặp chuyển từ `C Major` (`C-E-G`):\n  1) `C Major -> Ab Major` (bậc `bVI`).\n  2) `C Major -> E Major` (bậc `III` trưởng).\n  3) `C Major -> F# Major` (cực xa — đối cực *Tritone*).\n  4) `C Major -> Bdim7 -> C# minor` (dùng hợp âm `dim7` xoay đồng âm).",
+        "self_check_answer": "Đáp án chuẩn:\n- Nhiệm vụ A: Đạt yêu cầu khi hát chính xác cao độ câu giai điệu ẩn qua 8 ô nhịp liên tiếp mà không bị chùm rải arpeggio phía trên đánh lạc hướng (ví dụ giai điệu chuyền hai ngón cái cực nổi tiếng trong *Liszt Un Sospiro*).\n- Nhiệm vụ B:\n  1) **`I -> bVI`** (*Chromatic Mediant* hạ xuống quãng 3 trưởng — giữ chung nốt `C`, mang cảm giác trầm hùng đột ngột).\n  2) **`I -> III`** (*Chromatic Mediant* đi lên quãng 3 trưởng — giữ chung nốt `E`, mang cảm giác bừng sáng lộng lẫy).\n  3) **`I -> #IV/bV`** (khoảng cách nửa vòng tròn bậc 5 — kịch tính căng thẳng tối đa, giống thế giới *Rachmaninoff/Scriabin*).\n  4) **Chuyển giọng qua `dim7` xoay đồng âm** (lắng nghe cách `B-D-F-Ab` biến thành `G#-B-D-E#` để hút về `C# minor`)."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M20): Hòa âm Liszt/Rachmaninoff, Sonority & An toàn Hòa nhạc",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau:\n1. Khi biểu diễn *Liszt* hoặc *Rachmaninoff* có giai điệu nằm ở ngón cái giữa các lớp rải 2 tay (*Inner-Voice Cantabile*), nguyên tắc cân bằng âm lượng giữa 3 tầng (*Bass*, *Inner Melody*, *Upper Figuration*) là gì?\n2. Tại sao sau khoảnh khắc bấm một hợp âm `ff` đầy đặn kiểu *Rachmaninoff*, người chơi phải lập tức thả lỏng phần dư lực trong cổ tay thay vì giữ ép chặt xuống phím?\n3. Hiện tượng chuyển giọng **Đồng âm khác tên (*Enharmonic Modulation*)** hoạt động như thế nào trên bàn phím piano?\n4. Trong kỹ thuật hòa nhạc của *Liszt* (*Transcendental Etudes* / *Three Concert Etudes*), vai trò của **Xoay Cẳng tay** và **Quỹ đạo vòng cung** khi đánh hợp âm nhảy quãng rộng là gì?\n5. Cho hợp âm `C# minor` (`C#-E-G#`). Nếu *Rachmaninoff* chuyển sang một *Chromatic Mediant* là hợp âm `A Major` (`A-C#-E`) hoặc `E Major`, điểm kết nối nào giúp tai nghe vẫn thấy mượt mà dù hai giọng có vẻ xa nhau?\n6. Nhắc lại nguyên tắc phòng tránh chấn thương bắt buộc khi luyện tập các Etude cường độ cao của `M20`.\n7. Nếu bản thu âm *Rachmaninoff* của bạn nghe bị 'nặng nề ầm ĩ' dù bạn đánh rất đúng nốt, lỗi thường gặp nhất nằm ở tầng âm thanh nào và ở chân nào?\n8. Kể tên 2 bộ tác phẩm chuẩn của *Liszt* và 2 bộ tác phẩm chuẩn của *Rachmaninoff* trong đặc tả `M20`.\n9. Cách luyện tập *Reverse Chunking* cho một đoạn dài 16 ô nhịp *crescendo* dẫn lên cao trào `fff` của *Liszt/Rachmaninoff* nhằm tránh bị kiệt sức trước đỉnh cao trào là gì?\n10. Kiểm chứng thực hành: Chọn 8–12 ô nhịp có mật độ âm thanh dày nhất trong tác phẩm `M20` của bạn, thu âm và tự kiểm tra bằng tai xem: (a) tầng giai điệu ẩn có hát liên tục không bị che lấp, (b) không có tiếng đập vỡ chói gắt ở điểm *ff*.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 2, 6, 10 là điều kiện bắt buộc của `M20`):\n1. **Bass** tạo bệ đỡ sâu ấm (`mp–mf`); **Inner Melody** hát vang nổi bật nhất (`f` ấm dày); **Upper Figuration** chạy nhẹ lấp lánh như sương/lụa (`pp–p`) không bao giờ được lấn át giai điệu ẩn.\n2. Vì dây đàn chỉ nhận năng lượng từ tốc độ búa gõ vào dây ở khoảnh khắc bấm; việc tiếp tục ấn đè xuống đáy gỗ không làm tiếng to hơn mà chỉ tích tụ căng thẳng gây viêm gân và làm mất khả năng di chuyển sang hợp âm kế tiếp.\n3. Giữ nguyên một hoặc nhiều phím đàn vật lý nhưng đổi chức năng ngữ pháp của chúng sang giọng mới (ví dụ `G#` trở thành `Ab`, hoặc một hợp âm `dim7` xoay 1 nốt để giải tỏa sang giọng cách 3–6 dấu hóa).\n4. Giúp phân tán lực sang nhóm cơ lớn của vai/cẳng tay và giảm tối đa độ cao rơi đột ngột của cổ tay, đảm bảo đánh chính xác tốc độ cao mà không gồng cứng.\n5. Nhờ **các nốt chung được giữ lại (*Common tones*)**: `C#-E-G#` sang `A-C#-E` giữ chung tới 2 nốt (`C#, E`)! Nhờ vậy màu sắc đổi rất mạnh nhưng tai vẫn cảm thấy gắn kết mượt mà.\n6. Áp dụng đầy đủ **Arm Weight** + **Forearm Rotation**, **nghỉ ít nhất 2 phút sau mỗi 10 phút tập** và **dừng ngay lập tức** nếu cảm thấy đau nhói/tê bì.\n7. Lỗi nằm ở **tầng hòa âm đệm giữa bị đánh quá to** và **chân pedal không dùng *half-pedaling*** để lọc bớt các tần số trầm-trung tích tụ.\n8. *Franz Liszt*: *Transcendental Etudes*, *Three Concert Etudes*; *Sergei Rachmaninoff*: *Etudes-Tableaux Op. 33/39*, *Preludes Op. 23/32*.\n9. Tập ngược từ điểm đỉnh `fff` lùi dần về điểm khởi đầu `p`, kiểm soát lộ trình nâng trọng lượng theo từng bậc `p -> mp -> mf -> f -> ff -> fff` để tiết kiệm lực cho đến đúng cao trào cuối.\n10. Đạt câu 10 khi nghe lại bản thu tách bạch rõ 3 tầng âm thanh giao hưởng và giữ được độ tròn ấm đầy đặn ở điểm *ff*."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Franz Liszt – Three Concert Etudes S. 144: No. 3 'Un sospiro' (hoặc No. 2 'La leggierezza')",
+      "total_measures": 86,
+      "time_signature": "4/4",
+      "key_or_position": "Rê giáng trưởng (Db Major — 5b) — giai điệu đan chéo hai tay qua lại trên làn sóng arpeggio liên tục",
+      "hs_before_ht_protocol": "Tập riêng phần nền arpeggio 2 tay (chia đều 6 nốt mỗi phách giữa tay trái và tay phải ở mức pp cực êm bằng Taubman Forearm Rotation), rồi tập riêng đường giai điệu hát xuyên suốt (nhấn nhẹ bằng tay trên bay qua tay dưới) trước khi ghép chung ở 56 -> 76 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "65-86 (Cao trào Cadenza & Kết thúc Db Major)",
+          "practice_order": 1,
+          "bpm_start": 52,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập ngược từ đoạn kết 65–86: chú ý đoạn Cadenza hoa mỹ lướt nhanh hai tay đan xen và các hợp âm lắng đọng tan biến vào bầu không khí tĩnh lặng cuối bài.",
+          "common_traps_and_fixes": "Bẫy 1 (Đoạn Cadenza lướt bị cứng tay hoặc đụng hai tay vào nhau khi đan chéo): Cách sửa: Quy định rõ tầng không gian — tay chơi giai điệu luôn đi ở tầng trên cao hơn một chút và lùi sâu nhẹ vào phía nắp đàn, tay chơi nền arpeggio lướt ở tầng thấp hơn sát mép ngoài phím."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "35-64 (Phần Phát triển Kịch tính — Đảo giọng qua B Minor/D Major & Trill đan xen)",
+          "practice_order": 2,
+          "bpm_start": 52,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 35–64: đây là đoạn đẩy kịch tính lên cao trào với các quãng nhảy rộng và hợp âm rải nhanh hai chiều; giữ sạch độ vang bằng Half-pedaling tinh tế. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị đục nhòe toàn bộ đoạn chuyển giọng kịch tính do giữ pedal qua nhiều hòa âm lạ): Cách sửa: Tập thực hiện Half-pedaling hoặc đổi pedal nhanh gọn tại mỗi điểm hòa âm thay đổi trên phách 1 và phách 3."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-34 (Mở đầu Làn sóng Arpeggio & Chủ đề Chính đan tay)",
+          "practice_order": 3,
+          "bpm_start": 52,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 1–34: ô 1–2 tay trái và tay phải tạo làn sóng nền thật mịn pp, từ ô 3 giai điệu bắt đầu cất tiếng hát chuyển đổi luân phiên giữa hai tay. Nối toàn bài C3 -> C2 -> C1 theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Lộ rõ vết nối bị gãy mỗi khi giai điệu chuyền từ tay trái sang tay phải): Cách sửa: Tập riêng chỉ các nốt giai điệu bằng hai tay (bỏ qua toàn bộ sóng arpeggio đệm) để tai nghe được độ liền lạc tuyệt đối về âm sắc và cường độ giữa tay trái và tay phải."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đường giai điệu bị đứt gãy âm sắc mỗi khi chuyền tay giữa trái và phải: khắc phục bằng tập riêng đường giai điệu đan tay (bỏ arpeggio) để đồng nhất âm lượng.",
+        "Hai tay va chạm nhau trên bàn phím khi đan chéo tốc độ cao: khắc phục bằng phân tầng không gian (tay giai điệu đi tầng trên/sâu hơn).",
+        "Nền sóng arpeggio bị ồn và lộ phách nặng nề: khắc phục bằng Taubman Forearm Rotation sát mặt phím ở mức pp."
+      ]
+    },
+    {
+      "piece_name": "Sergei Rachmaninoff – Prelude in G Minor Op. 23 No. 5 (hoặc Prelude Op. 32 No. 12 / Etudes-Tableaux Op. 33/39)",
+      "total_measures": 64,
+      "time_signature": "4/4 (Alla marcia — có xen ô 2/4 chuyển tiếp)",
+      "key_or_position": "Sol thứ (G Minor — 2b) — Phần giữa Poco meno mosso tại Mi giáng trưởng (Eb Major — 3b)",
+      "hs_before_ht_protocol": "Tập ngược từ đoạn kết tắt dần (51–64) -> đoạn giữa trữ tình Poco meno mosso (35–50 — tách 3 tầng bè HS) -> đoạn hành khúc mở đầu (1–34 — tập hợp âm nhảy bằng kỹ thuật bật cổ tay mềm và rải gọn nếu vượt quãng 8) trước khi ghép toàn bài từ 80 BPM lên 104–116 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "51-64 (Tái hiện Hành khúc & Kết thúc Lặng lẽ G Minor)",
+          "practice_order": 1,
+          "bpm_start": 76,
+          "bpm_target": 108,
+          "hs_before_ht": "Tập ngược từ đoạn kết 51–64: kiểm soát cao trào hồi quy rồi thu nhỏ dần sắc thái từ f -> p -> pp -> lặng tắt bất ngờ ở những nốt móc đơn rải G minor cuối cùng.",
+          "common_traps_and_fixes": "Bẫy 1 (Đoạn kết ô 60–64 bị mất nhịp hoặc đánh nặng nề mất chất ma mị): Cách sửa: Giữ cổ tay cực gọn nhẹ khi giảm dần lực xuống pp và giữ đều nhịp nội tâm tới tận nốt bass G cuối cùng."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "35-50 (Poco meno mosso — Giai điệu Nội tâm trên nền Rải rộng Eb Major)",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT đoạn giữa: tay trái chạy sóng rải rộng 6–8 nốt (xoay cẳng tay liên tục, KHÔNG căng giữ phím cũ), tay phải tách rõ Voicing giữa bè hát nội tâm dày ấm và nét láy trang sức phía trên. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bè hát nội tâm bị chìm nghỉm dưới làn sóng rải tay trái hoặc bị tay phải đánh quá dày): Cách sửa: Tập riêng bè hát nội tâm (chỉ 1 dòng đơn) để thuộc hơi thở câu dài như giọng nam trung hát opera, sau đó mới thả nền rải pp xung quanh."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-34 (Alla marcia — Hợp âm Hành khúc & Bước nhảy Quãng rộng)",
+          "practice_order": 3,
+          "bpm_start": 76,
+          "bpm_target": 108,
+          "hs_before_ht": "Tập HS -> HT đoạn hành khúc 1–34: áp dụng Aim-Before-Drop và Wrist Bounce cho chuỗi hợp âm nhảy chéo hai tay; dùng rải cực nhanh xoay cẳng tay nếu hợp âm tay trái vượt quá quãng 8. Ghép toàn bài C3 -> C2 -> C1 theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Gồng cứng hai cẳng tay ở tốc độ hành khúc gây đau cổ tay và đập tiếng đàn bị chói gắt): Cách sửa: Thả Arm Weight theo từng nhịp nhảy có kiểm soát, nhún xả cổ tay sau mỗi cú nhấn và tuân thủ nghỉ 2 phút mỗi 10 phút."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Gồng cứng cổ tay ở đoạn hợp âm hành khúc lặp lại (ô 1–34): khắc phục bằng Wrist Bounce đàn hồi và thả Arm Weight.",
+        "Cố giãn quá tầm tay ở các hợp âm rộng Rachmaninoff: khắc phục bằng kỹ thuật rải cực nhanh (quick roll) bằng Forearm Rotation hoặc chia sẻ tay.",
+        "Bè hát nội tâm đoạn giữa (ô 35–50) bị sóng arpeggio nhấn chìm: khắc phục bằng tập riêng Voicing bè hát và giữ tay trái ở mức p."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Đọc lướt tổng phổ nâng cao (các đoạn Etude/Prelude thế kỷ 19–20 trình độ Grade 8)",
+    "level_note": "Mức Grade 8 (dễ hơn 1 bậc so với Liszt/Rachmaninoff hòa nhạc) để luyện phản xạ mắt đọc nhanh 3 khuông nhạc và hợp âm nhiều dấu hóa.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 12–16 ô nhịp (nhiều dấu hóa hoặc 3 khuông nhạc): 30 giây rút gọn khung hòa âm và xác định tầng giai điệu chính. Chơi liền mạch ở 64–76 BPM.",
+    "target_metrics": {
+      "bpm": "64-76 BPM",
+      "max_errors": "<= 2 lỗi/16 ô nhịp",
+      "reading_speed_limit": "Đọc chính xác tầng giai điệu ẩn và khung hòa âm"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-88",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện kỹ thuật hợp âm dày nhiều tầng của Rachmaninoff (Preludes Op. 23/32 hoặc Etudes-Tableaux Op. 33/39): tập bấm hợp âm khối bằng Trọng lượng Cánh tay thả từ lưng trên kết hợp nảy cổ tay đàn hồi (không đập cứng từ cổ tay), tách nổi bè giai điệu bên trong lòng bàn tay (inner-voice cantabile) ở 60-88 BPM theo Luật 3x (+5/-5 BPM). CẢNH BÁO AN TOÀN: nghỉ bắt buộc 2 phút sau 10 phút tập, dừng ngay nếu đau nhói hoặc tê bì."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản nhạc 3 khuông (3 staves) hoặc kết cấu đa tầng dày đặc trong Franz Liszt – Three Concert Etudes (như Un Sospiro) hoặc Rachmaninoff Etudes-Tableaux Op. 33/39 ở 56 BPM, tách rõ bằng mắt 3 tuyến: âm trầm nền – sóng rải giữa hai tay – giai điệu hát nổi."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Franz Liszt – Three Concert Etudes / Transcendental Etudes (tác phẩm đã chọn). Áp dụng Reverse Chunking bắt đầu từ đoạn Coda kết bài lùi về cao trào và chủ đề đầu: tập HS từng tay bằng phương pháp gom cụm hợp âm (chord blocking) và Xoay Cẳng tay (Forearm Rotation) để xóa bỏ mọi chỗ căng giãn vượt tầm tay ở 60-84 BPM (3 lần đúng liên tiếp), sau đó ghép HT phần chuyển giao giai điệu giữa hai tay vắt chéo ở 60-80 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích hòa âm cuối thời kỳ Lãng mạn (hợp âm chuyển sắc bán cung dày đặc và chuyển giọng đồng âm bất ngờ trong Liszt/Rachmaninoff). Luyện tai nghe bè giữa (inner voice): tự đánh hợp âm dày 4-5 nốt và hát to nốt nằm ở ngón cái hoặc ngón trỏ để chắc chắn tai kiểm soát được màu ấm bên trong."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 30 cho 1 tác phẩm thi GATE_4 (Chopin Ballade/Scherzo hoặc Beethoven Sonata) trong Repertoire Vault ở tốc độ biểu diễn: <= 1 lỗi nhỏ -> duy trì kho; >= 2 vấp -> đặt lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-92",
+            "task": "Luyện tập chuỗi hợp âm hành khúc nảy bật kết hợp quãng nhảy rộng của Rachmaninoff (ví dụ mẫu Prelude Op. 23 No. 5 hoặc Etude-Tableau): giải phóng vai hoàn toàn, bay sát mặt phím giữa các hợp âm rồi thả Trọng lượng Cánh tay gọn dứt khoát ở 64-92 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh một trang bản nhạc Lãng mạn muộn mức Grade 8 (trích từ một Prelude khác trong Rachmaninoff Op. 32) ở 60 BPM, ưu tiên bắt đúng khung hòa âm trầm và đường giai điệu chính."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Sergei Rachmaninoff – Etudes-Tableaux Op. 33/39 hoặc Preludes Op. 23/32. Áp dụng Reverse Chunking từ phần Coda và đoạn tái hiện cao trào fff về đoạn giữa trữ tình và mở đầu: tập HS tay trái các mẫu rải rộng vượt quãng 8 bằng chuyển động Xoay Cẳng tay và trượt cánh tay ngang (tuyệt đối không giữ tay ở trạng thái kéo căng liên tục) ở 62-88 BPM (3x đúng), rồi ghép HT từ 60 lên 84 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe phân biệt độ dày âm thanh (sonic density) và độ sạch của Half-pedaling trong tác phẩm Rachmaninoff: kiểm tra bằng tai xem tiếng chuông trầm (bell-like bass) có vang rền mà không làm đục các chùm nốt chạy ở quãng trung không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập đoạn Coda và các câu rải vắt tay của Liszt Etude từ Ngày 1 ở 76-82 BPM."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-100",
+            "task": "Luyện tập cadenza tốc độ cao / chuỗi chùm nốt lướt nhẹ kiểu Liszt (như các chuỗi liên sáu/liên tám bay bổng trong Un Sospiro hoặc La Leggierezza): áp dụng chia cụm xung lực (Impulse Grouping) kết hợp Xoay Cẳng tay cực nhẹ trên bề mặt phím ở 68-100 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau 10 phút tập tốc độ."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc các cadenza viết bằng nốt nhỏ không chia vạch nhịp đều (senza misura) trong Liszt Three Concert Etudes / Transcendental Etudes ở 64 BPM, nắm rõ cấu trúc hòa âm dẫn đường bên trong cadenza."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện các đoạn cadenza và chuyển đổi cao trào trong tác phẩm Liszt Etude. Áp dụng Reverse Chunking chia nhỏ cadenza thành từng cụm 4-6 nốt từ nốt đích cuối cùng lùi về điểm xuất phát: tập HS từng tay ở 72-104 BPM (3x đúng) với ngón tay nhẹ như lướt trên mặt nước, sau đó ghép HT khớp nhịp với tay nền ở 72-96 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành bài tập nghe điều khiển tốc độ cadenza của Liszt (từ chậm bí ẩn -> tăng tốc vút lên cao trào -> hãm mềm mại đáp xuống hợp âm chủ) và kiểm chứng sự cân bằng giữa hai tay khi bắt chéo nhau."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho tác phẩm Rachmaninoff (đoạn giữa và Coda) từ Ngày 2."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-104",
+            "task": "Luyện sức bền thể lực (Concert Endurance) cho đoạn cao trào liên tiếp của Rachmaninoff và Liszt: tập đánh liên tục 12-16 ô nhịp cường độ f-ff bằng lực truyền từ thân trên và Trọng lượng Cánh tay kết hợp các khoảng thả vai vi mô (micro-release) giữa các cụm ở 72-104 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút bắt buộc."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu trực tiếp 16 ô nhịp mức Diploma (có hợp âm 4-5 nốt mỗi tay và dấu hóa bán cung dày) ở 60 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Ghép nối toàn bộ cấu trúc tác phẩm Rachmaninoff (Etude-Tableau / Prelude) từ mở đầu qua cao trào đến kết thúc. Áp dụng Reverse Chunking cho các đoạn chuyển từ tốc độ cao ff sang đoạn trữ tình p (như phần giữa Op. 23 No. 5): tập HS kiểm soát độ chuyển màu âm rồi ghép HT từ 72 lên 96 BPM (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe phân tích bản thu tự chơi phần cao trào của Rachmaninoff: kiểm tra xem âm thanh ở mức ff có bị cứng và chát (harsh) không, hay vẫn giữ được độ dày ấm của chuông đồng nhờ Trọng lượng Cánh tay thả sâu."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho tác phẩm Liszt Etude ở tốc độ chuẩn bị biểu diễn."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-112",
+            "task": "Chạy tốc độ nâng cao các mẫu đối xứng, quãng 3/6 đôi hoặc tremolo dày trích trực tiếp từ đoạn khó nhất của tác phẩm Liszt và Rachmaninoff ở 76-112 BPM theo Luật 3x (+5/-5 BPM), luôn tuân thủ nguyên tắc không khóa cứng cổ tay. Nghỉ bắt buộc 2 phút sau block này."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc kiểm tra toàn bộ bản nhạc gốc của cả 2 tác phẩm Liszt và Rachmaninoff để rà soát mọi chi tiết dấu nối, bè ẩn (inner voices) và chỉ dẫn biểu cảm của tác giả."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Đánh bóng đồng thời tác phẩm Liszt Etude và Rachmaninoff Prelude/Etude-Tableau ở tốc độ hòa nhạc (Concert Tempo). Dùng Reverse Chunking dọn sạch mọi lỗi vấp ở những chỗ nhảy quãng xa hoặc thay đổi thế hợp âm đột ngột bằng HS rồi HT (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện tai nghe đa tầng (4-layer balance check): nghe lại bản thu cả 2 tác phẩm để bảo đảm bè trầm (bass), hòa âm đệm (inner texture), giai điệu chính (melody) và tiếng vang pedal (resonance) hòa quyện thành một bức tranh âm thanh sống động."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho các tác phẩm thi GATE_4 (Bach WTC / Beethoven Sonata) để duy trì kho biểu diễn."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-104",
+            "task": "Khởi động kỹ thuật nhẹ nhàng có kiểm soát trên các mẫu quãng nhảy rộng, bè giữa hát nổi và cadenza lướt nhanh ở 72-104 BPM theo Luật 3x (+5/-5 BPM) để giữ sự dẻo dai cơ bắp."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Mental Practice 10 phút toàn bộ hai tác phẩm Liszt và Rachmaninoff (đọc thuộc hình ảnh khuông nhạc và nghe thầm màu âm trong đầu)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy liên hoàn cả 2 tác phẩm hòa nhạc (Liszt Etude nối tiếp Rachmaninoff Etude-Tableau/Prelude) thuộc lòng không nhìn bản nhạc để kiểm tra sức bền thể lực và độ ổn định tâm lý. Dùng 5-8 phút cuối áp dụng Reverse Chunking sửa bất kỳ điểm nào bị mỏi hoặc vấp bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành thuyết minh nhanh về kiến trúc hòa âm bán cung và hình tượng âm nhạc của hai tác phẩm (chuẩn bị tư duy nghệ sĩ biểu diễn chuyên nghiệp)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho các cụm chuyển tiếp nhạy cảm nhất của Liszt và Rachmaninoff."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-104",
+            "task": "Làm ấm tay chuẩn hòa nhạc (Warm-up: thả Trọng lượng Cánh tay từ vai, Xoay Cẳng tay mềm mại trên chuỗi rải và hợp âm dày) ở 72-104 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 16 ô nhịp mức Grade 8 có cấu trúc hòa âm dày đặc ở 64 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Ghi hình One-take trình diễn hoàn chỉnh cặp tác phẩm M20 (1 tác phẩm Franz Liszt Transcendental/Concert Etude + 1 tác phẩm Sergei Rachmaninoff Etude-Tableau/Prelude) ở tốc độ hòa nhạc chuẩn, <= 2 lỗi nhỏ, âm thanh đầy đặn không gồng cứng. Nếu có cụm nào chưa hoàn hảo, dùng Reverse Chunking ghi chú và tập HS/HT ngay sau khi ghi hình."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe lại video ghi hình theo tiêu chí âm thanh chuyên nghiệp (sự ấm áp của âm bass, độ hát của bè giữa, độ trong trẻo của cadenza và độ sạch pedal) đạt >= 85%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Soi video góc ngang 30 giây kiểm chứng không nhún vai, cổ tay đàn hồi ở đoạn cao trào ff. Nạp cặp tác phẩm Liszt và Rachmaninoff vào Repertoire Vault theo lịch Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập 1 kỹ năng trọng tâm (hợp âm dày Rachmaninoff thả trọng lượng từ lưng / cadenza Xoay Cẳng tay Liszt) ở 64-104 BPM, nghỉ 1 phút nếu mỏi.",
+        "READ": "5 phút: Đọc bản nhạc 3 khuông Liszt hoặc thị tấu hòa âm dày Rachmaninoff.",
+        "REP": "15 phút: Tập trung đúng 1 cụm 2-4 ô nhịp theo Reverse Chunking (8 phút HS chord blocking & Rotation + 7 phút HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 phân tích hòa âm bán cung & bè giữa; Ngày 2, 4, 6 thu âm kiểm tra độ ấm của hợp âm ff và Half-pedal."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Làm ấm tay bằng Trọng lượng Cánh tay và Xoay Cẳng tay.",
+        "READ": "5 phút: Thị tấu 12 ô nhịp mức Grade 8.",
+        "REP": "10 phút: Chạy kiểm tra 1 tác phẩm hoàn chỉnh (Liszt Etude hoặc Rachmaninoff Prelude/Etude-Tableau).",
+        "THEORY_EAR": "5 phút: Nghe kiểm tra 4 tầng âm thanh trên bản thu vừa chơi.",
+        "REVIEW": "5 phút: Ôn kho bài GATE_4 và soi video góc ngang chống căng gân khớp."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Hợp âm dày & bè giữa Rachmaninoff (6 phút) + Cadenza & chùm nốt bay Liszt (7 phút) ở 60-112 BPM theo Luật 3x + bắt buộc 2 phút nghỉ chống chấn thương sau phút thứ 10.",
+        "READ": "10 phút: Thị tấu 3 khuông Liszt và các trang bản nhạc hòa âm phức tạp mức Diploma.",
+        "REP": "40 phút: Tập sâu Liszt Etude (20 phút Reverse Chunking HS/HT) + 20 phút tập sâu Rachmaninoff Etude-Tableau/Prelude (chú trọng sức bền hòa nhạc), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Phân tích sâu hòa âm bán cung & tập hát bè giữa (inner voice) kết hợp nghe thẩm định độ vang không chát ở đoạn ff.",
+        "REVIEW": "10 phút: Ôn kho bài GATE_4 (5 phút) và các đoạn cao trào của M20 đầu tuần (5 phút) theo Spaced Repetition."
+      }
+    }
+  },
+  "stage_5_execution_notes": {
+    "pro_biomechanics_and_sustainability": [
+      "Ở Giai đoạn 5 (M20-M24), cường độ cơ học của Liszt Transcendental Etudes và Rachmaninoff Etudes-Tableaux/Preludes rất lớn. Tuyệt đối không dùng lực cổ tay khóa cứng để đánh hợp âm dày; phải huy động Trọng lượng Cánh tay kết hợp lực đẩy vững từ cơ lưng trên (latissimus/core) và giải phóng cơ tức thì ngay sau khi phím chạm đáy.",
+      "Với M20, bắt buộc giữ quy tắc nghỉ 2 phút sau mỗi 10 phút tập đoạn kỹ thuật cường độ cao; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì ở cẳng tay.",
+      "Với M21 (Hòa tấu / Chuyển soạn), rèn kỹ năng vừa chơi vừa ngẩng mắt nhìn điểm vào bè của đối tác (hoặc nghe track nền khi thu âm/chuyển soạn) mà không bị khựng tay.",
+      "Với M22 (Heinrich Neuhaus – The Art of Piano Playing), tập trung điều chỉnh tốc độ hạ phím (key-descent speed) và độ sâu pedal để tạo ra tiếng đàn 'hát' (singing tone) trên mọi loại đàn lạ.",
+      "Với M23-M24, phân bổ thời gian luyện tập như một nghệ sĩ/chuyên gia thực thụ: cân bằng giữa chuẩn bị chương trình 60 phút (hoặc dự án album) với bảo trì sức khỏe cơ xương khớp dài hạn."
+    ],
+    "spaced_repetition_vault_flow": "Toàn bộ kho tác phẩm trọng điểm từ GATE_0 đến GATE_4 được quản lý tập trung trong Repertoire Vault với chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30, đồng thời nạp toàn bộ danh mục 60 phút của M20-M24 để duy trì trạng thái sẵn sàng biểu diễn bất kỳ lúc nào."
+  },
+  "glossary_first_use_vietnamese": {
+    "Concert Virtuosity (Kỹ thuật Hòa nhạc Đỉnh cao)": "Năng lực xử lý các bài toán cơ học khắc nghiệt nhất của Liszt và Rachmaninoff (hợp âm dày nhiều tầng, quãng nhảy cực rộng, chuỗi liên ba/liên sáu tốc độ cao) gắn liền với biểu đạt cảm xúc mãnh liệt mà vẫn an toàn tuyệt đối cho gân khớp.",
+    "Orchestral Reduction (Tổng phổ rút gọn Dàn nhạc)": "Bản chuyển soạn phần đệm của cả dàn nhạc giao hưởng lên 2 khuông đàn piano để nghệ sĩ đọc hiểu đường dây nhạc cụ và tập hòa tấu Concerto.",
+    "Ensemble Cueing (Bắt tín hiệu Hòa tấu)": "Kỹ năng giao tiếp bằng hơi thở, chuyển động vai/đầu nhẹ và lắng nghe chéo để khớp nhịp chính xác với dàn nhạc dây, nhạc cụ độc tấu khác hoặc nhạc trưởng.",
+    "Acoustic Calibration (Hiệu chỉnh Âm học Tại chỗ)": "Quy trình thử đàn 10–15 phút trên một cây đàn cơ/hòa nhạc hoàn toàn lạ để đánh giá độ nặng búa (action weight), độ nảy phím, độ sâu của pedal và độ vang dội âm học (reverberation) của khán phòng.",
+    "Overtones / Acoustic Resonance (Hòa âm bội / Cộng hưởng Âm học)": "Những tầng âm sắc tinh tế ngân vang tự nhiên của dây đàn theo nguyên lý Heinrich Neuhaus – The Art of Piano Playing giúp tiếng đàn có chiều sâu và độ ngân như giọng hát.",
+    "Interpretive Signature (Bản sắc Nghệ thuật Cá nhân)": "Cách xử lý nhịp thở, phân tầng âm thanh và màu sắc riêng biệt nhưng vẫn tôn trọng tuyệt đối văn bản của tác giả.",
+    "Diagnostic Pedagogy (Sư phạm Chẩn đoán Cơ học)": "Kỹ năng quan sát nhanh tư thế vai, cổ tay, góc khuỷu tay và lắng nghe âm sắc của học viên để chỉ ra gốc rễ lỗi kỹ thuật thay vì sửa lỗi ngọn.",
+    "Capstone Project (Đồ án Tốt nghiệp Chuyên nghiệp)": "Dự án nghệ thuật quy mô lớn cuối khóa (một buổi độc tấu công khai 60 phút hoặc một album/dự án âm nhạc phát hành đạt chuẩn thương mại) do hội đồng nghệ sĩ hoặc thị trường nghiệm thu."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn Kiệt tác Kỹ thuật Hòa nhạc (Liszt & Rachmaninoff)",
+      "threshold": "Chơi trọn vẹn từ trí nhớ tối thiểu 1 Concert/Transcendental Etude của Liszt và 1 Prelude/Etude-Tableau của Rachmaninoff đúng tốc độ hòa nhạc với <= 2 lỗi nhỏ."
+    },
+    {
+      "metric": "Cân bằng Bè Nội tâm & Đan tay",
+      "threshold": "Bản thu âm đạt >= 90/100 điểm cân bằng bè và độ trong của pedal, không lộ vết nối khi chuyển tay."
+    },
+    {
+      "metric": "An toàn Cơ học Bền vững",
+      "threshold": "0 dấu hiệu căng khóa cổ tay hoặc chấn thương suốt chương trình tập luyện 24 tuần."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 6 (Liszt/Rachmaninoff an toàn cơ học M20; Concerto/Chamber & chuyển soạn đa phong cách M21; triết lý âm thanh Neuhaus & hiệu chuẩn đại dương cầm M22; 3 nhánh nghề nghiệp M23; Capstone 60 phút / Album M24)."
+  }
+}

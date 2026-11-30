@@ -1,0 +1,621 @@
+{
+  "module_id": "M15",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M15 — học phần tổng hợp biến toàn bộ tác phẩm bạn đã học ở M13 và M14A/B thành tài sản vĩnh viễn! Mình sẽ cùng bạn thiết lập Hệ thống Ghi nhớ 4 Kênh (Cơ bắp – Thính giác – Thị giác – Phân tích Hòa âm) và các 'Điểm neo phục hồi' (Memory Anchors) để tự tin chinh phục kỳ thi 15 phút liên tục của GATE_3.",
+  "estimated_minutes": 180,
+  "lessons": [
+    {
+      "lesson_id": "M15_L01",
+      "week": 1,
+      "title": "Bẫy Trí nhớ Cơ bắp & Bài test Chậm 50% (Anti-Muscle-Memory)",
+      "goal": "Nhận diện các điểm phụ thuộc trí nhớ cơ bắp nguy hiểm bằng bài kiểm tra đánh chậm 50% tốc độ mà vẫn giữ nguyên biên độ kỹ thuật.",
+      "illustration": "reverse-chunking",
+      "steps": [
+        {
+          "id": "M15_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Có bao giờ bạn đánh thuộc lòng cả bài rất mượt ở nhà, nhưng chỉ cần vấp nhẹ 1 nốt là 'đứng hình toàn tập' phải đánh lại từ ô nhịp 1 không? Đó chính là cái bẫy của Trí nhớ Cơ bắp đơn thuần! Hôm nay mình bắt đầu xây Hệ thống Ghi nhớ 4 Kênh lên chính các tác phẩm M13 và M14A/B của bạn.",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M15_L01_S02",
+          "type": "posture_check",
+          "text": "Trước khi làm bài test đánh chậm 50% tốc độ, kiểm tra tư thế chuẩn:",
+          "checks": [
+            "Hai vai thả rơi hoàn toàn, không nín thở khi cố nhớ tên nốt ở tốc độ siêu chậm.",
+            "Giữ nguyên biên độ Xoay cẳng tay và Arm Weight mềm mại như lúc đánh nhanh — KHÔNG biến bài đánh chậm thành gõ cứng từng ngón.",
+            "Gấp bản nhạc lại ở các đoạn đang kiểm tra để não chủ động gọi ký ức."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M15_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hệ thống Ghi nhớ 4 Kênh gồm: (1) Cơ bắp (Kinesthetic — cảm giác khoảng cách trên phím); (2) Thính giác (Auditory — nghe trước âm thanh trong đầu Audiation); (3) Thị giác (Visual — nhớ hình ảnh bản nhạc & hình khối phím đen/trắng); (4) Phân tích Hòa âm & Cấu trúc (Analytical — biết rõ tác phẩm đang ở phần nào, hợp âm nào, giọng nào).",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M15_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe ví dụ một câu chạy nhanh (Mozart/Bach) khi đưa về tốc độ siêu chậm 50% (54 BPM): từng nốt vẫn tròn đều có chủ đích chứ không trôi theo đà quán tính.",
+          "sequence": [
+            { "pitch": "C5", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "C4", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 54
+        },
+        {
+          "id": "M15_L01_S05",
+          "type": "play_notes",
+          "text": "Thử bài test 'Đánh chậm không quán tính' ở 52 BPM trên 1 quãng tám đi xuống (C5 xuống C4) — vừa bấm từng nốt vừa gọi thầm tên nốt đó trong đầu trước khi ngón chạm phím nhé!",
+          "expected": ["C5", "B4", "A4", "G4", "F4", "E4", "D4", "C4"],
+          "hand": "R",
+          "fingers": [5, 4, 3, 2, 1, 3, 2, 1],
+          "bpm": 52,
+          "tolerance": "strict",
+          "hintOnFail": "Đi chậm và bình tĩnh qua từng nốt C5-B4-A4-G4-F4 rồi vắt ngón 3 sang E4-D4-C4.",
+          "praise": "Rất tỉnh táo! Bạn đang điều khiển từng ngón bằng ý thức chứ không trượt theo quán tính."
+        },
+        {
+          "id": "M15_L01_S06",
+          "type": "rhythm_tap",
+          "text": "Giữ vững đồng hồ nội tâm ở 52 BPM (50% tốc độ chuẩn) — đánh chậm mà giữ nhịp chắc thực ra đòi hỏi tập trung cao hơn đánh nhanh đấy!",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 52,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M15_L01_S07",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh Kênh Phân tích trên hợp âm chủ Đô trưởng (C - E - G) — nền tảng để neo trí nhớ.",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm C, E và G cùng lúc.",
+          "praise": "Chính xác!"
+        },
+        {
+          "id": "M15_L01_S08",
+          "type": "quiz",
+          "question": "Khi bạn thử đánh một tác phẩm M13 hoặc M14A/B ở 50% tốc độ bình thường mà tay bỗng bị 'quên nốt' không biết đi đâu tiếp, điều đó chứng tỏ điều gì?",
+          "options": [
+            "Do metronome chạy quá chậm làm hỏng nhịp.",
+            "Bạn đang phụ thuộc nguy hiểm vào Trí nhớ Cơ bắp (chuỗi domino ngón tay) và cần bổ sung ngay Kênh Phân tích, Thính giác và Thị giác.",
+            "Bạn cần tăng tốc lên 140 BPM để tay tự chạy mượt hơn.",
+            "Tác phẩm đó không phù hợp để học thuộc lòng."
+          ],
+          "correctIndex": 1,
+          "explanation": "Trí nhớ cơ bắp chỉ hoạt động ở tốc độ quen thuộc; bài test chậm 50% là chiếc gương soi ngay những chỗ trí nhớ Phân tích và Thính giác còn hổng."
+        },
+        {
+          "id": "M15_L01_S09",
+          "type": "timer_practice",
+          "text": "Chạy bài test Slow Anti-Muscle-Memory (50% tốc độ gốc) trên 1 tác phẩm M13 (Bach Sinfonia) và 1 tác phẩm M14A/B (Mozart/Chopin hoặc Jazz II–V–I). Đánh dấu mọi chỗ bị khựng để vá bằng Kênh Phân tích.",
+          "minutes": 15,
+          "bpmStart": 36,
+          "bpmTarget": 68,
+          "reminder": "Áp dụng Luật 3x cho mỗi đoạn vừa vá lại: phải chơi chậm 50% không nhìn bản nhạc đúng 3 lần liên tiếp mới chuyển đoạn."
+        },
+        {
+          "id": "M15_L01_S10",
+          "type": "reflect",
+          "prompt": "Bài test đánh chậm 50% hôm nay đã giúp bạn phát hiện ra 'điểm mù' trí nhớ cơ bắp nằm ở ô nhịp nào trong tác phẩm GATE_3 của bạn?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M15_L02",
+      "week": 3,
+      "title": "Kênh Phân tích Hòa âm & Rút gọn Khối Xương sống",
+      "goal": "Biến bản nhạc dài 3–5 trang thành 'Bản đồ Đường phố' bằng kỹ thuật Rút gọn Khối Hòa âm (Harmonic Skeleton Reduction) và gọi tên các điểm chuyển giọng.",
+      "illustration": "sight-reading",
+      "steps": [
+        {
+          "id": "M15_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ kích hoạt Kênh số 4 — Kênh Phân tích Hòa âm & Cấu trúc! Đây cũng là kỹ năng bắt buộc cho phần thi thuyết trình cấu trúc + chuyển giọng của cổng kiểm duyệt GATE_3.",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M15_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế khi bấm các khối hợp âm rút gọn hai tay:",
+          "checks": [
+            "Thả Trọng lượng cánh tay nhẹ nhàng xuống các khối hợp âm rút gọn, không gồng vai.",
+            "Cổ tay mềm dẻo để chuyển hợp âm mượt theo từng ô nhịp.",
+            "Chuẩn bị sẵn bút chì ghi số La Mã hoặc tên giọng ngay trên bản nhạc."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M15_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bài tập Xương sống Hòa âm (Harmonic Skeleton Reduction): Mở 8–16 ô nhịp của bản Bach Sinfonia (M13), Mozart/Chopin (M14A) hoặc Jazz Standard (M14B), bỏ hết các nốt chạy rải nhỏ và chỉ bấm KHỐI HỢP ÂM THÔ của mỗi ô nhịp! Vừa bấm vừa đọc to bậc hòa âm (I -> IV -> V7 -> vi -> V/V...).",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M15_L02_S04",
+          "type": "play_chord",
+          "text": "Thực hành Rút gọn Khối Hòa âm trên một vòng chuyển giọng kinh điển: bấm hợp âm Đô trưởng (I: C - E - G) ở ô 1!",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm C, E, G cùng lúc.",
+          "praise": "Tốt! Bậc I đã mở đầu."
+        },
+        {
+          "id": "M15_L02_S05",
+          "type": "play_chord",
+          "text": "Ô 2 chuyển sang hợp âm cầu nối Át phụ (V7/V: D7 = D - F# - A - C) — tín hiệu báo sắp chuyển sang giọng Sol trưởng!",
+          "expectedPitchClasses": ["D", "F#", "A", "C"],
+          "hintOnFail": "Hợp âm Rê 7 gồm D, phím đen F#, A và C.",
+          "praise": "Chính xác! Nốt F# là biển báo chỉ đường chuyển giọng."
+        },
+        {
+          "id": "M15_L02_S06",
+          "type": "play_chord",
+          "text": "Và ô 3 đáp sang giọng mới Sol trưởng (V: G - B - D)!",
+          "expectedPitchClasses": ["G", "B", "D"],
+          "hintOnFail": "Bấm G, B, D.",
+          "praise": "Tuyệt vời! Bạn vừa rút gọn cả một đoạn chạy nốt dài thành 3 cột mốc C -> D7 -> G."
+        },
+        {
+          "id": "M15_L02_S07",
+          "type": "listen_demo",
+          "text": "Nghe lại tiến trình xương sống I -> V7/V -> V -> I (C -> D7 -> G -> G7 -> C) để tai ghi nhớ trục hòa âm trước khi gài lại các nốt giai điệu.",
+          "sequence": [
+            { "pitch": "C3", "beats": 2.0, "finger": 5, "hand": "L" },
+            { "pitch": "D3", "beats": 2.0, "finger": 4, "hand": "L" },
+            { "pitch": "G2", "beats": 2.0, "finger": 5, "hand": "L" },
+            { "pitch": "C3", "beats": 2.0, "finger": 2, "hand": "L" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M15_L02_S08",
+          "type": "quiz",
+          "question": "Yêu cầu bắt buộc thứ hai tại cổng kiểm duyệt GATE_3 (ngoài 15 phút biểu diễn liên tục) liên quan trực tiếp đến Kênh Phân tích là gì?",
+          "options": [
+            "Chép lại toàn bộ bản nhạc bằng tay không thiếu nốt nào.",
+            "Phân tích bằng lời hoặc giấy toàn bộ cấu trúc đoạn (A-B-A / Sonata / AABA) và các điểm chuyển giọng của ít nhất 1 tác phẩm dài trong chương trình thi.",
+            "Chơi thêm 12 gam trưởng ở 140 BPM.",
+            "Đếm to nhịp 1-2-3-4 suốt lúc thi."
+          ],
+          "correctIndex": 1,
+          "explanation": "GATE_3 đòi hỏi nghệ sĩ phải làm chủ tư duy kiến trúc tác phẩm: giải thích rành mạch cấu trúc đoạn và các điểm chuyển giọng."
+        },
+        {
+          "id": "M15_L02_S09",
+          "type": "timer_practice",
+          "text": "Lập Bản đồ Phân tích (Structural Map) và chơi Harmonic Skeleton Reduction (chỉ bấm khối hợp âm + đọc to bậc La Mã/hợp âm) cho tác phẩm dài nhất trong chương trình thi GATE_3 của bạn.",
+          "minutes": 15,
+          "bpmStart": 56,
+          "bpmTarget": 72,
+          "reminder": "Ghi chú rõ các dấu hóa lạ báo hiệu chuyển giọng (như F#, Bb, C#). Tập nói to tên giọng mới ngay khi bấm khối hợp âm."
+        },
+        {
+          "id": "M15_L02_S10",
+          "type": "reflect",
+          "prompt": "Sau khi rút gọn tác phẩm thành chuỗi khối hợp âm xương sống, bạn có thấy bức tranh tổng thể và các điểm chuyển giọng của bài trở nên rõ ràng hơn hẳn không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M15_L03",
+      "week": 4,
+      "title": "Kênh Thính giác Nội tâm (Audiation) & Chơi Thầm Không Tiếng",
+      "goal": "Kích hoạt khả năng nghe trước âm thanh trong đầu (Audiation) và thực hành Ghost Playing trên bề mặt phím để bảo vệ gân cốt mà vẫn khắc sâu trí nhớ.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M15_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ rèn Kênh số 2 — Kênh Thính giác Nội tâm (Audiation)! Một nghệ sĩ piano thực thụ không đợi phím kêu lên mới nghe thấy âm nhạc, mà nghe trước âm thanh trong đầu nửa giây trước khi ngón tay chạm phím.",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M15_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế khi thực hành bài tập 'Chơi thầm không phát tiếng' (Silent Key Practice):",
+          "checks": [
+            "Vai hạ thấp hoàn toàn, cổ tay mềm dẻo y hệt khi đánh ra tiếng thật.",
+            "Đặt đầu ngón chạm mặt phím hoặc mặt nắp đàn đóng lại với biên độ Arm Weight tự nhiên, không ấn ép mạnh.",
+            "Tập trung tuyệt đối lắng nghe âm thanh tưởng tượng vang lên trong đầu."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M15_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao Silent Key Practice (Chơi thầm không kêu tiếng — hoặc tắt tiếng đàn điện) lại lợi hại gấp đôi? (1) Nếu bạn không nghe thấy âm thanh quen thuộc mà tay vẫn đi trơn tru theo tưởng tượng trong đầu, chứng tỏ Kênh Thính giác & Thị giác của bạn đã hoàn toàn độc lập; (2) Gân cốt được nghỉ ngơi giảm hẳn va đập cơ học!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M15_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe 1 lần câu giai điệu 6 nốt này (E4-G4-B4-A4-G4-F#4) rồi thử nhẩm lại hoàn toàn trong đầu không bấm phím trước khi chơi nhé.",
+          "sequence": [
+            { "pitch": "E4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 1.0, "finger": 4, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F#4", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M15_L03_S05",
+          "type": "rhythm_tap",
+          "text": "Bài test Silent Audiation: Metronome chạy 4 phách im lặng đầu tiên (bạn chỉ vỗ/nhẩm giai điệu trong đầu) rồi giữ đều nhịp 64 BPM trong 2 ô nhịp!",
+          "pattern": [1, 1, 1, 1, 1, 1, 1, 1],
+          "bpm": 64,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M15_L03_S06",
+          "type": "play_notes",
+          "text": "Bây giờ hãy tưởng tượng lại đúng 6 nốt đó trong đầu nửa giây rồi đặt tay chơi thật sạch lên phím (E4-G4-B4-A4-G4-F#4)!",
+          "expected": ["E4", "G4", "B4", "A4", "G4", "F#4"],
+          "hand": "R",
+          "fingers": [1, 2, 4, 3, 2, 1],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Nhẩm cao độ E4-G4-B4 rồi hạ xuống A4-G4-F#4 trước khi bấm nhé.",
+          "praise": "Rất chuẩn xác! Tai nội tâm của bạn dẫn ngón tay cực kỳ chắc chắn."
+        },
+        {
+          "id": "M15_L03_S07",
+          "type": "play_chord",
+          "text": "Hát nhẩm trong đầu hợp âm tiếp theo trước khi bấm: hợp âm Mi thứ 7 (Em7: E - G - B - D) — nghe âm thanh trong đầu rồi thả tay bấm xuống nhé!",
+          "expectedPitchClasses": ["E", "G", "B", "D"],
+          "hintOnFail": "Bấm E, G, B và D cùng lúc.",
+          "praise": "Âm thanh vang lên đúng hệt như bạn vừa nghe trong đầu!"
+        },
+        {
+          "id": "M15_L03_S08",
+          "type": "quiz",
+          "question": "Khi thực hiện bài kiểm tra 'Chơi thầm không tiếng' (Silent Key-Surface Practice) trên 4 ô nhịp khó của tác phẩm M13/M14, nếu tay bạn bỗng khựng lại ở ô thứ 3, điều đó chứng minh gì?",
+          "options": [
+            "Đàn piano bị hỏng phím.",
+            "Trước đó bạn chỉ đang nương tựa vào phản xạ âm thanh quen tai và đà cơ bắp; Kênh Phân tích và Thính giác nội tâm ở ô đó chưa vững.",
+            "Bạn nên đánh mạnh hơn nữa cho kêu to.",
+            "Bạn không nên học thuộc tác phẩm này."
+          ],
+          "correctIndex": 1,
+          "explanation": "Silent practice cắt bỏ âm thanh phản hồi bên ngoài, phơi bày ngay các chỗ bạn chưa thực sự nghe và hiểu cấu trúc bên trong đầu."
+        },
+        {
+          "id": "M15_L03_S09",
+          "type": "timer_practice",
+          "text": "Thực hành 2 bước trên tác phẩm GATE_3 của bạn: (1) Chơi thầm trên mặt phím (Silent Key Practice) 4–8 ô nhịp khó nhất; (2) Bật metronome 60 BPM, nghe thầm trong đầu 4 ô đầu rồi hạ tay đánh thẳng vào ô nhịp thứ 5 đúng phách.",
+          "minutes": 14,
+          "bpmStart": 56,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3x cho bài test vào thẳng ô 5, ô 9, ô 13 sau khi nghe thầm trong đầu."
+        },
+        {
+          "id": "M15_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi thử 'nghe thầm 4 ô trong đầu rồi hạ tay đánh đúng nhịp vào ô 5', bạn có vào trúng nốt và trúng nhịp ngay lần đầu không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M15_L04",
+      "week": 6,
+      "title": "Kênh Thị giác & Phân biệt 'Ngã ba Lặp lại' (Mozart / Chopin / Jazz)",
+      "goal": "Rèn trí nhớ Thị giác (Visual Score + Keyboard Pattern) và khóa chặt sự khác biệt tại các điểm lặp dễ nhầm (Trình bày vs Tái hiện, A1 vs A2 vs A3).",
+      "illustration": "keyboard-landmarks",
+      "steps": [
+        {
+          "id": "M15_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình kích hoạt Kênh số 3 — Kênh Thị giác (Visual Memory) để xóa sổ vĩnh viễn tai nạn 'đánh lặp vòng vô tận' giữa phần Trình bày và phần Tái hiện (hoặc giữa các lần quay lại A trong Chopin & Jazz)!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M15_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế cho bài tập đọc thị giác không đàn và đối chiếu mặt phím:",
+          "checks": [
+            "Giữ lưng thẳng, mắt nhìn bao quát cả trang giấy (vị trí đầu dòng, cuối trang, dấu hóa).",
+            "Khi đặt tay lên phím để kiểm tra hình khối trắng/đen, giữ vai thả lỏng tự nhiên.",
+            "Không vội chạm phím trước khi mắt đã hình dung rõ vị trí."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M15_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Các đoạn lặp (như Chủ đề 1 lần 1 vs lần 2 trong Chopin Nocturne Op. 9 No. 2, hoặc Trình bày vs Tái hiện của Mozart K. 545, hoặc A1 vs A2 của Jazz AABA) giống nhau tới 80% nhưng rẽ sang hai hướng khác nhau ở cuối! Hãy vẽ 'Sơ đồ Ngã ba đường' cho từng tác phẩm và chụp ảnh vào đầu điểm khác biệt cực nhỏ đó.",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M15_L04_S04",
+          "type": "show_keys",
+          "text": "Luyện Kênh Thị giác trên bàn phím: Quan sát hình dáng nhóm phím trắng–đen của vòng hợp âm Rê trưởng -> La trưởng -> Si thứ -> Sol trưởng (chú ý vị trí tam giác phím đen F# và C#).",
+          "keys": ["D4", "F#4", "A4", "C#4", "E4", "A4"],
+          "fingers": [1, 3, 5, 1, 2, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M15_L04_S05",
+          "type": "play_notes",
+          "text": "Nhắm mắt hình dung 2 giây hình khối D4-F#4-A4 rồi C#4-E4-A4 trên bàn phím, sau đó mở mắt đánh chuẩn xác chuỗi 6 nốt này nhé!",
+          "expected": ["D4", "F#4", "A4", "C#4", "E4", "A4"],
+          "hand": "R",
+          "fingers": [1, 3, 5, 1, 2, 5],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Hình dung nốt F#4 nhô cao ở giữa D4–A4, rồi hạ ngón cái xuống phím đen C#4 để tạo C#4-E4-A4.",
+          "praise": "Bản đồ thị giác trên bàn phím của bạn cực kỳ sắc nét!"
+        },
+        {
+          "id": "M15_L04_S06",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh Kênh Thị giác + Phân tích cho Nhánh A (Chopin Waltz B. 150 có phần C ở La trưởng? Hoặc phần B chuyển qua Đô trưởng): bấm hợp âm Đô trưởng (C - E - G) rồi tưởng tượng ngay hình ảnh bản nhạc bước sang khóa không dấu hóa.",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm C, E và G cùng lúc.",
+          "praise": "Rất tốt!"
+        },
+        {
+          "id": "M15_L04_S07",
+          "type": "listen_demo",
+          "text": "Nghe sự khác biệt nhỏ tại 'ngã rẽ': Câu A rẽ lên Sol trưởng (F#4-G4-D4) còn Câu B rẽ về Đô trưởng (F4-E4-C4) — tai và mắt cùng ghi nhớ ngã ba này nhé.",
+          "sequence": [
+            { "pitch": "F#4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "D4", "beats": 1.0, "finger": 1, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M15_L04_S08",
+          "type": "quiz",
+          "question": "Nếu bạn đang thi GATE_3 thuộc Nhánh B với một bài AABA giọng Đô trưởng và đoạn Bridge (B) bắt đầu bằng Em7 -> A7 -> Dm7 -> G7, đoạn Bridge đang đi qua hai chuỗi hòa âm tạm nào để quay về C?",
+          "options": [
+            "II–V của Fa trưởng rồi về Sol trưởng.",
+            "Chuỗi II–V tạm của Rê thứ (Em7 -> A7 -> Dm7) nối tiếp bằng II–V về lại Đô trưởng (Dm7 -> G7 -> C), tức vòng III–VI–II–V.",
+            "Chuyển hẳn sang giọng Mi giáng trưởng.",
+            "Đứng yên tại hợp âm Đô trưởng."
+          ],
+          "correctIndex": 1,
+          "explanation": "Em7 -> A7 là cặp II–V dẫn về Dm7 (bậc ii), rồi Dm7 -> G7 là II–V dẫn về C (bậc I) — cấu trúc Turnaround mở rộng III–VI–II–V cực phổ biến ở đoạn Bridge Jazz."
+        },
+        {
+          "id": "M15_L04_S09",
+          "type": "timer_practice",
+          "text": "Dành 5 phút nhìn bản nhạc KHÔNG ĐÀN (Visual Score Study) ghi nhớ mọi trang giấy và 'ngã ba đường', sau đó tập riêng 2 ô trước–sau mỗi điểm rẽ trên đàn.",
+          "minutes": 14,
+          "bpmStart": 60,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) tại các ngã ba rẽ nhánh để tay không bao giờ chạy lặp vòng nhầm."
+        },
+        {
+          "id": "M15_L04_S10",
+          "type": "reflect",
+          "prompt": "Trong các tác phẩm M13 và M14A/B bạn đang học, 'ngã ba đường' nào trước đây dễ làm bạn đánh lặp nhầm nhất và hình ảnh thị giác mới đã khóa nó lại thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M15_L05",
+      "week": 8,
+      "title": "Thiết lập 4–6 Điểm Neo Phục hồi (Memory Anchors) & Random Anchor Drop",
+      "goal": "Gắn 4–6 Điểm neo phục hồi cho mỗi tác phẩm thi GATE_3 và vào thẳng trơn tru trong <= 2 giây từ bất kỳ Điểm neo ngẫu nhiên nào.",
+      "illustration": "reverse-chunking",
+      "steps": [
+        {
+          "id": "M15_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay chúng ta xây dựng 'lưới an toàn sân khấu' tối thượng: Thiết lập 4–6 Điểm Neo Phục hồi (Memory Anchors) cho MỖI tác phẩm thi GATE_3 và thực hành bài test Nhảy cóc ngẫu nhiên (Random Anchor Drop)!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M15_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tâm lý và tư thế trước bài tập khởi động lạnh từ Điểm neo:",
+          "checks": [
+            "Giữ hơi thở bình tĩnh, không vội vã chạm phím khi chưa hình dung xong nốt mở đầu của Điểm neo.",
+            "Vai thả thấp tự nhiên dù được gọi vào bất kỳ Điểm neo ngẫu nhiên nào.",
+            "Nhớ quy tắc sân khấu: nếu lỡ vấp nốt, bình tĩnh đáp sang Điểm neo kế tiếp mà không dừng đánh lại từ đầu."
+          ],
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M15_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Điểm neo phục hồi (Memory Anchor) là những 'trạm cứu hộ' đặt cách nhau 4–8 ô nhịp ngay tại đầu đoạn chuyển giọng, đầu câu mới hoặc điểm vào Chủ đề (A1, A2, A3, A4...). Với MỖI Điểm neo, bạn phải thuộc nằm lòng 3 thông tin: (1) Giọng/Hợp âm khởi đầu, (2) Vị trí ngón tay hai tay trên phím, (3) Âm thanh giai điệu mở đầu trong đầu!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M15_L05_S04",
+          "type": "play_chord",
+          "text": "Giả lập bài test gọi Điểm neo: 'Điểm neo B2 — Phát triển bắt đầu bằng hợp âm Sol thứ (Gm: G - Bb - D)'! Hãy bấm ngay hợp âm Gm trong 2 giây.",
+          "expectedPitchClasses": ["G", "Bb", "D"],
+          "hintOnFail": "Gồm G, phím đen Bb và D.",
+          "praise": "Phản xạ dưới 2 giây! Bạn đã vào thẳng được Điểm neo giữa bài."
+        },
+        {
+          "id": "M15_L05_S05",
+          "type": "play_chord",
+          "text": "Tiếp tục gọi Điểm neo ngẫu nhiên: 'Điểm neo A3 — Chuyển giọng sang La thứ (Am: A - C - E)'!",
+          "expectedPitchClasses": ["A", "C", "E"],
+          "hintOnFail": "Bấm A, C, E cùng lúc.",
+          "praise": "Rất dứt khoát!"
+        },
+        {
+          "id": "M15_L05_S06",
+          "type": "listen_demo",
+          "text": "Nghe mẫu bài tập 'Gỡ lỗi trước Điểm neo 1 ô': đánh 1 ô chuẩn bị dẫn mượt sang Điểm neo mới (D4-E4-F#4 -> G4-B4-D5) để biến Điểm neo thành cầu nối tự nhiên.",
+          "sequence": [
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F#4", "beats": 1.0, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "D5", "beats": 1.0, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M15_L05_S07",
+          "type": "play_notes",
+          "text": "Thực hành vào thẳng từ Điểm neo không lấy đà: hình dung thế tay 2 giây rồi đánh ngay câu mở Điểm neo Sol trưởng (G4-B4-D5-C5-B4-A4-G4) thật tự tin!",
+          "expected": ["G4", "B4", "D5", "C5", "B4", "A4", "G4"],
+          "hand": "R",
+          "fingers": [1, 2, 4, 3, 2, 1, 2],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt sẵn 1-2-4 trên G4-B4-D5 trước khi bấm xuống, rồi bước xuống C5-B4-A4-G4.",
+          "praise": "Vào thẳng Điểm neo cực kỳ mượt và vững vàng!"
+        },
+        {
+          "id": "M15_L05_S08",
+          "type": "quiz",
+          "question": "Khi thực hành bài tập 'Khởi động lạnh từ Điểm neo' (Random Anchor Drop), thứ tự tập thông minh nhất theo Reverse Chunking là gì?",
+          "options": [
+            "Luôn bắt đầu từ Ô nhịp 1 rồi đánh thẳng đến hết bài.",
+            "Bốc thăm ngẫu nhiên từ Điểm neo cuối bài (Anchor 4 -> Anchor 3 -> Anchor 2 -> Anchor 1), gọi tên giọng/hợp âm và đánh ngay không cần lấy đà từ đầu.",
+            "Chỉ tập Điểm neo đầu tiên vì đó là chỗ khán giả nghe đầu tiên.",
+            "Mở sẵn bản nhạc nhìn từng nốt khi đánh Điểm neo."
+          ],
+          "correctIndex": 1,
+          "explanation": "Tập từ Điểm neo cuối ngược lên giúp đoạn kết bài là phần vững chắc nhất trên sân khấu và xóa sạch sự phụ thuộc vào đà quán tính từ ô 1."
+        },
+        {
+          "id": "M15_L05_S09",
+          "type": "timer_practice",
+          "text": "Gấp bản nhạc lại và bốc thăm ngẫu nhiên 4–6 Điểm neo cho từng tác phẩm M13 và M14A/B (từ Điểm neo cuối ngược về đầu): chơi HS rồi HT ở cả 50% và 100% tốc độ.",
+          "minutes": 15,
+          "bpmStart": 52,
+          "bpmTarget": 108,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Phải vào được ngay trong <= 2 giây cho mọi Điểm neo mới đạt chuẩn."
+        },
+        {
+          "id": "M15_L05_S10",
+          "type": "reflect",
+          "prompt": "Trong 4–6 Điểm neo bạn vừa thiết lập cho các tác phẩm thi GATE_3, Điểm neo nào bạn vào nhanh nhất và Điểm neo nào cần thêm nhãn ghi nhớ bằng lời?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M15_L06",
+      "week": 11,
+      "title": "Thuyết trình Chuyển giọng & Tổng duyệt 15 Phút Liên tục GATE_3",
+      "goal": "Thực hành thuyết trình miệng 2 phút phân tích cấu trúc + điểm chuyển giọng và chạy mô phỏng Mock GATE_3 15 phút liên tục.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M15_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi tới chặng cuối cùng của Giai đoạn 3! Hôm nay là buổi tổng duyệt thực chiến cho Cổng kiểm duyệt GATE_3: 15 phút biểu diễn liên tục (3 tác phẩm Nhánh A hoặc 2 tác phẩm + 1 bài tự chuyển soạn/ứng tác Nhánh B) cộng với bài thuyết trình cấu trúc & chuyển giọng!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M15_L06_S02",
+          "type": "posture_check",
+          "text": "Cảnh báo an toàn & Tâm lý biểu diễn 15 phút liên tục:",
+          "checks": [
+            "Giữ hơi thở sâu đều suốt 15 phút trình diễn; tuyệt đối không nín thở ở các Điểm neo chuyển giọng.",
+            "Tận dụng 15–20 giây nghỉ giữa 3 tác phẩm để lắc nhẹ thả lỏng hoàn toàn vai, cổ tay và cẳng tay (giữ an toàn tránh quá tải).",
+            "Nghe thầm 2 ô nhịp đầu tiên trong đầu (Audiation) trước khi thả tay xuống phím mở màn."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M15_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Mẫu thuyết trình 2 phút chuẩn GATE_3 (nói to thành tiếng trước đàn): 'Tác phẩm này viết ở giọng chính [X], theo hình thức [Sonata / A-B-A' / 32-bar AABA]. Phần 1 từ ô 1 đến [...] chuyển từ giọng chính [I] sang giọng [V / song song]; Phần Phát triển/Bridge đi qua các giọng tạm [...]; và phần cuối hồi quy về giọng chính tại Điểm neo [...]'.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M15_L06_S04",
+          "type": "listen_demo",
+          "text": "Nghe lại mô phỏng bước chuyển tâm lý '10 giây Audiation mở màn': im lặng nghe trước giọng Đô trưởng và nhịp độ 76 BPM trong đầu rồi mới đặt tay vào câu mở đầu.",
+          "sequence": [
+            { "pitch": "C4", "beats": 1.0, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1.0, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 2.0, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M15_L06_S05",
+          "type": "play_notes",
+          "text": "Thực hành 10 giây Audiation mở màn rồi chạm tay chơi chắc chắn 4 nốt mở đầu (C4-E4-G4-C5) đúng tốc độ đã nghe trong đầu — chống tật 'vào bài quá nhanh do hồi hộp'!",
+          "expected": ["C4", "E4", "G4", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Đếm thầm 1-2-3-4 trong đầu trước khi bấm C4, không vội vàng.",
+          "praise": "Nhịp mở màn cực kỳ điềm tĩnh và bản lĩnh!"
+        },
+        {
+          "id": "M15_L06_S06",
+          "type": "play_chord",
+          "text": "Chốt lại một hợp âm kết trọn vẹn (Authentic Cadence) ở Đô trưởng (C - E - G) để kiểm tra sự vững vàng sau khi thuyết trình hòa âm.",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm C, E và G cùng lúc bằng Arm Weight ấm sâu.",
+          "praise": "Rất trọn vẹn!"
+        },
+        {
+          "id": "M15_L06_S07",
+          "type": "rhythm_tap",
+          "text": "Giữ mạch nhịp ổn định ở 80 BPM trong 2 ô nhịp — nhắc nhở bản thân giữ nhịp bình tĩnh suốt 15 phút thi GATE_3.",
+          "pattern": [1, 1, 1, 1, 1, 1, 1, 1],
+          "bpm": 80,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M15_L06_S08",
+          "type": "quiz",
+          "question": "Sự khác nhau về cấu trúc chương trình thi 15 phút của Cổng kiểm duyệt GATE_3 giữa Nhánh A (Cổ điển) và Nhánh B (Hiện đại/Jazz) là gì?",
+          "options": [
+            "Nhánh A chỉ thi 5 phút; Nhánh B thi 30 phút.",
+            "Nhánh A trình diễn 3 tác phẩm thuộc 3 thời kỳ (Baroque – Cổ điển – Lãng mạn); Nhánh B trình diễn 2 tác phẩm chuẩn + 1 bài tự chuyển soạn hoặc ứng tác hoàn chỉnh; cả hai nhánh đều phải phân tích cấu trúc & chuyển giọng.",
+            "Nhánh B không cần phân tích cấu trúc và hòa âm.",
+            "Cả hai nhánh đều chỉ cần chơi 1 bản Bach Sinfonia."
+          ],
+          "correctIndex": 1,
+          "explanation": "GATE_3 đánh dấu sự hoàn thiện toàn diện của Giai đoạn 3: 15 phút biểu diễn liên tục theo nhánh (A hoặc B) cộng với khả năng phân tích cấu trúc và điểm chuyển giọng."
+        },
+        {
+          "id": "M15_L06_S09",
+          "type": "timer_practice",
+          "text": "Chạy mô phỏng Mock GATE_3 đầy đủ (bật máy quay/ghi âm): trình diễn liên tục 15 phút 3 tác phẩm chương trình thi không nhìn bản nhạc, cộng thêm 2 phút thuyết trình miệng phân tích cấu trúc & chuyển giọng của tác phẩm dài nhất.",
+          "minutes": 18,
+          "bpmStart": 60,
+          "bpmTarget": 116,
+          "reminder": "Áp dụng Spaced Repetition (Ngày 1->3->7->14->30) nếu còn đoạn nào quên >= 2 chỗ. Nghỉ 2 phút giữa các lượt chạy thử cường độ cao."
+        },
+        {
+          "id": "M15_L06_S10",
+          "type": "reflect",
+          "prompt": "Xem lại bản thu hình Mock GATE_3 15 phút và phần thuyết trình 2 phút: bạn cảm thấy tự tin nhất ở tác phẩm nào và đã sẵn sàng bước vào Cổng kiểm duyệt GATE_3 chưa?"
+        }
+      ]
+    }
+  ]
+}

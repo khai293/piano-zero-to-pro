@@ -1,0 +1,532 @@
+{
+  "module_id": "M22",
+  "stage_id": "STAGE_5",
+  "title": "Triết lý Âm thanh & Định hình Bản sắc Nghệ thuật",
+  "abrsm_equivalent": "Concert / Pro Level",
+  "estimated_weeks": 20,
+  "canonical_sources": [
+    {
+      "book_title": "Heinrich Neuhaus – The Art of Piano Playing",
+      "section": "Toàn bộ các chương cốt lõi: Chương I (Hình tượng Nghệ thuật), Chương II (Nhịp điệu), Chương III (Âm thanh), Chương IV (Kỹ thuật & Tự do), Chương VI (Hoạt động Hòa nhạc)"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 15,
+    "read": 5,
+    "theory": 10,
+    "ear": 10,
+    "rep": 60
+  },
+  "learning_outcomes": {
+    "tech": "Phát triển khả năng thích nghi cơ học tức thời (rapid mechanical adaptation) khi phải biểu diễn trên nhiều cây đàn piano cơ/đàn hòa nhạc (concert grands) xa lạ có độ nặng phím (action weight), độ sâu đáy phím (key dip) và độ nhạy pedal hoàn toàn khác nhau chỉ trong 15 phút thử đàn trước giờ diễn.",
+    "read": "Đọc bản nhạc vượt ra khỏi mặt chữ ký hiệu: giải mã 'Hình tượng Nghệ thuật' (Artistic Image — tư tưởng, bối cảnh, cảm xúc sâu xa mà tác giả gửi gắm sau các nốt nhạc theo Chương I sách Neuhaus) và tự xây dựng hệ thống số ngón cá nhân phục vụ trực tiếp cho cách phân câu nghệ thuật của riêng mình (Neuhaus Chương IV).",
+    "theory": "Tổng hợp tư duy âm học (acoustics — hiểu cách bồi âm cộng hưởng dây đàn tương tác với kích thước phòng hòa nhạc, thảm/rèm hay gỗ/kính) và triết lý xử lý thời gian hữu cơ (organic rhythm — Neuhaus Chương II) để thiết lập dấu ấn xử lý tác phẩm mang tính cá nhân (personal interpretive signature) nhưng vẫn tôn trọng phong cách tác giả.",
+    "ear": "Đạt đến trình độ 'Thính giác Nội tâm Tiên phong' (Inner Hearing Mastery — Chương III Neuhaus): nghe rõ mồn một màu sắc âm thanh lý tưởng trong đầu TRƯỚC KHI tay chạm phím, và biết điều chỉnh tức thì pedal + độ sâu Arm Weight theo độ vang thực tế của căn phòng.",
+    "rep": "Áp dụng triết lý Heinrich Neuhaus vào toàn bộ danh mục tác phẩm hòa nhạc của bản thân: thực hiện thành công bài kiểm tra Thích nghi Đàn lạ trong 15 phút (hoặc mô phỏng thay đổi cấu hình tiếng/độ nặng/pedal) và trình bày Bản Tuyên ngôn Diễn giải Cá nhân (Interpretive Signature) trên ít nhất 2 tác phẩm lớn."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–5",
+      "theme": "Hình tượng Nghệ thuật (Artistic Image) & Tư duy Âm thanh (Neuhaus Ch. I & III)",
+      "focus_by_pillar": {
+        "TECH": "Tập kiểm soát 10 sắc thái màu âm khác nhau trên CÙNG MỘT HỢP ÂM hoặc 1 câu 4 ô nhịp bằng cách thay đổi góc chạm ngón tay (đầu ngón đứng thẳng sáng rõ vs thịt ngón nằm ngang ấm áp), tốc độ chìm phím và điểm nhả pedal — hiện thực hóa câu nói của Neuhaus: 'Bàn tay phải phục tùng trí tuệ và đôi tai'.",
+        "READ": "Đọc lại 2 tác phẩm lớn đang tập từ Stage 4–5 (ví dụ 1 bản Beethoven/Bach và 1 bản Chopin/Debussy) chỉ bằng mắt để viết ra văn bản 'Hình tượng Nghệ thuật' cho từng phân đoạn.",
+        "THEORY": "Nghiên cứu sâu Heinrich Neuhaus – The Art of Piano Playing Chương I (The Artistic Image) và Chương III (On Tone): hiểu nghịch lý biến cây đàn gõ (percussion instrument) thành nhạc cụ hát nối hơi (singing cantabile) thông qua kiểm soát thời gian phân rã âm thanh.",
+        "EAR": "Thực hành bài tập nghe Bồi âm Cộng hưởng (Sympathetic Resonance): bấm giữ im lặng một hợp âm Đô trưởng ở tay trái rồi đánh gõ gọn một nốt Đô trầm ở dưới để nghe chuỗi bồi âm tự nhiên ngân lên — cảm nhận sự kỳ diệu của âm học dây đàn.",
+        "REP": "Tái dựng cách xử lý âm thanh và màu sắc cho Tác phẩm Lớn #1 dựa hoàn toàn trên Hình tượng Nghệ thuật đã viết."
+      },
+      "week_milestone": "Viết hoàn chỉnh bản Hình tượng Nghệ thuật và tạo được ít nhất 5 sắc thái âm sắc khác biệt rõ rệt trên cùng 1 câu nhạc theo Neuhaus."
+    },
+    {
+      "week_range": "Tuần 6–10",
+      "theme": "Nhịp điệu Hữu cơ & Kỹ thuật Tự do (Neuhaus Ch. II & IV)",
+      "focus_by_pillar": {
+        "TECH": "Nghiên cứu và thực hành Chương IV (On Technique — Freedom & Fingering) của Neuhaus: thiết kế lại số ngón (fingering) ở những đoạn khó không theo thói quen máy móc mà theo đúng đường hơi thở câu nhạc và giải phẫu bàn tay riêng của bạn; kiểm tra sự tự do hoàn toàn từ vai xuống đầu ngón.",
+        "READ": "Rà soát và chỉnh sửa trực tiếp trên bản nhạc bộ số ngón cá nhân hóa (Custom Artistic Fingering) cho 2 tác phẩm lớn.",
+        "THEORY": "Nghiên cứu Chương II (A Word or Two About Rhythm): phân biệt giữa nhịp máy vô hồn và 'nhịp điệu hữu cơ' (organic rhythm — nhịp tim có hơi thở, co giãn tinh tế trong khuôn khổ kiến trúc lớn).",
+        "EAR": "Thu âm cùng một đoạn nhạc theo 2 phiên bản: (1) Đánh đúng nhịp máy hoàn hảo; (2) Đánh theo nhịp điệu hữu cơ có hơi thở câu dài -> nghe so sánh và tìm điểm cân bằng vàng tránh thái quá.",
+        "REP": "Áp dụng số ngón cá nhân hóa và nhịp điệu hữu cơ vào Tác phẩm Lớn #2."
+      },
+      "week_milestone": "Hoàn thiện số ngón cá nhân hóa tối ưu và nhịp điệu hữu cơ có sức sống cho cả 2 tác phẩm lớn."
+    },
+    {
+      "week_range": "Tuần 11–15",
+      "theme": "Giao thức Thích nghi Tức thời với Đàn Hòa nhạc Lạ & Âm học Phòng",
+      "focus_by_pillar": {
+        "TECH": "Thực hành 'Giao thức Thử đàn 15 Phút' (15-Min Unfamiliar Concert Grand Calibration) trên các cây đàn khác nhau (hoặc trên 2–3 cây đàn cơ tại phòng tập/showroom, hoặc thay đổi độ nặng/âm sắc đàn điện): 3 phút kiểm tra phím nặng/nhẹ & độ nảy lặp nốt (escapement), 4 phút đo độ vang phòng & điểm ăn pedal (pedal bite point), 4 phút thử cân bằng bè p/ff ở dải cao và trầm, 4 phút chạy điểm neo các đoạn khó nhất.",
+        "READ": "Lập bảng ghi chú điều chỉnh (Calibration Checklist) cho 3 kịch bản phòng: Phòng khô ít vang (Dead room), Phòng vang dội lớn (Live hall), và Phím đàn quá nặng hoặc quá nhẹ.",
+        "THEORY": "Hiểu quy luật Âm học Phòng Hòa nhạc: trong phòng vang lớn (nhiều kính/đá), phải cắt bớt pedal 30% và chơi nốt tách rõ hơn để không bị nhòe; trong phòng khô (nhiều thảm/rèm), cần dùng Arm Weight sâu và hỗ trợ pedal tinh tế để nối hơi.",
+        "EAR": "Nghe đánh giá độ phản hồi âm thanh từ bức tường đối diện thay vì chỉ nghe âm thanh phát ra ngay trước mặt người chơi.",
+        "REP": "Thử nghiệm trình diễn ngay một đoạn 10 phút trên một cây đàn hoàn toàn xa lạ sau đúng 15 phút làm quen."
+      },
+      "week_milestone": "Thích nghi mượt mà trong <= 15 phút trên một cây đàn xa lạ mà vẫn giữ nguyên chất âm và độ sạch pedal."
+    },
+    {
+      "week_range": "Tuần 16–20",
+      "theme": "Định hình Chữ ký Diễn giải Cá nhân (Personal Interpretive Signature)",
+      "focus_by_pillar": {
+        "TECH": "Tổng hợp toàn bộ kỹ thuật từ Stage 0–5 thành công cụ tự nhiên vô thức phục vụ trọn vẹn cho ý đồ nghệ thuật cá nhân.",
+        "READ": "Hoàn thiện hồ sơ phân tích phong cách so sánh (nghe và đối chiếu 3 nghệ sĩ bậc thầy chơi cùng một tác phẩm để định vị con đường xử lý riêng độc đáo nhưng hợp lý của chính mình).",
+        "THEORY": "Tổng kết Chương V–VI sách Heinrich Neuhaus (Sư phạm & Hoạt động Hòa nhạc) để chuẩn bị cho bước chuyển hóa nghề nghiệp ở M23.",
+        "EAR": "Thu âm bản hoàn chỉnh của 2 tác phẩm mang đậm 'Chữ ký Diễn giải Cá nhân' và thực hiện thẩm định mù (blind listening) sau 48 giờ.",
+        "REP": "Trình diễn trọn vẹn tác phẩm đỉnh cao với bản sắc nghệ thuật rõ rệt, âm thanh có chiều sâu và tự do hoàn toàn trên phím."
+      },
+      "week_milestone": "Hình thành rõ nét Bản sắc Nghệ thuật và Triết lý Âm thanh cá nhân theo tinh thần Heinrich Neuhaus."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Giao thức Thích nghi Đàn Lạ 15 Phút (Rapid Acoustic & Mechanical Calibration): Khi bước lên một cây đàn cơ/hòa nhạc hoàn toàn lạ trước buổi diễn: Phút 1–3 (Cảm giác phím — Action Weight): đánh chậm một vài hợp âm và câu chạy nhẹ p để đo xem phím nặng hay nhẹ, đặc biệt tìm 'điểm nảy lại' (escapement/double escapement point) để không bị đánh hụt nốt khi chơi pp trên phím nặng hay bị chói ồn trên phím quá nhẹ. Phút 4–7 (Điểm ăn Pedal & Độ vang Phòng): nhấn pedal phải xuống thật chậm và đánh một nốt ở giữa đàn để xác định chính xác pedal bắt đầu mở chặn âm ở độ sâu nào (pedal bite point), sau đó đánh 1 hợp âm lớn dừng đột ngột để đếm xem phòng dội vang mấy giây (từ đó quyết định giảm hay tăng lượng Half-pedaling). Phút 8–11 (Cân bằng Cao–Trầm): kiểm tra xem dải trầm của cây đàn này có quá ầm hay dải cao có bị chói gắt không để điều chỉnh tỷ lệ Arm Weight giữa tay trái và tay phải. Phút 12–15 (Chạy 3 Điểm neo khó nhất): không chạy lại cả bài làm mỏi tay, chỉ đánh thử 3 điểm khó nhất để khóa cảm giác tay tự tin. 2) Kỹ thuật Tự do theo Neuhaus (Chương IV): Mọi sự căng cứng đều làm nghẹt âm sắc; độ tự do của khớp vai–khuỷu–cổ tay quyết định độ đẹp của tiếng đàn.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Khi gặp một cây đàn cơ có bộ máy phím (action) nặng hơn nhiều so với cây đàn tập ở nhà, bản năng thường khiến người chơi gồng chặt ngón tay và cổ tay để ép phím xuống — điều này có thể gây căng cơ cấp tính ngay trong buổi diễn! Tuyệt đối KHÔNG dùng sức ngón gõ mạnh hơn; hãy dùng thêm Trọng lượng cánh tay (Arm Weight) từ lưng và vai thả rơi tự nhiên xuống đáy phím và giữ nguyên quy tắc nghỉ ngơi hợp lý.",
+    "posture_checklist": [
+      "Trước khi chạm phím trên bất kỳ cây đàn lạ nào, chỉnh chiều cao ghế chuẩn (cẳng tay song song mặt phím) và kiểm tra pedal không bị trượt chân.",
+      "Khi chơi trên đàn phím nặng, huy động thêm Arm Weight từ bả vai thay vì khóa cứng cổ tay ép ngón.",
+      "Lắng nghe âm thanh dội lại từ không gian phòng để điều chỉnh độ mở cổ tay và chân pedal theo thời gian thực.",
+      "Luôn duy trì 'Sự tự do vật lý' của Neuhaus: vai hạ thấp, cổ tay thở mềm và đầu ngón chắc chắn."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập, trước mỗi lần thử một cây đàn hòa nhạc lạ, và trước khi chạy chương trình 60 phút.",
+      "items": [
+        {
+          "body_part": "Vai & Lưng trên (Shoulders & Upper Back)",
+          "check": "Thả rơi vai tự do; lực đánh các hợp âm lớn của Rachmaninoff/Liszt truyền từ lưng trên và thân người qua cánh tay xuống phím, tuyệt đối không gồng cứng cơ cầu vai."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) trong mọi chuỗi rải rộng, hợp âm vỡ và quãng nhảy kép; khuỷu tay dẫn hướng linh hoạt sát mặt phím."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi linh hoạt như bộ giảm xóc tự nhiên, hạ nhẹ để hấp thụ lực khi chạm hợp âm dày và lập tức trở về trạng thái trung tính thư giãn."
+        },
+        {
+          "body_part": "Ngón tay & Vòm bàn tay (Fingers & Arch)",
+          "check": "Khớp gốc bàn tay vững vàng chịu được trọng lượng lớn mà không sụp vòm; thả lỏng nhanh các ngón giữa mỗi bước nhảy rộng để tránh căng cơ liên cốt."
+        },
+        {
+          "body_part": "Quy tắc Bảo toàn Gân khớp Hòa nhạc (Pro Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập cường độ cao Liszt/Rachmaninoff; dừng tập ngay lập tức nếu xuất hiện đau nhói, căng cứng kéo dài hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Triết lý Âm thanh của *Heinrich Neuhaus* (*The Art of Piano Playing*)**: Bậc thầy sư phạm piano người Nga Heinrich Neuhaus khẳng định: *\"Âm nhạc là nghệ thuật của âm thanh; mọi kỹ thuật ngón tay chỉ là phương tiện phục vụ cho hình tượng âm thanh mà đôi tai tưởng tượng ra trước\"*. Theo Neuhaus, một nốt piano không chết đi sau khi bấm, mà bắt đầu **một đường cong tàn âm (*Decay Curve*)** và tạo ra lớp **Bồi âm (*Overtones / Acoustic Resonance*)** hòa quyện với các dây đàn khác khi mở pedal. Người nghệ sĩ lớn biết cách chạm phím sao cho tiếng đàn ấm sâu, 'hát dài' (*cantabile*) dù cây đàn piano bản chất là nhạc cụ gõ.\n2) **Quy trình Hiệu chỉnh Nhanh trên Cây đàn Lạ (*Rapid Concert-Grand Acoustic Calibration*):** Trong thực tế biểu diễn chuyên nghiệp, bạn hiếm khi được diễn trên cây đàn mình tập ở nhà! Khi bước lên một cây đàn Đại dương cầm (*Concert Grand*) mới trong phòng hòa nhạc lạ, bạn chỉ có **5–10 phút thử đàn (*Soundcheck*)** để dùng đôi tai hiệu chỉnh 3 thông số sinh tồn:\n   - **Độ nặng phím & Điểm nhả búa (*Action Weight & Escapement Point*):** Kiểm tra xem phím đàn nhẹ nhạy hay nặng sâu, và ở mức lực *pp* cực nhẹ thì chạm chậm tới mức nào búa mới gõ vào dây (tránh tình trạng lên sân khấu đánh *pp* bị 'câm nốt' do phím nặng hơn ở nhà!).\n   - **Độ vang của Phòng (*Room Resonance / Decay Time*):** Đánh một hợp âm `f` ngắn rồi ngắt tay để đo xem tiếng vang của khán phòng kéo dài bao nhiêu giây (`1 giây` ở phòng khô vs `3.5 giây` ở nhà thờ/hội trường lớn). Phòng càng vang -> càng phải **giảm độ sâu của pedal vang** và tăng độ rõ nét của *articulation*.\n   - **Điểm bắt của Pedal (*Pedal Catch Point*):** Kiểm tra xem pedal bắt đầu nhấc nỉ ở `1 cm` đầu tiên hay ở giữa hành trình để điều chỉnh *half-pedaling* chuẩn xác.\n3) **Định hình Bản sắc Nghệ thuật (*Artistic Signature*):** Sau khi nắm vững quy chuẩn cổ điển/hiện đại, bạn tự quyết định tỷ lệ *Rubato*, cách phân bổ đỉnh cao trào lớn nhất của toàn tác phẩm, và độ ấm-lạnh của màu âm mang dấu ấn cá nhân dựa trên cơ sở tôn trọng ý đồ của nhà soạn nhạc.",
+    "why_it_matters": "Rất nhiều thí sinh/nghệ sĩ mất tự tin khi thi đấu hoặc biểu diễn chỉ vì 'cây đàn ở hội trường khác hẳn cây đàn ở nhà' — khiến đoạn *pp* bị mất nốt còn đoạn *ff* bị dội ồn ầm ĩ. Tư duy âm học của *Heinrich Neuhaus* kết hợp quy trình hiệu chỉnh bằng tai trong 5 phút biến bạn thành nghệ sĩ làm chủ mọi không gian và mọi cây đàn cơ/hòa nhạc.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Nghiệm thu Âm học *Neuhaus* & Hiệu chỉnh Pedal/Phím tức thời):\n- Phút 1 (Tìm 'Ngưỡng câm *pp*' của cây đàn): Trên một phím bất kỳ (`G4`), thả ngón tay xuống chậm dần đều từ mức `mp` -> `p` -> `pp` -> `ppp` cho đến khi tìm ra **tốc độ xuống phím chậm nhất mà búa vẫn chạm dây phát ra tiếng đẹp**. Ghi nhớ cảm giác trọng lượng đó trong đầu ngón tay.\n- Phút 2 (Đo Độ vang Phòng & Bồi âm đồng cảm — *Sympathetic Resonance*): Không phát tiếng bằng tay phải, nhấn giữ lút phím `C4-E4-G4` thật êm (cho mở nỉ dây). Dùng tay trái đánh dứt khoát một nốt trầm `C2` (`f` staccato) rồi nhấc tay trái ngay. Lắng nghe hợp âm `C4-E4-G4` phía trên tự động ngân vang kỳ ảo nhờ cộng hưởng bồi âm!\n- Phút 3 (Tìm Điểm bắt Pedal *Half-Pedal Catch Point*): Đánh hợp âm `C3-G3-E4-G4`, đạp hết pedal, rồi nhấc chân lên cực chậm từng milimet cho đến khi tai nghe tiếng đàn bắt đầu nhỏ đi một nửa — đó chính là điểm *Half-Pedaling* riêng của cây đàn hiện tại.\n- Phút 4 (Tập thích nghi 'Phòng Vang vs Phòng Khô'): Chơi 8 ô nhịp một tác phẩm trữ tình (*Debussy/Chopin*) 2 lần: Lần 1 tưởng tượng đang ở phòng rất khô (giữ pedal sâu nối đầy); Lần 2 tưởng tượng đang ở đại sảnh đường rất vang (dùng *quarter/half pedal*, tách nhẹ nốt đệm để tiếng không bị đục).\n- Phút 5 (Thử nghiệm 2 'Bản sắc Diễn giải' trên cùng 4 ô nhịp): Chơi 4 ô nhịp mở đầu của tác phẩm chủ lực theo 2 hướng: (1) Trầm tĩnh nội tâm, nhấn sâu vào bè trầm và tốc độ thư thái; (2) Khẩn thiết rực rỡ, đẩy giai điệu cao hướng về phía trước. Lắng nghe xem bản sắc nào thuyết phục trái tim và phù hợp tổng thể tác phẩm hơn.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Âm học & Độ vang Không gian): Hiệu chỉnh Pedal và Articulation theo Thời gian Tàn âm (Decay Time)",
+        "instructions": "Thực hiện thí nghiệm âm học ngay trên đàn của bạn (hoặc bất kỳ cây đàn mới nào có dịp thử):\n- **Bước 1 (Đo độ sáng và độ ngân):** Đánh một hợp âm `C Major` (`C3-G3-E4-C5`) ở mức `mf` không pedal rồi nhấc tay ngay, đếm nhẩm số giây tiếng dội trong phòng tắt hẳn. Sau đó đánh cùng hợp âm đó nhưng giữ phím (không pedal) và lắng nghe **sự thay đổi màu sắc âm thanh từ giây thứ 1 sang giây thứ 3** (các bồi âm cao tắt dần, chỉ còn âm nền ấm).\n- **Bước 2 (Canh thời điểm 'Nốt tiếp theo nối vào đường tàn âm'):** Chơi một giai điệu cực chậm kiểu *Neuhaus* (`E4 [nốt trắng] -> G4 [nốt trắng] -> F#4`). Khi bấm `G4`, hãy **lắng nghe âm lượng còn sót lại của `E4` ở cuối phách 2**, rồi điều chỉnh lực bấm `G4` sao cho bắt đầu ĐÚNG bằng mức âm lượng tàn đó (tạo ảo giác nối liền hoàn hảo như tiếng vĩ cầm kéo không đứt!).",
+        "self_check_answer": "Cách tự chấm: Thu âm Bước 2 (câu giai điệu chậm 4–6 nốt ngân dài). Khi nghe lại, nếu mỗi nốt mới vang lên như một cú đập đột ngột tách rời khỏi đuôi âm thanh của nốt trước -> chưa đạt kỹ thuật *cantabile* của *Neuhaus*. Đạt chuẩn khi tai nghe các nốt nối vào nhau mượt mà theo đường cong tàn âm tự nhiên mà không nghe thấy 'tiếng búa gõ sắc' ở đầu nốt."
+      },
+      {
+        "drill_name": "Bài tập 2 (Tai nghe Thẩm định Bản sắc): So sánh Phê bình Hai Phiên bản Diễn giải của Cùng Một Tác phẩm",
+        "instructions": "Chọn 1 tác phẩm bạn đang chơi ở mức chuyên nghiệp (ví dụ một bản *Chopin Ballade*, *Beethoven Sonata*, hoặc *Bach WTC*). Nghe liên tiếp **2 bản thu âm của hai nghệ sĩ bậc thầy khác nhau** cho đúng 24 ô nhịp mở đầu (hoặc so sánh bản thu của chính bạn với một nghệ sĩ lớn) và phân tích thành văn bản 4 yếu tố sau:\n1. **Chất liệu âm thanh (*Tone Quality*):** Nghệ sĩ A cho âm thanh sáng rực, sắc cạnh hay ấm tròn, dày sâu? Sự khác biệt đến từ tốc độ chạm phím hay tỷ lệ *una corda*?\n2. **Tỷ lệ Cân bằng Bè (*Voicing Ratio*):** Bên nào tách nổi bè trầm hoặc bè ẩn rõ hơn?\n3. **Nhịp độ & *Rubato* (*Pacing*):** Bên nào giữ khung nhịp chặt chẽ kiểu kiến trúc sư (*Architectural*), bên nào co giãn lãng mạn giàu kịch tính?\n4. **Định vị Điểm Đỉnh (*Climax Placement*):** Hai nghệ sĩ chọn điểm cao trào lớn nhất nằm ở cùng một ô nhịp hay khác nhau?",
+        "self_check_answer": "Đáp án & Tiêu chuẩn tự chấm: Không có câu trả lời 'đúng/sai tuyệt đối' về gu thẩm mỹ, nhưng bài phân tích đạt chuẩn `M22` khi bạn chỉ ra được **ít nhất 4 dẫn chứng âm thanh cụ thể theo ô nhịp** (ví dụ: 'Nghệ sĩ A dùng *half-pedal* giữ âm bass lâu hơn ở ô 12–14 tạo độ mờ huyền ảo, trong khi Nghệ sĩ B thay pedal sạch từng phách làm lộ rõ đường đối vị tay trái') và nêu rõ **lựa chọn bản sắc riêng của bản thân bạn** dựa trên cấu trúc tổng phổ."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M22): Triết lý Neuhaus, Thử đàn Hòa nhạc & Bản sắc Cá nhân",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau:\n1. Theo *Heinrich Neuhaus* trong *The Art of Piano Playing*, thứ gì phải xuất hiện trong đầu người nghệ sĩ **trước khi** ngón tay chọn kỹ thuật chạm phím?\n2. Hiện tượng **Bồi âm đồng cảm (*Sympathetic Resonance*)** chứng minh điều gì về vai trò của đôi tai và pedal trên đàn piano cơ?\n3. Tại sao trên một cây đàn có bộ máy phím nặng hơn đàn ở nhà, việc đánh `pp` ở tốc độ ngón quá chậm lại dễ bị 'câm nốt'?\n4. Trong bài *Soundcheck* 5 phút trước buổi diễn trên cây đàn lạ ở hội trường lớn có độ vang cao, bạn phải điều chỉnh pedal vang theo hướng nào (đạp sâu hơn hay nông/sạch hơn)?\n5. Phương pháp tạo ảo giác **'đàn piano hát liền tiếng (*cantabile*)'** dù bản chất cơ học của piano là nhạc cụ gõ dây tắt âm dần là gì?\n6. Làm sao để vừa giữ **lòng trung thành với tổng phổ của nhà soạn nhạc** (ký hiệu sắc thái, nhịp, *articulation*), vừa thể hiện được **Bản sắc nghệ thuật cá nhân (*Artistic Identity*)**?\n7. Khi chuyển từ một cây đàn có âm thanh sáng chói (*bright piano*) sang một cây đàn có âm thanh trầm ấm (*warm piano*), bạn nên điều chỉnh cách đánh tay trái và tay phải như thế nào?\n8. Điểm khác nhau cơ bản giữa một người chơi piano 'sao chép y nguyên bản thu của thần tượng' và một nghệ sĩ có 'bản sắc cá nhân' là gì?\n9. Trong một buổi thử đàn 5 phút trước giờ diễn, 3 điều bắt buộc phải kiểm tra ngay trên cây đàn lạ là gì?\n10. Kiểm chứng thực hành: Tự thu âm 2 bản chơi cùng một đoạn nhạc 16 ô nhịp — 1 bản cố gắng kiểm soát màu âm theo *Neuhaus* (nghe độ tàn âm và *cantabile* sâu), sau đó tự viết 3 câu tuyên ngôn ngắn về cách xử lý âm thanh và sắc thái riêng của bạn cho đoạn đó.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 4, 5, 9, 10 là cốt lõi của `M22`):\n1. **Hình tượng âm thanh (*Sound Image / Auditory Ideal*)** — bạn phải nghe thấy âm sắc mong muốn trong tai trước thì cơ thể mới tự động tìm ra cách chạm phím phù hợp.\n2. Cho thấy các dây đàn không hoạt động cô lập; khi giữ nỉ mở, các dây đàn tương tác cộng hưởng vật lý với nhau tạo ra độ dày và hào quang âm thanh phong phú.\n3. Vì trên đàn cơ, nếu tốc độ ấn phím chậm hơn ngưỡng thoát của búa (*escapement*), búa bị khựng lại trước khi kịp gõ vào dây — cần thử đàn trước để biết giới hạn lực tối thiểu.\n4. Đạp **nông hơn, dùng *half-pedaling* và thay pedal thường xuyên hơn**, vì bản thân khán phòng đã tự cộng hưởng kéo dài âm thanh.\n5. Canh lực bấm của nốt mới khớp với **mức âm lượng tàn còn lại (*decay*) của nốt trước đó**, kết hợp *Arm Weight* truyền lực êm sâu vào đáy phím để giảm tiếng gõ búa sắc cạnh.\n6. Tôn trọng tuyệt đối mọi ký hiệu gốc của tác giả làm khung xương, nhưng sáng tạo bên trong khoảng tự do cho phép về **tốc độ *rubato* vi mô, tỷ lệ *voicing* các bè ẩn, sắc thái chuyển tiếp và kiến trúc điểm đỉnh cảm xúc**.\n7. Trên đàn quá sáng chói: hạ nhẹ lực chạm phím ở tay phải/tầng cao để không bị gắt tai, tăng nhẹ độ ấm ở bè trầm và dùng *una corda* tinh tế hơn; trên đàn trầm tối: tăng độ sắc nét của đầu ngón tay ở giai điệu chính để âm thanh thoát vang xa trong phòng.\n8. Người sao chép chỉ bắt chước bề mặt tốc độ/ngắt nghỉ mà không hiểu lý do hòa âm bên dưới; người có bản sắc hiểu rõ cấu trúc tác phẩm và đưa ra lựa chọn diễn giải nhất quán từ đầu đến cuối.\n9. **(1) Độ nặng phím & Ngưỡng đánh *pp*; (2) Điểm bắt pedal (*half-pedal catch point*); (3) Độ vang thực tế của khán phòng**.\n10. Đạt câu 10 khi bản thu cho thấy đường nét giai điệu hát nối mượt mà theo độ tàn âm tự nhiên và phần tuyên ngôn diễn giải gắn chặt với cấu trúc hòa âm."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Giao thức Thích nghi Đàn Hòa nhạc Lạ 15 Phút & Thẩm định Âm học (Neuhaus Acoustics Protocol)",
+      "total_measures": 32,
+      "time_signature": "Quy trình 4 Bước Kiểm định Trong 15 Phút Trước Giờ Diễn",
+      "key_or_position": "Áp dụng trên mọi cây đàn Piano cơ / Concert Grand lạ và các không gian phòng khác nhau",
+      "hs_before_ht_protocol": "Thực hiện tuần tự từng bài test đơn giản (1 tay -> 2 tay -> pedal -> 3 Điểm neo) trong đúng 15 phút đồng hồ bấm giờ để tạo thành phản xạ thích nghi tức thì.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Phút 12-15: Khóa 3 Điểm Neo Khó Nhất & Căn chỉnh Tâm lý (Final Lock)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 120,
+          "hs_before_ht": "Chỉ đánh thử đúng 3 chỗ nhảy quãng rộng hoặc đoạn Cadenza/Trill khó nhất của chương trình để bàn tay làm quen với khoảng cách mặt phím thực tế, sau đó đứng dậy thả lỏng tay trước khi diễn.",
+          "common_traps_and_fixes": "Bẫy 1 (Hoảng loạn tập chạy lại toàn bộ các đoạn khó liên tục trong 15 phút thử đàn khiến tay bị mỏi rã rời trước giờ diễn thật): Cách sửa: Bấm đồng hồ nghiêm ngặt tối đa 4 phút cho các điểm neo, ưu tiên nghe âm sắc và giữ tay tươi mới."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Phút 4-11: Đo Điểm Ăn Pedal, Độ Vang Phòng & Cân bằng Bè Cao–Trầm",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 90,
+          "hs_before_ht": "Đo chính xác độ sâu pedal bite point và thời gian dội âm của phòng (Reverb decay time); thử Voicing một đoạn Chopin/Debussy xem dải trầm có át dải cao hay không. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị đục nhòe toàn bộ phần đầu buổi diễn vì đạp pedal theo thói quen phòng nhỏ ở nhà trong một hội trường vang lớn): Cách sửa: Nếu phòng vang > 1.5 giây, chủ động cắt giảm 30% độ sâu pedal và dùng Half-pedaling thường xuyên hơn."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Phút 1-3: Đo Độ Nặng Phím (Action Weight) & Điểm Thoát Búa (Escapement)",
+          "practice_order": 3,
+          "bpm_start": 50,
+          "bpm_target": 80,
+          "hs_before_ht": "Thử đánh cực nhỏ ppp và cực lớn fff trên cùng 1 hợp âm để biết ngưỡng nhẹ nhất mà búa đàn vẫn kêu (không bị câm nốt) và ngưỡng nặng nhất trước khi tiếng bị chát. Nối toàn quy trình C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Đánh các nốt pp ở đoạn đầu bài bị câm không ra tiếng trên cây đàn lạ có phím nặng hơn ở nhà): Cách sửa: Dùng bài test ngưỡng pp trong 2 phút đầu để hiệu chỉnh tốc độ hạ phím tối thiểu cần thiết."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đánh hụt tiếng (câm nốt) ở các đoạn pp trên đàn phím nặng: khắc phục bằng đo ngưỡng pp/escapement trong 3 phút đầu.",
+        "Hội trường vang làm nhòe bài: khắc phục bằng đo thời gian dội âm phòng và rút gọn độ sâu pedal.",
+        "Vắt kiệt sức tay ngay trong lúc thử đàn: khắc phục bằng giới hạn đúng 15 phút và chỉ kiểm tra 3 Điểm neo."
+      ]
+    },
+    {
+      "piece_name": "Xây dựng Chữ ký Diễn giải Cá nhân theo Heinrich Neuhaus (Interpretive Signature Project)",
+      "total_measures": 32,
+      "time_signature": "Áp dụng lên 2 tác phẩm chủ lực từ Stage 4–5 (1 Cổ điển/Baroque + 1 Lãng mạn/Ấn tượng)",
+      "key_or_position": "Chuyển hóa từ 'Đánh đúng bản nhạc' sang 'Kể câu chuyện âm nhạc mang dấu ấn cá nhân sâu sắc'",
+      "hs_before_ht_protocol": "Thực hiện 3 bước đối chiếu: (1) Phân tích bản gốc Urtext không nghe bất kỳ bản thu nào để tự hình thành Hình tượng Nghệ thuật; (2) Nghe so sánh 3 nghệ sĩ bậc thầy để mở rộng góc nhìn; (3) Thiết kế số ngón cá nhân hóa (Custom Fingering) và bản đồ Nhịp điệu Hữu cơ của riêng bạn.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Bước 3: Thẩm định Bản sắc Cá nhân vs. Kỷ luật Văn bản Tác giả",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Thu âm phiên bản diễn giải cá nhân của bạn và kiểm tra xem mọi sáng tạo về rubato/màu âm có phục vụ Hình tượng Nghệ thuật và tôn trọng chỉ dẫn gốc của tác giả hay chỉ là sự tùy tiện vô lối.",
+          "common_traps_and_fixes": "Bẫy 1 (Nhầm lẫn giữa 'Cá tính nghệ thuật' với 'Đánh sai nhịp, sai sắc thái tùy tiện phá vỡ phong cách tác giả'): Cách sửa: Mọi lựa chọn xử lý cá nhân phải giải thích được bằng lý lẽ hòa âm/cấu trúc và bám sát văn bản Urtext."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Bước 2: Tối ưu Số Ngón Nghệ thuật (Artistic Fingering) & Nhịp điệu Hữu cơ (Neuhaus Ch. II & IV)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Thay đổi số ngón in sẵn trên sách ở những chỗ làm gãy câu hát hoặc gồng cổ tay bằng số ngón phục vụ âm sắc đẹp nhất cho bàn tay của chính bạn. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bám chặt một cách mù quáng vào số ngón biên tập in trên sách dù nó khiến tay mình bị căng cứng): Cách sửa: Áp dụng triết lý Neuhaus — số ngón tốt nhất là số ngón giúp thể hiện Hình tượng Nghệ thuật tự do và đẹp nhất trên giải phẫu tay riêng của bạn."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Bước 1: Lập Hồ sơ Hình tượng Nghệ thuật & Phối màu Nội tâm (Neuhaus Ch. I & III)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Viết bản mô tả bối cảnh, màu sắc dàn nhạc tưởng tượng (ví dụ: 'đoạn này là tiếng kèn French horn ấm áp, đoạn kia là tiếng đàn hạc') cho từng phân đoạn tác phẩm rồi chọn góc chạm phím tương ứng. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Chơi mọi đoạn nhạc với cùng một màu âm thanh piano đơn điệu): Cách sửa: Gán hình ảnh các nhạc cụ giao hưởng khác nhau cho từng bè và thay đổi độ sâu Arm Weight + góc chạm ngón để giả lập màu âm đó."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhầm lẫn cá tính nghệ thuật với việc làm méo lệch văn bản gốc: khắc phục bằng bảo vệ mọi xử lý dựa trên phân tích Urtext và cấu trúc.",
+        "Giữ số ngón in sẵn bất tiện cho tay mình: khắc phục bằng thiết kế Artistic Fingering theo Neuhaus Chương IV.",
+        "Âm sắc một màu thiếu tưởng tượng: khắc phục bằng gán hình tượng nhạc cụ giao hưởng (Neuhaus Chương I & III)."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Các ấn bản Urtext chuẩn của các tác phẩm Cổ điển/Lãng mạn đa dạng chưa từng tập",
+    "level_note": "Tập trung vào khả năng nắm bắt ngay Hình tượng Nghệ thuật và màu sắc âm thanh ngay từ lần đọc thị tấu đầu tiên.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 16 ô nhịp từ một bản Urtext: 30 giây hình dung màu sắc âm thanh trong đầu (Inner Hearing) và chọn cách dùng pedal theo độ vang phòng. Đánh liền mạch ở 64–76 BPM với biểu cảm rõ ràng.",
+    "target_metrics": {
+      "bpm": "64-76 BPM",
+      "max_errors": "<= 2 lỗi/16 ô nhịp",
+      "reading_speed_limit": "Thể hiện được sắc thái & màu âm ngay ở lượt đọc đầu tiên"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "52-76",
+            "task": "Thực hiện Checklist tư thế 30 giây. Thực hành bài tập cốt lõi của Heinrich Neuhaus – The Art of Piano Playing về 'Tìm giới hạn dưới (ppp) và giới hạn trên (fff) của âm thanh': đánh một nốt hoặc quãng 5 chậm rãi bằng Trọng lượng Cánh tay từ độ sâu phím khác nhau (từ đặt sẵn ngón trên mặt phím chạm đáy thật chậm để ra tiếng ppp ấm áp, đến thả trọng lượng từ vai kết hợp cổ tay linh hoạt để ra tiếng fff vang tròn không gãy tiếng) ở 52-76 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc nghiên cứu 1 chương trọng tâm trong Heinrich Neuhaus – The Art of Piano Playing (về tư duy âm học và mối liên hệ giữa tốc độ hạ phím với độ ngân của hòa âm bội), sau đó đọc bản nhạc 1 tác phẩm trữ tình trong kho của bạn để ghi chú các tầng âm sắc mong muốn."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Áp dụng triết lý âm thanh Neuhaus lên 2 tác phẩm biểu diễn tương phản trong kho (ví dụ 1 tác phẩm Bach/Mozart trong trẻo và 1 tác phẩm Chopin/Rachmaninoff/Debussy giàu màu sắc). Dùng Reverse Chunking từ những câu hát dài nhất: tập HS thử nghiệm 3 cách hạ phím khác nhau (từ mặt phím, thả rơi thấp, nhấn trọng lượng sâu vào đáy phím) ở 56-76 BPM (3x đúng), chọn màu âm mang dấu ấn cá nhân nhất rồi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện tai nghe Hòa âm bội (Overtone Listening per Neuhaus): bấm giữ im lặng (không phát tiếng) hợp âm C-E-G ở quãng giữa, sau đó đánh mạnh dứt khoát nốt trầm C2 rồi buông ngay nốt trầm — lắng nghe dây đàn tự cộng hưởng ngân vang âm thanh ảo diệu ở quãng giữa. Áp dụng nguyên lý này để cân chỉnh độ mở của âm thanh khi dùng pedal."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho tác phẩm quy mô lớn M21 trong Repertoire Vault."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-84",
+            "task": "Mô phỏng quy trình 'Hiệu chỉnh Nhanh trên Đàn lạ trong 10 phút' (Unfamiliar Concert Grand Calibration): giả định cây đàn hiện tại có bộ phím nặng hơn (heavy action) hoặc nhẹ nhạy hơn bình thường 20%, tập điều chỉnh độ cao cổ tay và lực thả cánh tay trên thang âm & hợp âm ở 60-84 BPM theo Luật 3x (+5/-5 BPM) để giữ nguyên âm lượng mục tiêu mà không gồng cứng."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu 12-16 ô nhịp một tác phẩm mới hoàn toàn với mục tiêu thử nghiệm màu âm tức thời (đọc bản nhạc và hình dung ngay màu sắc âm thanh trong đầu trước khi chạm phím — Artistic Image trước Technique)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành kỹ thuật 'Chuyển hóa tiếng đàn trên cây đàn lạ' (hoặc trên chế độ âm sắc khác nhau của đàn điện/cơ nếu tự học tại nhà): áp dụng Reverse Chunking đánh thử các đoạn pp tinh tế và ff bùng nổ trên phần kết và phần mở đầu của tác phẩm chủ lực (HS rồi HT ở 60-84 BPM, 3x đúng), điều chỉnh tức thì độ nông/sâu của pedal cho phù hợp độ vang của phòng."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành bài tập 'Kéo dài độ ngân tiếng đàn trên một nhạc cụ gõ': theo Neuhaus, piano là nhạc cụ gõ tắt dần, muốn tạo cảm giác hát nối liền giữa nốt trắng dài và nốt kế tiếp phải tính toán mức âm lượng nốt sau khớp đúng với mức âm lượng đang tắt dần của nốt trước. Thu âm và nghe kiểm chứng 8 ô nhịp."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập lại phần thử nghiệm màu âm Neuhaus từ Ngày 1, kiểm tra xem cổ tay có luôn dẫn hơi thở câu nhạc tự nhiên không."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-92",
+            "task": "Luyện kiểm soát tốc độ nâng phím (Key-Release Speed Control): thử nghiệm 3 tốc độ nhả ngón khác nhau (nhả chậm mượt cho câu hát buồn, nhả trung tính, nhả nảy gọn cho câu nhảy múa) bằng sự thả lỏng cổ tay ở 64-92 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc phân tích 2 phiên bản thu âm đối lập của cùng một tác phẩm kinh điển (ví dụ hai nghệ sĩ lớn chơi cùng bản Bach hoặc Chopin), ghi chép lên bản nhạc cách mỗi người chọn nhịp thở, voicing và màu pedal khác nhau."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Định hình Bản sắc Nghệ thuật Cá nhân (Interpretive Signature) cho tác phẩm biểu diễn trung tâm: áp dụng Reverse Chunking tập thử 2 phương án xử lý hoàn toàn khác nhau cho cùng một đoạn chuyển đoạn (Phương án 1: giữ nhịp nghiêm chỉnh với tương phản sắc thái sắc nét; Phương án 2: dùng Rubato nhẹ và mở rộng pedal ấm), tập HS rồi HT ở 64-88 BPM (3x đúng) và chọn phương án chân thật nhất với cá tính âm nhạc của bản thân."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe lại bản thu cả 2 phương án xử lý vừa đánh mà không nhìn tên phương án, tự đánh giá bằng tai phương án nào kể được câu chuyện âm nhạc thuyết phục hơn và không bị phô trương giả tạo."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho các đoạn đã hiệu chỉnh âm học và màu âm từ Ngày 1-2."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-96",
+            "task": "Luyện tập '10 phút Làm chủ Một cây đàn lạ hoàn toàn': đặt ra 4 bài test chớp nhoáng (2 phút đo độ nặng bàn phím ở pp -> 3 phút đo độ vang phòng bằng pedal nửa/sâu -> 3 phút kiểm tra độ đều bộ búa ở quãng trung và quãng cao -> 2 phút thử 8 ô cao trào ff) ở 64-96 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lại ghi chú triết lý của Heinrich Neuhaus về 'Đa tầng âm sắc trong cùng một hợp âm' và đối chiếu trực tiếp lên một đoạn hợp âm phức tạp của Debussy, Chopin hoặc Rachmaninoff."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành áp dụng bộ khung Hiệu chỉnh Âm học & Bản sắc cá nhân lên liên tiếp 2 tác phẩm thuộc 2 phong cách (như Bach WTC và Rachmaninoff/Debussy) trong cùng một buổi: tập bằng Reverse Chunking (HS rồi HT) cách chuyển đổi tức thì 'bộ lọc âm thanh' từ đàn phím gỗ cổ điển khô thanh sang đàn đại dương cầm Lãng mạn vang rền."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tập tai nghe cân chỉnh điểm giao giữa tay phải và tay trái trong phòng vang (hoặc cài đặt hiệu ứng reverb lớn hơn bình thường): tự giảm nhẹ 15% lực tay trái và rút ngắn thời gian giữ pedal để câu nhạc vẫn giữ được đường nét rõ ràng."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 14 cho các tác phẩm M20 (Liszt & Rachmaninoff) với yêu cầu mới về chiều sâu âm sắc Neuhaus."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-100",
+            "task": "Luyện tập giữ trọn vẹn sự ổn định của tiếng đàn đẹp ngay cả khi chạy tốc độ nhanh (chuyển hóa Neuhaus 'Tone even in velocity'): chạy các câu lướt 16th-note ở 68-100 BPM theo Luật 3x (+5/-5 BPM) với tâm trí lắng nghe từng âm sắc chứ không chỉ chạy bằng quán tính ngón."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu một bản nhạc ngắn (mức Grade 7-8) với thử thách thể hiện trọn vẹn ý đồ âm sắc cá nhân ngay từ lần đọc đầu tiên ở 64 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện 'Hồ sơ Bản sắc Nghệ thuật' (Artistic Statement) cho chương trình biểu diễn sắp tới của M24: áp dụng Reverse Chunking rà soát lại tất cả các điểm chuyển cao trào và kết câu của tác phẩm trọng tâm (HS rồi HT, 3x đúng) để bảo đảm mọi nốt nhạc đều mang chủ đích âm sắc rõ ràng."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thu âm không cắt ghép một tác phẩm hoàn chỉnh sau khi áp dụng toàn bộ phương pháp Neuhaus, sau đó tự nghe lại như một nhà phê bình âm nhạc để chấm điểm: độ ấm bass, độ hát giai điệu, độ trong pedal và dấu ấn cá nhân."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho các tác phẩm đã được làm mới âm sắc từ đầu tuần."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-96",
+            "task": "Thực hành bài kiểm tra thích nghi đàn lạ (nếu có điều kiện, hãy đến một phòng tập/cửa hàng đàn hoặc phòng thu khác có cây đàn cơ lạ để tập trực tiếp bài test 10 phút này; nếu tập tại nhà, thay đổi vị trí ngồi và cài đặt âm sắc/độ vang khác trên đàn điện) ở 64-96 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc rà soát lại bản ghi chú triết lý âm thanh và các đoạn trích tâm đắc từ Heinrich Neuhaus – The Art of Piano Playing."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy thử nghiệm 25 phút tác phẩm biểu diễn trong điều kiện âm học mới (hoặc cài đặt âm học mới), liên tục dùng đôi tai hiệu chỉnh lực ngón và độ sâu pedal tức thời; dùng 5 phút cuối áp dụng Reverse Chunking chỉnh lại 1-2 đoạn bị vang quá hoặc khô quá bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "So sánh bản thu hôm nay trên âm học mới với bản thu Ngày 5 để xác nhận khả năng giữ vững chất lượng tiếng đàn và bản sắc cá nhân bất chấp sự thay đổi của nhạc cụ."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 14 cho tác phẩm hòa tấu/chuyển soạn M21 trong Repertoire Vault."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-92",
+            "task": "Khởi động các dải âm sắc từ ppp đến fff, bài tập nghe hòa âm bội và thích nghi độ nặng phím ở 60-92 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản đồ ý đồ nghệ thuật cá nhân (Artistic Concept Map) cho chương trình 60 phút hoặc dự án album sắp triển khai."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Trình diễn thu âm hoàn chỉnh 2 tác phẩm mang đậm dấu ấn cá nhân nhất (1 tác phẩm đa thanh/cổ điển và 1 tác phẩm Lãng mạn/Ấn tượng) với chất lượng tiếng đàn có chiều sâu, độ ngân dài và kiểm soát pedal hoàn hảo (<= 2 lỗi nhỏ). Nếu cần tinh chỉnh, dùng Reverse Chunking HS/HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự kiểm tra tổng kết M22: (1) Thực hiện thành thạo quy trình 10 phút hiệu chỉnh đàn lạ, (2) Nghe và giải thích được cách tạo chiều sâu âm thanh theo Heinrich Neuhaus, (3) Trình bày rõ Tuyên ngôn Bản sắc Nghệ thuật cá nhân đạt >= 85%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Lưu trữ bản thu chuẩn âm sắc vào hồ sơ cá nhân và cập nhật toàn bộ danh mục kho tác phẩm vào Repertoire Vault theo chu kỳ Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập kiểm soát tốc độ hạ/nhả phím từ ppp đến fff theo Neuhaus hoặc bài hiệu chỉnh đàn lạ 5 phút.",
+        "READ": "5 phút: Đọc một trích đoạn Heinrich Neuhaus – The Art of Piano Playing và đánh dấu tầng âm sắc trên bản nhạc.",
+        "REP": "15 phút: Áp dụng Reverse Chunking thử nghiệm 2 phương án diễn giải âm sắc cho 1 đoạn trọng tâm (8 phút HS + 7 phút HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 thực hành nghe hòa âm bội & khớp độ tắt dần của dây đàn; Ngày 2, 4, 6 nghe lại bản thu chấm màu âm."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động dải màu âm ppp-fff và kiểm tra độ vang pedal.",
+        "READ": "5 phút: Đọc bản đồ ý đồ nghệ thuật cá nhân.",
+        "REP": "10 phút: Thu âm 1 tác phẩm hoàn chỉnh thể hiện rõ bản sắc cá nhân và chiều sâu âm thanh.",
+        "THEORY_EAR": "5 phút: Thẩm định chất lượng âm sắc trên bản thu vừa tạo.",
+        "REVIEW": "5 phút: Ôn kho bài M20/M21 trong Repertoire Vault."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Bài tập biên độ ppp-fff Neuhaus (5 phút) + Quy trình 10 phút hiệu chỉnh đàn lạ & kiểm soát tốc độ nhả phím (8 phút) + 2 phút nghỉ thả lỏng.",
+        "READ": "10 phút: Nghiên cứu đối chiếu Heinrich Neuhaus – The Art of Piano Playing và nghe so sánh 2 bản thu bậc thầy trên tổng phổ.",
+        "REP": "40 phút: Thực hành chuyển hóa màu âm và xây dựng bản sắc cá nhân trên 2 tác phẩm đối lập phong cách bằng Reverse Chunking (20 phút HS thử nghiệm màu âm + 20 phút HT hoàn thiện), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Thực hành cộng hưởng hòa âm bội + thu âm và tự phê bình chi tiết từng tầng âm thanh.",
+        "REVIEW": "10 phút: Vận hành Spaced Repetition cho kho bài M20-M21 (5 phút) và các tác phẩm đã hoàn thiện M22 (5 phút)."
+      }
+    }
+  },
+  "stage_5_execution_notes": {
+    "pro_biomechanics_and_sustainability": [
+      "Ở Giai đoạn 5 (M20-M24), cường độ cơ học của Liszt Transcendental Etudes và Rachmaninoff Etudes-Tableaux/Preludes rất lớn. Tuyệt đối không dùng lực cổ tay khóa cứng để đánh hợp âm dày; phải huy động Trọng lượng Cánh tay kết hợp lực đẩy vững từ cơ lưng trên (latissimus/core) và giải phóng cơ tức thì ngay sau khi phím chạm đáy.",
+      "Với M20, bắt buộc giữ quy tắc nghỉ 2 phút sau mỗi 10 phút tập đoạn kỹ thuật cường độ cao; dừng ngay lập tức nếu xuất hiện cảm giác nóng rát, đau nhói hoặc tê bì ở cẳng tay.",
+      "Với M21 (Hòa tấu / Chuyển soạn), rèn kỹ năng vừa chơi vừa ngẩng mắt nhìn điểm vào bè của đối tác (hoặc nghe track nền khi thu âm/chuyển soạn) mà không bị khựng tay.",
+      "Với M22 (Heinrich Neuhaus – The Art of Piano Playing), tập trung điều chỉnh tốc độ hạ phím (key-descent speed) và độ sâu pedal để tạo ra tiếng đàn 'hát' (singing tone) trên mọi loại đàn lạ.",
+      "Với M23-M24, phân bổ thời gian luyện tập như một nghệ sĩ/chuyên gia thực thụ: cân bằng giữa chuẩn bị chương trình 60 phút (hoặc dự án album) với bảo trì sức khỏe cơ xương khớp dài hạn."
+    ],
+    "spaced_repetition_vault_flow": "Toàn bộ kho tác phẩm trọng điểm từ GATE_0 đến GATE_4 được quản lý tập trung trong Repertoire Vault với chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30, đồng thời nạp toàn bộ danh mục 60 phút của M20-M24 để duy trì trạng thái sẵn sàng biểu diễn bất kỳ lúc nào."
+  },
+  "glossary_first_use_vietnamese": {
+    "Concert Virtuosity (Kỹ thuật Hòa nhạc Đỉnh cao)": "Năng lực xử lý các bài toán cơ học khắc nghiệt nhất của Liszt và Rachmaninoff (hợp âm dày nhiều tầng, quãng nhảy cực rộng, chuỗi liên ba/liên sáu tốc độ cao) gắn liền với biểu đạt cảm xúc mãnh liệt mà vẫn an toàn tuyệt đối cho gân khớp.",
+    "Orchestral Reduction (Tổng phổ rút gọn Dàn nhạc)": "Bản chuyển soạn phần đệm của cả dàn nhạc giao hưởng lên 2 khuông đàn piano để nghệ sĩ đọc hiểu đường dây nhạc cụ và tập hòa tấu Concerto.",
+    "Ensemble Cueing (Bắt tín hiệu Hòa tấu)": "Kỹ năng giao tiếp bằng hơi thở, chuyển động vai/đầu nhẹ và lắng nghe chéo để khớp nhịp chính xác với dàn nhạc dây, nhạc cụ độc tấu khác hoặc nhạc trưởng.",
+    "Acoustic Calibration (Hiệu chỉnh Âm học Tại chỗ)": "Quy trình thử đàn 10–15 phút trên một cây đàn cơ/hòa nhạc hoàn toàn lạ để đánh giá độ nặng búa (action weight), độ nảy phím, độ sâu của pedal và độ vang dội âm học (reverberation) của khán phòng.",
+    "Overtones / Acoustic Resonance (Hòa âm bội / Cộng hưởng Âm học)": "Những tầng âm sắc tinh tế ngân vang tự nhiên của dây đàn theo nguyên lý Heinrich Neuhaus – The Art of Piano Playing giúp tiếng đàn có chiều sâu và độ ngân như giọng hát.",
+    "Interpretive Signature (Bản sắc Nghệ thuật Cá nhân)": "Cách xử lý nhịp thở, phân tầng âm thanh và màu sắc riêng biệt nhưng vẫn tôn trọng tuyệt đối văn bản của tác giả.",
+    "Diagnostic Pedagogy (Sư phạm Chẩn đoán Cơ học)": "Kỹ năng quan sát nhanh tư thế vai, cổ tay, góc khuỷu tay và lắng nghe âm sắc của học viên để chỉ ra gốc rễ lỗi kỹ thuật thay vì sửa lỗi ngọn.",
+    "Capstone Project (Đồ án Tốt nghiệp Chuyên nghiệp)": "Dự án nghệ thuật quy mô lớn cuối khóa (một buổi độc tấu công khai 60 phút hoặc một album/dự án âm nhạc phát hành đạt chuẩn thương mại) do hội đồng nghệ sĩ hoặc thị trường nghiệm thu."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Thích nghi Đàn Lạ trong 15 Phút",
+      "threshold": "Hoàn thành bài kiểm tra calib đàn lạ trong <= 15 phút (đo action weight, pedal bite point, reverb phòng, cân bằng bè) và trình diễn ngay đoạn 10 phút sạch đẹp."
+    },
+    {
+      "metric": "Triết lý & Hồ sơ Diễn giải Neuhaus",
+      "threshold": "Hoàn thành Hồ sơ Hình tượng Nghệ thuật, Artistic Fingering và trình diễn 2 tác phẩm lớn mang rõ Chữ ký Diễn giải Cá nhân."
+    },
+    {
+      "metric": "Kiểm chứng Thính giác Nội tâm",
+      "threshold": "Tạo được tối thiểu 5 sắc thái âm sắc khác nhau trên cùng 1 câu nhạc thông qua thay đổi góc chạm phím, Arm Weight và Una Corda/Half-pedaling."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 6 (Liszt/Rachmaninoff an toàn cơ học M20; Concerto/Chamber & chuyển soạn đa phong cách M21; triết lý âm thanh Neuhaus & hiệu chuẩn đại dương cầm M22; 3 nhánh nghề nghiệp M23; Capstone 60 phút / Album M24)."
+  }
+}

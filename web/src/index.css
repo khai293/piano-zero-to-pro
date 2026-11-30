@@ -1,0 +1,180 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #faf6ef;
+    --bg-surface: #fffdf9;
+    --bg-surface-muted: #f2ebe0;
+    --bg-surface-elevated: #ffffff;
+    --border-subtle: #e5dac9;
+    --border-strong: #cbbba4;
+    --text-primary: #1e1914;
+    --text-secondary: #51483e;
+    --text-muted: #766b5e;
+    --accent-primary: #845123;
+    --accent-primary-hover: #6c4119;
+    --accent-primary-soft: #f5e9d8;
+    --accent-secondary: #255b5f;
+    --accent-secondary-hover: #1d494c;
+    --accent-secondary-soft: #e1eff0;
+    --status-success: #256a49;
+    --status-success-soft: #e4f3eb;
+    --status-warning: #a35e12;
+    --status-warning-soft: #fcf0de;
+    --status-danger: #a42d2d;
+    --status-danger-soft: #fbe8e8;
+    --focus-ring: #b3783c;
+
+    /* Elevation shadows */
+    --shadow-card: 0 2px 10px -2px rgba(45, 31, 18, 0.06), 0 1px 3px rgba(45, 31, 18, 0.04);
+    --shadow-elevated:
+      0 12px 28px -6px rgba(45, 31, 18, 0.12), 0 4px 10px -2px rgba(45, 31, 18, 0.06);
+
+    /* 8px spacing rhythm tokens */
+    --space-1: 0.5rem;
+    --space-2: 1rem;
+    --space-3: 1.5rem;
+    --space-4: 2rem;
+    --space-5: 2.5rem;
+    --space-6: 3rem;
+  }
+
+  .dark {
+    --bg-canvas: #11151b;
+    --bg-surface: #181d25;
+    --bg-surface-muted: #202733;
+    --bg-surface-elevated: #232b38;
+    --border-subtle: #2b3444;
+    --border-strong: #3e4a60;
+    --text-primary: #f3efe8;
+    --text-secondary: #c4bba9;
+    --text-muted: #938b7f;
+    --accent-primary: #dca35c;
+    --accent-primary-hover: #e8b778;
+    --accent-primary-soft: #2d2317;
+    --accent-secondary: #62b6bb;
+    --accent-secondary-soft: #182c2f;
+    --status-success: #50ba84;
+    --status-success-soft: #162d22;
+    --status-warning: #e2a047;
+    --status-warning-soft: #2e2214;
+    --status-danger: #e47070;
+    --status-danger-soft: #31191c;
+    --focus-ring: #e2ad6c;
+
+    --shadow-card: 0 4px 16px -4px rgba(0, 0, 0, 0.38), 0 1px 3px rgba(0, 0, 0, 0.28);
+    --shadow-elevated: 0 16px 36px -8px rgba(0, 0, 0, 0.52), 0 4px 12px rgba(0, 0, 0, 0.35);
+  }
+
+  html {
+    font-family:
+      'Inter',
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      'Segoe UI',
+      sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+
+  code,
+  pre,
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .surface-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-card);
+    transition:
+      border-color 180ms ease,
+      box-shadow 180ms ease,
+      transform 180ms ease,
+      background-color 180ms ease;
+  }
+
+  .surface-card-interactive:hover {
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .surface-elevated {
+    background-color: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .surface-muted {
+    background-color: var(--bg-surface-muted);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .callout-safety {
+    background-color: var(--status-danger-soft);
+    border: 1px solid var(--status-danger);
+    border-left-width: 4px;
+  }
+
+  .callout-tip {
+    background-color: var(--accent-secondary-soft);
+    border: 1px solid var(--accent-secondary);
+    border-left-width: 4px;
+  }
+
+  .callout-warning {
+    background-color: var(--status-warning-soft);
+    border: 1px solid var(--status-warning);
+    border-left-width: 4px;
+  }
+
+  .text-theme-primary {
+    color: var(--text-primary);
+  }
+
+  .text-theme-secondary {
+    color: var(--text-secondary);
+  }
+
+  .text-theme-muted {
+    color: var(--text-muted);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}

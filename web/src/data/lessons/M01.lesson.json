@@ -1,0 +1,534 @@
+{
+  "module_id": "M01",
+  "lesson_version": 1,
+  "tutor_intro": "Chào bạn! Mình là người bạn đồng hành 1:1 cùng bạn trên hành trình chạm phím đàn đầu tiên. Ở Học phần M01 này, tụi mình sẽ không vội đánh cho nhanh đâu — mình sẽ giúp bạn ngồi thật thoải mái, thả lỏng vai và cổ tay, thuộc lòng bản đồ bàn phím qua các cụm phím đen và làm chủ những nhịp phách 4/4, 3/4, 2/4 đầu tiên nhé!",
+  "estimated_minutes": 75,
+  "lessons": [
+    {
+      "lesson_id": "M01_L01",
+      "week": 1,
+      "title": "Tư thế ngồi, Trọng lượng Cánh tay & Bản đồ Phím đen",
+      "goal": "Căn chỉnh ghế ngồi chuẩn, làm quen Trọng lượng Cánh tay (Arm Weight) và tìm chính xác nốt Đô (C), Fa (F) qua cụm 2 và 3 phím đen.",
+      "illustration": "stage-0",
+      "steps": [
+        {
+          "id": "M01_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào mừng bạn đến với buổi học đầu tiên! Bạn chưa từng chạm đàn trước đây cũng hoàn toàn bình thường nhé. Hôm nay mình cùng thiết lập tư thế ngồi không mỏi và khám phá bí mật giúp tìm mọi nốt nhạc trên 88 phím chỉ trong 1 giây.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M01_L01_S02",
+          "type": "posture_check",
+          "text": "Trước khi chạm phím, mình cùng chỉnh nhanh ghế ngồi trong 30 giây nhé:",
+          "checks": [
+            "Chiều cao ghế: đặt tay lên phím trắng, cẳng tay song song với mặt đất (khuỷu tay ngang mặt phím).",
+            "Ngồi ở nửa trước mặt ghế, hai bàn chân đặt phẳng trên sàn, không vắt chéo chân.",
+            "Hai vai hạ thấp tự nhiên, hít sâu và thở ra để cổ tay mềm dẻo.",
+            "Bàn tay khum tròn nhẹ như đang ôm một quả bóng tennis nhỏ."
+          ],
+          "illustration": "bench-height"
+        },
+        {
+          "id": "M01_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí mật số 1 của người chơi piano giỏi là Luật Trọng lượng Cánh tay (Arm Weight): thay vì nhấc cao ngón tay rồi đập mạnh xuống phím, bạn hãy thả lỏng vai và để sức nặng tự nhiên của cả cánh tay rơi nhẹ xuống đầu ngón tay đang cong vững. Đầu ngón giống như cái cột chống êm ái giữ phím chìm xuống đáy.",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M01_L01_S04",
+          "type": "show_keys",
+          "text": "Nhìn lên đàn: các phím đen xếp lặp đi lặp lại thành cụm 2 phím đen rồi đến cụm 3 phím đen. Hãy xem vị trí cụm 2 phím đen ngay giữa đàn (C#4 và D#4) bằng ngón 2 (ngón trỏ) và ngón 3 (ngón giữa) tay phải.",
+          "keys": ["C#4", "D#4"],
+          "fingers": [2, 3],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M01_L01_S05",
+          "type": "play_notes",
+          "text": "Mình cùng thử nhé! Bạn dùng ngón 2 và ngón 3 tay phải thả nhẹ Trọng lượng Cánh tay xuống hai phím đen C#4 rồi D#4.",
+          "expected": ["C#4", "D#4"],
+          "hand": "R",
+          "fingers": [2, 3],
+          "tolerance": "strict",
+          "hintOnFail": "Bạn nhìn cụm 2 phím đen ngay phía trên C4 nhé: phím đen bên trái là C#4, phím đen bên phải là D#4.",
+          "praise": "Tuyệt vời! Hai đầu ngón chạm phím đen gọn gàng mà vai vẫn rất nhẹ đúng không nào."
+        },
+        {
+          "id": "M01_L01_S06",
+          "type": "say",
+          "mood": "explain",
+          "text": "Từ cụm phím đen đó, bạn đã có hai 'cột mốc' vĩnh viễn trên bàn phím: phím trắng nằm ngay bên trái cụm 2 phím đen luôn là nốt Đô (C) — nốt Đô ở ngay chính giữa đàn gọi là Đô giữa (Middle C / C4). Còn phím trắng nằm ngay bên trái cụm 3 phím đen luôn là nốt Fa (F).",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M01_L01_S07",
+          "type": "show_keys",
+          "text": "Quan sát hai nốt mốc trên quãng giữa: Đô giữa (C4 — bên trái cụm 2 phím đen) và Fa (F4 — bên trái cụm 3 phím đen).",
+          "keys": ["C4", "F4"],
+          "fingers": [1, 4],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M01_L01_S08",
+          "type": "play_notes",
+          "text": "Thử thách tìm nốt Đô (C): hãy bấm lần lượt ba phím Đô từ trầm lên cao là C3, C4 (Đô giữa) rồi C5. Nhớ nhìn vào cụm 2 phím đen trước khi bấm nhé!",
+          "expected": ["C3", "C4", "C5"],
+          "hand": "both",
+          "tolerance": "strict",
+          "hintOnFail": "Mỗi phím C luôn nằm ngay sát bên trái cụm 2 phím đen. Hãy tìm cụm 2 phím đen ở quãng 3, quãng 4 (giữa đàn) và quãng 5.",
+          "praise": "Chuẩn xác! Bạn đã định vị được nốt Đô ở cả 3 tầng âm thanh rồi đấy."
+        },
+        {
+          "id": "M01_L01_S09",
+          "type": "play_notes",
+          "text": "Tiếp theo là nốt Fa (F): bạn hãy bấm phím F3 (dưới Đô giữa) rồi F4 (trên Đô giữa) bằng cách tìm phím trắng ngay bên trái cụm 3 phím đen.",
+          "expected": ["F3", "F4"],
+          "hand": "both",
+          "tolerance": "strict",
+          "hintOnFail": "Đừng nhầm với cụm 2 phím đen nhé — nốt Fa (F) luôn đứng ngay bên trái cụm 3 phím đen.",
+          "praise": "Rất nhạy! Chỉ cần nhớ C và F, bạn không bao giờ bị lạc trên 88 phím đàn nữa."
+        },
+        {
+          "id": "M01_L01_S10",
+          "type": "quiz",
+          "question": "Làm sao tìm nhanh phím Fa (F) ở bất kỳ quãng nào trên đàn piano mà không cần đếm từ Đô?",
+          "options": [
+            "Phím trắng nằm ngay bên trái cụm 2 phím đen",
+            "Phím trắng nằm ngay bên trái cụm 3 phím đen",
+            "Phím trắng nằm ngay bên phải cụm 3 phím đen",
+            "Phím trắng nằm kẹp giữa cụm 2 phím đen"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Nốt Fa (F) luôn nằm ngay sát bên trái cụm 3 phím đen, còn nốt Đô (C) luôn nằm ngay sát bên trái cụm 2 phím đen."
+        },
+        {
+          "id": "M01_L01_S11",
+          "type": "say",
+          "mood": "caution",
+          "text": "Mỗi khi tập trên đàn thật (hoặc giáo trình Faber Unit 1 / Alfred p. 1–10), nếu thấy mỏi bả vai hoặc căng cổ tay, bạn dừng ngay và nghỉ 2 phút sau mỗi 10 phút tập nhé. Tuyệt đối không đập ngón mạnh xuống phím.",
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M01_L01_S12",
+          "type": "timer_practice",
+          "text": "Thực hành trên đàn (hoặc bàn phím ảo) với Faber Adult Piano Adventures Book 1 (Unit 1) hoặc Alfred Book 1 (p. 4–10): thả Trọng lượng Cánh tay lên cụm 2–3 phím đen và tìm toàn bộ nốt C, F từ trái sang phải cùng máy đếm nhịp.",
+          "minutes": 10,
+          "bpmStart": 52,
+          "bpmTarget": 60,
+          "reminder": "Áp dụng Luật 3 lần đúng liên tiếp (3x Rule): chỉ tăng +5 BPM sau khi bấm đều và thả lỏng 3 lần liên tiếp; nếu vấp 2 lần liên tiếp thì lùi -5 BPM."
+        },
+        {
+          "id": "M01_L01_S13",
+          "type": "reflect",
+          "prompt": "Sau buổi làm quen đầu tiên, bạn thấy vai và cổ tay mình có bị căng khi thả tay lên phím đen/trắng không? Bạn mất khoảng mấy giây để tìm ra nốt Đô giữa và nốt Fa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M01_L02",
+      "week": 1,
+      "title": "7 Tên Phím trắng, Số Ngón 1–5 & Nhịp 4/4 với Ode to Joy",
+      "goal": "Nắm 7 tên nốt trắng A–B–C–D–E–F–G, quy ước số ngón 1–5, giữ nhịp 4/4 với nốt đen/trắng/tròn và chơi motif Ode to Joy.",
+      "illustration": "finger-hands",
+      "steps": [
+        {
+          "id": "M01_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Hôm nay mình cùng ghép 7 tên nốt thành thế 5 ngón tay đầu tiên và đánh thử những nốt nhạc kinh điển trong bản Ode to Joy của Beethoven nhé!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M01_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế bàn tay trước khi đặt 5 ngón lên đàn:",
+          "checks": [
+            "Năm ngón tay khum tròn tự nhiên như ôm quả bóng nhỏ, không duỗi thẳng đơ.",
+            "Cổ tay ngang bằng với cẳng tay, không gãy sụp xuống dưới.",
+            "Ngón cái (ngón 1) chạm phím bằng cạnh bên ngoài gần đầu ngón, không nằm bẹt."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M01_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Từ nốt C đi sang phải qua 7 phím trắng lần lượt là C (Đô) - D (Rê) - E (Mi) - F (Fa) - G (Sol) - A (La) - B (Si). Trên piano, số ngón tay được đánh giống nhau ở cả hai tay: Ngón cái = 1, Trỏ = 2, Giữa = 3, Áp út = 4, Út = 5. Đặt ngón 1-2-3-4-5 tay phải lên C4-D4-E4-F4-G4 gọi là Thế 5 ngón Đô (C Position).",
+          "illustration": "finger-hands"
+        },
+        {
+          "id": "M01_L02_S04",
+          "type": "show_keys",
+          "text": "Quan sát Thế 5 ngón Đô của tay phải: ngón 1 ở C4, 2 ở D4, 3 ở E4, 4 ở F4, 5 ở G4.",
+          "keys": ["C4", "D4", "E4", "F4", "G4"],
+          "fingers": [1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M01_L02_S05",
+          "type": "play_notes",
+          "text": "Bạn đặt tay phải lên C4-G4 và chơi chậm đi lên rồi đi xuống: C4-D4-E4-F4-G4-F4-E4-D4-C4. Khi chuyển sang ngón 4 và 5, xoay nhẹ cẳng tay (Forearm Rotation) như vặn nhẹ tay nắm cửa để ngón không bị gồng nhé.",
+          "expected": ["C4", "D4", "E4", "F4", "G4", "F4", "E4", "D4", "C4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5, 4, 3, 2, 1],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Đi từng phím trắng liền kề từ C4 lên tới G4 rồi lùi từng bước về C4 nhé!",
+          "praise": "Rất mượt! Bàn tay giữ khung vòm ổn định mà không bị nhổng ngón lên trời."
+        },
+        {
+          "id": "M01_L02_S06",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bây giờ nói về Nhịp phách (Beat): hãy coi mỗi tiếng gõ của máy đếm nhịp (Metronome — tốc độ tính bằng BPM: số phách trong 1 phút) như một bước chân đều đặn. Trong nhịp 4/4, mỗi ô nhịp có 4 phách: Nốt đen (Quarter note) dài 1 phách, Nốt trắng (Half note) dài 2 phách, và Nốt tròn (Whole note) ngân đủ 4 phách.",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M01_L02_S07",
+          "type": "rhythm_tap",
+          "text": "Cùng vỗ tay hoặc chạm phím Space theo 4 nốt đen đều đặn trong nhịp 4/4 ở 60 BPM (đếm to: 1 - 2 - 3 - 4).",
+          "pattern": [1, 1, 1, 1],
+          "bpm": 60,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M01_L02_S08",
+          "type": "rhythm_tap",
+          "text": "Thử sức với trường độ hỗn hợp trong 1 ô nhịp 4/4: 1 nốt trắng (giữ 2 phách) + 2 nốt đen (1 - 1). Đừng vỗ sớm ở phách 2 nhé!",
+          "pattern": [2, 1, 1],
+          "bpm": 60,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M01_L02_S09",
+          "type": "listen_demo",
+          "text": "Lắng nghe câu mở đầu quen thuộc của 'Ode to Joy' (Beethoven) nằm gọn trong 5 phím C4–G4 nhé.",
+          "sequence": [
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "F4", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 64
+        },
+        {
+          "id": "M01_L02_S10",
+          "type": "play_notes",
+          "text": "Đến lượt bạn! Đặt sẵn ngón 3 trên E4 (tránh đập mạnh nốt đầu tiên) và chơi 8 nốt mở đầu đó của Ode to Joy.",
+          "expected": ["E4", "E4", "F4", "G4", "G4", "F4", "E4", "D4"],
+          "hand": "R",
+          "fingers": [3, 3, 4, 5, 5, 4, 3, 2],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Chú ý hai nốt lặp: E4-E4 (ngón 3-3), lên F4-G4 (ngón 4-5), rồi G4-F4-E4-D4 (ngón 5-4-3-2).",
+          "praise": "Hay lắm! Tiếng ngón 4 và 5 nghe rất tròn đều rồi đấy."
+        },
+        {
+          "id": "M01_L02_S11",
+          "type": "quiz",
+          "question": "Trong nhịp 4/4, một ô nhịp chứa [1 nốt trắng] + [2 nốt đen] có hợp lệ không?",
+          "options": [
+            "Không hợp lệ vì thiếu 1 phách",
+            "Hợp lệ vì 2 + 1 + 1 = đúng 4 phách",
+            "Không hợp lệ vì thừa 1 phách",
+            "Chỉ hợp lệ trong nhịp 3/4"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nốt trắng bằng 2 phách, mỗi nốt đen bằng 1 phách. Tổng 2 + 1 + 1 = 4 phách, vừa khít 1 ô nhịp 4/4."
+        },
+        {
+          "id": "M01_L02_S12",
+          "type": "timer_practice",
+          "text": "Mở giáo trình (Faber Book 1 Unit 1 hoặc Alfred p. 11–13) và áp dụng Reverse Chunking (tập ngược từ 4 ô nhịp cuối 13–16 trước rồi lùi lên 1–4) cho Ode to Joy tay phải riêng (HS).",
+          "minutes": 15,
+          "bpmStart": 56,
+          "bpmTarget": 72,
+          "reminder": "Đếm to '1-2-3-4' để không cắt bớt nốt trắng 2 phách ở ô 16. Chỉ tăng +5 BPM khi đúng 3 lần liên tiếp; vấp 2 lần liên tiếp phải lùi -5 BPM. Nghỉ 2 phút nếu mỏi ngón 4."
+        },
+        {
+          "id": "M01_L02_S13",
+          "type": "reflect",
+          "prompt": "Khi bấm nốt F4 (ngón 4), các ngón 3 và 5 của bạn có bị nhổng cao lên không? Việc tập từ 4 ô cuối ngược lên đầu có giúp bạn nhớ đoạn kết chắc hơn không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M01_L03",
+      "week": 2,
+      "title": "Khuông nhạc Kép (Grand Staff), Tay trái & Nhịp 3/4 – 2/4",
+      "goal": "Đọc các nốt quanh Đô giữa trên Khóa Sol và Khóa Fa, làm chủ thế 5 ngón tay trái và giữ vững nhịp 3/4, 2/4.",
+      "illustration": "sight-reading",
+      "steps": [
+        {
+          "id": "M01_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Sang Tuần 2 rồi! Hôm nay mình mời tay trái tham gia cùng tay phải nhé, và bạn sẽ học cách đọc Khuông nhạc kép (Grand Staff) giống như một tấm bản đồ hai tầng cho hai bàn tay.",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M01_L03_S02",
+          "type": "posture_check",
+          "text": "Trước khi đưa tay trái lên phím trầm C3–G3, hãy kiểm tra lại tư thế:",
+          "checks": [
+            "Vai trái hạ thấp ngang bằng vai phải, không nghiêng người sang trái.",
+            "Cẳng tay trái song song mặt phím, cổ tay thẳng mềm.",
+            "Hai bàn chân đặt phẳng vững trên sàn."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M01_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Khuông nhạc kép (Grand Staff) gồm 2 khuông nối với nhau: khuông trên mang Khóa Sol (Treble Clef — thường cho tay phải từ Đô giữa C4 trở lên), khuông dưới mang Khóa Fa (Bass Clef — thường cho tay trái ở quãng trầm). Hai dấu chấm của Khóa Fa kẹp lấy dòng thứ 4, đó chính là nốt mốc Fa3 (F3).",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M01_L03_S04",
+          "type": "show_staff",
+          "text": "Nhìn 5 nốt trên Khóa Sol (từ Đô giữa C4 đi lên bậc thang tới G4):",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "C4", "duration": "q", "finger": 1 },
+            { "pitch": "D4", "duration": "q", "finger": 2 },
+            { "pitch": "E4", "duration": "q", "finger": 3 },
+            { "pitch": "F4", "duration": "q", "finger": 4 },
+            { "pitch": "G4", "duration": "w", "finger": 5 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M01_L03_S05",
+          "type": "show_staff",
+          "text": "Còn đây là 5 nốt Thế Đô (C3–G3) trên Khóa Fa cho tay trái — chú ý ngón út (ngón 5) bắt đầu ở C3, ngón 1 nằm ở G3!",
+          "clef": "bass",
+          "notes": [
+            { "pitch": "C3", "duration": "q", "finger": 5 },
+            { "pitch": "D3", "duration": "q", "finger": 4 },
+            { "pitch": "E3", "duration": "q", "finger": 3 },
+            { "pitch": "F3", "duration": "q", "finger": 2 },
+            { "pitch": "G3", "duration": "w", "finger": 1 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M01_L03_S06",
+          "type": "play_notes",
+          "text": "Bạn đặt tay trái lên C3-D3-E3-F3-G3 (ngón 5-4-3-2-1) và chơi chậm đi lên 5 nốt. Nhớ xoay nhẹ cẳng tay trái về bên trái khi bấm ngón 5 ở C3 để ngón út đứng vững nhé!",
+          "expected": ["C3", "D3", "E3", "F3", "G3"],
+          "hand": "L",
+          "fingers": [5, 4, 3, 2, 1],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Quãng 3 nằm dưới Đô giữa (C4) một quãng tám nhé: C3 nằm ngay bên trái cụm 2 phím đen thấp hơn C4.",
+          "praise": "Rất chắc chắn! Cạnh ngoài đầu ngón 5 tay trái giữ trụ đẹp rồi đấy."
+        },
+        {
+          "id": "M01_L03_S07",
+          "type": "say",
+          "mood": "explain",
+          "text": "Ngoài nhịp 4/4, Tuần 2 còn có nhịp 3/4 (3 phách mỗi ô: Mạnh - nhẹ - nhẹ như điệu van-xơ, dùng nốt trắng chấm dôi ngân 3 phách) và nhịp 2/4 (2 phách mỗi ô: Mạnh - nhẹ như bước hành khúc).",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M01_L03_S08",
+          "type": "rhythm_tap",
+          "text": "Thực hành nhịp 3/4 điệu van-xơ: Ô 1 là 1 nốt trắng chấm dôi (giữ đủ 3 phách), Ô 2 là 3 nốt đen (1 - 2 - 3).",
+          "pattern": [3, 1, 1, 1],
+          "bpm": 64,
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M01_L03_S09",
+          "type": "rhythm_tap",
+          "text": "Chuyển sang nhịp 2/4 hành khúc: Ô 1 gồm 2 nốt đen, Ô 2 gồm 1 nốt trắng giữ đủ 2 phách.",
+          "pattern": [1, 1, 2],
+          "bpm": 64,
+          "timeSignature": "2/4"
+        },
+        {
+          "id": "M01_L03_S10",
+          "type": "quiz",
+          "question": "Nốt trắng chấm dôi (Dotted half note) ngân bao nhiêu phách, và phù hợp nhất với ô nhịp nào?",
+          "options": [
+            "2 phách — vừa tròn 1 ô nhịp 2/4",
+            "3 phách — vừa tròn 1 ô nhịp 3/4",
+            "4 phách — vừa tròn 1 ô nhịp 4/4",
+            "1.5 phách — chỉ dùng ở nhịp 4/4"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dấu chấm bên phải nốt làm tăng thêm một nửa giá trị của chính nốt đó: nốt trắng (2 phách) + một nửa (1 phách) = 3 phách, lấp đầy 1 ô nhịp 3/4."
+        },
+        {
+          "id": "M01_L03_S11",
+          "type": "listen_demo",
+          "text": "Lắng nghe sự khác biệt giữa Đi liền bậc (Step: C4-D4-E4) và Nhảy cách 1 phím (Skip: C4-E4-G4) để tai quen phân biệt nhé.",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 2, "finger": 3, "hand": "R" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 2, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 66
+        },
+        {
+          "id": "M01_L03_S12",
+          "type": "timer_practice",
+          "text": "Mở bài 'Aura Lee' (Alfred Book 1 p. 17) hoặc bài luân phiên Khóa Sol–Khóa Fa trong Faber Unit 2–3. Tập riêng từng tay (HS) từ 4 ô cuối (13–16) ngược lên 1–4 trước khi nối hai tay.",
+          "minutes": 15,
+          "bpmStart": 56,
+          "bpmTarget": 72,
+          "reminder": "Giữ cả hai tay đặt sẵn trong Thế Đô để chuyển từ Khóa Fa lên Khóa Sol không bị khựng nhịp. Đạt 3 lần đúng liên tiếp mới +5 BPM; vấp 2 lần lùi -5 BPM."
+        },
+        {
+          "id": "M01_L03_S13",
+          "type": "reflect",
+          "prompt": "Tay trái của bạn (ngón 4 và 5) khi chơi trên Khóa Fa có thấy nặng hoặc khó điều khiển hơn tay phải không? Bạn đã giữ đủ 3 phách ở nốt trắng chấm dôi chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M01_L04",
+      "week": 2,
+      "title": "Luân phiên Hai tay, Bước Step–Skip & Tổng kết M01",
+      "goal": "Phối hợp chuyển giao mượt mà giữa Khóa Fa và Khóa Sol, phân biệt Step/Skip bằng tai và hoàn thiện hai tiểu phẩm M01 ở 72–76 BPM.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M01_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Đây là buổi tổng kết Học phần M01. Hôm nay mình sẽ ghép nhịp chuyển giao giữa hai tay sao cho mượt như một người hát, và kiểm tra lại toàn bộ kỹ năng nền tảng Giai đoạn 0.",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M01_L04_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước buổi tổng duyệt M01:",
+          "checks": [
+            "Vai hạ thấp hoàn toàn, không nhún lên khi chuyển từ tay trái sang tay phải.",
+            "Cẳng tay song song mặt phím, khuỷu tay buông thoải mái gần hông.",
+            "Cổ tay thẳng mềm, ngón tay cong vững chạm bằng phần thịt đầu ngón."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M01_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Để nối câu nhạc từ tay trái (Khóa Fa) sang tay phải (Khóa Sol) không bị khựng nửa nhịp, hãy giữ cả hai bàn tay đặt sẵn hờ trên vị trí 5 ngón của mình, và dùng Xoay Cẳng tay (Forearm Rotation) nhẹ để thả Trọng lượng Cánh tay đúng phách chuyển giao.",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M01_L04_S04",
+          "type": "show_keys",
+          "text": "Quan sát Thế Đô giữa (Middle C Position): tay trái đặt từ F3 đến C4 (ngón 5-4-3-2-1), tay phải đặt từ C4 đến G4 (ngón 1-2-3-4-5). Hai ngón cái chia sẻ nốt Đô giữa.",
+          "keys": ["F3", "G3", "A3", "B3", "C4", "D4", "E4", "F4", "G4"],
+          "fingers": [5, 4, 3, 2, 1, 2, 3, 4, 5],
+          "hand": "both",
+          "playDemo": true
+        },
+        {
+          "id": "M01_L04_S05",
+          "type": "listen_demo",
+          "text": "Nghe mẫu câu đối đáp giữa tay trái (C3 -> G3) và tay phải (C4 -> E4 -> G4) để cảm nhận âm lượng đều nhau giữa hai tay.",
+          "sequence": [
+            { "pitch": "C3", "beats": 2, "finger": 5, "hand": "L" },
+            { "pitch": "G3", "beats": 2, "finger": 1, "hand": "L" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 2, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M01_L04_S06",
+          "type": "play_notes",
+          "text": "Mình cùng chơi câu đối đáp này nhé: tay trái bấm C3 rồi G3 (bước nhảy quãng 5), sau đó tay phải nối ngay lên C4-E4-G4 (hai bước nhảy Skip).",
+          "expected": ["C3", "G3", "C4", "E4", "G4"],
+          "hand": "both",
+          "fingers": [5, 1, 1, 3, 5],
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái chơi C3 (ngón 5) và G3 (ngón 1), ngay sau đó tay phải nối tiếp C4 (ngón 1) - E4 (ngón 3) - G4 (ngón 5).",
+          "praise": "Chuyển giao quá mượt! Âm lượng hai tay cân đối nhau rất dễ chịu."
+        },
+        {
+          "id": "M01_L04_S07",
+          "type": "show_staff",
+          "text": "Nhìn cụm kết 2 ô cuối của Ode to Joy trên Khóa Sol: đếm đủ 2 phách cho nốt trắng C4 cuối cùng nhé!",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "C4", "duration": "q", "finger": 1 },
+            { "pitch": "C4", "duration": "q", "finger": 1 },
+            { "pitch": "D4", "duration": "q", "finger": 2 },
+            { "pitch": "E4", "duration": "q", "finger": 3 },
+            { "pitch": "D4", "duration": "q", "finger": 2 },
+            { "pitch": "C4", "duration": "q", "finger": 1 },
+            { "pitch": "C4", "duration": "h", "finger": 1 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M01_L04_S08",
+          "type": "play_notes",
+          "text": "Chơi đoạn kết Ode to Joy vừa xem ở trên: C4-C4-D4-E4-D4-C4-C4. Giữ nốt trắng cuối đủ 2 phách rồi nhấc nhẹ cổ tay thở lên nhé!",
+          "expected": ["C4", "C4", "D4", "E4", "D4", "C4", "C4"],
+          "hand": "R",
+          "fingers": [1, 1, 2, 3, 2, 1, 1],
+          "bpm": 68,
+          "tolerance": "strict",
+          "hintOnFail": "Bắt đầu ở Đô giữa (ngón 1): C4-C4-D4-E4, rồi đi xuống D4-C4-C4 (ngón 2-1-1).",
+          "praise": "Tuyệt vời! Bạn đã làm chủ đoạn kết dễ sai nhất của Ode to Joy."
+        },
+        {
+          "id": "M01_L04_S09",
+          "type": "quiz",
+          "question": "Khi chơi dấu lặng đen (Quarter rest) trong nhịp 4/4, tay bạn phải làm gì?",
+          "options": [
+            "Giữ nguyên phím vừa bấm cho đến hết ô nhịp",
+            "Nhấc nhẹ cẳng tay khỏi phím và im lặng đếm đúng 1 phách",
+            "Bấm nhỏ lại ở phím bất kỳ",
+            "Bỏ qua và đánh ngay nốt tiếp theo để tiết kiệm thời gian"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dấu lặng đen là 1 phách im lặng bắt buộc. Nhấc nhẹ cẳng tay đúng lúc để ngắt âm sạch sẽ và vẫn đếm phách đều trong đầu."
+        },
+        {
+          "id": "M01_L04_S10",
+          "type": "say",
+          "mood": "encourage",
+          "text": "Khi hoàn thành bài tập hôm nay ở 72–76 BPM với tối đa 2 lỗi, hai tiểu phẩm đầu tiên sẽ vào Kho Bảo trì (Repertoire Vault) theo lịch ôn Ngày 1 -> 3 -> 7 -> 14 -> 30. Nếu tập quá 10 phút thấy mỏi, nhớ nghỉ 2 phút nhé!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M01_L04_S11",
+          "type": "timer_practice",
+          "text": "Tổng duyệt 2 tiểu phẩm M01 (Ode to Joy và Aura Lee — Alfred p. 17 / Faber Unit 2–3) nối trọn các cụm từ cuối bài lên đầu bài.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 76,
+          "reminder": "Áp dụng Luật 3x: chỉ tăng +5 BPM khi đánh đúng, đều và thả lỏng 3 lần liên tiếp; vấp 2 lần lùi -5 BPM ngay. Quay video 30 giây góc ngang để kiểm tra vai không nhún."
+        },
+        {
+          "id": "M01_L04_S12",
+          "type": "reflect",
+          "prompt": "Bạn đã đạt mốc 72–76 BPM cho cả 2 tiểu phẩm với <= 2 lỗi chưa? Khi xem lại dáng ngồi của mình, phần nào bạn hài lòng nhất và phần nào muốn giữ ý thức thêm khi bước sang M02?"
+        }
+      ]
+    }
+  ]
+}

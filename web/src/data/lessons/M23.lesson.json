@@ -1,0 +1,527 @@
+{
+  "module_id": "M23",
+  "lesson_version": 1,
+  "tutor_intro": "Chào bạn đến với M23 — Chuyển hóa Năng lực Chuyên môn! Đã đến lúc biến trình độ piano đỉnh cao thành giá trị nghề nghiệp bền vững qua 3 hướng thực chiến: Biểu diễn Hòa nhạc, Sư phạm Piano Bài bản và Sản xuất / Chuyển soạn Âm nhạc Thương mại.",
+  "estimated_minutes": 95,
+  "lessons": [
+    {
+      "lesson_id": "M23_L01",
+      "week": 1,
+      "title": "Định vị 3 Hướng Nghề nghiệp & Cơ học Bền vững Sự nghiệp",
+      "goal": "Khởi tạo Dự án Chuyên môn theo 1 trong 3 hướng (Biểu diễn, Sư phạm, Sản xuất) và thiết lập kỷ luật phòng chống chấn thương nghề nghiệp (RSI).",
+      "illustration": "stage-5",
+      "steps": [
+        {
+          "id": "M23_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 1–4 của M23 mình chuyển hóa kỹ năng thành sự nghiệp thực tế qua 3 con đường: Hướng 1 (Biểu diễn Hòa nhạc), Hướng 2 (Sư phạm Piano Bài bản), và Hướng 3 (Sản xuất & Chuyển soạn Âm nhạc Thương mại). Dù chọn hướng nào làm trọng tâm, mình cũng cần nắm nền tảng cả 3 để làm nghề vững vàng!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M23_L01_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra kỷ luật Chống Chấn thương Tích lũy (RSI) cho người làm nghề piano 4–6 giờ/ngày:",
+          "checks": [
+            "Luôn khởi động cơ thể 5 phút bằng thả Arm Weight chậm và Xoay Cẳng tay trước khi tập nặng hoặc dạy học.",
+            "Nếu dùng DAW/máy tính phòng thu, đặt đàn MIDI và màn hình thẳng hàng mắt để không vẹo cột sống.",
+            "Nghỉ vận động vai–cổ tay mỗi 45–50 phút làm việc liên tục, giữ nguyên quy tắc nghỉ 2 phút sau mỗi 10 phút tập tốc độ."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M23_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Cả 3 hướng nghề nghiệp đều đòi hỏi một năng lực chung gọi là 'Độ tin cậy Chuyên nghiệp' (Reliability): dù là biểu diễn có cát-xê, đứng lớp thị phạm cho học viên hay thu âm giao file phòng thu, bạn phải đạt >= 95% độ chính xác ngay từ lượt đầu tiên (first-take readiness) và biết cách tạo chuyển tiếp âm thanh tự nhiên!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M23_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe bước chuyển giọng mượt mà giữa hai tác phẩm trong một chương trình hòa nhạc (kết Đô trưởng -> mở La thứ song song):",
+          "sequence": [
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "G4", "beats": 2, "finger": 3, "hand": "R" },
+            { "pitch": "A4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "C5", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 2, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M23_L01_S05",
+          "type": "play_notes",
+          "text": "Khởi động đa năng bằng cầu nối hòa âm C4–E4–G4–A4–C5–E5 (giữ vai thả rơi, xoay cẳng tay nhẹ qua từng nốt):",
+          "expected": ["C4", "E4", "G4", "A4", "C5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 4],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Đánh đều tay từ C4–E4–G4 rồi chuyển vị trí nhẹ sang A4–C5–E5 nhé.",
+          "praise": "Rất gọn gàng và thư thái! Đôi tay đã khởi động an toàn cho cường độ nghề nghiệp."
+        },
+        {
+          "id": "M23_L01_S06",
+          "type": "play_chord",
+          "text": "Bấm hợp âm La thứ (A–C–E) bằng Arm Weight êm sâu để cảm nhận sự chuyển đổi không khí tức thì:",
+          "expectedPitchClasses": ["A", "C", "E"],
+          "hintOnFail": "Bấm đồng thời A, C và E với vai thả mềm tự do nhé.",
+          "praise": "Âm thanh ấm và có chiều sâu!"
+        },
+        {
+          "id": "M23_L01_S07",
+          "type": "quiz",
+          "question": "Khi làm nghề giảng dạy (Hướng 2) hoặc thu âm DAW tại phòng thu (Hướng 3), thói quen tư thế nào gây nguy cơ chấn thương mãn tính cao nhất cần phòng tránh?",
+          "options": [
+            "Ngồi vặn xoắn cột sống sang một bên để nhìn học viên hoặc nhìn màn hình máy tính trong lúc vẫn đánh đàn liên tục không nghỉ",
+            "Nghỉ giải lao 5 phút sau mỗi 45–50 phút làm việc",
+            "Khởi động tay chậm 5 phút trước ca dạy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chính xác! Xoắn cột sống trong lúc tay vận động lặp đi lặp lại rất dễ gây đau lưng, mỏi vai và chèn ép dây thần kinh cánh tay."
+        },
+        {
+          "id": "M23_L01_S08",
+          "type": "quiz",
+          "question": "Trong môi trường làm việc chuyên nghiệp (biểu diễn, giảng dạy hay phòng thu), tiêu chuẩn về độ tin cậy (Reliability) tối thiểu là gì?",
+          "options": [
+            "Chỉ cần đánh đúng sau 5 lần thu lại",
+            "Giữ phong độ ổn định (>= 95% chính xác ngay từ lượt đầu), đúng giờ, làm chủ tốc độ và chuẩn bị sẵn phương án xử lý sự cố",
+            "Chỉ tập trung vào một bài duy nhất suốt cả năm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đúng rồi! Sự ổn định ngay từ lần chạy đầu tiên là thước đo đẳng cấp của một người làm nghề chuyên nghiệp."
+        },
+        {
+          "id": "M23_L01_S09",
+          "type": "timer_practice",
+          "text": "Lập đề cương Dự án Chuyên môn M23 theo hướng bạn chọn (Danh mục 60p cho Hướng 1; Bộ giáo án & Placement Test cho Hướng 2; hoặc Demo phối khí đa lớp cho Hướng 3), sau đó thực hành bài khởi động đa năng không đàn + 15 phút tập các mẫu gam/arpeggio/voicing ngẫu nhiên.",
+          "minutes": 15,
+          "bpmStart": 72,
+          "bpmTarget": 112,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) và bảo toàn gân khớp bằng nghỉ 2 phút sau mỗi 10 phút!"
+        },
+        {
+          "id": "M23_L01_S10",
+          "type": "reflect",
+          "prompt": "Bạn chọn hướng nghề nghiệp nào làm mũi nhọn chính cho Dự án M23 (Biểu diễn, Sư phạm hay Sản xuất/Chuyển soạn) và hướng nào làm kỹ năng bổ trợ?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M23_L02",
+      "week": 5,
+      "title": "Hướng 1 — Biểu diễn Hòa nhạc & Lập Chương trình 60 Phút",
+      "goal": "Thiết kế cấu trúc đêm diễn 60 phút cân bằng giọng điệu và thể lực, viết Program Notes cuốn hút và tập kỹ năng bảo trì phong độ khi lưu diễn.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M23_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 5–8 (Phần 1) mình thực chiến Hướng 1: Biểu diễn Hòa nhạc (Concert Performance). Một chương trình 60 phút thành công không phải là gom thật nhiều bài khó nhất lại với nhau, mà là biết sắp xếp một hành trình cảm xúc khiến cả đôi tay bạn lẫn đôi tai khán giả đều được 'thở'!",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M23_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra chiến lược thể lực cho chương trình 60 phút và lịch lưu diễn:",
+          "checks": [
+            "Không xếp các tác phẩm đốt nhiều sức lực (Liszt/Rachmaninoff) liên tiếp nhau không có khoảng nghỉ trữ tình.",
+            "Luyện bài khởi động di động 15 phút không cần đàn (xoay vai, thả lỏng cổ tay, tưởng tượng 4 Kênh) trước khi lên sân khấu.",
+            "Kiểm tra độ ổn định các Điểm neo cốt lõi trong 25 phút tập bảo trì sau di chuyển."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M23_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Quy tắc Vàng Lập Chương trình (Concert Programming): (1) Mở đầu bằng Baroque/Cổ điển (như Bach WTC) để làm ấm tay và ổn định nhịp tim; (2) Xen kẽ giọng điệu tương phản (ví dụ C Major sang Eb Major hay A minor) và xen tác phẩm lắng dịu (Debussy/Chương 2) giữa các cơn bão kỹ thuật; (3) Khi viết hoặc nói lời giới thiệu (Program Notes) cho khán giả, hãy chia sẻ một hình ảnh/câu chuyện gợi mở âm thanh ('hãy lắng nghe tiếng chuông trầm...') thay vì giảng lý thuyết khô khan!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M23_L02_S04",
+          "type": "listen_demo",
+          "text": "Nghe bước chuyển giọng tương phản quãng 3 giáng (C Major -> Eb Major) rất ấn tượng khi chuyển tiết mục trên sân khấu:",
+          "sequence": [
+            { "pitch": "Eb4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "Bb4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "D5", "beats": 1, "finger": 5, "hand": "R" },
+            { "pitch": "C5", "beats": 2, "finger": 4, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M23_L02_S05",
+          "type": "play_notes",
+          "text": "Chơi câu nhạc nhẹ nhàng giải nhiệt tay sau đoạn cao trào (Eb4–G4–Bb4–D5–C5) bằng Arm Weight êm dịu:",
+          "expected": ["Eb4", "G4", "Bb4", "D5", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 5, 4],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ 2 phím đen Eb4 và Bb4 rồi nâng nhẹ sang D5–C5 thật thư thái nhé.",
+          "praise": "Rất êm dịu và thư thái! Khoảng nghỉ trữ tình này giúp khán giả hồi phục cảm xúc cực tốt."
+        },
+        {
+          "id": "M23_L02_S06",
+          "type": "play_chord",
+          "text": "Chốt lại hợp âm Ebmaj7 (Eb–G–Bb–D) — tạo sắc thái ấm áp đầy chất thơ giữa chương trình:",
+          "expectedPitchClasses": ["Eb", "G", "Bb", "D"],
+          "hintOnFail": "Bấm đồng thời Eb, G, Bb và D thật vang ấm mà cổ tay hoàn toàn nhẹ nhõm nhé.",
+          "praise": "Âm sắc rất sang trọng và bay bổng!"
+        },
+        {
+          "id": "M23_L02_S07",
+          "type": "rhythm_tap",
+          "text": "Đếm thầm 4 giây khoảng lặng chuyển bài trên sân khấu (tay thu về đùi, thở đều) trước khi vào tác phẩm mới:",
+          "pattern": [1, 1, 1, 1],
+          "bpm": 60,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M23_L02_S08",
+          "type": "quiz",
+          "question": "Lỗi phổ biến nào cần tránh nhất khi sắp xếp thứ tự tác phẩm cho một buổi độc tấu 60 phút?",
+          "options": [
+            "Mở đầu bằng Bach WTC để ổn định tâm lý",
+            "Xếp tất cả các tác phẩm nặng kỹ thuật nhất liên tiếp nhau ở nửa cuối làm nghệ sĩ kiệt sức và khán giả mệt tai trước bài kết",
+            "Xen kẽ các giọng điệu và thời kỳ âm nhạc tương phản"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Luôn xen kẽ tác phẩm trữ tình (như Debussy) giữa các tác phẩm đốt sức lực (Beethoven/Liszt/Rachmaninoff)."
+        },
+        {
+          "id": "M23_L02_S09",
+          "type": "timer_practice",
+          "text": "Thiết kế danh mục Chương trình Độc tấu 60 Phút hoàn chỉnh (Hiệp 1 30p -> Giải lao 10p -> Hiệp 2 30p) kèm Program Notes ngắn gọn, rồi tập thử 'lấy phong độ sau lưu diễn' trong đúng 20 phút bằng cách chỉ đánh Reverse Chunking (HS rồi HT) các Điểm neo cốt lõi của 2 chương trình tương phản.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 100,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) tại các điểm chuyển tiếp giữa hai bài và giữ tay thật tươi mới!"
+        },
+        {
+          "id": "M23_L02_S10",
+          "type": "reflect",
+          "prompt": "Hãy đọc to thử 3 câu Program Notes bạn vừa viết cho một tác phẩm trong chương trình: nó đã đủ gần gũi và gợi hình cho người nghe phổ thông chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M23_L03",
+      "week": 5,
+      "title": "Hướng 2 — Sư phạm Chẩn đoán Cơ học (Diagnostic Teaching)",
+      "goal": "Phát triển 'Đôi tai Chẩn đoán Sư phạm': nghe âm thanh phát hiện ngay 6 lỗi cơ học/nhạc lý của học viên và thị phạm sửa lỗi bằng công thức 3 bước.",
+      "illustration": "tutor-avatar",
+      "steps": [
+        {
+          "id": "M23_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 5–8 (Phần 2) mình thực chiến Hướng 2: Sư phạm Piano Bài bản! Điểm khác biệt giữa người đánh đàn giỏi và người thầy giỏi nằm ở 'Đôi tai Chẩn đoán': chỉ cần nghe học trò đánh 4 ô nhịp, bạn biết ngay học trò đang gồng cổ tay, thiếu xoay cẳng tay hay chưa biết đọc theo quãng — và giải thích bằng ngôn ngữ bình dân dễ hiểu!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M23_L03_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế sư phạm chuẩn khi dạy học 1-1:",
+          "checks": [
+            "Ngồi lệch góc quan sát tay học viên mà không vặn xoắn thắt lưng.",
+            "Luôn thị phạm đúng 4 Luật Cơ học (Arm Weight, Forearm Rotation, Reverse Chunking, Metronome 3x) ở cả tay trái và tay phải.",
+            "Sửa đúng 1 lỗi lớn nhất mỗi lúc thay vì nhồi 5 lời phê bình khiến học viên căng cứng."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M23_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Công thức giảng dạy 3 bước cực dễ nhớ cho học viên mới: (1) Giải thích đời thường ('Hãy tưởng tượng cánh tay như túi gạo mềm treo từ vai, ngón tay cong như chân bàn...'); (2) Tại sao cần học; (3) Thực hành 5 phút trên đàn! Và đây là 3 chẩn đoán kinh điển: tiếng Czerny chát cứng -> thiếu Arm Weight/khóa cổ tay (sửa từ M01, M12); nốt C5 gam Sol trưởng bị giật to -> vặn cổ tay khi luồn ngón cái (sửa từ M04); nhạc Burgmüller bị đục -> chưa đạp pedal trễ Syncopated Pedaling (sửa từ M06).",
+          "illustration": "thumb-under"
+        },
+        {
+          "id": "M23_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu thị phạm chuẩn xác thang âm Sol trưởng (G4–A4–B4–C5–D5–E5–F#5–G5) với cú luồn ngón cái sang C5 mượt mà không hề bị giật tiếng:",
+          "sequence": [
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F#5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "G5", "beats": 1.5, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M23_L03_S05",
+          "type": "play_notes",
+          "text": "Đóng vai giảng viên thị phạm 'Demo Slow-Motion': chạy gam Sol trưởng thật êm ở nốt C5 (chuẩn bị ngón cái sớm dưới lòng bàn tay giữ cổ tay thẳng):",
+          "expected": ["G4", "A4", "B4", "C5", "D5", "E5", "F#5", "G5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ phím đen F#5 ở ngón 4 và chuẩn bị ngón cái chạm sẵn phím C5 trước khi nhấc ngón 3 khỏi B4 nhé.",
+          "praise": "Mẫu thị phạm cực kỳ chuẩn mực! Học viên nhìn vào sẽ hiểu ngay cách giữ cổ tay thẳng."
+        },
+        {
+          "id": "M23_L03_S06",
+          "type": "play_chord",
+          "text": "Thị phạm hợp âm Sol trưởng (G–B–D) cho học viên nghe sự khác biệt khi thả Arm Weight êm sâu so với gõ đập cứng ngón:",
+          "expectedPitchClasses": ["G", "B", "D"],
+          "hintOnFail": "Bấm đồng thời G, B và D bằng sức nặng cánh tay thả rơi tự nhiên nhé.",
+          "praise": "Tiếng đàn ấm tròn hoàn hảo để làm mẫu cho học viên!"
+        },
+        {
+          "id": "M23_L03_S07",
+          "type": "quiz",
+          "question": "Khi chấm bài thu âm của học viên chơi thang âm Sol trưởng, nếu cứ đến nốt C5 tiếng bị giật to bất ngờ và lệch nhẹ nhịp, lỗi cơ học gốc nằm ở đâu?",
+          "options": [
+            "Học viên đạp nhầm pedal",
+            "Lỗi vặn cổ tay khi luồn ngón cái — cần sửa bằng bài chuẩn bị ngón cái sớm dưới lòng bàn tay giữ cổ tay thẳng (M04)",
+            "Do ngón út yếu"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Nghe ra tiếng giật ở điểm chuyển ngón là bạn đã bắt đúng bệnh ngay lập tức."
+        },
+        {
+          "id": "M23_L03_S08",
+          "type": "quiz",
+          "question": "Nếu một học viên trưởng thành than đau mỏi cẳng tay sau 15 phút tập Hanon hoặc hợp âm rải, giảng viên cần kiểm tra ngay 3 yếu tố nào?",
+          "options": [
+            "Kiểm tra xem cổ tay có bị khóa cứng không, có đang áp dụng Xoay cẳng tay (thay vì cố banh giãn ngón) không, và có nghỉ 2 phút mỗi 10 phút tập không",
+            "Yêu cầu học viên tập thêm 30 phút nữa cho quen tay",
+            "Chỉ đổi sang bài dễ hơn mà không sửa tư thế"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tuyệt đối chính xác! An toàn cơ học luôn là ưu tiên số 1 trong sư phạm piano hiện đại."
+        },
+        {
+          "id": "M23_L03_S09",
+          "type": "timer_practice",
+          "text": "Tập đóng vai giảng viên trong 20 phút (khuyến khích quay video tự kiểm tra): giải thích 3 bước đời thường cho 3 kỹ thuật khó (luồn ngón cái M04, pedal trễ M06, đa tiết tấu 3:2 M13) và tập 'Thị phạm Sai rồi Sửa đúng tại chỗ' trên Bach Minuet BWV Anh. 114 hoặc Burgmüller Arabesque.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 96,
+          "reminder": "Áp dụng Diagnostic Placement Test 5 bước và Checklist 30s cho học viên giả định, giữ giọng truyền đạt ấm áp, dễ hiểu!"
+        },
+        {
+          "id": "M23_L03_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại đoạn video giảng thử 3 phút của mình, lời giải thích của bạn đã đủ bình dân, trực quan không dùng thuật ngữ hàn lâm khó hiểu chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M23_L04",
+      "week": 9,
+      "title": "Hướng 3 — Sản xuất Phòng thu & Giới hạn Quãng Trầm",
+      "goal": "Làm chủ quy tắc Low-Interval Limit để bản mix phòng thu sạch dải trầm, khóa nhịp micro-timing <= 10ms với click-track và nâng cấp hòa âm thương mại.",
+      "illustration": "jazz-voicing",
+      "steps": [
+        {
+          "id": "M23_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần 9–12 mình thực chiến Hướng 3: Sản xuất & Chuyển soạn Âm nhạc Thương mại (Commercial Music Production). Khi bước vào phòng thu DAW cùng Bass, Trống và Giọng hát, kỹ thuật chơi piano solo dày đặc sẽ làm bản mix bị ù nghẹt ngay — bí mật ở đây là 'Ít hơn là Nhiều hơn' (Less is more)!",
+          "illustration": "jazz-voicing"
+        },
+        {
+          "id": "M23_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra điều kiện thu âm sạch (Clean Studio Tracking):",
+          "checks": [
+            "Cắt móng tay sát để micro cận cảnh không thu tiếng 'cạch cạch' trên mặt phím.",
+            "Kiểm soát chân đạp pedal êm, không tạo tiếng đạp cơ khí lọt vào bản thu.",
+            "Đặt ghế thẳng hàng với đàn và màn hình DAW để không vẹo cổ khi thu nhiều lượt."
+          ],
+          "illustration": "pedal-foot"
+        },
+        {
+          "id": "M23_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hai khái niệm vàng phòng thu: (1) Giới hạn Quãng Trầm (Low-Interval Limit): tránh tuyệt đối bấm quãng 2 hoặc quãng 3 hẹp ở vùng dưới C3–E3 vì tần số 200–350Hz chồng lấn làm đục giọng hát và tiếng Bass! Tay trái chỉ đánh quãng 5, quãng 8 hoặc quãng 10 mở; tay phải xếp voicing thoáng ở vùng A3–E5. (2) Micro-timing Pocket: đánh khớp khít nhịp trống click-track với sai số <= 10 mili-giây!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M23_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe vòng hòa âm thương mại sạch sẽ Fmaj9 -> Em7 -> Dm9 -> Cmaj9 với bệ đỡ quãng 5 mở ở tay trái (không bị ù đục):",
+          "sequence": [
+            { "pitch": "F3", "beats": 1, "finger": 5, "hand": "L" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "L" },
+            { "pitch": "E3", "beats": 1, "finger": 5, "hand": "L" },
+            { "pitch": "B3", "beats": 1, "finger": 1, "hand": "L" },
+            { "pitch": "D3", "beats": 1, "finger": 5, "hand": "L" },
+            { "pitch": "A3", "beats": 1, "finger": 1, "hand": "L" },
+            { "pitch": "C3", "beats": 1, "finger": 5, "hand": "L" },
+            { "pitch": "G3", "beats": 1, "finger": 1, "hand": "L" }
+          ],
+          "bpm": 80
+        },
+        {
+          "id": "M23_L04_S05",
+          "type": "play_notes",
+          "text": "Đánh đường nền tay trái quãng 5 mở sạch sẽ (F3–C4 -> E3–B3 -> D3–A3 -> C3–G3) theo đúng quy tắc Low-Interval Limit:",
+          "expected": ["F3", "C4", "E3", "B3", "D3", "A3", "C3", "G3"],
+          "hand": "L",
+          "fingers": [5, 1, 5, 1, 5, 1, 5, 1],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "Chơi lần lượt từng cặp quãng 5 đi xuống bậc đều đặn trên phím trắng bằng ngón 5–1 nhé.",
+          "praise": "Rất thoáng đãng và sạch dải trầm! Giọng hát hay tiếng Bass đặt lên nền này sẽ cực kỳ nổi bật."
+        },
+        {
+          "id": "M23_L04_S06",
+          "type": "play_chord",
+          "text": "Đặt hợp âm màu sắc Fmaj9 (F–A–C–E–G) thật gọn nhẹ ở dải trung–cao mà không chen vào vùng tần số thấp:",
+          "expectedPitchClasses": ["F", "A", "C", "E", "G"],
+          "hintOnFail": "Bấm đồng thời F, A, C, E và G ở vùng trung–cao sao cho tiếng sáng thoáng nhé.",
+          "praise": "Rất hiện đại và chuẩn chất âm phòng thu thương mại!"
+        },
+        {
+          "id": "M23_L04_S07",
+          "type": "rhythm_tap",
+          "text": "Thực hành Timing Pocket 80 BPM: gõ khớp khít tuyệt đối với nhịp kick–snare điện tử (1 – 2 – và – 3 – 4):",
+          "pattern": [1, 0.5, 0.5, 1, 1],
+          "bpm": 80,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M23_L04_S08",
+          "type": "quiz",
+          "question": "Trong phối khí thương mại, làm thế nào để biến vòng hợp âm I – V – vi – IV đơn điệu thành đoạn điệp khúc giàu chiều sâu trong 10 giây?",
+          "options": [
+            "Đánh dày đặc quãng 3 ở vùng C2–C3",
+            "Mở rộng tay trái lên quãng 5/quãng 10 sạch sẽ, thêm màu add9/maj9, dùng đảo bass đi liền bậc (như G/B) và tăng mật độ nhịp ở điệp khúc",
+            "Tắt hết tiếng piano chỉ giữ trống"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Làm sạch dải trầm, mở rộng màu bậc 9 và dẫn bass liền bậc sẽ nâng tầm bản phối tức thì."
+        },
+        {
+          "id": "M23_L04_S09",
+          "type": "timer_practice",
+          "text": "Thực hành quy trình Commercial Production trên 1 bản Lead sheet (Intro – Verse – Chorus – Bridge – Outro + nâng tone nửa/một cung cuối bài): dùng Reverse Chunking tập phần điệp khúc nâng tone trước, thu âm sạch với click-track 80 BPM rồi kiểm tra dải trầm trên tai nghe kiểm âm.",
+          "minutes": 20,
+          "bpmStart": 70,
+          "bpmTarget": 110,
+          "reminder": "Giữ dải trầm thoáng (cắt gọn < 100Hz khi có Bass), kiểm soát velocity đều tay và áp dụng Luật 3x (+5/-5 BPM) trước khi bấm thu!"
+        },
+        {
+          "id": "M23_L04_S10",
+          "type": "reflect",
+          "prompt": "Khi nghe lại bản thu trên tai nghe kiểm âm và thử hát một giai điệu lên trên, dải tần trung–trầm của piano có để trống đủ không gian cho giọng hát và Bass không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M23_L05",
+      "week": 15,
+      "title": "Nghiệm thu Dự án Chuyên môn & Đề cương Capstone M24",
+      "goal": "Thẩm định sản phẩm nghề nghiệp M23 từ 3 lăng kính (Khán giả – Học viên – Phòng thu) và phê duyệt đề cương Đồ án Tốt nghiệp M24.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M23_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn đến với bài học tổng kết M23! Tuần 13–16 mình tiến hành nghiệm thu Dự án Thực hành Nghề nghiệp (Hướng 1, 2, hoặc 3) dưới 3 lăng kính chuyên gia để chốt đề cương bước vào Đồ án Tốt nghiệp Capstone M24!",
+          "illustration": "stage-5"
+        },
+        {
+          "id": "M23_L05_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra sức khỏe cơ học tổng quát sau giai đoạn chạy dự án chuyên môn:",
+          "checks": [
+            "Khớp cổ tay, khuỷu tay và vai hoàn toàn khỏe mạnh, không tích tụ căng mỏi từ lịch tập/dạy/thu dày.",
+            "Sẵn sàng giữ thói quen khởi động nhẹ và nghỉ giải lao định kỳ cho chặng nước rút Capstone M24.",
+            "Kiểm tra toàn bộ hồ sơ tài liệu đi kèm (Program Notes / Giáo án / Project file DAW)."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M23_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Dù bạn chọn hướng nào cho Capstone M24 (Lựa chọn A: Độc tấu Công khai 60 phút; hoặc Lựa chọn B: Phát hành Album / Dự án Âm nhạc Chuyên nghiệp), hãy luôn tự phản biện sản phẩm qua 3 lăng kính: (1) Khán giả nghe có thấy cảm xúc không? (2) Học viên nhìn có thấy rõ ràng, an toàn không? (3) Kỹ sư phòng thu nghe có thấy sạch tần số và chắc nhịp không?",
+          "illustration": "recording-review"
+        },
+        {
+          "id": "M23_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe thủ pháp Nâng tone cao trào (Modulation lên nửa cung từ C lên Db ở điệp khúc cuối) — tạo bùng nổ cảm xúc tức thì trong phối khí thương mại:",
+          "sequence": [
+            { "pitch": "G4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "Ab4", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "Db5", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "F5", "beats": 2, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M23_L05_S05",
+          "type": "play_notes",
+          "text": "Thực hành câu bắc cầu chuyển giọng lên nửa cung (G4–Ab4–Db5–F5) thật sáng rõ và dứt khoát:",
+          "expected": ["G4", "Ab4", "Db5", "F5"],
+          "hand": "R",
+          "fingers": [1, 2, 4, 5],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Từ G4 bước lên nửa cung sang Ab4 rồi mở lên Db5 và F5 nhé.",
+          "praise": "Cú nâng tone rất sáng rực và đầy năng lượng!"
+        },
+        {
+          "id": "M23_L05_S06",
+          "type": "play_chord",
+          "text": "Đặt hợp âm Dbmaj9 (Db–F–Ab–C–Eb) ở điệp khúc cao trào mới với độ mở thoáng sạch dải trầm:",
+          "expectedPitchClasses": ["Db", "F", "Ab", "C", "Eb"],
+          "hintOnFail": "Bấm đồng thời Db, F, Ab, C và Eb — cảm nhận không gian hòa âm mở rộng bừng sáng nhé.",
+          "praise": "Tuyệt đẹp! Âm thanh dày mà cực kỳ trong suốt."
+        },
+        {
+          "id": "M23_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Gõ nhịp chuẩn xác cho điểm bắc cầu chuyển tông cuối cùng của bản phối hoặc phần kết chương trình (1 – 1 – 0.5 – 0.5 – 1):",
+          "pattern": [1, 1, 0.5, 0.5, 1],
+          "bpm": 76,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M23_L05_S08",
+          "type": "quiz",
+          "question": "Theo đặc tả M24, hai lựa chọn hợp lệ cho Đồ án Tốt nghiệp Chuyên nghiệp (Capstone) là gì?",
+          "options": [
+            "Chỉ được phép thi độc tấu 15 phút trong phòng kín",
+            "Lựa chọn A: Buổi Độc tấu Công khai 60 phút; HOẶC Lựa chọn B: Hoàn thiện & Phát hành một Album / Dự án Âm nhạc đạt chuẩn chuyên nghiệp",
+            "Chỉ cần nộp bản thảo viết tay không cần biểu diễn hay thu âm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chính xác! Cả hai con đường biểu diễn sân khấu và sản xuất âm nhạc đều dẫn tới nghiệm thu tốt nghiệp GATE_5."
+        },
+        {
+          "id": "M23_L05_S09",
+          "type": "timer_practice",
+          "text": "Chạy kiểm chứng thực hành cuối M23 theo đúng hướng đã chọn (chơi chuyển tiếp 2 bài hòa nhạc / thu video dạy 3 phút sửa lỗi / xuất demo phối khí 16 ô open voicings) và hoàn tất bản Đề cương Capstone M24.",
+          "minutes": 20,
+          "bpmStart": 72,
+          "bpmTarget": 112,
+          "reminder": "Tự thẩm định theo 3 lăng kính (Khán giả – Học viên – Phòng thu) và ghi lại ít nhất 3 điểm tinh chỉnh trước khi bước sang M24!"
+        },
+        {
+          "id": "M23_L05_S10",
+          "type": "reflect",
+          "prompt": "Chúc mừng bạn hoàn thành M23! Bạn đã chốt Lựa chọn A (Recital 60 phút) hay Lựa chọn B (Album/Dự án âm nhạc) cho Đồ án Tốt nghiệp Capstone M24?"
+        }
+      ]
+    }
+  ]
+}

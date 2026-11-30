@@ -1,0 +1,784 @@
+{
+  "module_id": "M07",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M07 — chặng bứt phá cuối cùng của Giai đoạn 1! Ở học phần này, mình sẽ giúp bạn bỏ hẳn cách đọc từng nốt lẻ để đọc trực tiếp theo hình khối Quãng 2–3–4–5 (phương pháp Paul Harris), chinh phục 3 gam Thứ Hòa thanh (La, Mi, Rê thứ) và tự tin vượt qua Cổng Kiểm duyệt GATE_1!",
+  "estimated_minutes": 135,
+  "lessons": [
+    {
+      "lesson_id": "M07_L01",
+      "week": 1,
+      "title": "Cách mạng Thị tấu (Quãng 2–3) & Gam La thứ Hòa thanh",
+      "goal": "Đọc Quãng 2 và Quãng 3 theo hình khối Dòng/Khe, chạy mượt gam La thứ hòa thanh (có bậc 7 tăng G#) bằng chuyển động ra-vào cánh tay.",
+      "illustration": "sight-reading",
+      "steps": [
+        {
+          "id": "M07_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ nâng cấp đôi mắt đọc nhạc của bạn lên một tầm mới theo phương pháp Paul Harris – Improve Your Sight-Reading! Grade 1: thay vì đánh vần từng chữ cái nốt nhạc, ta đọc 'khoảng cách bước nhảy' (Quãng) và khám phá âm sắc kịch tính của Gam La thứ hòa thanh!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M07_L01_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây chống căng kẽ ngón 3–4 khi chạy gam thứ hòa thanh và thị tấu:",
+          "checks": [
+            "Áp dụng In-and-Out Arm Movement: đưa toàn bộ cẳng tay tiến vào sâu 1–2 cm để ngón 4 sẵn sàng trước phím đen G#, tuyệt đối không banh căng kẽ ngón 3–4.",
+            "Mắt nhìn thẳng bản nhạc lúc thị tấu, dùng xúc giác chạm cụm phím đen để giữ vị trí thay vì cúi gập đầu.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập gam và Czerny."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M07_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "1) Gam La thứ hòa thanh (A Harmonic Minor): xuất phát từ La thứ tự nhiên (A-B-C-D-E-F-G-A), ta nâng bậc 7 là nốt Sol lên nửa cung thành Sol thăng (G#) làm Âm dẫn (Leading tone) hút cực mạnh về A! Khoảng cách 1.5 cung từ F lên G# tạo màu sắc sâu lắng, kịch tính. 2) Đọc Quãng: Quãng 2 luôn đi Dòng <-> Khe kế tiếp; Quãng 3 luôn nhảy Dòng -> Dòng hoặc Khe -> Khe!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M07_L01_S04",
+          "type": "show_keys",
+          "text": "Quan sát gam La thứ hòa thanh (A Harmonic Minor) 1 quãng tám tay phải: A4-B4-C5-D5-E5-F5-G#5-A5 (thế ngón giống hệt Đô trưởng: 1-2-3-1-2-3-4-5!).",
+          "keys": ["A4", "B4", "C5", "D5", "E5", "F5", "G#5", "A5"],
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M07_L01_S05",
+          "type": "play_notes",
+          "text": "Chạy chậm gam La thứ hòa thanh tay phải 1 quãng tám đi lên (62 BPM): khi ngón 3 chạm F5, đẩy nhẹ cánh tay tiến sâu vào phím để ngón 4 chạm êm phím đen G#5 rồi về A5!",
+          "expected": ["A4", "B4", "C5", "D5", "E5", "F5", "G#5", "A5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "A4(1)-B4(2)-C5(3), luồn ngón 1 vào D5(1)-E5(2)-F5(3)-G#5(4)-A5(5).",
+          "praise": "Rất mượt! Cánh tay đẩy vào nhẹ giúp ngón 4 chạm G#5 không hề bị với căng."
+        },
+        {
+          "id": "M07_L01_S06",
+          "type": "listen_demo",
+          "text": "Lắng nghe sự khác biệt ở 4 nốt cuối: Thứ Tự nhiên (E5-F5-G5-A5 mềm mại) so với Thứ Hòa thanh (E5-F5-G#5-A5 kịch tính hút về A5).",
+          "sequence": [
+            { "pitch": "E5", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "F5", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G5", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "A5", "beats": 2, "finger": 5, "hand": "R" },
+            { "pitch": "E5", "beats": 1, "finger": 2, "hand": "R" },
+            { "pitch": "F5", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "G#5", "beats": 1, "finger": 4, "hand": "R" },
+            { "pitch": "A5", "beats": 2, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 68
+        },
+        {
+          "id": "M07_L01_S07",
+          "type": "show_staff",
+          "text": "Thử đọc theo hình khối Quãng 2 (Dòng<->Khe) và Quãng 3 (Dòng->Dòng / Khe->Khe) trên Khóa Sol mà không cần đọc tên từng nốt:",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "C4", "duration": "q", "finger": 1 },
+            { "pitch": "D4", "duration": "q", "finger": 2 },
+            { "pitch": "F4", "duration": "q", "finger": 4 },
+            { "pitch": "E4", "duration": "q", "finger": 3 },
+            { "pitch": "G4", "duration": "h", "finger": 5 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M07_L01_S08",
+          "type": "play_notes",
+          "text": "Đọc hình khối khuông nhạc trên và bấm ngay 5 nốt: C4 -> lên Quãng 2 (D4) -> lên Quãng 3 (F4) -> xuống Quãng 2 (E4) -> lên Quãng 3 (G4)!",
+          "expected": ["C4", "D4", "F4", "E4", "G4"],
+          "hand": "R",
+          "fingers": [1, 2, 4, 3, 5],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Bắt đầu C4(1) -> D4(2) -> F4(4) -> E4(3) -> G4(5).",
+          "praise": "Đọc khoảng cách nhanh lắm! Não bạn đang xử lý quãng chứ không còn đánh vần chữ cái nữa."
+        },
+        {
+          "id": "M07_L01_S09",
+          "type": "quiz",
+          "question": "Tại sao gam La thứ hòa thanh (A Harmonic Minor) phải nâng nốt thứ 7 (G) lên thành G#?",
+          "options": [
+            "Để gam có đủ 8 phím đen",
+            "Để tạo âm dẫn (Leading tone) chỉ cách chủ âm A đúng nửa cung, giúp câu nhạc có lực hút kết thúc mạnh mẽ về A",
+            "Để giống hệt gam Đô trưởng",
+            "Vì ngón 4 không bấm được phím trắng G"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nâng bậc 7 lên nửa cung tạo ra Âm dẫn (Leading tone — G# -> A), tạo lực hút hòa âm mạnh về chủ âm La."
+        },
+        {
+          "id": "M07_L01_S10",
+          "type": "timer_practice",
+          "text": "Chạy HS từng tay gam La thứ hòa thanh (62->74 BPM), đọc các bài quãng 2–3 trong Paul Harris – Improve Your Sight-Reading! Grade 1 và tập Czerny Op. 599 Bài 26–31 (Reverse Chunking).",
+          "minutes": 18,
+          "bpmStart": 62,
+          "bpmTarget": 74,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau 10 phút tập để bảo vệ kẽ ngón 3–4."
+        },
+        {
+          "id": "M07_L01_S11",
+          "type": "reflect",
+          "prompt": "Khi nhìn khoảng cách hai nốt trên khuông nhạc để đoán Quãng 2 hay Quãng 3 thay vì gọi tên chữ cái A-B-C, bạn thấy mắt phản xạ nhanh hơn chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M07_L02",
+      "week": 2,
+      "title": "Đọc Quãng 4–5 (Luật Chẵn/Lẻ), Gam Mi thứ & Czerny Bài 32",
+      "goal": "Nhận diện tức thì Quãng 4 và Quãng 5 theo Luật Chẵn/Lẻ Dòng–Khe, chạy gam Mi thứ hòa thanh (F#, D#) và làm chủ Khóa Fa trong Czerny Bài 32.",
+      "illustration": "sight-reading",
+      "steps": [
+        {
+          "id": "M07_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 2 rồi! Hôm nay mình mở rộng bộ lọc thị tấu sang Quãng 4 và Quãng 5 bằng một quy luật hình học cực dễ nhớ, đồng thời chinh phục gam Mi thứ hòa thanh và bài tập Khóa Fa thực chiến Czerny Op. 599 Bài 32!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M07_L02_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi chạy gam Mi thứ hòa thanh và đọc Khóa Fa:",
+          "checks": [
+            "Cánh tay tiến nhẹ vào sâu khi bấm F# và D# trong gam Mi thứ.",
+            "Vai hạ thấp hoàn toàn; tay trái trong Czerny Bài 32 giữ Arm Weight nhẹ bằng 50% tay phải.",
+            "Khi thị tấu, không cúi đầu nhìn phím đàn quá lâu."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M07_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Luật Chẵn/Lẻ đọc Quãng trên khuông nhạc: (1) Quãng LẺ (Quãng 3, Quãng 5) luôn có hai nốt GIỐNG LOẠI NHAU (Dòng->Dòng hoặc Khe->Khe): Quãng 5 bỏ qua đúng 1 dòng/khe ở giữa (như Dòng 1 lên Dòng 3). (2) Quãng CHẴN (Quãng 2, Quãng 4) luôn có hai nốt KHÁC LOẠI NHAU (Dòng<->Khe): Quãng 4 nhảy từ Dòng 1 lên Khe 2!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M07_L02_S04",
+          "type": "show_staff",
+          "text": "Quan sát Quãng 4 (E4 Dòng 1 lên A4 Khe 2 — khác loại) và Quãng 5 (E4 Dòng 1 lên B4 Dòng 3 — cùng là Dòng!) trên Khóa Sol:",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "E4", "duration": "q", "finger": 1 },
+            { "pitch": "A4", "duration": "h", "finger": 4 },
+            { "pitch": "E4", "duration": "q", "finger": 1 },
+            { "pitch": "B4", "duration": "h", "finger": 5 }
+          ],
+          "timeSignature": "3/4"
+        },
+        {
+          "id": "M07_L02_S05",
+          "type": "play_notes",
+          "text": "Thử bấm theo hình khối trên tay phải (bắt đầu ngón 1 ở E4): E4 -> nhảy Quãng 4 lên A4 -> về E4 -> nhảy Quãng 5 lên B4!",
+          "expected": ["E4", "A4", "E4", "B4"],
+          "hand": "R",
+          "fingers": [1, 4, 1, 5],
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "E4 (ngón 1) -> A4 (ngón 4) -> E4 (ngón 1) -> B4 (ngón 5).",
+          "praise": "Cảm giác độ mở của Quãng 4 và Quãng 5 trên tay rất chuẩn!"
+        },
+        {
+          "id": "M07_L02_S06",
+          "type": "say",
+          "mood": "explain",
+          "text": "Gam Mi thứ hòa thanh (E Harmonic Minor) song song với Sol trưởng nên có hóa biểu 1 dấu thăng F#, cộng thêm bậc 7 tăng là D# bất thường: E - F# - G - A - B - C - D# - E. Ở tay phải (1-2-3-1-2-3-4-5), hai phím đen rơi vào ngón 2 (F#) và ngón 4 (D#).",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M07_L02_S07",
+          "type": "play_notes",
+          "text": "Chạy gam Mi thứ hòa thanh 1 quãng tám tay phải đi lên: E4-F#4-G4-A4-B4-C5-D#5-E5. Xoay nhẹ cẳng tay sang phải khi lên tới C5-D#5-E5 nhé!",
+          "expected": ["E4", "F#4", "G4", "A4", "B4", "C5", "D#5", "E5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "E4(1)-F#4(2)-G4(3) -> luồn ngón 1 vào A4(1)-B4(2)-C5(3)-D#5(4)-E5(5).",
+          "praise": "Quá mượt! Hai phím đen F#4 và D#5 rất rõ ràng."
+        },
+        {
+          "id": "M07_L02_S08",
+          "type": "play_notes",
+          "text": "Luyện nhanh Khóa Fa chuẩn bị cho Czerny Bài 32: tay trái đọc theo quãng đi từ C3 -> nhảy lên Quãng 5 G3 -> xuống Quãng 4 D3 -> lên Quãng 3 F3 -> xuống Quãng 4 C3!",
+          "expected": ["C3", "G3", "D3", "F3", "C3"],
+          "hand": "L",
+          "fingers": [5, 1, 4, 2, 5],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "C3(5) -> G3(1) -> D3(4) -> F3(2) -> C3(5).",
+          "praise": "Đọc Khóa Fa bằng quãng nhanh và chính xác lắm!"
+        },
+        {
+          "id": "M07_L02_S09",
+          "type": "quiz",
+          "question": "Không cần đếm tên chữ cái nốt: nếu nốt 1 nằm ở Khe 1 của Khóa Sol và nốt 2 nằm ở Dòng 3 (khác loại Khe -> Dòng, cách 1 dòng ở giữa), đó là Quãng mấy?",
+          "options": [
+            "Quãng 2",
+            "Quãng 3",
+            "Quãng 4",
+            "Quãng 5"
+          ],
+          "correctIndex": 2,
+          "explanation": "Hai nốt khác loại (Khe 1 -> Dòng 3) tạo thành quãng chẵn; vượt qua Dòng 2 và Khe 2 nên đó chính là Quãng 4 (tương ứng F4 lên B4)."
+        },
+        {
+          "id": "M07_L02_S10",
+          "type": "timer_practice",
+          "text": "Ghép 2 tay gam La thứ hòa thanh (80 BPM), chạy HS gam Mi thứ hòa thanh (64–76 BPM) và hoàn thiện Czerny Op. 599 Bài 32 (Reverse Chunking 13–16 -> 9–12 -> 1–8).",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 80,
+          "reminder": "Trong Czerny Bài 32, đọc to tên nốt Khóa Fa ở lượt tập HS tay trái để xóa thói quen đọc nhầm theo Khóa Sol. Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau 10 phút."
+        },
+        {
+          "id": "M07_L02_S11",
+          "type": "reflect",
+          "prompt": "Quy tắc Chẵn/Lẻ (Dòng-Dòng cho Quãng 3, 5; Dòng-Khe cho Quãng 2, 4) có giúp bạn đọc nhanh hơn ở phần Khóa Fa của Czerny Bài 32 không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M07_L03",
+      "week": 3,
+      "title": "Gam Rê thứ Hòa thanh & Quy trình Thị tấu 5 Bước",
+      "goal": "Chạy mượt gam Rê thứ hòa thanh (Bb, C#), áp dụng Quy trình Thị tấu 5 bước Paul Harris và đọc nhịp cắt đôi 2/2 (Alla breve).",
+      "illustration": "thumb-under",
+      "steps": [
+        {
+          "id": "M07_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 3 rồi! Hôm nay mình hoàn thiện mảnh ghép thứ 3 trong bộ 3 gam thứ hòa thanh của GATE_1 là Rê thứ (D Harmonic Minor — có cả dấu giáng Bb lẫn dấu thăng C#!), và nắm vững quy trình 5 bước giúp bạn thị tấu không bao giờ đứng hình!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M07_L03_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây công thái học cho gam Rê thứ hòa thanh (Bb và C#):",
+          "checks": [
+            "Đẩy bàn tay vào sâu thêm 1–1.5 cm ngay từ đầu để ngón 3 và ngón 4 dễ dàng bấm hai phím đen liên tiếp Bb và C#.",
+            "Tuyệt đối không banh căng giữa ngón 3 và ngón 4 khi bước 1.5 cung từ Bb lên C#.",
+            "Giữ nhịp thở đều và vai thả lỏng hoàn toàn khi đọc bài thị tấu mới."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M07_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "1) Gam Rê thứ hòa thanh (D Harmonic Minor): song song với Fa trưởng nên có hóa biểu 1 dấu giáng Bb, đồng thời nâng bậc 7 (C) lên nửa cung thành C# -> D - E - F - G - A - Bb - C# - D. 2) Quy trình Thị tấu 5 bước (Paul Harris): (1) Quét hóa biểu & chỉ số nhịp; (2) Vỗ nhẩm ô có tiết tấu khó nhất; (3) Quét hình dáng quãng; (4) Đặt tay nhẩm điểm bắt đầu; (5) Đánh liền không dừng!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M07_L03_S04",
+          "type": "show_keys",
+          "text": "Quan sát gam Rê thứ hòa thanh tay phải: D4(1)-E4(2)-F4(3)-G4(1)-A4(2)-Bb4(3)-C#5(4)-D5(5) — hai phím đen nằm liên tiếp ở ngón 3 và ngón 4!",
+          "keys": ["D4", "E4", "F4", "G4", "A4", "Bb4", "C#5", "D5"],
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M07_L03_S05",
+          "type": "play_notes",
+          "text": "Chạy gam Rê thứ hòa thanh 1 quãng tám tay phải đi lên từ D4 tới D5 (64 BPM), thả cổ tay mềm khi nối hai phím đen Bb4 -> C#5 -> D5 nhé!",
+          "expected": ["D4", "E4", "F4", "G4", "A4", "Bb4", "C#5", "D5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "D4(1)-E4(2)-F4(3) -> luồn ngón 1 vào G4(1)-A4(2)-Bb4(3)-C#5(4)-D5(5).",
+          "praise": "Rất êm! Hai phím đen Bb4 và C#5 đều tay và không bị trượt chút nào."
+        },
+        {
+          "id": "M07_L03_S06",
+          "type": "play_notes",
+          "text": "Thử tay trái chạy gam Rê thứ hòa thanh đi lên từ D3 tới D4: D3(5)-E3(4)-F3(3)-G3(2)-A3(1) -> vắt ngón 3 qua ngón cái bấm Bb3(3)-C#4(2)-D4(1)!",
+          "expected": ["D3", "E3", "F3", "G3", "A3", "Bb3", "C#4", "D4"],
+          "hand": "L",
+          "fingers": [5, 4, 3, 2, 1, 3, 2, 1],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái 5-4-3-2-1 từ D3 lên A3, sau đó vắt ngón 3 vào Bb3 -> ngón 2 vào C#4 -> ngón 1 về D4.",
+          "praise": "Chuẩn xác! Cú vắt ngón 3 lên phím đen Bb3 cực kỳ tự nhiên."
+        },
+        {
+          "id": "M07_L03_S07",
+          "type": "rhythm_tap",
+          "text": "Ôn tập mẫu tiết tấu Grade 2 rất hay gặp khi thị tấu (Nốt đen chấm dôi 1.5 phách + Móc đơn 0.5 phách + Đen + Đen): đếm '1 - (2) - VÀ | 3 | 4' ở 68 BPM!",
+          "pattern": [1.5, 0.5, 1, 1],
+          "bpm": 68,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M07_L03_S08",
+          "type": "quiz",
+          "question": "Theo bảng lý thuyết ABRSM Discovering Music Theory Grade 2, nhịp cắt đôi 2/2 (Alla breve, ký hiệu chữ C có gạch dọc) nghĩa là gì?",
+          "options": [
+            "Mỗi ô nhịp có 2 phách và mỗi phách tính bằng 1 nốt trắng (half note)",
+            "Mỗi ô nhịp có 2 phách và mỗi phách tính bằng 1 nốt đen",
+            "Mỗi ô nhịp chỉ có 2 nốt móc đơn",
+            "Chơi chậm lại một nửa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Số 2 ở trên chỉ 2 phách mỗi ô nhịp; số 2 ở dưới chỉ đơn vị phách là nốt trắng (half note = 1/2 nốt tròn)."
+        },
+        {
+          "id": "M07_L03_S09",
+          "type": "timer_practice",
+          "text": "Ghép 2 tay gam Mi thứ hòa thanh (80 BPM), chạy HS gam Rê thứ hòa thanh (64–76 BPM), hoàn thiện phần cuối Paul Harris Grade 1 và tập Czerny Op. 599 Bài 35–38.",
+          "minutes": 20,
+          "bpmStart": 64,
+          "bpmTarget": 80,
+          "reminder": "Áp dụng quy trình 5 bước quét trước 30 giây cho mọi bài thị tấu mới. Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau 10 phút."
+        },
+        {
+          "id": "M07_L03_S10",
+          "type": "reflect",
+          "prompt": "Trong 3 gam thứ hòa thanh (La, Mi, Rê thứ), gam nào có bước chuyển giữa phím trắng và phím đen khiến bạn cần chú ý đẩy tay vào sâu nhất?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M07_L04",
+      "week": 4,
+      "title": "Đủ Bộ 6 Gam GATE_1 (80 BPM) & Thị tấu Grade 2",
+      "goal": "Chạy liên hoàn đủ 6 gam GATE_1 (C, G, F Major và A, E, D Harmonic Minor) ở 80 BPM và nắm bộ thuật ngữ tốc độ ABRSM Grade 2.",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M07_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 4 rồi — một cột mốc lớn! Hôm nay mình ghép hoàn chỉnh cả 6 gam chuẩn GATE_1 (3 Trưởng + 3 Thứ hòa thanh) ở 80 BPM, và bắt đầu sang hệ thống bài thị tấu Grade 2 của Paul Harris cùng các thuật ngữ biểu cảm Grade 2 nhé!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M07_L04_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi chạy liên hoàn 6 gam 2 tay ở 80 BPM:",
+          "checks": [
+            "Trục cổ tay – cẳng tay thẳng từ trên xuống, tuyệt đối không vặn cổ tay khi luồn ngón cái.",
+            "Đẩy tay vào sâu vừa phải cho F#, D#, Bb, C#; giữ vai thấp thả lỏng.",
+            "Nghỉ 2 phút ngay sau khi chạy xong chuỗi 6 gam tốc độ."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M07_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Từ vựng tốc độ ABRSM Grade 2 cần thuộc ngay trên bản nhạc: Allegro (nhanh vui), Moderato (tốc độ vừa phải), Andante (chậm rãi thư thái như bước đi dạo), và ritardando / rit. (chậm dần lại ở cuối đoạn). Khi đọc bài thị tấu mới trong 30 giây đầu, luôn nhìn các chữ này trước để chọn tốc độ đếm phách chuẩn!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M07_L04_S04",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi đối chiếu 3 gam thứ hòa thanh (La thứ - Mi thứ - Rê thứ) để tai phân biệt ngay tức thì từng màu âm và nốt bậc 7 tăng đặc trưng.",
+          "sequence": [
+            { "pitch": "A4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "F5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G#5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "A5", "beats": 1.5, "finger": 5, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "D#5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E5", "beats": 1.5, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 80
+        },
+        {
+          "id": "M07_L04_S05",
+          "type": "play_notes",
+          "text": "Kiểm tra nhanh phản xạ chuyển từ Rê thứ hòa thanh đi xuống (nhớ ngón 4 bấm C#5 và ngón 3 bấm Bb4!): D5-C#5-Bb4-A4-G4-F4-E4-D4!",
+          "expected": ["D5", "C#5", "Bb4", "A4", "G4", "F4", "E4", "D4"],
+          "hand": "R",
+          "fingers": [5, 4, 3, 2, 1, 3, 2, 1],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "D5(5)-C#5(4)-Bb4(3)-A4(2)-G4(1), vắt ngón 3 qua ngón cái vào F4(3)-E4(2)-D4(1).",
+          "praise": "Rất mượt ở 76 BPM! Không hề khựng khi đi xuống qua C#5 và Bb4."
+        },
+        {
+          "id": "M07_L04_S06",
+          "type": "show_staff",
+          "text": "Thử thách đọc nhanh câu thị tấu 8 nốt Grade 2 trên Khóa Sol (có dấu bất thường F#4 và bước nhảy quãng 4/5): G4 - D5 - B4 - A4 - F#4 - G4!",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "G4", "duration": "q", "finger": 1 },
+            { "pitch": "D5", "duration": "q", "finger": 5 },
+            { "pitch": "B4", "duration": "q", "finger": 3 },
+            { "pitch": "A4", "duration": "q", "finger": 2 },
+            { "pitch": "F#4", "duration": "q", "finger": 1 },
+            { "pitch": "G4", "duration": "h", "finger": 2 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M07_L04_S07",
+          "type": "play_notes",
+          "text": "Đọc khuông nhạc trên và bấm liền mạch ở 72 BPM (mắt đi trước tay nửa ô nhịp nhé): G4 - D5 - B4 - A4 - F#4 - G4!",
+          "expected": ["G4", "D5", "B4", "A4", "F#4", "G4"],
+          "hand": "R",
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "G4 -> nhảy Quãng 5 lên D5 -> xuống Quãng 3 B4 -> A4 -> F#4 -> G4.",
+          "praise": "Đọc nhảy Quãng 5 rồi về dấu hóa bất thường cực kỳ gọn gàng!"
+        },
+        {
+          "id": "M07_L04_S08",
+          "type": "quiz",
+          "question": "Khi bản nhạc có chỉ dẫn 'Andante' ở đầu bài và 'ritardando (rit.)' ở 2 ô cuối, bạn cần chơi với tốc độ như thế nào?",
+          "options": [
+            "Bắt đầu nhanh vui (Allegro) rồi tăng tốc thêm ở cuối bài",
+            "Bắt đầu thư thái vừa phải như bước đi dạo (Andante), và chậm dần lại ở 2 ô cuối (rit.)",
+            "Chơi thật to ff từ đầu đến cuối",
+            "Bỏ qua không cần quan tâm chữ chỉ dẫn"
+          ],
+          "correctIndex": 1,
+          "explanation": "Andante có nghĩa là 'bước đi dạo' (tốc độ vừa phải khoan thai), còn ritardando (rit.) yêu cầu giảm tốc độ dần dần để kết câu êm ái."
+        },
+        {
+          "id": "M07_L04_S09",
+          "type": "timer_practice",
+          "text": "Chạy liên hoàn đủ 6 gam GATE_1 (Đô, Sol, Fa trưởng; La, Mi, Rê thứ hòa thanh) 2 tay 1 quãng tám ở 80 BPM, thực hành Paul Harris Grade 2 (phần đầu) và Czerny Op. 599 Bài 39–44.",
+          "minutes": 20,
+          "bpmStart": 72,
+          "bpmTarget": 80,
+          "reminder": "Áp dụng Luật 3x: đạt 3 lần đúng liên tiếp ở 80 BPM cho từng gam mới chuyển sang gam kế tiếp. Nghỉ 2 phút sau 10 phút."
+        },
+        {
+          "id": "M07_L04_S10",
+          "type": "reflect",
+          "prompt": "Trong 6 gam chuẩn GATE_1 ở 80 BPM hôm nay, gam nào đã đạt Luật 3 lần đúng liên tiếp và gam nào bạn cần tách HS sửa nhẹ thêm?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M07_L05",
+      "week": 5,
+      "title": "Czerny Bài 48 (Giọng Si giáng trưởng) & Nhìn trước Nửa Ô nhịp",
+      "goal": "Làm quen công thái học phím đen giọng Si giáng trưởng (Bb, Eb) trong Czerny Op. 599 Bài 48 và rèn mắt nhìn trước tay nửa ô nhịp (looking ahead).",
+      "illustration": "keyboard-landmarks",
+      "steps": [
+        {
+          "id": "M07_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 5 rồi! Hôm nay mình sẽ khám phá cảm giác cực kỳ êm tay của giọng có 2 dấu giáng là Si giáng trưởng (Bb Major: Bb, Eb) qua Czerny Op. 599 Bài 48, và tập kỹ năng 'mắt đi trước tay' trong thị tấu Grade 2 nhé!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M07_L05_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây công thái học cho phím đen Bb và Eb:",
+          "checks": [
+            "Đẩy vị trí cả hai tay và khuỷu tay tiến sâu về phía nắp đàn thêm 1.5 cm ngay từ ô 1.",
+            "Bấm phím đen Bb và Eb bằng phần thịt đầy của đầu ngón (hơi duỗi nhẹ tự nhiên để không trượt khỏi phím đen hẹp).",
+            "Hướng lực thẳng đứng xuống đáy phím đen, tuyệt đối không gồng cổ tay để với từ mép ngoài phím trắng."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M07_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Giọng Si giáng trưởng (Bb Major) có 2 dấu giáng ở hóa biểu là Bb và Eb (tất cả nốt B đều thành Bb, tất cả nốt E đều thành Eb). Khi thị tấu Paul Harris Grade 2, bí quyết không dừng nhịp là 'Looking ahead': ngay khi tay bạn đang bấm phách 1 của ô nhịp này, mắt phải bắt đầu đọc sang phách 3–4 hoặc đầu ô nhịp tiếp theo!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M07_L05_S04",
+          "type": "show_keys",
+          "text": "Quan sát hợp âm chủ và các phím đen của Si giáng trưởng: Bb4 - D5 - F5 và 2 phím đen Bb4, Eb5.",
+          "keys": ["Bb4", "C5", "D5", "Eb5", "F5"],
+          "fingers": [2, 1, 2, 3, 4],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M07_L05_S05",
+          "type": "play_chord",
+          "text": "Bấm Hợp âm Si giáng trưởng (Bb Major: Bb - D - F) bằng tay phải (hoặc tay trái) ở tư thế tay đặt sâu vừa phải!",
+          "expectedPitchClasses": ["Bb", "D", "F"],
+          "hintOnFail": "Phím đen Bb (ngay bên phải cụm 3 phím đen), phím trắng D và F.",
+          "praise": "Chính xác! Tiếp xúc đầu ngón trên phím đen Bb rất chắc chắn."
+        },
+        {
+          "id": "M07_L05_S06",
+          "type": "play_chord",
+          "text": "Chuyển sang bậc IV của Si giáng trưởng là Hợp âm Mi giáng trưởng (Eb Major: Eb - G - Bb) — cả hai phím đen Eb và Bb cùng xuất hiện!",
+          "expectedPitchClasses": ["Eb", "G", "Bb"],
+          "hintOnFail": "Phím đen Eb, phím trắng G, phím đen Bb.",
+          "praise": "Rất êm! Bạn thấy tay ôm các phím đen dễ chịu khi đẩy khuỷu tay vào sâu đúng không?"
+        },
+        {
+          "id": "M07_L05_S07",
+          "type": "play_notes",
+          "text": "Chạy 5 nốt đầu của Si giáng trưởng tay phải để quen điểm chuyển ngón cái ngay sau Bb4: Bb4(2) - C5(1) - D5(2) - Eb5(3) - F5(4) -> đi xuống Eb5-D5-C5-Bb4!",
+          "expected": ["Bb4", "C5", "D5", "Eb5", "F5", "Eb5", "D5", "C5", "Bb4"],
+          "hand": "R",
+          "fingers": [2, 1, 2, 3, 4, 3, 2, 1, 2],
+          "bpm": 66,
+          "tolerance": "strict",
+          "hintOnFail": "Dùng ngón 2 (hoặc 3) vào Bb4, luồn ngón cái vào C5(1) - D5(2) - Eb5(3) - F5(4), rồi đi ngược về Bb4(2).",
+          "praise": "Quá mượt! Ngón cái luồn về phím trắng C5 từ phím đen Bb4 nhẹ như bay."
+        },
+        {
+          "id": "M07_L05_S08",
+          "type": "quiz",
+          "question": "Nếu học viên hay bị trượt ngón khỏi phím đen Bb hoặc Eb khi chơi Czerny Op. 599 Bài 48 ở tốc độ nhanh dần, nguyên nhân và cách sửa đúng là gì?",
+          "options": [
+            "Do để tay ở mép ngoài phím trắng và cụp đầu ngón quá nhọn; cần đưa tay sâu vào trong thêm 1.5 cm và bấm bằng phần thịt đầy của đầu ngón",
+            "Do không đạp pedal vang",
+            "Do ngồi ghế quá cao",
+            "Do đánh quá nhẹ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Phím đen nằm lùi sâu và hẹp hơn phím trắng. Đưa toàn bộ cánh tay tiến sâu vào trong 1.5 cm giúp ngón tay tiếp xúc vuông góc chắc chắn bằng phần thịt đầu ngón."
+        },
+        {
+          "id": "M07_L05_S09",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Czerny Op. 599 Bài 48 theo Reverse Chunking (ô 13–16 -> 9–12 -> 5–8 -> 1–4) HS trước HT ở 60–72 BPM và luyện Paul Harris Grade 2 (phần giữa) với mắt nhìn trước nửa ô nhịp.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 74,
+          "reminder": "Đọc to 'Sib - Mib' ở lượt tập chậm nếu dễ quên dấu giáng. Áp dụng Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau 10 phút."
+        },
+        {
+          "id": "M07_L05_S10",
+          "type": "reflect",
+          "prompt": "Khi thử đặt tay sâu vào phía nắp đàn để chơi Czerny Bài 48, bạn thấy việc bấm Bb và Eb có đỡ bị hụt phím và đỡ mỏi cổ tay hơn không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M07_L06",
+      "week": 6,
+      "title": "Hoàn thiện Czerny Bài 48–50 & Thị tấu Không Dừng Nhịp",
+      "goal": "Đưa Czerny Op. 599 Bài 48 lên 80–88 BPM (<= 2 lỗi), thử thách Bài 50 (Rê trưởng 2#) và thi thử 3 bài thị tấu Grade 1–2 không dừng nhịp.",
+      "illustration": "reverse-chunking",
+      "steps": [
+        {
+          "id": "M07_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 6 rồi! Hôm nay mình sẽ hoàn thiện Czerny Op. 599 tới tận Bài 50 (Rê trưởng 2#) và luyện tâm lý 'thép' khi thị tấu: lỡ bấm nhầm 1 nốt vẫn giữ nhịp đi thẳng tới cuối ô 8, tuyệt đối không dừng sửa!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M07_L06_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi đẩy Czerny Bài 48–50 lên 80–88 BPM:",
+          "checks": [
+            "Vai hạ thấp hoàn toàn ngay cả khi gặp cụm nhiều phím đen hoặc chuyển giọng Rê trưởng.",
+            "Sử dụng Xoay Cẳng tay (Forearm Rotation) mượt mà khi ngón di chuyển giữa phím trắng và phím đen.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập tốc độ."
+          ],
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M07_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao trong thị tấu (Sight-reading), 'nhịp quan trọng hơn nốt'? Vì nếu bạn đang đệm cho ca sĩ mà dừng lại bấm sửa một nốt sai, toàn bộ buổi diễn bị gãy vụn; còn nếu bạn giữ vững nhịp đi tiếp, tai người nghe sẽ lướt qua rất tự nhiên. Hãy rèn thói quen 'chỉ sửa sau khi đã chơi hết cả 8 ô nhịp'!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M07_L06_S04",
+          "type": "rhythm_tap",
+          "text": "Luyện giữ khung nhịp thép ở 72 BPM (nhịp 4/4) với tiết tấu hỗn hợp [Đen] [2 Móc đơn] [Đen chấm dôi] [Móc đơn]: không khựng ở bất kỳ phách nào nhé!",
+          "pattern": [1, 0.5, 0.5, 1.5, 0.5],
+          "bpm": 72,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M07_L06_S05",
+          "type": "show_staff",
+          "text": "Bài đọc thử không nhìn tay (giọng Rê trưởng 2# — F# và C# chuẩn bị cho Czerny Bài 50): D4 - F#4 - A4 - G4 - E4 - C#4 - D4!",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "D4", "duration": "q", "finger": 1 },
+            { "pitch": "F#4", "duration": "q", "finger": 3 },
+            { "pitch": "A4", "duration": "q", "finger": 5 },
+            { "pitch": "G4", "duration": "q", "finger": 4 },
+            { "pitch": "E4", "duration": "q", "finger": 2 },
+            { "pitch": "C#4", "duration": "q", "finger": 1 },
+            { "pitch": "D4", "duration": "h", "finger": 2 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M07_L06_S06",
+          "type": "play_notes",
+          "text": "Quét mắt 10 giây rồi đánh liền mạch 7 nốt trên ở 70 BPM (không dừng lại nếu nhỡ tay nhé!): D4-F#4-A4-G4-E4-C#4-D4!",
+          "expected": ["D4", "F#4", "A4", "G4", "E4", "C#4", "D4"],
+          "hand": "R",
+          "bpm": 70,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ cả hai phím đen của Rê trưởng là F#4 và C#4 (ngay dưới D4).",
+          "praise": "Rất bản lĩnh! Đánh liền mạch không khựng chút nào."
+        },
+        {
+          "id": "M07_L06_S07",
+          "type": "listen_demo",
+          "text": "Nghe lại 4 cặp quãng (2, 3, 4, 5) đi lên từ D4 để giữ độ nhạy cảm âm chuẩn bị cho bài kiểm tra cuối M07.",
+          "sequence": [
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 1.5, "finger": 2, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "F#4", "beats": 1.5, "finger": 3, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1.5, "finger": 4, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "A4", "beats": 1.5, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M07_L06_S08",
+          "type": "quiz",
+          "question": "Khi đang thi thị tấu trực tiếp 8 ô nhịp trong GATE_1, nếu lỡ bấm nhầm 1 phím ở ô thứ 4, bạn phải xử lý thế nào?",
+          "options": [
+            "Dừng lại bấm lại cho đúng nốt ở ô 4 rồi mới đi tiếp",
+            "Tuyệt đối không dừng lại; giữ nguyên mạch nhịp đều đặn để mắt đọc tiếp sang ô 5–8",
+            "Bắt đầu lại từ ô 1",
+            "Nhắm mắt đánh đại"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tiêu chuẩn GATE_1 yêu cầu thị tấu 8 ô nhịp không dừng nhịp (cho phép <= 2 lỗi nốt nhỏ nhưng 0 lần dừng gãy nhịp)."
+        },
+        {
+          "id": "M07_L06_S09",
+          "type": "timer_practice",
+          "text": "Hoàn thiện Czerny Op. 599 Bài 48 (80–88 BPM, <= 2 lỗi) & Bài 50, cộng thêm 3 bài thi thử thị tấu mới liên tiếp trong Paul Harris Grade 1–2 (68–76 BPM).",
+          "minutes": 20,
+          "bpmStart": 70,
+          "bpmTarget": 88,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) cho Czerny Bài 48 và luật 'cấm dừng sửa' cho 3 bài thị tấu. Nghỉ 2 phút sau 10 phút."
+        },
+        {
+          "id": "M07_L06_S10",
+          "type": "reflect",
+          "prompt": "Trong 3 bài thị tấu mới hôm nay, bạn có giữ được kỷ luật 'lỡ sai 1 nốt vẫn đi tiếp không dừng nhịp' ở cả 3 bài không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M07_L07",
+      "week": 7,
+      "title": "Tổng duyệt Cổng Kiểm duyệt Giai đoạn 1 (GATE_1)",
+      "goal": "Vượt qua trọn vẹn 100% tiêu chí GATE_1: 6 gam ở 80 BPM, trình diễn BWV Anh. 114 & Burgmüller Arabesque, và thị tấu 8 ô nhịp Grade 1 không dừng nhịp.",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M07_L07_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đã đi hết chặng đường Giai đoạn 1 (M04–M07)! Hôm nay là buổi Tổng duyệt Cổng Kiểm duyệt GATE_1 — tấm vé thông hành chính thức đưa bạn bước vào trình độ Trung cấp sơ khởi (Giai đoạn 2, M08)!",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M07_L07_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây chuẩn sân khấu trước buổi tổng duyệt GATE_1:",
+          "checks": [
+            "Vai hạ thấp hoàn toàn suốt từ lúc chạy 6 gam đến khi kết thúc 2 tác phẩm biểu diễn.",
+            "Cổ tay thẳng mềm khi luồn ngón cái ở 80 BPM; nhún xả cổ tay nhẹ sau các hợp âm kết của Arabesque.",
+            "Gót chân đặt trên sàn, chân không chạm vào pedal khi đánh Minuet BWV Anh. 114 và các chùm chạy Arabesque."
+          ],
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M07_L07_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "3 Cột mốc bắt buộc của GATE_1: (1) Chạy đều 6 gam (Đô, Sol, Fa trưởng; La, Mi, Rê thứ hòa thanh) 2 tay 1 quãng tám ở 80 BPM; (2) Trình diễn hoàn chỉnh Minuet in G Major BWV Anh. 114 và Burgmüller Arabesque Op. 100 No. 2 đúng sắc thái, sạch pedal (<= 2 lỗi/bài); (3) Thị tấu trực tiếp 1 đoạn mới 8 ô nhịp Grade 1 không dừng nhịp!",
+          "illustration": "stage-1"
+        },
+        {
+          "id": "M07_L07_S04",
+          "type": "play_notes",
+          "text": "Kiểm tra nhanh 1 trong 3 gam thứ hòa thanh GATE_1 — Mi thứ hòa thanh tay trái đi lên 1 quãng tám (E2-F#2-G2-A2-B2-C3-D#3-E3) ở 80 BPM!",
+          "expected": ["E2", "F#2", "G2", "A2", "B2", "C3", "D#3", "E3"],
+          "hand": "L",
+          "fingers": [5, 4, 3, 2, 1, 3, 2, 1],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "E2(5)-F#2(4)-G2(3)-A2(2)-B2(1), vắt ngón 3 sang C3(3)-D#3(2)-E3(1).",
+          "praise": "Rất đều và chuẩn xác ở 80 BPM!"
+        },
+        {
+          "id": "M07_L07_S05",
+          "type": "play_notes",
+          "text": "Kiểm tra nhanh gam trưởng có thế ngón đặc biệt của GATE_1 — Fa trưởng tay phải 1 quãng tám (1-2-3-4-1-2-3-4) ở 80 BPM!",
+          "expected": ["F4", "G4", "A4", "Bb4", "C5", "D5", "E5", "F5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 1, 2, 3, 4],
+          "bpm": 80,
+          "tolerance": "strict",
+          "hintOnFail": "F4(1)-G4(2)-A4(3)-Bb4(4) -> luồn ngón cái vào C5(1)-D5(2)-E5(3)-F5(4).",
+          "praise": "Ngón cái luồn cực êm ở tốc độ 80 BPM!"
+        },
+        {
+          "id": "M07_L07_S06",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh hợp âm nền của hai tác phẩm thi GATE_1: bấm Hợp âm Sol trưởng (chủ âm của BWV Anh. 114)...",
+          "expectedPitchClasses": ["G", "B", "D"],
+          "hintOnFail": "G - B - D.",
+          "praise": "Sáng rõ!"
+        },
+        {
+          "id": "M07_L07_S07",
+          "type": "play_chord",
+          "text": "...Và chuyển ngay sang Hợp âm La thứ (chủ âm của Arabesque Op. 100 No. 2) bằng Arm Weight gọn chắc!",
+          "expectedPitchClasses": ["A", "C", "E"],
+          "hintOnFail": "A - C - E.",
+          "praise": "Tuyệt vời! Bạn đã sẵn sàng cho phần chạy tổng duyệt 2 tác phẩm."
+        },
+        {
+          "id": "M07_L07_S08",
+          "type": "quiz",
+          "question": "Liệt kê đầy đủ các phím đen có mặt trong bộ 3 gam Thứ hòa thanh thi GATE_1 (La thứ, Mi thứ, Rê thứ)?",
+          "options": [
+            "Am: G# | Em: F#, D# | Dm: Bb, C#",
+            "Am: F# | Em: G# | Dm: Eb, C#",
+            "Am: Bb | Em: F#, C# | Dm: Bb, D#",
+            "Cả 3 gam chỉ dùng phím trắng"
+          ],
+          "correctIndex": 0,
+          "explanation": "La thứ hòa thanh có G#; Mi thứ hòa thanh có F# (hóa biểu) và D# (bậc 7); Rê thứ hòa thanh có Bb (hóa biểu) và C# (bậc 7)."
+        },
+        {
+          "id": "M07_L07_S09",
+          "type": "say",
+          "mood": "celebrate",
+          "text": "Sau khi vượt qua GATE_1 hôm nay, toàn bộ 6 gam và tác phẩm thi sẽ được bảo trì định kỳ trong Kho Bảo trì (Spaced Repetition Vault: Ngày 1 -> 3 -> 7 -> 14 -> 30). Chào đón bạn tiến lên Giai đoạn 2 (M08)!",
+          "illustration": "stage-2"
+        },
+        {
+          "id": "M07_L07_S10",
+          "type": "timer_practice",
+          "text": "Thi thử trọn vẹn GATE_1: 6 gam (80 BPM) + 1 bài thị tấu mới 8 ô nhịp Grade 1 không dừng nhịp + trình diễn liền mạch BWV Anh. 114 & Burgmüller Arabesque Op. 100 No. 2.",
+          "minutes": 25,
+          "bpmStart": 80,
+          "bpmTarget": 104,
+          "reminder": "Mỗi tác phẩm <= 2 lỗi nhỏ; thị tấu 0 lần dừng nhịp; nghỉ 2 phút sau mỗi 10 phút."
+        },
+        {
+          "id": "M07_L07_S11",
+          "type": "reflect",
+          "prompt": "Tự chấm lại 3 tiêu chí GATE_1 hôm nay: 6 gam ở 80 BPM, hai tác phẩm biểu diễn (BWV Anh. 114 & Arabesque), và bài thị tấu 8 ô nhịp không dừng — bạn đã đạt trọn vẹn cả 3 cột mốc chưa?"
+        }
+      ]
+    }
+  ]
+}

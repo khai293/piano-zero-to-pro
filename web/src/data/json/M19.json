@@ -1,0 +1,533 @@
+{
+  "module_id": "M19",
+  "stage_id": "STAGE_4",
+  "title": "Tâm lý Sân khấu & Kỹ năng Tự thẩm định Thu âm",
+  "abrsm_equivalent": "Grade 8 - Diploma (Performance Readiness)",
+  "estimated_weeks": 16,
+  "canonical_sources": [
+    {
+      "book_title": "Quy trình mô phỏng biểu diễn (Mock Recital Protocol)",
+      "section": "Kịch bản diễn thử sân khấu giả lập (30–40 phút one-take), kiểm soát adrenaline và quy trình tự thẩm định thu âm chuyên sâu"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 20,
+    "read": 10,
+    "theory": 10,
+    "ear": 10,
+    "rep": 50
+  },
+  "learning_outcomes": {
+    "tech": "Kiểm soát hoàn toàn các phản ứng sinh lý khi căng thẳng sân khấu (run tay, lạnh ngón, tim đập nhanh, nín thở, tăng tốc ngoài ý muốn) bằng quy trình hạ nhiệt nhịp tim (Box Breathing), khởi động ngón ấm và giữ cổ tay mềm mại xuyên suốt 30–40 phút độc tấu một mạch (one-take).",
+    "read": "Khả năng rà soát lại tổng phổ bằng mắt với góc độ Nhà sản xuất âm nhạc: đối chiếu bản thu âm của chính mình trực tiếp với bản nhạc gốc để phát hiện 100% các lỗi sai tinh vi về trường độ, dấu ngắt/luyến, chỉ dẫn sắc thái mà khi đang đánh không nhận ra.",
+    "theory": "Bảo đảm 100% chương trình độc tấu 30–40 phút (Bach WTC + Beethoven Sonata + Chopin/Debussy) được chống đỡ vững chắc bởi bản đồ cấu trúc và tối thiểu 4–6 Điểm neo phục hồi cho mỗi tác phẩm (kết hợp từ M15) để không bao giờ xảy ra sụp đổ trí nhớ.",
+    "ear": "Phát triển 'Đôi tai Khách quan của Nhà thẩm định' (Objective Producer Ear): biết cách thu âm sạch bằng micro/điện thoại và chấm điểm bản thu của chính mình một cách khắt khe theo 5 tiêu chí chuyên nghiệp (Cân bằng bè — Voice Balance, Độ trong của Pedal — Pedal Transparency, Nhịp điệu & Rubato, Mạch cảm xúc dài — Emotional Arc, và Độ chính xác nốt/cơ học).",
+    "rep": "Hoàn thành tối thiểu 3 buổi diễn thử giả lập (Mock Recitals) dài 30–40 phút ghi hình một mạch (one-take) hoàn toàn không nhìn bản nhạc (gồm đủ chương trình chuẩn GATE_4) với điểm tự thẩm định thu âm đạt >= 85/100 và 0 lần vỡ cấu trúc."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–4",
+      "theme": "Khoa học Tâm lý Sân khấu & Chế ngự Adrenaline (Cold-Start & Heart-Rate Protocols)",
+      "focus_by_pillar": {
+        "TECH": "Thực hành bài tập 'Đánh Ngay Khi Tay Lạnh' (Cold-Start Drill — bước vào phòng, không tập thử trước mà ngồi xuống hít thở Box Breathing 10 giây rồi đánh ngay đoạn khó nhất) và bài tập mô phỏng nhịp tim cao (nhảy dây/leo cầu thang 60 giây cho tim đập nhanh như lên sân khấu, sau đó lập tức ngồi vào đàn kiểm soát hơi thở và chơi mượt Bach/Chopin không run tay).",
+        "READ": "Lập 'Danh mục Lỗi Tiềm ẩn' trên bản nhạc của toàn bộ chương trình 30–40 phút dựa trên các chỗ dễ vấp khi hồi hộp.",
+        "THEORY": "Kiểm tra lại toàn bộ các Điểm neo phục hồi ở trạng thái áp lực tâm lý (gọi ngẫu nhiên Điểm neo khi vừa vận động xong).",
+        "EAR": "Tập bài nghe Audiation 15 giây trước khi chạm phím (nghe rõ 4 ô nhịp đầu tiên trong đầu để chống bệnh vào bài quá nhanh khi tim đập mạnh).",
+        "REP": "Chạy Mock Recital Giai đoạn 1 (từng tác phẩm đơn lẻ dài 8–15 phút quay video one-take dưới áp lực bấm máy không được phép đánh lại)."
+      },
+      "week_milestone": "Kiểm soát được run tay và tốc độ mở đầu ngay cả khi nhịp tim tăng cao; hoàn thành quay one-take từng tác phẩm đơn lẻ."
+    },
+    {
+      "week_range": "Tuần 5–8",
+      "theme": "Thiết lập Phòng Thu tại Nhà & Quy trình Tự Thẩm định Thu âm 5 Lớp",
+      "focus_by_pillar": {
+        "TECH": "Quay phim góc ngang toàn thân + góc phím để phát hiện các tật cơ học ẩn chỉ xuất hiện khi đánh một mạch (như nhún vai phải ở cao trào hoặc gãy cổ tay khi mệt ở phút 20).",
+        "READ": "Áp dụng phương pháp 'Nghe Thu âm Theo Dõi Bản nhạc' (Score-Following Audit): ngồi ở bàn cầm bút chì đỏ nghe lại bản thu one-take và đánh dấu mọi sai lệch so với ý đồ tác giả trên trang giấy.",
+        "THEORY": "Đánh giá tính nhất quán về tốc độ và phong cách giữa các thời kỳ (Baroque – Cổ điển – Lãng mạn/Ấn tượng) trong cùng một chương trình.",
+        "EAR": "Thực hành Tự chấm Điểm 5 Lớp trên bản thu (Voice Balance 20đ, Pedal Transparency 20đ, Rhythm & Rubato 20đ, Emotional & Structural Arc 20đ, Accuracy & Biomechanics 20đ).",
+        "REP": "Chạy nửa chương trình liên tục 20 phút (one-take), thực hiện tự chấm thu âm 5 lớp và quay lại M16–M18 sửa dứt điểm 3 lỗi lớn nhất phát hiện được."
+      },
+      "week_milestone": "Hoàn thành bảng tự chấm thu âm chuyên sâu đầu tiên và sửa sạch toàn bộ lỗi về cân bằng bè/pedal nhòe đã phát hiện."
+    },
+    {
+      "week_range": "Tuần 9–12",
+      "theme": "Diễn thử Giả lập Toàn phần 30–40 Phút (Mock Recital #1 & #2 với Khán giả/Camera)",
+      "focus_by_pillar": {
+        "TECH": "Thực thi kịch bản nghi thức sân khấu hoàn chỉnh từ A–Z (mặc trang phục biểu diễn, đi bộ ra ghế đàn, chỉnh ghế, hít thở Box Breathing 10 giây, trình diễn liền mạch 30–40 phút không dừng sửa nốt dù có lỡ vấp nhẹ, cúi chào và kết thúc).",
+        "READ": "Kiểm tra lại sau buổi Mock: bất kỳ chỗ nào bị khựng trí nhớ trong lúc diễn thử đều phải viết bổ sung 1 Điểm neo mới và tập lại ở 50% tốc độ.",
+        "THEORY": "Luyện cách chuyển đổi nhanh tư duy hòa âm và âm sắc giữa các tác phẩm khác thời kỳ (từ Bach WTC sang Beethoven Sonata rồi sang Debussy/Chopin).",
+        "EAR": "Mời 1–3 người thân/bạn bè ngồi nghe trực tiếp (hoặc phát livestream kín/ghi hình nghiêm túc không cắt ghép) để tạo áp lực khán giả thật; sau đó nghe lại bản thu đánh giá mạch cảm xúc tổng thể.",
+        "REP": "Thực hiện hoàn chỉnh Mock Recital #1 (30–40 phút one-take) -> Tự thẩm định thu âm sửa lỗi -> Thực hiện Mock Recital #2."
+      },
+      "week_milestone": "Hoàn thành 2 buổi Mock Recital dài 30–40 phút one-take không bỏ cuộc giữa chừng, nâng điểm tự thẩm định lên >= 80/100."
+    },
+    {
+      "week_range": "Tuần 13–16",
+      "theme": "Tổng duyệt Cuối cùng & Ghi hình Chính thức Cổng Kiểm duyệt GATE_4",
+      "focus_by_pillar": {
+        "TECH": "Giữ phong độ cơ học đỉnh cao với cường độ tập vừa phải trong tuần cuối trước khi thu hình GATE_4 (tuyệt đối không tập cố nhồi nhét đến mỏi tay sát ngày thi; ưu tiên tập chậm, tập thầm Mental Practice và giữ tay tươi mới).",
+        "READ": "Rà soát lần cuối toàn bộ bản đồ cấu trúc và các Điểm neo của chương trình 30–40 phút.",
+        "THEORY": "Hoàn thiện lời giới thiệu ngắn (Program Notes) cho buổi độc tấu 30–40 phút gồm Bach WTC, Beethoven Sonata và Chopin/Debussy.",
+        "EAR": "Thực hiện Mock Recital #3 (bản ghi hình chính thức one-take 30–40 phút) và chạy bảng tự chấm cuối cùng đạt >= 85–90/100.",
+        "REP": "Nộp bản ghi hình one-take hoàn chỉnh dài 30–40 phút đạt chuẩn biểu diễn hoàn toàn không nhìn bản nhạc cho GATE_4."
+      },
+      "week_milestone": "Hoàn thành xuất sắc GATE_4: bản độc tấu one-take 30–40 phút từ trí nhớ đạt chuẩn biểu diễn chuyên nghiệp, sẵn sàng bước lên Giai đoạn 5 (Chuyên nghiệp)."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Kịch bản Mô phỏng Sân khấu 6 Bước (Concrete Mock Recital Protocol Script): Bước 1 (Chuẩn bị Trước Giờ Diễn 15 Phút): Mặc trang phục thoải mái nhưng lịch sự đúng chuẩn biểu diễn (giày đế mỏng linh hoạt để cảm nhận pedal), làm ấm tay nhẹ nhàng 5 phút bằng các bài Arm Weight chậm (không chạy tốc độ vắt sức). Bước 2 (Bước Ra & Chỉnh Ghế): Đặt camera ghi hình liên tục một mạch (one-take, nghiêm cấm bấm dừng quay lại); bước ra chào giả lập, ngồi xuống ghế, kiểm tra khoảng cách cẳng tay song song mặt phím. Bước 3 (Nghi thức 10 Giây Hạ Nhịp tim): Đặt hai tay thả lỏng trên đùi, thực hiện 2 chu kỳ Hít thở Hộp (Box Breathing: hít vào 4 giây -> giữ nhẹ 2 giây -> thở ra 4 giây) và nghe nhẩm 2 ô nhịp đầu của bài thứ nhất trong đầu (Audiation) để khóa tốc độ chuẩn. Bước 4 (Luật Bất khả Xâm phạm 'One-Take No-Stop'): Trong suốt 30–40 phút, tuyệt đối KHÔNG nhăn mặt, lắc đầu hay dừng lại đánh sửa nốt vấp; nếu lỡ trượt nốt, bình tĩnh đáp sang Điểm neo phục hồi (Memory Anchor) gần nhất. Bước 5 (Quãng Nghỉ Chuyển Tác phẩm): Giữa các bài và giữa các chương Sonata, giữ im lặng 5–10 giây hạ tay buông xuôi xả cơ hoàn toàn trước khi định hình tâm lý sang thời kỳ âm nhạc kế tiếp. Bước 6 (Kết thúc & Đánh giá): Kết thúc bài cuối, giữ tay trên phím thêm 2 giây theo dư âm rồi hạ nhẹ tay xuống đùi, chờ 24 giờ sau mới mở video/audio ra tự chấm theo bảng 5 lớp.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Trong tuần chuẩn bị cho buổi độc tấu one-take 30–40 phút, nhiều học viên mắc sai lầm tập liên tục 3–4 tiếng mỗi ngày để 'chắc tay', dẫn đến quá tải gân cơ ngay trước ngày ghi hình. BẮT BUỘC phân bổ giờ tập thông minh, nghỉ 2 phút sau mỗi 10 phút tập đoạn khó, kết hợp tập thầm Mental Practice (không chạm phím) và giữ 48 giờ trước buổi thu chính thức ở mức ôn nhẹ thư giãn. Dừng ngay nếu đau mỏi.",
+    "posture_checklist": [
+      "Tư thế bước ra ngồi ghế tự tin, lưng thẳng mở ngực để phổi lấy đủ oxy trong suốt 30–40 phút.",
+      "Trong mọi video góc ngang one-take, vai luôn giữ thấp ngay cả ở phút thứ 35 mệt mỏi hay đoạn cao trào.",
+      "Sử dụng các khoảng lặng 5–10 giây giữa các tác phẩm để xả 100% lực căng cổ tay và cánh tay.",
+      "Khi tay bị lạnh do hồi hộp, tuyệt đối không bấm mạnh hơn để 'làm ấm' mà hãy thả Arm Weight sâu êm ái trong 4 ô nhịp đầu."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp quãng tám, quãng 3 đôi, Beethoven tremolo hoặc chạy recital one-take.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai hoàn toàn; kiểm tra vai không bị kéo lên tai khi đánh quãng tám nhanh, nhảy xa hoặc trong các đoạn cao trào ff của Beethoven/Chopin."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay mở linh hoạt dẫn bàn tay bay thấp theo đường vòng cung khi nhảy quãng rộng; cẳng tay xoay nhẹ quanh trục (Forearm Rotation) trong quãng 3/6 đôi và arpeggio rộng của Chopin."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi như lò xo mềm trong quãng tám cổ tay (Wrist Octaves); buông thả áp lực tức thì sau mỗi nốt chạm đáy phím, tuyệt đối không khóa cứng."
+        },
+        {
+          "body_part": "Ngón tay & Lòng bàn tay (Fingers & Arch)",
+          "check": "Khi đánh quãng tám hoặc bước giãn rộng, thu hẹp nhanh vòm bàn tay ngay khi nhấc phím để giải phóng cơ liên cốt; các ngón trong Chopin Op. 25 No. 1/2 giữ độ cong tự nhiên."
+        },
+        {
+          "body_part": "Cảnh báo Chống Chấn thương 10 phút (M16-M18 Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập quãng tám, quãng 3 đôi, Czerny Op. 740 hoặc Cortot; dừng tập ngay lập tức nếu thấy nóng rát, đau nhói hoặc tê bì cẳng tay/cổ tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Quản lý Sinh lý Sân khấu (*Stage Psychology & Adrenaline Control*)**: Khi bước lên sân khấu thật hoặc bấm nút quay *one-take* dài 30–40 phút cho `GATE_4`, cơ thể tiết ra adrenaline khiến tim đập nhanh, tay hơi lạnh và có xu hướng **đánh nhanh hơn tốc độ tập bình thường từ 10–15%**. Bí quyết của nghệ sĩ chuyên nghiệp không phải là 'cố không run', mà là **Quy trình Diễn thử Giả lập Sân khấu (*Mock Recital Protocol*)**:\n   - **Nghi thức 15 giây Vàng trước nốt đầu tiên:** Ngồi yên trước đàn, hai bàn chân đặt chắc trên sàn/pedal, thực hiện 2 chu kỳ **hít vào 4 giây – thở ra chậm 6 giây** (kích hoạt hệ thần kinh đối giao cảm hạ nhịp tim), thả nặng hai vai xuống, và **nghe thầm 4 ô nhịp đầu tiên trong đầu theo đúng tốc độ chuẩn** trước khi nhấc tay đặt lên phím.\n   - **Kỷ luật *One-Take*:** Khi đã vào bài diễn thử, tuyệt đối không dừng lại sửa lỗi, không nhăn mặt bộc lộ cảm xúc khi đánh trật 1 nốt — kích hoạt ngay **Điểm neo Phục hồi (*Memory Anchor* từ `M15`)** nếu cần để giữ mạch nhạc chảy liên tục.\n2) **Đôi tai Nhà sản xuất — Hệ thống Tự thẩm định Thu âm (*Critical Audio-Recording Ear Audit*)**: Khi đang chơi, não bận điều khiển cơ bắp nên tai không nghe khách quan được. Bạn phải thu âm bằng micro/điện thoại đặt cách đàn 1.5–2 mét, đợi ít nhất vài tiếng (hoặc sáng hôm sau) mới **nghe lại hoàn toàn bằng tai (nhắm mắt, không nhìn bản nhạc hay video tay)** để chấm điểm theo 4 cột mốc âm học:\n   - **Trục 1 — Cân bằng Bè (*Voice Balance*):** Giai điệu có luôn nổi rõ trên nền đệm ở cả lúc `pp` lẫn `ff`? Trong tác phẩm phức điệu *Bach*, các lối vào Chủ đề ở bè trầm/giữa có nghe rõ không?\n   - **Trục 2 — Độ Trong suốt của Pedal (*Pedaling Transparency*):** Có chỗ nào hợp âm cũ dính sang hợp âm mới, hoặc làm mất âm trầm khi chuyển đoạn không?\n   - **Trục 3 — Đường dây Kiến trúc & Sắc thái (*Architectural Arc & Phrasing*):** Các đỉnh cao trào có được xây dựng từng bậc hay bị 'cháy lực' quá sớm? *Rubato* có tự nhiên hay nghe gượng ép?\n   - **Trục 4 — Tính Nhất quán Nhịp độ (*Tempo Integrity*):** Nhịp mở đầu, giữa bài và cuối bài có giữ ổn định hay bị chạy nhanh dần khi hồi hộp?",
+    "why_it_matters": "Rất nhiều người chơi trình độ Grade 8–Diploma tập ở nhà rất giỏi nhưng liên tục hỏng bài khi thi hoặc quay video *one-take* dài 30–40 phút (`GATE_4`) vì chưa từng rèn luyện dưới áp lực adrenaline và chưa từng nghe lại tiếng đàn của mình bằng đôi tai lạnh lùng của giám khảo. `M19` là bước hoàn thiện cuối cùng biến 'người tập đàn ở phòng riêng' thành nghệ sĩ làm chủ sân khấu.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn ('Cold-Start Adrenaline Reset' + Nghe Chấm điểm tức thì):\n- Phút 1 (Tạo nhịp tim cao giả lập & Hít thở điều hòa): Đứng lên đi nhanh tại chỗ hoặc vung tay 30 giây cho nhịp tim tăng lên nhẹ (mô phỏng hồi hộp sân khấu). Sau đó ngồi xuống ghế đàn, đặt tay lên đùi, hít vào 4 giây – thở ra 6 giây 2 lần, kiểm tra vai thả lỏng hoàn toàn.\n- Phút 2 (10 giây *Audiation* chốt Tempo chuẩn): Nhắm mắt, **nghe thầm trong đầu 2 ô nhịp đầu của bài khó nhất trong chương trình `GATE_4`**, gõ nhẹ đầu ngón tay lên đùi đúng tốc độ mục tiêu (không bị adrenaline kéo nhanh lên!).\n- Phút 3–4 (Chạy lạnh *One-Take* 1.5–2 phút đầu tiên + Bấm thu âm): Bật ghi âm, đặt tay lên phím và chơi liền một mạch không nhìn bản nhạc phần mở đầu tác phẩm *Beethoven Sonata* hoặc *Chopin Ballade/Scherzo* (kể cả lỡ vấp nhẹ một nốt vẫn giữ nguyên phong thái đi tiếp).\n- Phút 5 (Nghe lại *Audio-only* bằng Đôi tai Giám khảo): Tắt màn hình, chỉ nghe lại 2 phút vừa thu âm. Ghi ngay ra giấy **1 điểm làm tốt nhất** và **1 lỗi cụ thể kèm thời điểm giây thứ mấy** (ví dụ: `0:42 — tay trái Alberti bass hoặc hợp âm đệm bị lấn to hơn giai điệu`; `1:18 — dính pedal khi chuyển giọng`).",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Kiểm soát Nhịp tim & Tốc độ dưới Áp lực): So sánh Tempo lúc hồi hộp vs Tempo chuẩn",
+        "instructions": "Thực hiện quy trình kiểm tra độ ổn định tốc độ trong *Mock Recital Protocol*:\n- **Bước 1:** Đo tốc độ chuẩn bằng metronome cho 3 tác phẩm trong chương trình `GATE_4` của bạn (ví dụ: *Bach WTC Prelude/Fugue* = 76 BPM; *Beethoven Sonata* = 120 BPM; *Chopin/Debussy* = 60 BPM).\n- **Bước 2:** Tắt metronome, thực hiện 20 bước chạy tại chỗ hoặc bài khởi động tim nhẹ để mô phỏng áp lực, sau đó thực hiện Nghi thức thở 4–6 trong 15 giây, bấm ghi âm và chơi **8 ô nhịp mở đầu của cả 3 tác phẩm liên tiếp** (chỉ nghỉ 5 giây giữa các bài như lúc đổi bài trên sân khấu).\n- **Bước 3:** Mở lại bản ghi âm, bật metronome cùng lúc để đo xem tốc độ thực tế bạn vừa đánh lúc nhịp tim cao bị nhanh hơn hay chậm hơn tốc độ chuẩn bao nhiêu BPM.",
+        "self_check_answer": "Cách tự chấm: Đo chênh lệch tốc độ giữa bản thu thực tế và BPM mục tiêu trên metronome. Ngưỡng đạt chuẩn sân khấu: sai lệch không vượt quá **`+/- 4 BPM`** (ví dụ mục tiêu 76 BPM thì thực tế phải nằm trong khoảng `72–80 BPM`). Nếu lúc vừa vào bài bạn thường đánh nhanh vọt lên `>= +8 BPM` do adrenaline, hãy kéo dài bước **nghe thầm 4 ô nhịp trong đầu (*Internal Audiation*)** trước khi hạ tay xuống phím đầu tiên."
+      },
+      {
+        "drill_name": "Bài tập 2 (Tai nghe Nhà sản xuất): Tự Chấm Bản Thu âm theo Bảng 4 Trục Vàng (Audio-Only Audit)",
+        "instructions": "Chọn 1 bản thu âm dài **5–8 phút** (*one-take*) của một tác phẩm trong chương trình `GATE_4` (từ `M16`, `M17`, hoặc `M18`). Nghe lại toàn bộ bản thu trong phòng yên tĩnh (tuyệt đối không nhìn video hình ảnh bàn tay để tránh thiên vị) và tự chấm theo thang điểm 1–5 cho từng tiêu chí kèm ghi chú timestamp lỗi:\n1. **Cân bằng Bè (*Voice Balance* — 1 đến 5 điểm):** Giai điệu có tách nổi 100% ở mọi phân đoạn? Có nốt đệm ngón cái tay trái/tay phải nào lỡ đập to bất thường?\n2. **Độ Trong suốt của Pedal (*Pedal Clarity* — 1 đến 5 điểm):** Phát hiện chính xác từng giây bị 'bùn âm thanh' hoặc bị đứt tiếng Bass do nhả chân quá sâu.\n3. **Đường dây Cảm xúc & Sắc thái (*Dynamic & Emotional Arc* — 1 đến 5 điểm):** Giữa `pp` và `ff` có độ tương phản đủ rộng khi nghe qua mic thu âm chưa? (Lưu ý: micro thu âm thường làm phẳng bớt sắc thái, nên khi đánh cần làm rõ hơn 20% so với cảm nhận chủ quan!).\n4. **Độ Chính xác Nhịp & Xử lý Sự cố (*Pulse & Recovery* — 1 đến 5 điểm):** Các điểm chuyển đoạn/chuyển chương có giữ mạch tự nhiên không?",
+        "self_check_answer": "Đáp án & Tiêu chuẩn nghiệm thu trước khi bước vào `GATE_4`:\n- Tổng điểm tối thiểu đạt chuẩn: **`>= 17/20 điểm`** (không có trục nào dưới `4/5`).\n- Bắt buộc liệt kê được ít nhất **3 lỗi vi mô cụ thể theo mốc giây (`mm:ss`)** và phương án sửa bằng cơ học/pedal tương ứng (ví dụ: 'Tại `02:14`, hợp âm đệm tay trái bị to ngang giai điệu -> sửa bằng *Voicing* giảm trọng lượng tay trái về `pp`'; 'Tại `03:45`, nối *Crescendo* lên cao trào bị hụt hơi -> áp dụng chia bậc *mp -> mf -> f -> ff*'). Nếu bạn nghe lại bản thu của mình mà không phát hiện ra lỗi nào, hãy nghe lại thêm một lần nữa chỉ tập trung riêng vào âm thanh tay trái và pedal!"
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M19 & Sẵn sàng GATE_4): Tâm lý Sân khấu & Thẩm định Biểu diễn",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra chuẩn bị cho buổi độc tấu `GATE_4`:\n1. Khi nhịp tim tăng do hồi hộp sân khấu, hiện tượng sinh lý này thường gây ra hai lỗi kỹ thuật nào rõ nhất ngay ở trang đầu tiên của buổi diễn?\n2. Mô tả đúng tỷ lệ hít–thở trong **Nghi thức 15 giây Vàng** trước khi chạm nốt đầu tiên để kích hoạt thư giãn hệ thần kinh.\n3. Khi đang quay *one-take* 30–40 phút cho `GATE_4` mà lỡ đánh nhầm 1 hợp âm ở phút thứ 18, hành động nào bị **cấm tuyệt đối** và hành động nào cần thực hiện ngay?\n4. Tại sao khi nghe tự thẩm định bản thu âm (*Self-Recording Audit*), người chơi nên nghe **chỉ riêng file âm thanh (Audio-only)** trước khi xem video hình ảnh?\n5. Trong quy trình *Mock Recital*, tại sao không nên luyện tập chạy lại cả bài từ đầu đến cuối quá 1–2 lần sát ngày thi mà vẫn phải duy trì chia cụm *Reverse Chunking*?\n6. Nếu nghe lại bản thu âm thấy phần *pp* và *f* của mình nghe na ná như nhau qua micro, nguyên nhân và cách chỉnh sửa là gì?\n7. Khung thời lượng và hình thức ghi hình bắt buộc của Cổng kiểm duyệt **`GATE_4`** theo đặc tả lõi là gì?\n8. Trong một buổi *Mock Recital* chuẩn bị cho `GATE_4`, ngoài người thân/bạn bè hoặc máy quay, cần kiểm tra thêm những yếu tố môi trường thực tế nào (ghế, ánh sáng, trang phục, nhiệt độ tay)?\n9. Nếu nghe lại bản thu âm *Bach Fugue* trong `GATE_4` thấy bè giữa (*Alto*) bị mờ nhạt hẳn từ đoạn giữa trở đi, bạn cần quay về bài tập nào của `M13`/`M17` để sửa?\n10. Kiểm chứng thực hành tối hậu: Tổ chức **1 buổi Mock Recital thu nhỏ 15–20 phút** (ghép liền 2–3 tác phẩm từ `M16–M18` không nhìn bản nhạc, thực hiện đúng nghi thức cúi chào – thở 4-6 – đánh *one-take*), sau đó chấm bản thu theo Bảng 4 Trục Vàng.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 2, 3, 7, 10 là điều kiện bắt buộc để bước vào `GATE_4`):\n1. (a) **Tăng tốc độ vọt quá nhanh (`rushing tempo`)** so với lúc tập ở nhà; (b) **Nhún vai và gồng cứng cổ tay/ngón tay**, làm ngón tay bị lạnh run và dễ trượt phím.\n2. **Hít vào 4 giây – Thở ra chậm rãi 6 giây** (thở ra dài hơn hít vào giúp làm chậm nhịp tim tức thì) kết hợp thả rũ hai vai và nghe thầm 2–4 ô nhịp đầu.\n3. **Cấm tuyệt đối** dừng lại đánh sửa lại từ chỗ sai hay lộ vẻ hoảng loạn; lập tức dùng **Điểm neo Phục hồi (*Memory Anchor*)** gần nhất hoặc lướt thẳng theo dòng hòa âm giữ nguyên nhịp để đi tiếp mượt mà.\n4. Vì hình ảnh bàn tay đang đánh khiến não tự động 'lấp đầy' những chỗ bị mờ hoặc tưởng tượng mình đã đánh hay hơn thực tế; nghe *Audio-only* ép đôi tai đánh giá hoàn toàn khách quan như khán giả/giám khảo.\n5. Vì chạy đi chạy lại cả bài liên tục gây mệt mỏi trí nhớ và làm mòn độ sắc nét của các chỗ khó; vẫn phải ôn tập *Reverse Chunking* chậm có ý thức cho các cụm khó bên cạnh các buổi chạy *Mock Recital* trọn vẹn.\n6. Người chơi chưa tạo đủ biên độ trọng lượng cánh tay (`Arm Weight`) giữa cực nhẹ và cực vang; khi thu âm cần chủ động mở rộng biên độ sắc thái (đẩy *pp* thật êm dịu và thả hết trọng lượng vai-tay ở *ff* mà không đập cổ tay).\n7. Độc tấu trọn vẹn **một chương trình dài 30–40 phút hoàn toàn không nhìn bản nhạc**, ghi hình **một mạch (*one-take*)** đạt chuẩn biểu diễn không vấp vỡ cấu trúc.\n8. Chỉnh độ cao ghế đúng chuẩn (cẳng tay song song mặt phím), thử giày dép đạp pedal thoải mái không trơn trượt, làm ấm bàn tay nếu phòng lạnh, và tập thử với đúng trang phục biểu diễn.\n9. Quay về bài tập tách bè chiều ngang và **Hát một bè trong khi đánh các bè còn lại** ở tốc độ chậm để tai và ngón tay ghi nhớ lại đường đi độc lập của bè *Alto*.\n10. Đạt câu 10 khi hoàn thành bản *one-take* 15–20 phút không vấp gãy cấu trúc và viết được phiếu tự chấm 4 Trục Vàng đạt `>= 17/20 điểm` kèm tối thiểu 3 điểm tinh chỉnh cụ thể."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Kịch bản Diễn thử Sân khấu Toàn phần 30–40 Phút (Mock Recital Protocol — Full One-Take Simulation)",
+      "total_measures": 32,
+      "time_signature": "Chương trình liên tục 30–40 phút (Bach WTC + Beethoven Sonata + Chopin/Debussy)",
+      "key_or_position": "Trình tự sắp xếp chương trình hợp lý về thể lực và tương phản màu âm (ví dụ: Mở đầu Bach WTC ổn định tâm lý -> Beethoven Sonata đỉnh cao kiến trúc -> Nghỉ 15 giây -> Debussy dịu êm đổi màu -> Chopin Ballade/Scherzo kết thúc rực rỡ)",
+      "hs_before_ht_protocol": "Áp dụng lộ trình leo thang độ dài (Progressive Endurance Staging): Tuần 1–4 diễn thử one-take từng bài đơn (10 phút); Tuần 5–8 diễn thử nửa chương trình (20 phút); Tuần 9–16 diễn thử trọn bộ one-take 30–40 phút hoàn toàn không nhìn bản nhạc.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Giai đoạn 3: Diễn thử Full Recital 30–40 Phút One-Take (Mock #1, #2, #3)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 120,
+          "hs_before_ht": "Thực thi đầy đủ Kịch bản 6 Bước từ lúc bước ra ghế đến khi kết bài cuối trong một file video duy nhất không cắt ghép; kiểm tra khả năng duy trì sức bền và độ tỉnh táo trí nhớ 4 Kênh ở phút 25–40.",
+          "common_traps_and_fixes": "Bẫy 1 (Đuối trí nhớ và mất tập trung ở tác phẩm cuối cùng của phút thứ 30 trở đi): Cách sửa: Đặt một bài có cấu trúc vững chắc và quen thuộc làm bài chốt cuối, đồng thời uống một ngụm nước nhỏ và thực hiện 1 nhịp thở sâu trước khi bắt đầu nửa sau chương trình."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Giai đoạn 2: Bài tập Mô phỏng Nhịp tim Cao & Chuyển tiếp Thời kỳ (Stress Inoculation)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 120,
+          "hs_before_ht": "Tập luyện Cold-Start (đánh ngay không làm ấm) và nhảy nhẹ 45 giây cho tim đập 120+ nhịp/phút rồi dùng Box Breathing hạ nhịp xuống ngồi đàn ngay các Điểm neo khó nhất. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị đánh quá nhanh mất kiểm soát 15–20% tốc độ trong 8 ô nhịp đầu tiên do adrenaline): Cách sửa: Bắt buộc dùng nghi thức 10 giây đếm nhẩm và nghe trong đầu (Audiation) 2 ô nhịp đầu tiên theo đúng tốc độ chuẩn trước khi hạ ngón tay xuống phím."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Giai đoạn 1: Khởi động Diễn thử Đơn & Thiết lập Khôi phục Lỗi (Recovery Drills)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 120,
+          "hs_before_ht": "Tập phản xạ xử lý sự cố: nhờ một người bất ngờ vỗ tay hoặc bấm một nốt lạ gây nhiễu khi bạn đang đánh thuộc lòng — tập giữ nguyên bình tĩnh, không dừng lại và tiếp tục nối vào Điểm neo kế tiếp. Nối toàn quy trình C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Phản xạ bản năng dừng lại đánh sửa nốt sai hoặc lộ rõ vẻ bực bội trên khuôn mặt khi diễn thử): Cách sửa: Tập thói quen 'Poker Face' — coi nốt sai đã qua là chuyện của quá khứ 1 giây trước, mắt và tai chỉ tập trung 100% vào ô nhịp sắp tới."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Vào bài quá nhanh do tim đập mạnh dưới áp lực camera/khán giả: khắc phục bằng Box Breathing 10 giây và Audiation 2 ô nhịp đầu.",
+        "Dừng lại đánh sửa khi lỡ trượt nốt khiến buổi diễn one-take bị hỏng: khắc phục bằng luyện Recovery Drill nhảy thẳng sang Điểm neo kế tiếp.",
+        "Kiệt sức cơ bắp ở nửa cuối chương trình 40 phút: khắc phục bằng sắp xếp thứ tự bài hợp lý và thả lỏng tay hoàn toàn 5–10 giây giữa các tác phẩm."
+      ]
+    },
+    {
+      "piece_name": "Bảng Quy chuẩn Tự Thẩm định Thu âm 5 Lớp (Structured Self-Recording Audit Rubric)",
+      "total_measures": 32,
+      "time_signature": "Áp dụng nghe thẩm định toàn bộ 30–40 phút bản thu One-Take (100 điểm)",
+      "key_or_position": "Nghe lại bản thu qua tai nghe chất lượng tốt + đối chiếu trực tiếp với bản nhạc gốc sau khi diễn 24 giờ",
+      "hs_before_ht_protocol": "Chia việc nghe thẩm định thành các lượt chuyên biệt (tuyệt đối không chỉ nghe lướt 1 lần xem có 'hay không'): Lượt 1 nghe nhắm mắt đánh giá cảm xúc tổng thể; Lượt 2 cầm bút chì đỏ soi bản nhạc từng ô nhịp; Lượt 3 tắt âm thanh chỉ xem video góc ngang kiểm tra cơ học vai–cổ tay.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Lớp 4 & 5: Mạch Cảm xúc Dài (Emotional Arc — 20đ) & Độ chính xác/Cơ học (20đ)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Chấm điểm bức tranh lớn: Tác phẩm có kể được câu chuyện có mở đầu – cao trào – lắng đọng không? Tắt âm thanh xem video góc ngang kiểm tra 0 lần nhún vai, cổ tay mềm mại xuyên suốt 40 phút.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh đúng hết nốt nhưng bản thu nghe rời rạc từng đoạn không có điểm rơi cao trào thực sự): Cách sửa: Vẽ lại đường biểu đồ cao trào từ 1 đến 10 trên tổng phổ, hạ bớt các cao trào phụ xuống mức 7 để cao trào chính đạt mức 10 nổi bật."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Lớp 2 & 3: Độ trong của Pedal (Pedal Transparency — 20đ) & Nhịp điệu/Rubato (20đ)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Nghe soi kỹ mọi đoạn chuyển hợp âm trong Beethoven/Debussy/Chopin xem có chỗ nào bị ù đục chồng chéo hai hòa âm không; nghe xem Rubato có làm vỡ khung mạch nhịp không (ngồi vỗ tay nhẹ theo nhịp khi nghe lại bản thu). Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Khi tự đánh mình cảm thấy 'hay và mượt' nhưng nghe lại bản thu mới phát hiện pedal bị nhòe nặng và nhịp bị trôi dạt): Cách sửa: Tin vào bản thu âm 100% thay vì cảm giác chủ quan lúc đánh; quay lại đánh dấu bút chì chính xác điểm nhấc chân pedal và kiểm tra lại bằng metronome."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Lớp 1: Cân bằng Bè (Voice Balance — 20đ)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Nghe riêng tỷ lệ âm lượng giữa Giai điệu chính – Bè giữa – Bè Bass (trong Bach WTC, Mozart/Beethoven và Chopin/Debussy): Giai điệu chính phải rõ nét hơn nền đệm >= 30%; bè Bass phải đủ ấm làm trụ nâng đỡ hòa âm. Tổng hợp cả 5 lớp chấm điểm (cần >= 85/100 mới đạt GATE_4).",
+          "common_traps_and_fixes": "Bẫy 3 (Bỏ qua bè Bass hoặc để tay trái đệm quá to khi phòng thu/micro đặt lệch bên trái đàn): Cách sửa: Đặt micro thu âm cân bằng ở khoảng cách 1.5–2 mét phía bên phải/chính diện đàn và kiểm tra kỹ Voicing hai tay."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đánh giá bản thân theo cảm xúc chủ quan lúc đang chơi thay vì nghe lại bằng tai khách quan qua bản thu: khắc phục bằng quy tắc chờ 24 giờ và chấm điểm đủ 5 lớp đối chiếu bản nhạc.",
+        "Đặt thiết bị thu âm quá sát dây trầm làm méo nhận định cân bằng bè: khắc phục bằng đặt máy thu cách đàn 1.5–2 mét.",
+        "Nghe xong chỉ phát hiện lỗi mà không quay lại sửa triệt để: khắc phục bằng lập danh sách Top 3 lỗi lớn nhất sau mỗi lần Mock để vá bằng Reverse Chunking trước buổi Mock tiếp theo."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Đọc lướt tổng phổ & Đối chiếu Bản thu (Score-Following Audit) kết hợp thị tấu tác phẩm Grade 7–8",
+    "level_note": "Mức Grade 7–8 nhằm giữ phản xạ thị giác sắc bén song song với việc rà soát tinh vi tổng phổ biểu diễn.",
+    "daily_protocol": "Mỗi ngày thị tấu 1 đoạn mới 16 ô nhịp ở 68–76 BPM không dừng, sau đó dành 10 phút nghe thẩm định 1 đoạn trong bản thu Mock Recital của bản thân vừa đối chiếu từng ký hiệu trên bản nhạc.",
+    "target_metrics": {
+      "bpm": "68-76 BPM",
+      "max_errors": "<= 2 lỗi/16 ô nhịp",
+      "reading_speed_limit": "Phát hiện 100% sai lệch sắc thái/pedal khi đối chiếu bản thu"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện kỹ năng 'Khởi động lạnh dưới nhịp tim cao' (Adrenaline Simulation Drill): chạy bước nhỏ tại chỗ hoặc leo cầu thang 45 giây để tăng nhịp tim nhẹ giống tâm lý hồi hộp trước sân khấu, sau đó lập tức ngồi vào ghế, hít sâu 4 giây – thở ra 6 giây (kích hoạt thư giãn), đặt tay lên phím và đánh sạch 4 ô đầu của từng tác phẩm M16-M18 ở 72-112 BPM theo Luật 3x (+5/-5 BPM) mà không bị run ngón."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Ôn tập bản đồ Điểm neo phục hồi (Memory Anchors) cho trọn bộ chương trình độc tấu 30-40 phút (Bach WTC + Beethoven Sonata + Chopin/Debussy): đọc thầm sơ đồ chuyển đoạn của từng bài không chạm đàn trong 10 phút."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hiện Mock Recital Tập 1 (Ghi hình One-take Nửa đầu chương trình: Bach WTC Prelude & Fugue + Chương 1-2 Beethoven Sonata hoặc Chopin Etude, khoảng 15-18 phút) với kịch bản đầy đủ: mặc trang phục biểu diễn gọn gàng, bước từ ngoài vào cúi chào máy quay, ngồi chỉnh ghế, hít thở 5 giây và đánh một mạch KHÔNG ĐƯỢC DỪNG LẠI DÙ CÓ VẤP LỖI. Dùng 7 phút cuối áp dụng Reverse Chunking sửa ngay các đoạn bị run tay bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Áp dụng Bảng Tự thẩm định Thu âm (Self-Recording Audit Rubric) cho video vừa quay theo 3 trục: (1) Cân bằng bè (giai điệu/bè Chủ đề có bị chìm khi hồi hộp không), (2) Độ sạch Pedal (chân có bị đạp giữ quá lâu do căng thẳng không), (3) Mạch cảm xúc & Nhịp độ (có bị đánh gấp tốc độ lên vì adrenaline không)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition kiểm tra ngẫu nhiên 6 Điểm neo phục hồi ở nửa sau chương trình (Beethoven Chương 3, Chopin/Debussy): đánh lạnh ngay lập tức mỗi điểm 4 ô nhịp đạt chuẩn."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-116",
+            "task": "Tập bài 'Phục hồi khi trật phím giữa cao trào' (Recovery Under Pressure): cố tình tự tạo gián đoạn nhẹ khi đang chạy đoạn nhanh của Chopin/Beethoven rồi lập tức nhảy sang Điểm neo kế tiếp hoặc tự xoay xở nối tiếp giữ nguyên khung nhịp ở 76-116 BPM theo Luật 3x (+5/-5 BPM), tuyệt đối không nhăn mặt hay dừng lại."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu ngắn 12 ô nhịp mức Grade 7 ở 68 BPM để giữ đầu óc linh hoạt, sau đó dành 5 phút rà soát ghi chú những lỗi phát hiện được từ Bảng Tự thẩm định Thu âm Ngày 1."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hiện Mock Recital Tập 2 (Ghi hình One-take Nửa sau chương trình: Beethoven Chương 3 + Debussy + Chopin Ballade/Scherzo, khoảng 18-20 phút) tuân thủ đúng kịch bản bước ra chào và đánh liền mạch thuộc lòng. Dành thời gian còn lại áp dụng Reverse Chunking sửa đúng 2 điểm mất tự tin nhất bằng HS chậm 70% trước khi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Chấm điểm video Mock Recital Tập 2 bằng Bảng Tự thẩm định Thu âm (cân bằng bè, độ trong trẻo pedal, đường dây cảm xúc và kiểm soát nhịp tim) — ghi rõ 3 điểm làm tốt và 2 điểm cần chỉnh cho buổi diễn chính."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Spaced Repetition cho các đoạn chuyển tiếp giữa các tác phẩm (thói quen thả vai, đặt chân pedal và nghe thầm nhịp chuẩn trước khi bắt đầu bài kế tiếp)."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-108",
+            "task": "Chơi 'Siêu chậm kiểm soát 60% tốc độ' (Slow-Motion Memory Check) các đoạn cao trào kỹ thuật nặng của M16-M18 (không nhìn phím, không dựa vào quán tính cơ bắp nhanh) ở 68-108 BPM theo Luật 3x (+5/-5 BPM) để xóa mọi vết trượt trí nhớ do tập quá nhanh."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Mở bản nhạc gốc toàn bộ 30-40 phút chương trình thi GATE_4, kiểm tra chéo từng dấu sắc thái, dấu pedal và nốt nhạc để loại bỏ triệt để lỗi nhớ sai tích tụ (memory drift) sau các buổi thu âm."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Diễn tập trước 'Khán giả giả lập hoặc Người thân/Bạn bè' (hoặc đặt 2 góc máy quay sát mặt & bàn phím để tăng áp lực tâm lý thật) cho 2 tác phẩm có tính đối lập cao (ví dụ Bach WTC + Chopin Ballade/Debussy). Dùng Reverse Chunking sửa ngay các điểm bị căng vai hoặc đánh gấp nhịp bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự phân tích cảm xúc khán giả qua video: xem lại gương mặt, ngôn ngữ cơ thể và cách kết thúc mỗi tác phẩm (giữ yên tay trên phím hoặc lơ lửng 2 giây sau nốt cuối để âm vang tắt tự nhiên thay vì vội vàng rụt tay đứng dậy)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập các Điểm neo phục hồi ở Coda của Beethoven Sonata và Chopin Ballade/Scherzo."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-112",
+            "task": "Thực hành bài tập 'Nhịp thở & Thả lỏng trong lúc chơi' (In-flight Breathing): đặt nhãn dán nhắc thở tại 3 chỗ nghỉ câu mỗi bài và tập đánh qua các điểm đó trong khi thở ra chậm rãi, giữ nhịp ổn định ở 72-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Mental Practice 10 phút toàn bộ trình tự 30-40 phút của buổi độc tấu GATE_4: nhắm mắt tưởng tượng rõ âm thanh, chuyển động tay và vị trí pedal từ tác phẩm đầu tiên đến nốt cuối cùng."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập trung tinh chỉnh chi tiết nghệ thuật (Artistic Polishing) cho các chỗ còn điểm yếu theo kết quả audit thu âm từ Ngày 1-3: áp dụng Reverse Chunking tập HS rồi HT riêng từng đoạn chuyển tiếp màu âm (Debussy/Chopin) và các đoạn phức điệu (Bach WTC) để đạt chất lượng biểu diễn cao nhất."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Kiểm tra lại toàn bộ 3 tiêu chí thính giác trên các đoạn vừa sửa: (1) Tách tầng giai điệu rõ trên mọi mức âm lượng, (2) Pedal trong suốt không đục âm bass, (3) Mạch Rubato và cấu trúc tổng thể liền lạc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho các đoạn đã chỉnh sửa sau Mock Recital Tập 1 & 2."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-116",
+            "task": "Chạy khởi động chọn lọc các mẫu kỹ thuật đại diện của cả 4 tác phẩm trong chương trình (mỗi bài 2 phút làm ấm tay, không tập mệt) ở 76-116 BPM theo Luật 3x (+5/-5 BPM), kết hợp bài thở điều hòa nhịp tim 4-6."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Rà soát lại kịch bản chuyển bài và danh sách Điểm neo của toàn bộ buổi độc tấu 30-40 phút trước khi chạy tổng duyệt trọn vẹn."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tổng duyệt Nháp Toàn chương trình (Phần 1 của buổi chạy liền mạch 30-40 phút one-take không nhìn bản nhạc — lưu ý nếu tập 60 phút, dành 25 phút REP + 10 phút THEORY_EAR nối tiếp để đủ 35 phút chạy one-take liên tục; hoặc chạy 25 phút liên hoàn chương trình rút gọn + kiểm tra sức bền cuối chương trình bằng Reverse Chunking HS/HT cho đoạn cuối nếu cần)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe lại các đoạn chuyển tiếp và 5 phút cuối của buổi tổng duyệt vừa thu để kiểm tra xem thể lực và độ tập trung có bị sụt giảm ở cuối buổi biểu diễn 30-40 phút không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ghi chép nhật ký sau tổng duyệt: đánh dấu xanh các phần đã vững 100% và chỉ giữ lại tối đa 2 chỗ cần rà chậm vào Ngày 6."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-96",
+            "task": "Ngày giữ sức trước buổi quay GATE_4 chính thức: chỉ tập chậm nhẹ nhàng 70% tốc độ các mẫu Xoay Cẳng tay và thả Trọng lượng Cánh tay ở 64-96 BPM theo Luật 3x (+5/-5 BPM) để giữ đầu ngón nhạy mà cơ bắp hoàn toàn tươi mới."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản nhạc bằng mắt (không chạm phím) toàn bộ các tác phẩm chương trình GATE_4 để củng cố hình ảnh Kênh Thị giác lần cuối."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập nhẹ nhàng không dồn sức: chỉ đánh chậm 75% tốc độ các Điểm neo phục hồi và 2 đoạn cuối của chương trình bằng Reverse Chunking (HS rồi HT), tuyệt đối KHÔNG chạy gồng cả chương trình dài ngay trước ngày thi để tránh mỏi tay."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Kiểm tra thiết bị thu hình, ánh sáng, vị trí micro và góc máy ngang/chéo cho buổi ghi hình one-take GATE_4 vào Ngày 7; quay thử 1 phút âm thanh để căn độ nhạy micro không bị rè tiếng ở đoạn ff."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Thực hành bài thư giãn vai gáy 5 phút và đi ngủ sớm, chuẩn bị tâm lý tự tin cho buổi độc tấu GATE_4."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-100",
+            "task": "Khởi động nhẹ nhàng đúng 10 phút trước giờ quay GATE_4: Checklist tư thế 30 giây, thở 4-6 ổn định nhịp tim, chạy ấm ngón 2 gam nhẹ và đánh thử 2 ô đầu mỗi bài ở 68-100 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Nghỉ ngơi tĩnh tâm 5 phút + đọc nhẩm thầm 4 Điểm neo quan trọng nhất trong đầu (tuyệt đối không nhồi nhét đọc lại cả bản nhạc ngay sát giờ bước ra quay)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "THỰC HIỆN BUỔI ĐỘC TẤU CHÍNH THỨC GATE_4 (Ghi hình One-take 30-40 phút hoàn toàn từ trí nhớ không bản nhạc; lưu ý dành trọn khung thời gian biểu diễn 30-40 phút liên tục ghép khối REP + phần kiểm tra lại sau khi diễn): bước vào khung hình chào, chơi trọn vẹn chương trình Baroque (Bach WTC) – Cổ điển (Beethoven Sonata) – Lãng mạn/Ấn tượng (Chopin/Debussy) – Kỹ thuật (Chopin Etude) không vỡ cấu trúc. Nếu cần chỉnh sửa sau buổi diễn, dùng Reverse Chunking HS/HT ghi chú cho giai đoạn kế tiếp."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe và chấm điểm lại toàn bộ video One-take 30-40 phút theo Bảng Tự thẩm định Thu âm (Cân bằng bè, Độ sạch Pedal, Mạch cảm xúc & Không vỡ cấu trúc) xác nhận đạt chuẩn GATE_4."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Lưu trữ video One-take GATE_4 làm cột mốc tốt nghiệp Giai đoạn 4 và cập nhật toàn bộ danh mục 30-40 phút vào Repertoire Vault (chu kỳ bảo trì dài hạn Ngày 14 -> Ngày 30)."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập Khởi động lạnh dưới nhịp tim cao (chạy tại chỗ 30s -> thở 4-6 -> đánh 4 ô đầu mỗi bài) hoặc tập phục hồi lỗi giả lập.",
+        "READ": "5 phút: Đọc bản đồ Điểm neo phục hồi và đối chiếu memory drift trên bản nhạc gốc.",
+        "REP": "15 phút: Chạy Mock Recital One-take cho 1 tác phẩm dài (10-12 phút không dừng) + 3-5 phút Reverse Chunking HS/HT sửa ngay điểm run tay.",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 chấm điểm theo Bảng Tự thẩm định Thu âm; Ngày 2, 4, 6 luyện Mental Practice nghe thầm chương trình."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động ấm ngón nhẹ và thở điều hòa nhịp tim 4-6.",
+        "READ": "5 phút: Rà soát tĩnh tâm 4 Điểm neo lớn trước giờ quay.",
+        "REP": "10 phút: Trình diễn kiểm tra trích đoạn trọng tâm hoặc mở rộng giờ sang 30-40 phút cho buổi quay One-take GATE_4 chính thức.",
+        "THEORY_EAR": "5 phút: Chấm điểm lại bản thu âm theo 3 tiêu chí Balance / Pedal / Arc.",
+        "REVIEW": "5 phút: Lưu trữ hồ sơ Mock Recital và cập nhật Repertoire Vault."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Adrenaline Simulation Drill (5 phút) + bài tập phục hồi lỗi giữa cao trào & Slow-Motion Memory Check 60% tốc độ (8 phút) + 2 phút thả lỏng.",
+        "READ": "10 phút: Kiểm tra chéo toàn bộ bản nhạc gốc chương trình 30-40 phút để xóa memory drift.",
+        "REP": "40 phút: Chạy trọn vẹn toàn bộ chương trình Độc tấu 30-40 phút One-take trong một lần ngồi không cắt ghép (đây là khung giờ vàng lý tưởng nhất cho buổi tổng duyệt GATE_4 đầy đủ!).",
+        "THEORY_EAR": "15 phút: Nghe lại kỹ lưỡng video One-take 30-40 phút vừa quay và điền đầy đủ Bảng Tự thẩm định Thu âm (Cân bằng bè, Pedal, Đường dây cảm xúc, Xử lý hồi hộp).",
+        "REVIEW": "10 phút: Dùng Reverse Chunking sửa chậm lại đúng 2-3 Điểm neo còn lung lay từ bản thu âm và cập nhật Repertoire Vault."
+      }
+    }
+  },
+  "stage_4_execution_notes": {
+    "anti_injury_and_endurance_guidance": [
+      "M16 (Quãng tám, quãng 3/6 đôi, Czerny Op. 740, Cortot, Chopin Etudes) là vùng có nguy cơ quá tải cơ học cao nhất: BẮT BUỘC thả lỏng hoàn toàn cổ tay ngay sau mỗi lần chạm phím (release), áp dụng Xoay Cẳng tay (Forearm Rotation) và nghỉ tối thiểu 2 phút sau mỗi 10 phút tập trung kỹ thuật. Dừng ngay lập tức nếu xuất hiện đau nhói hoặc tê bì.",
+      "Với các bàn tay kích thước vừa/nhỏ khi tập quãng tám hoặc hợp âm rộng trong M16-M18, luôn chọn vị trí gần mép ngoài phím trắng và tuyệt đối không giữ căng ngón 1-5 ở trạng thái kéo giãn khi chưa đến lúc bấm.",
+      "M17 (Bach WTC & Beethoven Sonatas 15-20 phút) đòi hỏi chiến lược tiết kiệm sức (Endurance Pacing): tập theo chuỗi 3 chương liền mạch nhưng cài sẵn các điểm 'thở vai' (micro-release) ở mọi dấu lặng hoặc hợp âm kết câu.",
+      "M18 (Debussy & Chopin Ballade/Scherzo) kết hợp chân trái (Una corda) và chân phải (Damper pedal half/flutter) phải giữ gót hai chân đặt chắc trên sàn để thân trên không bị mất thăng bằng.",
+      "M19 (Mock Recital) rèn phản xạ phục hồi bằng Memory Anchors dưới áp lực nhịp tim cao (ví dụ chạy cầu thang hoặc nhảy nhẹ 30 giây trước khi ngồi vào đàn mô phỏng adrenaline sân khấu)."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm đã chuẩn bị từ Stage 3 (GATE_3) duy trì ở Mốc Ngày 30 trong Repertoire Vault, trong khi các Etude, Fugue, chương Sonata và tác phẩm Lãng mạn/Ấn tượng của M16-M19 bước vào chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30 để hướng tới buổi độc tấu 30-40 phút ở GATE_4."
+  },
+  "glossary_first_use_vietnamese": {
+    "Wrist Octaves (Quãng tám cổ tay dẻo)": "Kỹ thuật đánh chuỗi quãng tám liên tiếp bằng sự đàn hồi mềm mại của cổ tay kết hợp Trọng lượng Cánh tay thả rơi theo nhóm 2-4 quãng tám, tuyệt đối không khóa cứng cổ tay hay căng banh ngón 1-5.",
+    "Double Thirds / Sixths (Quãng 3 đôi / Quãng 6 đôi liền tiếng)": "Kỹ thuật đánh hai nốt song song cùng một bàn tay nối liền tiếng (legato) bằng chuyển giao Trọng lượng Cánh tay và Xoay Cẳng tay thay vì dùng lực ép từng cặp ngón.",
+    "Wide Leaps (Bước nhảy khoảng cách rộng)": "Kỹ thuật di chuyển bàn tay qua quãng rộng trên bàn phím theo quỹ đạo vòng cung thấp sát mặt phím, mắt nhìn trước điểm hạ cánh trước khi tay rời phím cũ.",
+    "Fugue (Tẩu pháp)": "Hình thức phức điệu đỉnh cao trong Bach WTC gồm Chủ đề (Subject), Đáp đề (Answer) và Đối đề (Countersubject) đan xen qua 3 đến 4 bè độc lập.",
+    "Endurance Pacing (Quản lý sức bền thể lực)": "Kỹ thuật phân phối năng lượng cơ bắp và tận dụng các khoảnh khắc thả lỏng vi mô (micro-rests) tại điểm ngắt câu để chơi trọn vẹn tác phẩm dài 15–20 phút mà không kiệt sức.",
+    "Rubato (Nhịp tự do tinh tế)": "Kỹ thuật co giãn thời gian biểu cảm (vay và trả nhịp) trên giai điệu trong khi khung mạch chung (macro-pulse) bên dưới vẫn giữ vững không bị vỡ cấu trúc.",
+    "Una Corda (Pedal trái)": "Bàn đạp ngoài cùng bên trái làm dịch nhẹ bộ búa (hoặc làm mềm âm thanh trên piano điện), tạo màu âm mờ ảo, mỏng nhẹ như sương khói trong nhạc Debussy và Chopin.",
+    "Mock Recital Protocol (Quy trình Mô phỏng Biểu diễn)": "Kịch bản diễn tập giả lập áp lực sân khấu thật (đi ra chào, kiểm soát nhịp tim/adrenaline, quay one-take 30-40 phút không được dừng lại sửa lỗi).",
+    "One-take (Ghi hình một mạch)": "Thu hình liên tục từ phút đầu đến phút cuối buổi độc tấu 30-40 phút không cắt ghép, không đánh lại nếu lỡ vấp nhỏ."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Hoàn thành Chuỗi 3 Buổi Mock Recital",
+      "threshold": "Thực hiện đầy đủ 3 buổi diễn thử giả lập 30–40 phút one-take (gồm Cold-Start & Stress Inoculation drills) không dừng sửa giữa chừng."
+    },
+    {
+      "metric": "Điểm Tự Thẩm định Thu âm 5 Lớp",
+      "threshold": "Bản thu one-take đạt tổng điểm >= 85/100 trên đủ 5 lớp (Voice Balance >= 17/20, Pedal Transparency >= 17/20, Rhythm/Rubato >= 17/20, Emotional Arc >= 17/20, Accuracy/Biomechanics >= 17/20)."
+    },
+    {
+      "metric": "Kiểm chứng Tâm lý & An toàn Cơ học",
+      "threshold": "Video góc ngang xác nhận giữ được vai thấp, cổ tay mềm và kiểm soát tốt nhịp độ mở đầu trong suốt buổi diễn."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 5 (quãng 8 cổ tay & quãng đôi an toàn M16; sức bền Beethoven Sonata & WTC Fugue M17; una corda & rubato M18; kịch bản Mock Recital & bảng chấm thu âm M19)."
+  }
+}

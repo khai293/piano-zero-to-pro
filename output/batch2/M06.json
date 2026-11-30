@@ -1,0 +1,636 @@
+{
+  "module_id": "M06",
+  "stage_id": "STAGE_1",
+  "title": "Pedal vang (Damper Pedal) & Sắc thái biểu cảm",
+  "abrsm_equivalent": "Grade 1-2",
+  "estimated_weeks": 8,
+  "canonical_sources": [
+    {
+      "book_title": "Burgmüller Op. 100",
+      "section": "Bài 1 La Candeur, Bài 2 Arabesque, Bài 15 Ballade"
+    },
+    {
+      "book_title": "Schumann Album for the Young Op. 68",
+      "section": "Bài 1 Melody, Bài 2 Soldier's March"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 25,
+    "read": 20,
+    "theory": 15,
+    "ear": 15,
+    "rep": 25
+  },
+  "learning_outcomes": {
+    "tech": "Làm chủ kỹ thuật đạp pedal trễ (syncopated pedaling — nhấn phím đàn xuống trước rồi mới nhấc chân nhả pedal cũ và đạp giữ pedal mới ngay sau đó, giúp âm thanh nối mượt mà không bị nhòe hòa âm); kiểm soát độ sâu Trọng lượng cánh tay để tạo phân tầng âm lượng từ cực nhỏ (pp — pianissimo) đến cực to (ff — fortissimo), tăng dần (crescendo) và giảm dần (diminuendo) không gồng cổ tay.",
+    "read": "Đọc thông thạo toàn bộ các ký hiệu sắc thái trên bản nhạc (pp, p, mp, mf, f, ff, cresc., dim., dấu nhấn sfz/accent), ký hiệu thay đổi pedal (Ped. ____ * hoặc các đường kẻ đổi pedal hiện đại), nhịp 3/8 (Ballade) và các chùm 4 nốt móc kép (sixteenth notes — 1/4 phách) trong Arabesque.",
+    "theory": "Hiểu nguyên lý hòa âm quyết định thời điểm đổi pedal (đổi pedal mỗi khi hợp âm thay đổi — không đạp theo nhịp chân máy móc); nắm vững ý nghĩa các mức sắc thái và vai trò kể chuyện của âm nhạc thời kỳ Lãng mạn (Romantic era) qua Burgmüller và Schumann.",
+    "ear": "Rèn đôi tai siêu nhạy để phát hiện ngay lập tức âm thanh bị 'đục/nhòe' (blurry/muddy harmony) khi nhả pedal chậm nửa giây hoặc đạp pedal đè lên chuỗi nốt chạy liền bậc; nghe và điều chỉnh độ mượt khi chuyển âm lượng từ p lên f trong một câu 4 ô nhịp.",
+    "rep": "Trình diễn hoàn chỉnh và giàu cảm xúc tối thiểu 3 tác phẩm từ danh mục chuẩn, trọng tâm là Burgmüller Op. 100 No. 2 (Arabesque — tác phẩm thi bắt buộc GATE_1) cùng La Candeur (No. 1) hoặc Ballade (No. 15) và Schumann Op. 68 No. 1 (Melody) / No. 2 (Soldier's March) với sạch pedal và đúng sắc thái."
+  },
+  "weekly_roadmap": [
+    {
+      "week": 1,
+      "theme": "Cơ học Đạp Pedal Trễ (Syncopated Pedaling) & Kiểm soát Sắc thái pp–ff",
+      "focus_by_pillar": {
+        "TECH": "Bài tập không nhìn chân cho Pedal phải (Damper Pedal): giữ gót chân phải đặt cố định trên sàn, chỉ dùng phần ức bàn chân nhấc lên thả xuống; tập trình tự 'Tay đánh xuống -> Chân nhấc lên nhanh và đạp xuống ngay' trên chuỗi hợp âm C - F - G - C ở nhịp chậm 52 BPM để âm thanh nối liền mà không bị dính chùm.",
+        "READ": "Nhận diện ký hiệu sắc thái từ pp đến ff, ký hiệu cresc. (<), dim. (>) và ký hiệu pedal trong sách Burgmüller Op. 100 và Schumann Op. 68.",
+        "THEORY": "Hiểu cơ chế cơ học bên trong đàn piano (khi đạp pedal phải, toàn bộ miếng chặn âm — dampers — được nhấc khỏi dây đàn) và luật vàng: 'Tai nghe đổi hợp âm thì chân mới đổi pedal'.",
+        "EAR": "Nhắm mắt nghe hai hợp âm C rồi F: tự phát hiện xem hai hợp âm có bị chồng lấn lên nhau thành tiếng ù đục hay tách sạch hoàn toàn.",
+        "REP": "Khởi công Schumann Op. 68 No. 1 (Melody — 20 ô nhịp, C major 4/4): tập tách tay HS từng cụm 4 ô nhịp, chú ý câu hát legato tay phải."
+      },
+      "week_milestone": "Thực hiện đúng trình tự đạp pedal trễ (đánh phím -> đổi chân) trên chuỗi 4 hợp âm liên tiếp mà không bị nhòe âm."
+    },
+    {
+      "week": 2,
+      "theme": "Hoàn thiện Schumann Melody Op. 68 No. 1 & Khởi công Burgmüller La Candeur",
+      "focus_by_pillar": {
+        "TECH": "Áp dụng Trọng lượng cánh tay (Arm Weight) điều khiển sắc thái: thả nhẹ cánh tay sát phím cho p/pp, tăng trọng lượng rơi tự nhiên cho f/ff (tuyệt đối không gồng cổ tay đập phím khi đánh f).",
+        "READ": "Đọc mượt các bước chuyển hợp âm rải tay trái kết hợp giai điệu tay phải của Schumann Melody (ô 1–20) và Burgmüller Op. 100 No. 1 La Candeur (23 ô nhịp, 2/4).",
+        "THEORY": "Phân tích vị trí đổi hợp âm trong La Candeur (đoạn đầu C trưởng rồi chuyển nhẹ sang G trưởng ở đoạn giữa) để đánh dấu điểm đổi pedal trễ.",
+        "EAR": "Nghe độ cân bằng giữa giai điệu tay phải (nổi hơn 20–30%) và nền móc đơn tay trái trong Schumann Melody.",
+        "REP": "Hoàn thiện Schumann Op. 68 No. 1 Melody (kèm đạp pedal trễ cực sạch ở các điểm nối hợp âm chính) ở 76–84 BPM; bắt đầu tách cụm Reverse Chunking cho La Candeur."
+      },
+      "week_milestone": "Chơi trọn vẹn Schumann Melody Op. 68 No. 1 ở 80 BPM sạch pedal, giai điệu hát mượt rõ nét."
+    },
+    {
+      "week": 3,
+      "theme": "Hoàn thiện La Candeur & Nhịp Hào hùng của Soldier's March Op. 68 No. 2",
+      "focus_by_pillar": {
+        "TECH": "Luyện sắc thái tương phản mạnh mẽ f / p và hợp âm chập nảy gọn staccato (dùng Arm Weight bật đàn hồi) trong Schumann Soldier's March Op. 68 No. 2 (G Major, 2/4, 24 ô nhịp).",
+        "READ": "Đọc chính xác nhịp chấm dôi (móc đơn chấm dôi + móc kép) trong Soldier's March và dấu nhấn sắc thái đột ngột.",
+        "THEORY": "Phân biệt khi nào KHÔNG nên dùng pedal (trong các đoạn hành khúc gọn chắc như Soldier's March hoặc đoạn chạy móc kép của Arabesque) để bảo vệ độ sắc nét của tiết tấu.",
+        "EAR": "Nghe phân biệt độ ngân vang mượt mà của La Candeur (có pedal trễ tinh tế) với độ gọn gàng chắc nhịp của Soldier's March (không pedal hoặc chỉ chấm cực ngắn).",
+        "REP": "Hoàn thành La Candeur (76–84 BPM) và mổ xẻ Soldier's March từ cụm cuối 17–24 ngược lên 1–8 ở 68–80 BPM."
+      },
+      "week_milestone": "Chơi hoàn chỉnh La Candeur và ghép mượt toàn bài Soldier's March đạt Luật 3x."
+    },
+    {
+      "week": 4,
+      "theme": "Khởi công Tác phẩm Thi GATE_1: Burgmüller Arabesque Op. 100 No. 2 (Đoạn kết & Giữa)",
+      "focus_by_pillar": {
+        "TECH": "Tập kỹ thuật Xoay cẳng tay (Forearm Rotation) cho chùm 5 nốt móc kép đi lên/xuống cực nhanh (A-B-C-D-E hoặc E-D-C-B-A) trong Arabesque: coi cả 5 nốt như một cú lắc cổ tay/cẳng tay duy nhất chứ không gõ từng ngón đơn lẻ.",
+        "READ": "Đọc bản đồ 33 ô nhịp của Burgmüller Op. 100 No. 2 (Arabesque — La thứ 2/4), nhận diện dấu thăng Sol# của giọng La thứ hòa thanh và sự chuyển đổi vai trò chạy móc kép từ tay phải sang tay trái ở đoạn giữa.",
+        "THEORY": "Phân tích cấu trúc A-B-A' của Arabesque (A: La thứ ô 1–10; B: Đô trưởng -> Mi trưởng ô 11–18; A': La thứ hồi quy & kết ô 19–33) và xác định đúng vị trí được phép đạp pedal (chỉ ở các hợp âm kết dài cuối câu/cuối bài).",
+        "EAR": "Nghe độ đều như tiếng sáo của nhóm nốt móc kép 5 nốt (không được bị vấp hay nhấn mạnh ở ngón cái/ngón út) và sự bùng nổ kịch tính khi tăng crescendo lên hợp âm ff.",
+        "REP": "Mổ xẻ Arabesque theo Reverse Chunking: tập kỹ cụm C1 (ô 26–33 — kết thúc kịch tính với hợp âm lớn và nét chấm dứt dứt khoát) và cụm C2 (ô 19–25) ở 60–72 BPM."
+      },
+      "week_milestone": "Đánh mượt nhóm nốt móc kép 5 nốt bằng Forearm Rotation không căng cứng ở 72 BPM; thuộc lòng đoạn kết ô 19–33 của Arabesque."
+    },
+    {
+      "week": 5,
+      "theme": "Arabesque Op. 100 No. 2 — Đoạn Giữa (Đổi Tay) & Đoạn Mở đầu",
+      "focus_by_pillar": {
+        "TECH": "Tập chuyển giao chùm nốt móc kép mượt mà từ tay phải xuống tay trái ở đoạn giữa (ô 11–18): tay trái thường yếu hơn tay phải nên cần xoay cẳng tay trái rõ hơn và tập riêng HS thật chắc.",
+        "READ": "Đọc chính xác các hợp âm đệm nảy gọn staccato (quãng 2/quãng 3 nhỏ) đối lập với chùm nốt chạy nhanh ở ô 1–18.",
+        "THEORY": "Theo dõi đường đi hòa âm từ La thứ (Am) sang Đô trưởng (C) rồi lên Át Mi trưởng (E7) để diễn đạt đúng đỉnh cao trào trước khi quay lại chủ đề chính.",
+        "EAR": "Nghe và kiểm soát âm lượng tay đệm hợp âm staccato (giữ ở mức p/mf gọn nhẹ) để làm bật đường chạy nốt móc kép sắc nét.",
+        "REP": "Tập HS -> HT cụm C3 (ô 11–18) và cụm C4 (ô 1–10) của Arabesque ở 64–80 BPM, nối dần từ cuối bài lên đầu bài (C4 -> C3 -> C2 -> C1)."
+      },
+      "week_milestone": "Ghép nối hoàn chỉnh toàn bộ 33 ô nhịp của Arabesque ở 80–88 BPM với đúng sắc thái đối lập."
+    },
+    {
+      "week": 6,
+      "theme": "Nâng Tốc độ & Sắc thái Kịch tính cho Arabesque + Khởi công Ballade Op. 100 No. 15",
+      "focus_by_pillar": {
+        "TECH": "Tập phân tầng sắc thái cho Arabesque (từ p thì thầm mở đầu -> cresc. bùng lên f/ff rồi thu về dứt khoát) và luyện tiết tấu dồn dập nhịp 3/8 của Ballade Op. 100 No. 15 (C Minor, 80 ô nhịp) bằng Arm Weight gọn nhẹ.",
+        "READ": "Làm quen nhịp 3/8 (3 phách móc đơn mỗi ô nhịp — phách 1 là nốt móc đơn) trong Ballade Op. 100 No. 15 (chọn lọc đoạn A La-Đô thứ ô 1–24).",
+        "THEORY": "Hiểu nguyên lý đổi pedal sạch trong Ballade (đoạn C minor giữ pedal ngắn theo từng ô nhịp hòa âm đổi; đoạn giữa C major dịu êm dùng pedal trễ nối câu hát).",
+        "EAR": "Nghe kiểm soát toàn bài Arabesque: tuyệt đối không để bất kỳ dấu vết pedal nhòe nào dính vào các chùm nốt chạy móc kép.",
+        "REP": "Đưa Arabesque lên tốc độ biểu diễn 96–108 BPM (nhịp 2/4 — hoặc 88–100 BPM ổn định tùy độ chắc ngón, đạt chuẩn Luật 3x); tập tách cụm phần mở đầu và đoạn giữa C major của Ballade."
+      },
+      "week_milestone": "Arabesque đạt 96+ BPM mượt đều sắc nét; nắm được phần chủ đề kịch tính của Ballade Op. 100 No. 15."
+    },
+    {
+      "week": 7,
+      "theme": "Hoàn thiện Ballade Op. 100 No. 15 & Tinh chỉnh Pedal Trễ Đa tác phẩm",
+      "focus_by_pillar": {
+        "TECH": "Củng cố phối hợp chân pedal trễ mượt mà trên cả đoạn hát trữ tình của Ballade (phần Đô trưởng giữa bài) và Schumann Melody.",
+        "READ": "Đọc mượt toàn bộ 80 ô nhịp của Ballade (lưu ý các dấu lặp và chuyển hóa biểu từ 3 dấu giáng Đô thứ sang 0 dấu hóa Đô trưởng rồi quay lại 3 dấu giáng).",
+        "THEORY": "Phân tích tương phản tính chất song song giữa Đô thứ (C minor — kịch tính, bão tố) và Đô trưởng cùng tên (C major — êm đềm, tươi sáng) trong Ballade.",
+        "EAR": "Thu âm lại Ballade và Arabesque, nghe kiểm tra mọi chỗ chuyển pedal và các bước crescendo dài.",
+        "REP": "Hoàn thiện Ballade Op. 100 No. 15 ở tốc độ vừa phải ổn định (nhịp 3/8 đếm 1 phách lớn mỗi ô hoặc 3 phách đều 112–126 BPM cho nốt móc đơn) và đánh bóng Arabesque."
+      },
+      "week_milestone": "Hoàn thiện thêm tác phẩm thứ 3–4 của M06; làm chủ hoàn toàn pedal trễ sạch không nhòe."
+    },
+    {
+      "week": 8,
+      "theme": "Tổng duyệt Chuẩn Biểu diễn M06 & Chuẩn GATE_1 cho Arabesque",
+      "focus_by_pillar": {
+        "TECH": "Kiểm tra cơ học cổ tay và vai trong điều kiện biểu diễn đầy đủ sắc thái pp–ff (đảm bảo khi đánh ff không nhún vai hay đập cổ tay).",
+        "READ": "Thị tấu hằng ngày đoạn mới 8 ô nhịp cấp độ Grade 1 có ký hiệu sắc thái p/f/cresc. ở 72 BPM.",
+        "THEORY": "Tổng ôn nhận diện mọi ký hiệu sắc thái, dấu pedal và phân tích cấu trúc A-B-A' của Arabesque.",
+        "EAR": "Kiểm tra nghe phân biệt đoạn đánh sai pedal (nhòe hòa âm) so với đoạn đạp pedal trễ sạch sẽ.",
+        "REP": "Chạy hoàn chỉnh Arabesque Op. 100 No. 2 đạt chuẩn GATE_1 (96–108 BPM, <= 2 lỗi, sắc thái tương phản sắc nét, sạch pedal) cùng 1 tác phẩm có pedal trễ (La Candeur hoặc Schumann Melody)."
+      },
+      "week_milestone": "Burgmüller Op. 100 No. 2 (Arabesque) đạt chuẩn biểu diễn GATE_1; hoàn thành M06."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Kỹ thuật Đạp Pedal trễ (Syncopated Pedaling — Pedal đồng bộ trễ): Đừng bao giờ đạp chân xuống CÙNG LÚC với tay đánh phím (làm vậy sẽ nhốt luôn tiếng hòa âm cũ dính vào hòa âm mới). Hãy làm đúng nhịp 2 bước siêu chậm: Bước 1 — Ngón tay bấm phím mới xuống đáy trước (lúc này chân vừa giữ pedal cũ chưa nhả nên nốt cũ vẫn nối liền); Bước 2 — Ngay tích tắc sau khi tai nghe nốt mới vang lên, ức bàn chân nhấc lên nhanh để ngắt sạch âm cũ rồi lập tức đạp xuống giữ tiếp âm mới trong khi ngón tay chuẩn bị di chuyển sang hợp âm tiếp theo. Gót chân phải LUÔN chạm cố định trên sàn làm điểm tựa, không nhấc cả bàn chân lên không trung. 2) Kỹ thuật Xoay Cẳng tay cho chùm móc kép Arabesque: Khi đánh cụm 5 nốt móc kép nhanh (như A-B-C-D-E hoặc E-D-C-B-A), đừng nhấc từng ngón gõ thẳng đứng; hãy dùng một chuyển động xoay cẳng tay mềm mại (Forearm Rotation) như lắc nhẹ cổ tay theo vòng cung một hơi thở duy nhất từ nốt 1 sang nốt 5, kết thúc bằng cú nảy nhẹ ở nốt cuối. 3) Kiểm soát Động lực học (Dynamics pp–ff) bằng Arm Weight: Muốn đánh nhỏ (p/pp), chỉ dùng trọng lượng phần bàn tay thả nhẹ sát phím (phím đi xuống chậm hơn); muốn đánh to (f/ff), thả rơi trọng lượng cả cánh tay từ trên xuống cao hơn một chút với tốc độ chìm phím nhanh hơn nhưng cổ tay và vai vẫn hoàn toàn mềm dẻo — tuyệt đối không khóa cứng cổ tay đập phím.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Trong Arabesque Op. 100 No. 2 có các chùm 4–5 nốt móc kép chạy tốc độ nhanh lặp đi lặp lại. Nếu người học cố giữ cổ tay cứng đơ và gõ bằng lực ngón đơn lẻ, cẳng tay sẽ mỏi rã rời chỉ sau 2 phút và dễ dẫn đến viêm gân duỗi ngón. BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập tốc độ; dừng tập ngay lập tức nếu thấy đau nhói cẳng tay, cổ tay hoặc tê đầu ngón. Đồng thời không gồng cổ chân đạp pedal quá mạnh (chỉ dùng lực vừa đủ thắng lò xo pedal).",
+    "posture_checklist": [
+      "Gót chân phải đặt vững trên sàn trước bàn đạp phải (Damper Pedal), chỉ nhấc phần mũi/ức bàn chân nhẹ nhàng.",
+      "Khi chơi các đoạn mạnh (f/ff) của Arabesque hay Soldier's March, hai vai tuyệt đối không nhún lên phía tai.",
+      "Cổ tay dẻo linh hoạt trong mọi chùm nốt móc kép nhanh; kết thúc chùm nốt phải giải phóng lực căng ngay lập tức.",
+      "Lưng thẳng tự nhiên, hai chân cân bằng khi ngồi trên ghế (chân trái đặt phẳng trên sàn để làm trụ giữ thăng bằng cơ thể khi chân phải làm việc với pedal)."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và kiểm tra lại trước khi tập phần REP (Tác phẩm) hoặc chạy gam nhanh.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai tự nhiên, không nhún vai lên khi luồn ngón cái, khi đánh quãng nhảy hoặc khi đánh sắc thái mạnh (f/ff)."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay treo tự do hơi phía trước thân, cẳng tay song song mặt phím và sẵn sàng xoay nhẹ quanh trục (Forearm Rotation) trong các mẫu rải hoặc móc kép."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay thẳng hàng tự nhiên, mềm dẻo đàn hồi; tuyệt đối không vặn nghiêng cổ tay khi luồn ngón cái và không khóa cứng khi bấm hợp âm 3 nốt."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Ngón tay cong tự nhiên hình vòm, các đốt ngón đầu chịu lực tốt không sụp lõm; các ngón không dùng đến luôn thả lỏng trên mặt phím."
+        },
+        {
+          "body_part": "Nghỉ phục hồi & Dừng khẩn cấp (Rest & Strain Rule)",
+          "check": "Nghỉ 2 phút sau mỗi 10 phút tập kỹ thuật Burnam/Czerny hoặc chạy gam tốc độ; dừng tập ngay lập tức nếu thấy đau nhói, nóng rát hoặc tê bì ở cẳng tay và cổ tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Pedal vang (Damper Pedal / Sustain Pedal — bàn đạp bên phải ngoài cùng)**: Bên trong đàn piano có những miếng nỉ (dampers) đè lên dây đàn để ngắt tiếng ngay khi bạn nhấc ngón tay. Khi đạp **Pedal vang**, toàn bộ miếng nỉ được nhấc bổng lên giúp các nốt vừa đánh tiếp tục ngân vang rực rỡ dù ngón tay đã rời phím để chuẩn bị sang vị trí mới.\n2) **Đạp pedal trễ theo chuyển đổi hòa âm (Syncopated Pedaling — kỹ thuật bắt buộc của M06)**: Lỗi kinh điển của người mới là đạp pedal *cùng lúc* hoặc *trước khi* bấm phím, khiến âm thanh của hợp âm cũ chưa tắt đã dính chùm với hợp âm mới tạo thành thứ âm thanh đục ngầu như 'bùn âm thanh' (blurry sound). Quy luật chuẩn gồm 3 nhịp nhỏ: **(1) Ngón tay bấm phím mới xuống trước -> (2) Chân lập tức nhấc pedal lên thật nhanh để xóa sạch âm cũ -> (3) Chân đạp pedal xuống ngay trong khi ngón tay vẫn giữ phím mới** (người học thường đếm thầm: `Bấm phím - Lên - Xuống`). Thời điểm thay pedal luôn nằm ngay tại điểm **chuyển đổi hợp âm (Harmonic change)** (ví dụ khi tay trái chuyển từ hợp âm Đô trưởng sang hợp âm Sol7 trong *Burgmüller Op. 100 No. 1 La Candeur* hoặc *No. 2 Arabesque*).\n3) **Bảng Sắc thái Âm lượng (Dynamics — độ to nhỏ và cảm xúc âm nhạc)**: Sắc thái không phải là 'đập mạnh hay gõ khẽ bằng ngón tay', mà là **điều chỉnh lượng Trọng lượng cánh tay (Arm Weight)** và tốc độ nhấn phím. Các ký hiệu tiếng Ý chuẩn cần thuộc:\n   - **`pp` (Pianissimo)**: Rất nhỏ, thì thầm (dùng rất ít trọng lượng, chạm phím êm).\n   - **`p` (Piano)**: Nhỏ, nhẹ nhàng.\n   - **`mp` (Mezzo-piano)**: Nhỏ vừa (như giọng nói chuyện bình thường).\n   - **`mf` (Mezzo-forte)**: To vừa, rõ ràng tự tin.\n   - **`f` (Forte)**: To, vang rền (thả trọn trọng lượng cánh tay xuống qua đầu ngón vững, cổ tay vẫn mềm tuyệt đối không gồng cứng).\n   - **`ff` (Fortissimo)**: Rất to, hùng tráng.\n   - **`crescendo` (`cresc.` / dấu `<`)**: Tăng dần âm lượng từ nhỏ lên to (giống con sóng dâng cao dần).\n   - **`diminuendo` (`dim.` hoặc `decresc.` / dấu `>`)**: Giảm dần âm lượng từ to về nhỏ (giống con sóng rút êm ra xa).",
+    "why_it_matters": "Pedal vang được gọi là 'linh hồn của cây đàn piano', nhưng nếu dùng theo cảm tính của bàn chân thay vì dùng ĐÔI TAI để nghe, nó lập tức biến bản nhạc hay thành một mớ âm thanh hỗn tạp khó nghe. Học đúng **syncopated pedaling** gắn với điểm chuyển hòa âm trong *Burgmüller Op. 100* và *Schumann Op. 68* ngay từ M06 giúp bạn giữ được tiếng đàn ngân mượt mà mà vẫn trong trẻo từng nốt. Kết hợp với dải sắc thái `pp–ff`, tiếng đàn của bạn sẽ có chiều sâu 3D (có đỉnh cao trào và điểm lắng dịu) chứ không phẳng lì đều đều từ đầu đến cuối.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Luyện chân pedal theo tai nghe + Kiểm soát trọng lượng sắc thái):\n- Phút 1 (Đặt chân đúng tư thế & Đạp trễ trên hợp âm đơn): Đặt gót chân phải chạm cố định trên sàn, ức bàn chân đặt lên pedal phải (tuyệt đối không nhấc cả bàn chân lơ lửng). Bấm hợp âm C Major (`C3-E3-G3` ở tay trái, `C4-E4-G4` ở tay phải) giữ 4 phách và đạp pedal giữ tiếng vang. Sang ô nhịp 2, khi bấm sang hợp âm G Major (`G2-B2-D3` và `B3-D4-G4`), thực hiện khẩu lệnh chậm rãi: **'Bấm phím mới -> Nhấc chân lên sạch -> Đạp chân xuống'**. Nghe bằng tai xem tiếng hợp âm Đô cũ có biến mất hoàn toàn trước khi hợp âm Sol vang lên không.\n- Phút 2 (Chuỗi 4 hợp âm chuyển đổi hòa âm liên tiếp ở 60 BPM): Thực hành đạp trễ qua 4 hợp âm nền tảng: `C Major (4 phách)` -> `F Major (4 phách)` -> `G Major (4 phách)` -> `C Major (4 phách)`. Mắt nhìn vào tay, tai tập trung 100% kiểm tra ranh giới giữa hai hợp âm không bị dính nốt thừa.\n- Phút 3 (Thang sắc thái 1 nốt — *Crescendo* & *Diminuendo*): Dùng ngón 3 tay phải thả nhẹ lên phím C4 lặp lại 8 nốt đen (ở 66 BPM) theo hình vòm: bắt đầu ở `pp` (chạm phím nhẹ như lông vũ) -> tăng dần trọng lượng cánh tay qua `p`, `mp`, `mf` -> đạt đỉnh `f` ở nốt thứ 5 -> giảm dần trọng lượng qua `mf`, `mp`, `p` về `pp` ở nốt thứ 8. Kiểm tra cổ tay luôn mềm đàn hồi ở nốt `f`, vai không nhún lên.\n- Phút 4 (Ứng dụng pedal sạch vào *Burgmüller Op. 100 No. 1 La Candeur*): Chơi 4 ô nhịp đầu (tay trái hợp âm Đô trưởng giữ pedal trong ô 1–2, chuyển sang hợp âm Sol7 ở ô 3 phải nhấc-đạp trễ sạch sẽ).\n- Phút 5 (Tách tầng âm lượng *Arabesque Op. 100 No. 2* & *Soldier's March Op. 68 No. 2*): Tập 2 ô nhịp đầu tay trái hợp âm giật nhẹ (`A2 - E3/A3` ở `p`) trong khi tay phải chơi nét chạy nhanh tăng dần (`cresc.`) lên điểm nhấn `f`, cảm nhận sự tương phản sắc nét giữa hai tay.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Cảm âm Pedal sạch vs Nhòe): Tự bắt lỗi 'bùn âm thanh' bằng tai khi chuyển hòa âm",
+        "instructions": "Đặt hai tay lên đàn chuẩn bị chuỗi 2 hợp âm sát nhau (rất dễ gây nhòe chói tai nếu dính pedal): **Hợp âm Đô trưởng (`C3-E3-G3`) -> Hợp âm Rê thứ (`D3-F3-A3`)**.\nThực hiện 3 lần thử nghiệm và nhắm mắt lắng nghe:\n- **Lần thử 1 (Cố tình đạp sai — giữ nguyên pedal không nhấc):** Bấm Đô trưởng, đạp pedal, rồi bấm sang Rê thứ mà KHÔNG nhấc pedal. Tai bạn sẽ nghe 6 nốt `C-D-E-F-G-A` kêu va đập vào nhau ầm ĩ.\n- **Lần thử 2 (Cố tình đạp sai — nhấc pedal quá sớm trước khi bấm phím):** Đạp pedal giữ Đô trưởng, nhấc chân lên trước nửa giây rồi mới bấm Rê thứ. Tai bạn sẽ nghe một 'lỗ hổng im lặng' bị đứt mạch giữa hai hợp âm.\n- **Lần thử 3 (Đạp chuẩn Syncopated Pedaling):** Bấm Đô trưởng -> đạp giữ -> ĐÚNG LÚC ngón tay bấm Rê thứ chạm đáy phím, chân nhấc thật nhanh rồi đạp xuống ngay. Tai nghe âm Đô biến mất hoàn toàn nhưng âm thanh vẫn liền mạch không có lỗ hổng im lặng.\nSau đó thực hành đúng 3 bước 'Bấm phím mới -> Nhấc chân lên -> Đạp chân xuống' cho cặp hợp âm của *La Candeur*: `C3-G3` (ô 1–2) -> `B2-F3-G3` (ô 3).",
+        "self_check_answer": "Cách tự chấm: Thu âm 3 lần thử nghiệm liên tiếp trên điện thoại đặt cách đàn 1 mét rồi nghe lại (không nhìn màn hình). Đạt chuẩn khi ở Lần thử 3: (1) Không nghe thấy dư âm nốt C và E còn vương lại trên nền hợp âm D-F-A; (2) Không nghe thấy khoảng lặng đứt quãng giữa hai hợp âm; (3) Không nghe thấy tiếng chân đạp pedal kêu 'cạch/rầm' to hơn tiếng đàn. Nếu vẫn nghe bị đứt quãng, hãy luyện giữ ngón tay trên phím mới lâu hơn 0.5 giây trong lúc chân thực hiện động tác 'lên-xuống'."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Sắc thái & Tiết tấu): Nhận diện đường cong Crescendo/Diminuendo và nhịp hành khúc vs trữ tình",
+        "instructions": "Thực hiện hai phần luyện tai & nhịp:\n- **Phần A (Hát và vỗ tay theo đường cong sắc thái của *Burgmüller Op. 100 No. 2 Arabesque* và *Schumann Op. 68 No. 1 Melody*):**\n  Bật metronome 66 BPM (nhịp 2/4 cho *Arabesque*, nhịp 4/4 cho *Melody*). Vỗ tay 8 ô nhịp liên tiếp theo đúng kịch bản sắc thái sau: Ô 1–2 vỗ ở mức `p` (hai đầu ngón tay chạm nhẹ vào lòng bàn tay); Ô 3–4 mở rộng dần sang `cresc.` (vỗ to dần lên đều qua 4 phách, không nhảy vọt đột ngột ở phách cuối); Ô 5 vỗ đỉnh `f` chắc khỏe; Ô 6–8 thu nhỏ dần `dim.` về `pp` nhẹ như tiếng thở.\n- **Phần B (Nghe phân biệt mức sắc thái trên đàn):**\n  Nhắm mắt, tự bấm (hoặc nhờ người bạn bấm) 6 câu 4 nốt ngắn (`C4-D4-E4-G4`) theo các kịch bản sắc thái ngẫu nhiên và tự đọc to nhãn sắc thái mình vừa nghe:\n  1) Bắt đầu thật nhỏ và giữ nguyên êm ái suốt 4 nốt.\n  2) Nốt 1 rất nhỏ rồi tăng dần lực qua nốt 2, 3 đến nốt 4 vang to rõ.\n  3) Nốt 1 vang mạnh rõ ràng rồi yếu dần lịm đi ở nốt 4.\n  4) Tất cả 4 nốt vang dội chắc khỏe nhưng không bị gắt vỡ tiếng.\n  5) Hai nốt đầu nhỏ (`p`), hai nốt sau đột ngột to hẳn (`f` — gọi là tương phản *subito forte*).\n  6) Câu 4 nốt có chữ `mp` (nhỏ vừa) chuyển sang `mf` (to vừa).",
+        "self_check_answer": "Đáp án & Tiêu chuẩn tự chấm:\n- Phần A: Nghe lại bản ghi âm tiếng vỗ tay xem dải âm lượng có đi thành bậc thang mượt mà hay không (lỗi hay gặp là đang `p` nhảy thẳng lên `f` chỉ trong 1 phách). Phải nghe rõ ít nhất 4 nấc âm lượng khác nhau (`pp/p` -> `mp` -> `mf` -> `f`).\n- Phần B:\n  1) **`pp` hoặc `p`** (êm dịu ổn định).\n  2) **`crescendo` (`p -> f`)**.\n  3) **`diminuendo` (`f -> p`)**.\n  4) **`f` hoặc `ff`** (vang đầy nhờ Arm Weight).\n  5) **Tương phản đột ngột (`p` -> `f`)** — rất đặc trưng ở *Schumann Op. 68 No. 2 Soldier's March*.\n  6) **Chuyển nấc nhẹ từ `mp` lên `mf`**.\nNgưỡng đạt: Phân biệt chính xác >= 5/6 kịch bản ở Phần B và hoàn thành đường cong vỗ tay Phần A mượt không lệch nhịp."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M06): Chuyên sâu Pedal trễ, Hòa âm & Sắc thái",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không nhìn tài liệu):\n1. Trong kỹ thuật *Syncopated Pedaling* (đạp pedal trễ), thứ tự đúng giữa NGÓN TAY và BÀN CHÂN khi chuyển sang hợp âm mới là gì?\n2. Tại sao trong *Burgmüller Op. 100 No. 1 (La Candeur)* hoặc *Schumann Op. 68 No. 1 (Melody)*, người chơi không được đạp giữ pedal suốt cả 4 ô nhịp mà phải thay pedal liên tục?\n3. Sắp xếp 6 ký hiệu sắc thái sau theo thứ tự tăng dần từ nhỏ nhất đến to nhất: `mf`, `pp`, `f`, `p`, `ff`, `mp`.\n4. Ký hiệu dấu ngoặc mở rộng dần `<` dưới khuông nhạc có tên gọi và ý nghĩa gì?\n5. Ký hiệu `dim.` (hoặc `decresc.`) yêu cầu người chơi điều chỉnh Trọng lượng cánh tay như thế nào?\n6. Trong *Burgmüller Op. 100 No. 2 (Arabesque)*, đoạn mở đầu tay trái chơi hợp âm nảy ngắn trên nền giọng La thứ (`A - C - E`), còn tay phải chạy 5 nốt móc kép/móc đơn đi lên kèm dấu `<`. Vậy đoạn này nên nhấn pedal suốt hay chỉ giữ tay sạch không pedal (hoặc nhấp cực nhẹ)? Giải thích vì sao.\n7. Nếu khi bấm hợp âm to (`f`), bạn cảm thấy cổ tay cứng đơ và tiếng đàn nghe chói gắt như 'gõ vào gỗ', bạn đang vi phạm luật cơ học nào của giáo trình?\n8. Trên đàn piano, Pedal vang nằm ở bên Trái, Giữa, hay Phải?\n9. Thực hành nghe kiểm tra: Tự chơi 2 hợp âm `A minor (A-C-E)` -> `E7 (G#-D-E)` với pedal trễ. Làm sao kiểm tra chắc chắn pedal đã xóa sạch âm cũ?\n10. Thực hành kiểm chứng sắc thái: Chơi 4 ô nhịp đầu của *Schumann Op. 68 No. 1 (Melody)* ở 66–72 BPM thể hiện rõ sự khác biệt giữa tay phải hát giai điệu (`mp` -> `mf` -> `p`) và tay trái đệm êm hơn (`pp`/`p`).",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%):\n1. **(1) Ngón tay bấm phím mới -> (2) Chân nhấc lên ngay lập tức để xóa âm cũ -> (3) Chân đạp xuống giữ âm mới**.\n2. Vì hòa âm thay đổi liên tục qua các ô nhịp; nếu không thay pedal đúng điểm chuyển hợp âm, các nốt của hợp âm cũ và mới chồng lên nhau sẽ gây đục, nhòe âm thanh.\n3. Thứ tự từ nhỏ nhất đến to nhất: **`pp` -> `p` -> `mp` -> `mf` -> `f` -> `ff`**.\n4. Tên gọi là **Crescendo** (`cresc.`): tăng dần âm lượng từ nhỏ lên to.\n5. Tên gọi là **Diminuendo** (`dim.`): giảm dần trọng lượng cánh tay thả xuống phím, chạm phím chậm và êm dần để âm lượng nhỏ dần đi.\n6. Đoạn mở đầu *Arabesque* **không đạp pedal suốt** (chơi khô sạch hoặc chỉ chấm cực nhẹ ở nốt đỉnh nếu cần theo chỉ dẫn bản nhạc) vì tay trái cần hiệu ứng nhảy nhẹ gọn (*staccato/non-legato*) và chuỗi chạy 5 nốt của tay phải nếu dính pedal sẽ bị nhòe thành chùm nốt rối.\n7. Vi phạm **Luật Trọng lượng Cánh tay (Arm Weight)**: đang gồng cổ tay và đánh gõ bằng sức cơ ngón tay thay vì thả lỏng vai và truyền trọng lượng tự nhiên của cánh tay xuống đáy phím.\n8. Pedal vang (Damper Pedal) luôn nằm ở **bên Phải ngoài cùng**.\n9. Sau khi nhấc chân và đạp lại đúng lúc tay bấm `G#-D-E`, giữ nguyên phím `G#-D-E` và nhắm mắt lắng nghe: nếu chỉ nghe tiếng căng hòa âm của `G#-D-E` mà không còn tiếng `A` và `C` vang vương lại thì pedal đã sạch hoàn toàn.\n10. Đạt câu 10 khi nghe lại bản ghi âm thấy rõ giai điệu tay phải nổi bật có độ to-nhỏ mượt mà, còn tiếng đệm tay trái nằm nền êm dịu phía dưới không lấn át giai điệu."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Burgmüller Op. 100 No. 2 — Arabesque (Tác phẩm thi bắt buộc GATE_1)",
+      "total_measures": 33,
+      "time_signature": "2/4",
+      "key_or_position": "La thứ (A Minor — không dấu hóa đầu dòng, xuất hiện Sol# của La thứ hòa thanh và chuyển qua Đô trưởng / Mi trưởng ở đoạn giữa)",
+      "hs_before_ht_protocol": "BẮT BUỘC tách tập từng tay (HS) cho mọi cụm: tay mang giai điệu móc kép tập xoay cẳng tay chậm từ 56 BPM rồi tập biến tấu tiết tấu (nhấn dừng nhẹ ở phách mạnh) để đều ngón; tay đệm hợp âm staccato tập đặt sẵn khung ngón chạm gọn không nặng nề. Chỉ ghép hai tay (HT) khi mỗi tay đạt 3 lần đúng liên tiếp ở 84 BPM, sau đó tăng dần +5 BPM lên 96–108 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "26-33 (Đoạn kết thúc kịch tính & hợp âm dứt khoát)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập ngược từ đoạn kết ô 26–33 (Reverse Chunking): đây là đoạn dễ trượt phím nhất do hai tay đối đáp hợp âm lớn (ff) xen kẽ các bước nhảy quãng rộng kết về La thứ ở ô 31–33. Tập HS từng tay đặt chuẩn khung hợp âm trước, rồi ghép HT chậm 60 BPM. Áp dụng 1 chạm pedal vang ngắn sạch sẽ chỉ vào hợp âm dài cuối cùng (hoặc 2 ô kết) để tăng độ vang uy lực mà không làm nhòe chuỗi chạy trước đó.",
+          "common_traps_and_fixes": "Bẫy 1 (Đập quá cứng cổ tay vào các hợp âm ff ở ô 29–33 khiến tiếng đàn bị chát và đau cổ tay): Cách sửa: Thả rơi toàn bộ Arm Weight từ vai xuống đầu ngón tay vững chắc, ngay khi chạm đáy phím thì cổ tay nhún nhẹ xả lực lập tức."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "19-25 (Đoạn tái hiện chủ đề A' & cao trào chuyển kết)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập HS -> HT cụm 19–25: chủ đề La thứ quay lại (p -> crescendo dần lên f ở ô 23–25), tay trái đánh hợp âm đệm gọn nhẹ rồi bùng dần theo độ tăng của tay phải. Nối liền C2 -> C1 (ô 19–33).",
+          "common_traps_and_fixes": "Bẫy 2 (Không tạo được sự tăng dần crescendo mượt mà từ ô 19–25 — mới vào ô 20 đã đánh to hết cỡ): Cách sửa: Bắt đầu ô 19 thật nhỏ (p — phím chìm chậm nhẹ), rồi tăng trọng lượng tay thêm một chút sau mỗi 2 ô nhịp để dành sức bùng nổ ở ô 25."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "11-18 (Đoạn giữa B — Chuyển sang Đô trưởng & Mi trưởng, tay trái chạy móc kép)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập HS -> HT cụm 11–18: đây là điểm nghẽn kỹ thuật lớn nhất của bài vì giai điệu móc kép 5 nốt chuyển sang TAY TRÁI (trong khi tay phải đệm hợp âm staccato). Tập riêng tay trái HS bằng Forearm Rotation đạt 3 lần đúng liên tiếp trước khi ghép tay phải. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Tay trái chạy 5 nốt móc kép bị dính chùm, yếu ngón 4–5 và trễ nhịp ở ô 11–14): Cách sửa: Tập tay trái riêng ở 60 BPM với 2 biến tấu tiết tấu (dài-ngắn và ngắn-dài), xoay nhẹ cẳng tay trái sang phía ngón 5 ở đầu chùm đi lên (hoặc sang ngón 1 khi đi xuống) để từng nốt vang tròn đều."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-10 (Đoạn mở đầu A — Tạo dựng xung lực & Sắc thái thì thầm)",
+          "practice_order": 4,
+          "bpm_start": 60,
+          "bpm_target": 100,
+          "hs_before_ht": "Tập HS -> HT cụm 1–10: ô 1–2 vào nhịp bằng tay trái gõ nhẹ nhàng đều đặn trước khi tay phải vút lên chùm móc kép A-B-C-D-E ở ô 3–4 (dùng một động tác xoay cẳng tay gọn lướt nhẹ). Không dùng pedal ở ô 1–10 để giữ tối đa độ sắc nét. Ghép toàn bài C4 -> C3 -> C2 -> C1 từ 64 BPM tăng từng nấc +5 BPM theo Luật 3x lên 96–108 BPM.",
+          "common_traps_and_fixes": "Bẫy 4 (Nhấn quá mạnh vào nốt đầu hoặc nốt cuối của chùm móc kép khiến câu bị giật cục; hoặc tay trái đánh đệm hợp âm quá nặng lấn át tay phải): Cách sửa: Tưởng tượng chùm móc kép lướt nhẹ như một cú vẩy tay về phía trước và nảy ra ở nốt thứ 5 (E), tay trái giữ chạm phím cực nhẹ ở mức p."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đạp pedal bừa bãi đè lên các chùm chạy 5 nốt móc kép làm âm thanh bị đục nhòe: khắc phục bằng nguyên tắc KHÔNG dùng pedal ở các ô chạy nốt liên bậc (ô 1–28), chỉ dùng 1 chạm pedal ngắn sạch ở hợp âm kết dài cuối bài nếu muốn tăng độ vang.",
+        "Chùm móc kép tay trái ở đoạn giữa (ô 11–18) bị khựng và mờ tiếng hơn tay phải: khắc phục bằng tập riêng tay trái HS với biến tấu tiết tấu và Forearm Rotation.",
+        "Không kiềm chế được mức âm lượng mở đầu (ô 1–4) dẫn đến mất độ tương phản crescendo về sau: khắc phục bằng quy ước mức p nhỏ bằng 30% lực ở đoạn đầu.",
+        "Gồng cứng cổ tay khi đánh hợp âm nhảy rộng đoạn kết (ô 26–33): khắc phục bằng tập nhảy chạm vị trí nhanh (aim-before-drop) kết hợp thả Arm Weight và xả cổ tay."
+      ]
+    },
+    {
+      "piece_name": "Burgmüller Op. 100 No. 1 — La Candeur (Sự chân thành)",
+      "total_measures": 23,
+      "time_signature": "2/4",
+      "key_or_position": "Đô trưởng (C Major — có chuyển nhẹ sang Sol trưởng ở đoạn giữa)",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) hát giai điệu liền tiếng (legato) và tay trái (HS) giữ mẫu đệm nhẹ đều. Sau khi ghép hai tay đạt mượt mà ở 72 BPM mới bắt đầu đưa chân phải vào tập đạp pedal trễ (syncopated pedaling) tại các điểm chuyển hợp âm chính.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "17-23",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập ngược từ cụm 17–23: chú ý sắc thái giảm dần (diminuendo) êm ái kết thúc bài sạch pedal không bị ù âm.",
+          "common_traps_and_fixes": "Bẫy 1 (Chân nhả pedal quá muộn khi kết thúc về hợp âm Đô trưởng ở ô 22–23 làm nốt Sol át trước đó dính vào): Cách sửa: Thực hành quy trình đạp pedal trễ thật chậm 52 BPM — bấm hợp âm C xong mới nhấc và nhấn pedal lại."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-16",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 9–16 (đoạn giữa chuyển sang Sol trưởng với dấu Fa#); giữ cổ tay phải mềm mại khi lướt câu hỏi – đáp nhẹ nhàng. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Tay trái đệm các hợp âm/quãng lặp quá to làm câu hát tay phải bị chìm): Cách sửa: Đánh tay trái ở mức pp (gần như thì thầm) bằng đầu ngón tay mềm sát phím."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 1–8; áp dụng hơi thở cổ tay cuối mỗi vòng cung slur 4 ô nhịp, nối toàn bài C3 -> C2 -> C1 lên 76–84 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Học viên bỏ qua nốt hoa mỹ hoặc đánh gãy nhịp ở các câu nối): Cách sửa: Đếm đều '1-và 2-và' với metronome trước khi thả lỏng biểu cảm nhẹ nhàng."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhòe pedal do đạp cùng lúc với tay hoặc giữ pedal xuyên qua lúc đổi hợp âm: khắc phục bằng tập riêng chuỗi hợp âm với kỹ thuật đạp pedal trễ.",
+        "Tay trái đệm nặng nề: khắc phục bằng tách tập cân bằng lực (tay phải sâu Arm Weight hơn tay trái).",
+        "Không ngắt hơi thở cuối câu nhạc 4 ô nhịp: khắc phục bằng nhấc nhẹ cổ tay cuối mỗi dấu slur."
+      ]
+    },
+    {
+      "piece_name": "Schumann Album for the Young Op. 68 — No. 1 Melody (Melodie)",
+      "total_measures": 20,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — giai điệu hát mượt tay phải trên nền móc đơn rải đều tay trái",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) giữ đường hát cantabile mượt không đứt quãng và tập riêng tay trái (HS) dùng Forearm Rotation lắc đều chuỗi nốt móc đơn 1-5-3-5 hoặc tương đương. Ghép HT từ chậm 56 BPM rồi mới thêm pedal trễ nhẹ ở những nốt đổi hòa âm.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-20",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập ngược từ cụm kết 13–20: kiểm soát độ mượt khi giai điệu đi dần về nốt kết và thả lỏng hoàn toàn khi dứt hợp âm cuối.",
+          "common_traps_and_fixes": "Bẫy 1 (Tay trái lắc móc đơn bị giật nhịp ở chỗ chuyển bậc hòa âm mới): Cách sửa: Tập tay trái HS bằng Forearm Rotation đều như sóng biển, chuẩn bị ngón tay trái trước nửa phách khi sắp chuyển hợp âm."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "5-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 5–12; chú ý các đoạn nhạc chuyển hòa âm qua La thứ / Rê thứ để chân đạp pedal trễ đổi sạch đúng lúc. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Đạp pedal giữ nguyên suốt cả ô nhịp khi tay phải đi qua các nốt lướt nghịch âm): Cách sửa: Chỉ đạp pedal ngắn nửa ô nhịp tại những điểm hợp âm đổi, hoặc bỏ pedal ở ô nhịp có giai điệu đi liền bậc dày."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-4",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 1–4, rồi nối toàn bài C3 -> C2 -> C1 đạt 76–84 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Tay phải bị tay trái móc đơn kéo thành đánh gõ rời rạc): Cách sửa: Giữ ngón tay phải dính sâu phím bằng Arm Weight, hát to theo giai điệu tay phải trong lúc đánh cả hai tay."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhòe âm thanh khi lạm dụng pedal trên các nốt giai điệu đi liền bậc: khắc phục bằng đổi pedal nửa ô hoặc chỉ chấm pedal tại các nốt dài đổi hòa âm.",
+        "Nền tay trái đều móc đơn át mất giai điệu hát tay phải: khắc phục bằng tập cân bằng độ sâu Arm Weight hai tay.",
+        "Căng cổ tay trái do đánh mẫu đệm rải liên tục 20 ô nhịp: khắc phục bằng Taubman Forearm Rotation."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Schumann Album for the Young Op. 68 (trích đoạn 8 ô nhịp đơn giản) & Burgmüller Op. 100 (trích câu mở đầu bài 1, 3, 4 ở mức dễ hơn)",
+    "level_note": "Mức Grade 1 chuẩn mực: đọc các đoạn 8 ô nhịp có ký hiệu sắc thái p/f/cresc. và kết hợp pedal cực đơn giản ở phách cuối (hoặc không pedal để giữ chắc nhịp).",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 8 ô nhịp: 30 giây quét mắt tìm dấu hóa, thay đổi sắc thái lớn nhất (chỗ nào p, chỗ nào f) và điểm đổi vị trí tay. Bật metronome 68–76 BPM và đánh liền mạch 8 ô nhịp không dừng lại sửa lỗi.",
+    "target_metrics": {
+      "bpm": "68-76 BPM",
+      "max_errors": "<= 2 lỗi/8 ô nhịp",
+      "reading_speed_limit": "<= 1.5 giây/nốt"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "54-66",
+            "task": "Thực hiện Checklist tư thế 30 giây. Học kỹ thuật Đạp Pedal trễ (Syncopated Pedaling — đạp pedal vang sau khi phím đã chạm đáy chứ không đạp cùng lúc): đặt gót chân phải cố định trên sàn, bấm hợp âm C-E-G rồi đếm '1-lên-xuống' (phím xuống trước -> nhấc mũi chân xóa âm cũ -> đạp mũi chân giữ âm mới). Luyện chuyển chuỗi hợp âm C - F - G - C thật sạch không bị nhòe âm ở 54-66 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc các ký hiệu pedal chuẩn (Ped. * hoặc vạch móc chữ nhật dưới Khóa Fa) cùng ký hiệu sắc thái động học từ pp đến ff, crescendo (<) và diminuendo (>) trong Burgmüller Op. 100 (Bài 1 La Candeur) và Schumann Op. 68 (Bài 1 Melody) ở 56 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Burgmüller Op. 100 No. 1 (La Candeur) để áp dụng thực chiến Pedal trễ và phân tầng âm lượng. Áp dụng Reverse Chunking: chia cụm 4 ô cuối lên đầu; tập HS không dùng pedal trước (tay trái đệm nhẹ pp-p, tay phải hát giai điệu mf có crescendo) ở 58-72 BPM (3x đúng), ghép HT không pedal rồi mới thêm pedal trễ theo từng hợp âm ở 58-68 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hiểu nguyên lý vật lý của Damper Pedal (bộ phận chặn âm bằng nỉ nhấc lên khỏi toàn bộ dây đàn) và lý do phải đổi pedal đúng lúc hòa âm thay đổi để hai hợp âm khác nhau không dính vào nhau gây đục tiếng. Tập nghe kiểm chứng: tự đánh C-E-G rồi chuyển sang D-F-A với pedal đúng (sạch) và pedal sai (nhòe đục)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Minuet in G Major BWV Anh. 114 (M05) trong Repertoire Vault ở 82 BPM: hoàn thành <= 1 lỗi nhỏ -> thăng lên Mốc Ngày 14; vấp >= 2 vị trí -> đặt lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "58-70",
+            "task": "Luyện kỹ thuật Xoay Cẳng tay (Forearm Rotation) tốc độ nhẹ cho các chùm 5 nốt móc kép đi lên/xuống chuẩn bị cho bài thi GATE_1 (Burgmüller Op. 100 No. 2 Arabesque) và kiểm soát thang âm lượng pp -> p -> mp -> mf -> f -> ff bằng Trọng lượng Cánh tay (không đập cứng ngón khi đánh f/ff). Tập ở 58-70 BPM theo Luật 3x (+5/-5 BPM); nghỉ 2 phút sau 8 phút tập chùm móc kép."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu chậm Burgmüller Op. 100 No. 2 (Arabesque — giọng La thứ, nhịp 2/4) từng đoạn 8 ô nhịp ở 54 BPM, chú ý nhận diện hợp âm ngắt staccato bên tay trái đối đáp với chùm nốt nhanh ở tay phải."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ sâu bài thi GATE_1: Burgmüller Op. 100 No. 2 (Arabesque). Áp dụng Reverse Chunking từ đoạn C kết bài (ô 25-33) -> đoạn B (ô 13-24) -> đoạn A (ô 1-12): tập HS tay phải các chùm móc kép (A-B-C-D-E-C-A...) thật tròn bằng Xoay Cẳng tay ở 56-72 BPM (3x đúng), tập HS tay trái nảy staccato nhẹ gọn, sau đó ghép HT cực chậm ở 56-66 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích cấu trúc giọng La thứ (A minor) và các hợp âm chuyển bậc (Am - E7 - Dm) trong Arabesque Op. 100 No. 2 để biết chính xác vị trí đỉnh crescendo và diminuendo tự nhiên của câu nhạc. Nghe đoạn nhạc mẫu và dùng tay vẽ hình sóng diễn tả độ to-nhỏ (crescendo/diminuendo)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại Burgmüller Op. 100 No. 1 (La Candeur) ở 66-70 BPM, tập trung nghe độ sạch của pedal trễ khi tay trái chuyển hợp âm."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-74",
+            "task": "Luyện phân tầng độ vang trên cùng một tay hoặc hai tay (Voicing sơ khởi chuẩn bị cho Schumann Op. 68 No. 1 Melody): tay phải giữ trọng lượng nặng hơn (mf) để hát giai điệu, tay trái hạ nhẹ (pp) để đệm nét đối âm; kèm bài tập đạp pedal trễ qua mỗi 2 phách ở 60-74 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu Schumann Album for the Young Op. 68 No. 1 (Melody — giọng Đô trưởng) và No. 2 (Soldier's March — giọng Sol trưởng) ở 58-60 BPM, chú ý các dấu nhấn (accent >) và đường luyến dài."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Schumann Op. 68 No. 1 (Melody) và tiếp tục Arabesque Op. 100 No. 2 (tập trung đoạn B nơi tay trái đảm nhận câu lướt móc kép!). Áp dụng Reverse Chunking: tập HS tay trái đoạn B của Arabesque bằng Xoay Cẳng tay từ 58 lên 74 BPM (3 lần đúng liên tiếp), và tập HS tay phải Melody theo hơi thở câu nhạc trước khi ghép HT ở 60-70 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành xác định bằng tai thời điểm thay đổi hợp âm nền trong Schumann No. 1 (Melody) để đặt dấu đổi pedal trễ hợp lý mà không làm đục các nốt lướt giai điệu. Nghe 4 câu nhạc ngắn và phân biệt mức pp, mp, f, crescendo, diminuendo."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho La Candeur (Op. 100 No. 1) ở 72 BPM và ôn lại Minuet in G Minor BWV Anh. 115 (M05) ở 76 BPM."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "62-76",
+            "task": "Luyện kỹ thuật đánh hợp âm hành khúc nảy gọn nhưng đầy đặn (Arm Weight thả nhanh + nảy cổ tay đàn hồi cho Schumann No. 2 Soldier's March) và đánh câu kịch tính f -> pp cho Burgmüller Op. 100 No. 15 (Ballade). Chạy 62-76 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy căng cẳng tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản nhạc Burgmüller Op. 100 No. 15 (Ballade — giọng Đô thứ, hóa biểu 3 dấu giáng Bb, Eb, Ab) ở 56 BPM, chú ý nhận diện hợp âm rải tay trái và các dấu sắc thái tương phản đột ngột (f và p)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Burgmüller Op. 100 No. 15 (Ballade) và Schumann Op. 68 No. 2 (Soldier's March). Dùng Reverse Chunking: với Ballade, tập phần cao trào cuối bài bằng HS (tập riêng tay trái hợp âm lặp gọn nhẹ, tay phải nhấn sắc thái f/ff bằng Trọng lượng Cánh tay không đập phím) ở 60-74 BPM (3x đúng), rồi ghép HT từ cuối lên đầu ở 60-70 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích âm điệu kịch tính của giọng Đô thứ (3 dấu giáng) trong Ballade Op. 100 No. 15 so với nét hành khúc tươi sáng giọng Sol trưởng của Soldier's March. Tập nghe và vỗ tay nhại lại tiết tấu chấm dôi hành khúc của Soldier's March."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Arabesque Op. 100 No. 2 đoạn B và C ở 72-76 BPM, kiểm tra không bị cứng ngón 4-5 khi chạy chùm móc kép."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-78",
+            "task": "Tập ghép nhịp đều đặn bài tập nâng tốc độ Arabesque (đánh chùm 5 nốt móc kép theo biến tấu tiết tấu Dài-Ngắn rồi Ngắn-Dài bằng Xoay Cẳng tay) kết hợp đạp pedal trễ sạch sẽ trên 4 hợp âm nối tiếp ở 64-78 BPM theo Luật 3x (+5/-5 BPM). Bắt buộc nghỉ 2 phút sau 8 phút tập chùm nhanh."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu đoạn nhạc mới 8 ô nhịp có ký hiệu sắc thái p, mf, cresc., dim. và ký hiệu pedal đơn giản (trình độ Grade 1 nhẹ) ở 60 BPM, thực hiện đúng sắc thái ngay từ lần đọc đầu."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Nâng tốc độ bài thi GATE_1: Burgmüller Op. 100 No. 2 (Arabesque) và hoàn thiện Ballade Op. 100 No. 15. Áp dụng Reverse Chunking cho toàn bài Arabesque (Cụm 3 kết bài ở 72-84 BPM -> Cụm 2 đoạn giữa tay trái chạy móc kép -> Cụm 1 mở đầu): chạy HS đạt 3 lần đúng liên tiếp trước khi ghép HT tại 70-80 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành tự kiểm tra cảm âm pedal & sắc thái: tự thu âm 8 ô nhịp La Candeur và 8 ô nhịp Arabesque bằng điện thoại, sau đó nghe lại mà không nhìn tay để tự phát hiện 2 điểm: (1) pedal có bị nhòe ở chỗ chuyển hợp âm không, (2) crescendo có tăng đều thay vì nổ to bất ngờ không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho Schumann No. 1 (Melody) và No. 2 (Soldier's March) ở 72-76 BPM."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-80",
+            "task": "Chạy toàn bộ 3 gam Đô, Sol, Fa trưởng 2 tay 1 quãng tám theo kịch bản sắc thái crescendo khi đi lên (p -> f) và diminuendo khi đi xuống (f -> p) ở 68-80 BPM theo Luật 3x (+5/-5 BPM), giữ nguyên độ thả lỏng vai và cổ tay ở mọi mức âm lượng."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc kiểm tra lại toàn bộ ký hiệu biểu cảm (cresc., dim., ritardando — chậm dần cuối bài, a tempo — quay lại tốc độ gốc, Ped. *) trên trang nhạc Burgmüller Op. 100 (Bài 1, 2, 15) và Schumann Op. 68 (Bài 1, 2)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tổng duyệt cả 5 tiểu phẩm M06, ưu tiên 60% thời gian cho bài thi GATE_1 là Burgmüller Op. 100 No. 2 (Arabesque) và bài luyện pedal chính là La Candeur. Dùng Reverse Chunking sửa triệt để những chỗ tay trái dễ vấp khi chuyển từ phần B sang phần A tái hiện của Arabesque ở 74-84 BPM (HS rồi HT, Luật 3x)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hệ thống hóa nguyên tắc 'Hòa âm đổi -> Pedal đổi' và thực hành nghe phân biệt 3 mức tương phản sắc thái (pp rất nhỏ, mf vừa, ff đầy đặn vang ấm) trên các hợp âm thế gốc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho Minuet in G Major BWV Anh. 114 (M05) ở 84 BPM và Mốc Ngày 7 cho Musette in D Major BWV Anh. 126 ở 78 BPM."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-84",
+            "task": "Khởi động nhẹ nhàng với 3 gam trưởng tăng/giảm âm lượng (76-80 BPM) và bài Xoay Cẳng tay 5 ngón móc kép ở 72-84 BPM theo Luật 3x (+5/-5 BPM), kiểm tra bàn chân đặt đúng tư thế pedal."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu thử 8 ô nhịp mới có ghi chú sắc thái p/f và dấu luyến/staccato ở 64 BPM, bảo đảm không dừng nhịp và thể hiện đúng độ to-nhỏ cơ bản."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra trình diễn trọn vẹn Burgmüller Op. 100 No. 2 (Arabesque) ở 80-88 BPM (<= 2 lỗi) và La Candeur / Ballade / Schumann Melody & Soldier's March ở tốc độ mục tiêu (72-80 BPM). Nếu vấp ở ô nào, dừng đánh lại cả bài và áp dụng Reverse Chunking sửa cụm 2-4 ô đó bằng HS trước khi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự chấm lại bản thu âm Arabesque và La Candeur về 3 tiêu chí: (1) Pedal sạch không nhòe, (2) Thang âm lượng pp-ff rõ rệt, (3) Không gồng cứng ở đoạn ff; đạt >= 80% yêu cầu."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video góc ngang 30 giây soi tư thế vai/cổ tay và chuyển động mũi chân đạp pedal trong La Candeur và Arabesque. Đưa Arabesque Op. 100 No. 2, La Candeur, Ballade và Schumann Op. 68 No. 1-2 vào Repertoire Vault theo chu kỳ Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập đạp pedal trễ (C-F-G-C) hoặc chạy chùm 5 nốt móc kép Xoay Cẳng tay (60-78 BPM, Luật 3x).",
+        "READ": "5 phút: Đọc các ký hiệu sắc thái pp-ff, cresc./dim. và dấu pedal trên Burgmüller Op. 100 (Bài 1, 2, 15).",
+        "REP": "15 phút: Áp dụng Reverse Chunking cho 1 đoạn trọng tâm của Arabesque Op. 100 No. 2 hoặc La Candeur (8 phút HS từng tay + 7 phút HT ở 62-80 BPM).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 học quy tắc đổi pedal theo hòa âm; Ngày 2, 4, 6 nghe lại đoạn tự thu âm để kiểm tra độ sạch pedal và độ tương phản pp-ff."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy gam tăng giảm âm lượng ở 76-80 BPM.",
+        "READ": "5 phút: Thị tấu 8 ô nhịp có sắc thái ở 62 BPM.",
+        "REP": "10 phút: Chạy trọn vẹn Burgmüller Op. 100 No. 2 (Arabesque) ở 80-84 BPM (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Tự kiểm tra nghe độ sạch pedal trên La Candeur.",
+        "REVIEW": "5 phút: Ôn Minuet in G Major BWV Anh. 114 (M05) và kiểm tra video góc ngang tư thế tay + chân."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Tập kỹ đồng thời bài đạp pedal trễ nối tiếp 4-8 hợp âm, bài thang âm lượng pp->ff bằng Trọng lượng Cánh tay, và biến tấu tiết tấu chùm móc kép Arabesque lên 84 BPM, có 2 phút nghỉ sau phút thứ 10.",
+        "READ": "10 phút: Thị tấu qua tất cả các tác phẩm M06 (Burgmüller Bài 1, 2, 15 và Schumann Bài 1, 2) chú trọng đọc sớm ký hiệu pedal và sắc thái.",
+        "REP": "40 phút: Tập sâu Arabesque Op. 100 No. 2 (20 phút Reverse Chunking HS/HT đạt tốc độ biểu diễn) + 20 phút hoàn thiện La Candeur / Ballade / Schumann Op. 68 No. 1-2, nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Phân tích hòa âm để tự đánh dấu lịch đổi pedal trên toàn bản nhạc và thu âm – nghe phân tích lại độ cân bằng giai điệu/đệm.",
+        "REVIEW": "10 phút: Ôn kho bài M04-M05 theo Spaced Repetition (BWV Anh. 114, 115, 126) ở tốc độ chuẩn bị cho GATE_1."
+      }
+    }
+  },
+  "stage_1_execution_notes": {
+    "biomechanics_upgrades_from_stage_0": [
+      "Trong Giai đoạn 1, người học bắt đầu di chuyển vượt ra ngoài phạm vi 5 ngón (chạy gam 1 quãng tám, đánh hợp âm 3 nốt và câu lướt 16th-note trong Arabesque). Mọi chuyển động đều phải giữ nguyên 2 nguyên tắc lõi: Trọng lượng Cánh tay (Arm Weight) và Xoay Cẳng tay (Forearm Rotation).",
+      "Khi tập luồn ngón cái (Thumb-under) ở M04 và M07, tuyệt đối không vặn xoắn cổ tay ra ngoài hoặc hất khuỷu tay lên cao; thay vào đó, dẫn cả cẳng tay trượt ngang mượt mà cùng hướng chạy gam.",
+      "Với các bài tập ngón trong Edna-Mae Burnam (A Dozen a Day Book 1) và Czerny Op. 599, bắt buộc nghỉ giải lao 2 phút sau mỗi 10 phút tập lặp lại để tránh căng gân cẳng tay.",
+      "Khi học đạp pedal trễ (Syncopated Pedaling) ở M06, giữ gót chân phải cố định trên sàn, chỉ dùng phần mũi bàn chân nâng lên hạ xuống nhẹ nhàng và dùng tai nghe độ sạch của âm thanh làm chuẩn."
+    ],
+    "spaced_repetition_transition": "Các tác phẩm Giai đoạn 0 (M03: Beyer Op. 101 Bài 38-40 và Bartók Mikrokosmos Vol. 1 Bài 18-20) tiếp tục nằm trong Repertoire Vault ở mốc Ngày 14 và Ngày 30, đồng thời các tác phẩm mới của M04-M07 được đưa vào chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30 ngay khi đạt chuẩn."
+  },
+  "glossary_first_use_vietnamese": {
+    "Thumb-under (Luồn ngón cái)": "Đưa ngón cái luồn nhẹ dưới lòng bàn tay để chuyển vị trí khi chạy gam mà không vặn cổ tay hay nhấc khuỷu tay; kết hợp dịch nhẹ cả cánh tay theo chiều ngang.",
+    "Triad / Root Position (Hợp âm 3 nốt thế gốc)": "Chồng 3 nốt cách nhau từng quãng 3 (ví dụ C-E-G), trong đó nốt gốc (Root) nằm ở vị trí thấp nhất.",
+    "Harmonic Minor Scale (Gam thứ hòa thanh)": "Âm giai thứ tự nhiên có bậc 7 được nâng lên nửa cung (ví dụ La thứ hòa thanh có nốt Sol#), tạo màu sắc căng và dẫn mạnh về nốt chủ.",
+    "Articulation (Kiểu chạm phím)": "Cách nhấn và nhả phím để tạo sắc thái âm thanh khác nhau: Legato (nối liền), Staccato (ngắt nảy gọn), Non-legato (tách nhẹ tự nhiên).",
+    "Damper Pedal / Syncopated Pedaling (Pedal vang / Đạp pedal trễ)": "Bàn đạp bên phải giúp dây đàn ngân vang; kỹ thuật đạp trễ là bấm phím xuống trước rồi mới nhấc và đạp lại pedal ngay sau đó để âm thanh hòa quyện sạch sẽ không bị nhòe.",
+    "Crescendo / Diminuendo": "Crescendo (cresc.) là tăng dần âm lượng từ nhỏ lên to bằng cách tăng dần Trọng lượng Cánh tay; Diminuendo (dim.) là giảm dần âm lượng từ to xuống nhỏ.",
+    "pp - ff (Pianissimo đến Fortissimo)": "Các mức âm lượng chuẩn: pp (cực nhẹ), p (nhẹ), mp (nhẹ vừa), mf (to vừa), f (vang mạnh), ff (cực vang mạnh dùng toàn bộ Trọng lượng Cánh tay, không đập cứng cổ tay).",
+    "Interval (Quãng)": "Khoảng cách cao độ giữa hai nốt nhạc (quãng 2, quãng 3, quãng 4, quãng 5), giúp mắt đọc nhạc theo cụm hình khối thay vì đếm từng nốt lẻ.",
+    "Melodic Contour (Đường nét giai điệu)": "Hình dáng chuyển động đi lên, đi xuống hay lượn sóng của một câu nhạc trên khuông nhạc.",
+    "Binary Form (Hình thức 2 đoạn A-B)": "Cấu trúc gồm 2 phần A và B (mỗi phần thường có dấu nhắc lại) rất phổ biến trong các vũ khúc Baroque như Minuet và Musette."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn Arabesque Op. 100 No. 2 (GATE_1 exam piece)",
+      "threshold": "Chơi trọn vẹn Burgmüller Op. 100 No. 2 (Arabesque) ở 96-108 BPM với <= 2 lỗi, các chùm móc kép tròn đều hai tay, sắc thái tương phản p–ff rõ ràng, không nhòe pedal."
+    },
+    {
+      "metric": "Kỹ thuật Đạp Pedal trễ (Syncopated Pedaling)",
+      "threshold": "Chơi hoàn chỉnh La Candeur hoặc Schumann Melody Op. 68 No. 1 áp dụng đạp pedal trễ sạch sẽ (0 chỗ bị ù đục chồng lấn hòa âm)."
+    },
+    {
+      "metric": "Kiểm soát sắc thái biểu cảm",
+      "threshold": "Thể hiện rõ tối thiểu 4 mức sắc thái (p, mf, f, crescendo/diminuendo) trong bản thu âm tự kiểm tra."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 2 (luồn ngón cái M04, pedal trễ M06, mổ xẻ sâu BWV Anh. 114 & Arabesque Op. 100 No. 2)."
+  }
+}

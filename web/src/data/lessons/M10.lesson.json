@@ -1,0 +1,664 @@
+{
+  "module_id": "M10",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn đến với M10! Giai đoạn này chúng ta sẽ rèn chất âm 'Jeu perlé' — tiếng đàn tròn sáng, đều tăm tắp như chuỗi ngọc trai của nhạc Cổ điển qua Clementi Sonatinas Op. 36, Kuhlau Op. 55, Czerny Op. 849 và hoàn thiện Burgmüller Op. 100.",
+  "estimated_minutes": 180,
+  "lessons": [
+    {
+      "lesson_id": "M10_L01",
+      "week": 1,
+      "title": "Chất âm Jeu Perlé & Xoay Cẳng tay trên Alberti Bass",
+      "goal": "Tạo tiếng đàn sáng tròn đều (Jeu perlé) ở tay phải và chơi Alberti bass tay trái êm nhẹ không mỏi bằng Taubman Forearm Rotation.",
+      "illustration": "forearm-rotation",
+      "steps": [
+        {
+          "id": "M10_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Mở đầu M10, mình cùng luyện hai 'vũ khí' đặc trưng nhất của nhạc Cổ điển: tiếng đàn Jeu perlé (tròn như hạt ngọc) ở tay phải và mẫu đệm Alberti Bass nhẹ êm ở tay trái.",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M10_L01_S02",
+          "type": "posture_check",
+          "text": "Thực hiện nhanh 30 giây kiểm tra tư thế để chuẩn bị xoay cẳng tay mượt mà:",
+          "checks": [
+            "Đốt ngón tay đầu tiên của tay phải cong chắc chắn (không gãy lõm) để từng nốt vang tròn.",
+            "Cẳng tay trái xoay lắc nhẹ quanh trục khuỷu tay, không khóa cứng cổ tay khi đánh đệm.",
+            "Vai trái và vai phải thả thấp hoàn toàn tự nhiên."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M10_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Alberti Bass là kiểu đệm chia 1 hợp âm 3 nốt thành 4 nốt theo thứ tự 'Thấp - Cao - Giữa - Cao' (ví dụ Đô trưởng đánh C3 - G3 - E3 - G3). Đừng cố giữ ngón cái đứng im rồi gõ ngón 5 xuống! Hãy xoay nhẹ cẳng tay trái như lắc nắm đấm cửa qua lại để tay đánh nhẹ như lông hồng (mức âm lượng p).",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M10_L01_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu Alberti Bass chuyển từ hợp âm Đô trưởng (C-G-E-G) sang Sol 7 (B-G-F-G) thật êm đều nhé.",
+          "sequence": [
+            { "pitch": "C3", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "E3", "beats": 0.5, "finger": 3, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "B2", "beats": 0.5, "finger": 5, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 1, "hand": "L" },
+            { "pitch": "F3", "beats": 0.5, "finger": 2, "hand": "L" },
+            { "pitch": "G3", "beats": 0.5, "finger": 1, "hand": "L" }
+          ],
+          "bpm": 72
+        },
+        {
+          "id": "M10_L01_S05",
+          "type": "show_keys",
+          "text": "Xem vị trí ngón tay trái cho mẫu Alberti Bass trên hợp âm C và G7: chú ý ngón cái (1) luôn nằm ở G3 và chỉ chạm thật khẽ.",
+          "keys": ["C3", "G3", "E3", "G3", "B2", "G3", "F3", "G3"],
+          "fingers": [5, 1, 3, 1, 5, 1, 2, 1],
+          "hand": "L",
+          "playDemo": true
+        },
+        {
+          "id": "M10_L01_S06",
+          "type": "play_notes",
+          "text": "Thử đánh mẫu Alberti Bass 8 nốt này bằng tay trái với Forearm Rotation lắc nhẹ qua lại, giữ nốt ngón cái G3 thật êm nhé!",
+          "expected": ["C3", "G3", "E3", "G3", "B2", "G3", "F3", "G3"],
+          "hand": "L",
+          "fingers": [5, 1, 3, 1, 5, 1, 2, 1],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Đi theo thứ tự Thấp-Cao-Giữa-Cao: C3-G3-E3-G3 rồi hạ ngón 5 xuống B2 thành B2-G3-F3-G3.",
+          "praise": "Rất êm và đều! Cổ tay trái xoay lướt nhẹ nhìn rất tự nhiên."
+        },
+        {
+          "id": "M10_L01_S07",
+          "type": "play_notes",
+          "text": "Giờ sang tay phải luyện chất âm Jeu perlé: đánh cụm 5 nốt C5-D5-E5-F5-G5 rồi quay lại C5 thật sáng rõ, nhấc gọn ngón trước đúng lúc ngón sau chạm phím (không giữ dính nhòe).",
+          "expected": ["C5", "D5", "E5", "F5", "G5", "F5", "E5", "D5", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 5, 4, 3, 2, 1],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt 5 ngón tay phải lên C5-G5, giữ đốt ngón đầu chắc và nhả lực nhanh khi nốt kết thúc.",
+          "praise": "Từng nốt sáng lấp lánh như chuỗi ngọc trai đúng nghĩa Jeu perlé rồi đấy!"
+        },
+        {
+          "id": "M10_L01_S08",
+          "type": "quiz",
+          "question": "Lỗi kinh điển nhất khiến tiếng đệm Alberti Bass (C-G-E-G) nghe nặng nề và làm tay trái nhanh mỏi là gì?",
+          "options": [
+            "Đánh ngón cái (nốt G cao) quá to và gồng cứng cổ tay thay vì dùng Forearm Rotation.",
+            "Đánh tay trái ở mức âm lượng p (nhẹ).",
+            "Không đạp pedal vang suốt cả 4 ô nhịp.",
+            "Dùng ngón 5 ở nốt trầm nhất."
+          ],
+          "correctIndex": 0,
+          "explanation": "Ngón cái tự nhiên rất nặng; nếu không xoay cẳng tay nhẹ nhàng và giữ ngón cái êm, tiếng Alberti bass sẽ bị giật 'bùm-CHÁT-bùm-CHÁT' át mất giai điệu tay phải."
+        },
+        {
+          "id": "M10_L01_S09",
+          "type": "say",
+          "mood": "caution",
+          "text": "Nhớ nhé: khi tập Czerny Op. 849 Bài 16–20 và Alberti bass tốc độ tăng dần, cứ sau mỗi 10 phút tập trung hãy nghỉ 2 phút thả lỏng cổ tay; dừng ngay nếu thấy căng rát.",
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M10_L01_S10",
+          "type": "timer_practice",
+          "text": "Luyện Czerny Op. 849 Bài 16–20 (tập Jeu perlé tay phải HS) và Alberti Bass tay trái HS của Clementi Op. 36 No. 1 trước khi ghép nhẹ 2 tay.",
+          "minutes": 12,
+          "bpmStart": 66,
+          "bpmTarget": 96,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM): Đúng nốt, đều ngón và tay trái thật nhẹ 3 lần liền mới tăng +5 BPM. Nghỉ 2 phút sau mỗi 10 phút tập tốc độ."
+        },
+        {
+          "id": "M10_L01_S11",
+          "type": "reflect",
+          "prompt": "Khi dùng Xoay cẳng tay (Forearm Rotation) cho Alberti Bass, bạn có thấy tay trái đánh nhẹ và đỡ mỏi hẳn so với cách gõ ngón thông thường không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M10_L02",
+      "week": 3,
+      "title": "Kiến trúc Hình thức Sonatina & Clementi Op. 36 No. 1",
+      "goal": "Nắm vững 3 phần Trình bày – Phát triển – Tái hiện của Hình thức Sonata và tập ngược (Reverse Chunking) Clementi Op. 36 No. 1 Chương 1.",
+      "illustration": "reverse-chunking",
+      "steps": [
+        {
+          "id": "M10_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ mở bản đồ của Chương 1 Clementi Sonatina Op. 36 No. 1 (Đô trưởng, nhịp 2/2). Nếu hiểu kiến trúc Hình thức Sonata, bạn sẽ thuộc bài nhanh gấp 3 lần và không bao giờ 'lộn ngã rẽ' khi thi GATE_2!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M10_L02_S02",
+          "type": "posture_check",
+          "text": "Cùng kiểm tra tư thế 30 giây trước khi bắt đầu:",
+          "checks": [
+            "Vai hạ thấp, lưng thẳng thoải mái.",
+            "Cổ tay dẻo, biết nhún thở nhẹ ở cuối mỗi câu nhạc 4 ô nhịp.",
+            "Ngón tay cong tự nhiên, không giữ pedal dài làm đục các thang âm Cổ điển."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M10_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hình thức Sonatina gồm 3 hồi như một bộ phim: (1) Trình bày (Exposition, ô 1–15): Chủ đề 1 ở giọng chính Đô trưởng (I) -> chuyển sang Chủ đề 2 ở giọng Át Sol trưởng (V); (2) Phát triển (Development, ô 16–23): đi phiêu lưu qua giọng thứ (có Mib và Fa#); (3) Tái hiện (Recapitulation, ô 24–38): Chủ đề 1 và Chủ đề 2 CÙNG quay về giọng gốc Đô trưởng (I)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M10_L02_S04",
+          "type": "play_chord",
+          "text": "Bấm hợp âm Chủ âm Đô trưởng (I: C - E - G) — nơi Chủ đề 1 mở đầu và cũng là nơi toàn bộ phần Tái hiện trở về.",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Hợp âm Đô trưởng gồm 3 nốt C, E, G.",
+          "praise": "Chính xác! Đây là cảm giác 'ở nhà' của bản Sonatina."
+        },
+        {
+          "id": "M10_L02_S05",
+          "type": "play_chord",
+          "text": "Bây giờ bấm hợp âm Át Sol trưởng (V: G - B - D) — giọng đích của Chủ đề 2 ở cuối phần Trình bày (có nốt F# làm âm dẫn).",
+          "expectedPitchClasses": ["G", "B", "D"],
+          "hintOnFail": "Hợp âm Sol trưởng gồm G, B và D.",
+          "praise": "Chuẩn rồi! Nghe sáng hẳn lên đúng như chuyển sang Chủ đề 2 ở phần Trình bày."
+        },
+        {
+          "id": "M10_L02_S06",
+          "type": "listen_demo",
+          "text": "Nghe chuỗi thang âm đi xuống ở phần kết Trình bày (giọng Sol trưởng có F#) so với bước kết về Đô trưởng để tai nhận ra sự khác biệt giữa hai 'ngã rẽ' nhé.",
+          "sequence": [
+            { "pitch": "G5", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "F#5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1.0, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 80
+        },
+        {
+          "id": "M10_L02_S07",
+          "type": "play_notes",
+          "text": "Thực hành chạy thang âm đi xuống trong giọng Sol trưởng (G5-F#5-E5-D5-C5-B4-A4-G4) bằng tay phải thật tròn đều (Jeu perlé), vắt ngón 3 qua C5 thật êm nhé!",
+          "expected": ["G5", "F#5", "E5", "D5", "C5", "B4", "A4", "G4"],
+          "hand": "R",
+          "fingers": [5, 4, 3, 2, 1, 3, 2, 1],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Ngón 5 ở G5 đi xuống 5-4-3-2-1 tới C5, rồi vắt ngón 3 sang B4-A4-G4 (nhớ phím đen F#5).",
+          "praise": "Mượt như chuỗi ngọc rồi! Đừng quên vị trí chuyển hướng ở phần Tái hiện sẽ bỏ F# để quay về C trưởng nhé."
+        },
+        {
+          "id": "M10_L02_S08",
+          "type": "rhythm_tap",
+          "text": "Clementi Op. 36 No. 1 Chương 1 viết ở nhịp 2/2 (Alla breve — 2 phách nửa nốt lớn mỗi ô). Hãy vỗ 2 phách lớn đều đặn ở 72 BPM để câu nhạc trôi thanh lịch không bị nặng 4 phách.",
+          "pattern": [2, 2, 2, 2],
+          "bpm": 72,
+          "timeSignature": "2/2"
+        },
+        {
+          "id": "M10_L02_S09",
+          "type": "quiz",
+          "question": "Theo phương pháp Reverse Chunking cho Clementi Op. 36 No. 1 Chương 1, vì sao bạn nên tập phần Tái hiện (ô 24–38) TRƯỚC phần Trình bày (ô 1–15)?",
+          "options": [
+            "Vì phần Tái hiện ngắn hơn và không có nốt khó.",
+            "Để tránh trí nhớ tay bị 'trượt nhầm' từ Chủ đề 2 phần Tái hiện (giọng C) quay ngược về giọng Sol trưởng của phần Trình bày.",
+            "Vì giám khảo GATE_2 chỉ nghe phần Tái hiện.",
+            "Để không cần tập phần Phát triển."
+          ],
+          "correctIndex": 1,
+          "explanation": "Phần Trình bày và Tái hiện rất giống nhau nhưng khác nhau ở 'ngã rẽ' dẫn Chủ đề 2 về giọng C (Tái hiện) thay vì giọng G (Trình bày). Tập Tái hiện trước giúp khắc sâu lộ trình về đích trước."
+        },
+        {
+          "id": "M10_L02_S10",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Clementi Op. 36 No. 1 Chương 1 theo thứ tự Reverse Chunking: Ô 24–38 (Tái hiện) -> Ô 16–23 (Phát triển) -> Ô 1–15 (Trình bày). Tập HS từng tay rồi ghép HT.",
+          "minutes": 15,
+          "bpmStart": 68,
+          "bpmTarget": 104,
+          "reminder": "Metronome 3x Rule: Tốc độ tính theo nửa nốt nhịp 2/2 (hoặc bắt đầu từ 68 BPM). Đúng 3 lần liền mới tăng +5 BPM; vấp 2 lần lùi -5 BPM."
+        },
+        {
+          "id": "M10_L02_S11",
+          "type": "reflect",
+          "prompt": "Bạn có nhận ra khoảnh khắc 'ngã rẽ' tại ô 28–34 (khi Tái hiện giữ Chủ đề 2 ở Đô trưởng thay vì sang Sol trưởng) chưa? Cảm giác ghép từ cuối bài lên đầu thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M10_L03",
+      "week": 5,
+      "title": "Ngón 3-4-5 Linh hoạt (Czerny Op. 849) & Sắc thái Burgmüller",
+      "goal": "Cải thiện độ đều của ngón 3-4-5 trong Czerny Op. 849 Bài 21–25 và phân biệt phong cách Cổ điển với các bài cuối Burgmüller Op. 100.",
+      "illustration": "finger-hands",
+      "steps": [
+        {
+          "id": "M10_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Tuần này mình sẽ giúp đôi tay bạn xử lý hai mục tiêu song song của M10: tăng độ đều cho các ngón ngoài (3-4-5) với Czerny Op. 849 Bài 21–25 và hoàn thiện sắc thái giàu kịch tính trong các bài cuối của Burgmüller Op. 100.",
+          "illustration": "finger-hands"
+        },
+        {
+          "id": "M10_L03_S02",
+          "type": "posture_check",
+          "text": "Ngón 4 và 5 vốn yếu hơn ngón 1-2-3, nên kiểm tra tư thế chống gồng là bắt buộc:",
+          "checks": [
+            "Khi đánh ngón 4 và 5, nghiêng nhẹ cánh tay và xoay cẳng tay (Forearm Rotation) đỡ phía sau thay vì cố nhấc cao ngón 4 đập xuống.",
+            "Các ngón còn lại không bị co quắp hay vểnh cao lên trời.",
+            "Cứ sau mỗi 10 phút tập Czerny Op. 849, nghỉ giải lao bắt buộc 2 phút."
+          ],
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M10_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Để ngón 3-4-5 kêu sáng đều như ngón 1-2-3, bạn hãy đưa trục cánh tay hơi dịch về phía ngoài bàn tay (phía ngón 5) và cho đốt ngón 4–5 đứng cong chắc, thả Trọng lượng cánh tay thẳng đứng xuống đáy phím.",
+          "illustration": "forearm-rotation"
+        },
+        {
+          "id": "M10_L03_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu bài luyện xoay cẳng tay cho ngón 3-4-5 (E4-F4-G4-F4-E4-F4-G4-E4) với độ vang đồng đều từng nốt.",
+          "sequence": [
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "C4", "beats": 1.0, "finger": 1, "hand": "R" }
+          ],
+          "bpm": 76
+        },
+        {
+          "id": "M10_L03_S05",
+          "type": "play_notes",
+          "text": "Thực hành bài luyện ngón 3-4-5 này trên tay phải nhé! Giữ cổ tay dẻo và xoay cẳng tay cực nhẹ sang phải mỗi khi chạm ngón 5 (G4).",
+          "expected": ["E4", "F4", "G4", "F4", "E4", "F4", "G4", "C4"],
+          "hand": "R",
+          "fingers": [3, 4, 5, 4, 3, 4, 5, 1],
+          "bpm": 72,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt sẵn tay ở vị trí C4-G4, chỉ dùng ngón 3-4-5 ở các nốt E4-F4-G4 và kết về C4 (ngón 1).",
+          "praise": "Rất đều tiếng! Ngón 4 và 5 nghe tròn trịa không hề bị yếu."
+        },
+        {
+          "id": "M10_L03_S06",
+          "type": "play_chord",
+          "text": "Chuyển sang màu sắc kịch tính của Burgmüller Op. 100 (như Inquietude hay Tarantella): bấm thử hợp âm La thứ (Am: A - C - E) bằng Arm Weight êm sâu.",
+          "expectedPitchClasses": ["A", "C", "E"],
+          "hintOnFail": "Hợp âm La thứ gồm 3 phím trắng A, C và E.",
+          "praise": "Âm thanh rất giàu cảm xúc!"
+        },
+        {
+          "id": "M10_L03_S07",
+          "type": "show_staff",
+          "text": "Quan sát sự tương phản giữa nét câu ngắn gọn Cổ điển (Clementi) và nét hát dài Lãng mạn (Burgmüller) cần pedal tinh tế ở điểm nối hòa âm.",
+          "clef": "treble",
+          "timeSignature": "4/4",
+          "notes": [
+            { "pitch": "E4", "duration": "q", "finger": 2 },
+            { "pitch": "A4", "duration": "h", "finger": 4 },
+            { "pitch": "C5", "duration": "q", "finger": 5 },
+            { "pitch": "B4", "duration": "h", "finger": 4 },
+            { "pitch": "A4", "duration": "h", "finger": 3 }
+          ]
+        },
+        {
+          "id": "M10_L03_S08",
+          "type": "quiz",
+          "question": "Sự khác biệt quan trọng nhất khi xử lý âm thanh và pedal giữa Clementi Sonatina Op. 36 và các bài cuối Burgmüller Op. 100 là gì?",
+          "options": [
+            "Clementi chơi hoàn toàn bằng cổ tay cứng, Burgmüller chơi bằng gõ ngón.",
+            "Clementi cần chất âm trong suốt, tách hạt (Jeu perlé) và rất ít pedal; Burgmüller Lãng mạn sơ khởi cho phép hát dài (cantabile) và dùng syncopated pedaling để tô màu sắc thái.",
+            "Cả hai phải đạp giữ pedal suốt 4 ô nhịp để nghe vang.",
+            "Burgmüller Op. 100 không cần tập tách tay HS."
+          ],
+          "correctIndex": 1,
+          "explanation": "Nhạc Cổ điển (Clementi) đề cao sự trong trẻo, gọn ghẽ từng nốt; nhạc Lãng mạn sơ khởi (Burgmüller) ưu tiên đường nét hát và màu âm từ pedal sạch."
+        },
+        {
+          "id": "M10_L03_S09",
+          "type": "timer_practice",
+          "text": "Chia đôi thời gian tập: 7 phút luyện HS->HT Czerny Op. 849 Bài 21–25 (ngón 3-4-5 đều hạt) + 8 phút hoàn thiện 1 bài chọn lọc cuối Burgmüller Op. 100 (chia cụm Reverse Chunking).",
+          "minutes": 15,
+          "bpmStart": 72,
+          "bpmTarget": 104,
+          "reminder": "Luật 3x (+5/-5 BPM) và BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập tốc độ Czerny; dừng ngay nếu đau nhói hoặc tê cẳng tay."
+        },
+        {
+          "id": "M10_L03_S10",
+          "type": "reflect",
+          "prompt": "Sau bài tập ngón 3-4-5 hôm nay, bạn nhận thấy sự khác biệt âm thanh khi xoay cẳng tay hỗ trợ ngón 4–5 so với lúc trước thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M10_L04",
+      "week": 8,
+      "title": "Giọng Sol trưởng & Nhịp 3/8 Vivace (Clementi Op. 36 No. 1 Ch. 3 / No. 2)",
+      "goal": "Làm chủ hóa biểu Sol trưởng (F#) và bậc V Rê trưởng (F#, C#) cùng kỹ thuật ngắt gọn thanh lịch trong nhịp 3/8 nhanh.",
+      "illustration": "keyboard-landmarks",
+      "steps": [
+        {
+          "id": "M10_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay chúng ta khám phá phần còn lại của Op. 36 No. 1 (Chương 3 Vivace 3/8 vui tươi) và bước sang Clementi Op. 36 No. 2 ở giọng Sol trưởng (G Major)!",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M10_L04_S02",
+          "type": "posture_check",
+          "text": "Rà soát 30 giây tư thế trước khi chơi nhịp nhanh 3/8 và giọng Sol trưởng:",
+          "checks": [
+            "Bàn tay tiến nhẹ vào phím vừa đủ để chạm phím đen F# và C# tự nhiên, không vặn cổ tay.",
+            "Cổ tay nảy nhẹ khi rời khỏi dấu luyến 2 nốt (slur) hoặc dấu ngắt staccato.",
+            "Vai thả thấp thoải mái dù tốc độ nhanh."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M10_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Ở Clementi Op. 36 No. 2 (giọng Sol trưởng — 1 dấu thăng F#), phần Trình bày sẽ chuyển từ Chủ đề 1 (Sol trưởng, bậc I) sang Chủ đề 2 ở giọng bậc V là Rê trưởng (D Major — có 2 dấu thăng F# và C#). Ghi nhớ cặp F#-C# giúp bạn đọc chương này cực nhanh!",
+          "illustration": "sight-reading"
+        },
+        {
+          "id": "M10_L04_S04",
+          "type": "play_notes",
+          "text": "Khởi động tay phải với gam Sol trưởng 1 quãng tám (G4-A4-B4-C5-D5-E5-F#5-G5) bằng thế ngón chuẩn 1-2-3-1-2-3-4-5, đánh thật tròn hạt nhé!",
+          "expected": ["G4", "A4", "B4", "C5", "D5", "E5", "F#5", "G5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Nhớ luồn ngón cái (1) dưới ngón 3 từ B4 sang C5 và đánh phím đen F#5 bằng ngón 4.",
+          "praise": "Rất đều và sáng! Cú luồn ngón qua C5 êm như nhung."
+        },
+        {
+          "id": "M10_L04_S05",
+          "type": "play_chord",
+          "text": "Bây giờ bấm hợp âm Rê trưởng (D Major: D - F# - A) — giọng của Chủ đề 2 trong phần Trình bày của Op. 36 No. 2.",
+          "expectedPitchClasses": ["D", "F#", "A"],
+          "hintOnFail": "Hợp âm Rê trưởng gồm D, phím đen F# và A.",
+          "praise": "Chuẩn xác! Tai bạn đã nghe rõ màu sáng rực của Rê trưởng."
+        },
+        {
+          "id": "M10_L04_S06",
+          "type": "listen_demo",
+          "text": "Nghe mẫu chuyển động luyến 2 nốt + staccato nhẹ trong nhịp 3/8 vui tươi của Cổ điển (G4-B4-D5, C5-A4-F#4-G4).",
+          "sequence": [
+            { "pitch": "G4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "F#4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 1.5, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 92
+        },
+        {
+          "id": "M10_L04_S07",
+          "type": "rhythm_tap",
+          "text": "Vỗ thử xung nhịp 3/8 nhanh (1-2-3 | 1-2-3) ở 100 BPM — hãy cảm nhận 3 nốt móc đơn gom thành 1 cú xoay vòng nhẹ nhàng mỗi ô.",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 100,
+          "timeSignature": "3/8"
+        },
+        {
+          "id": "M10_L04_S08",
+          "type": "quiz",
+          "question": "Nếu một bản Sonatina viết ở giọng Sol trưởng (G Major, như Clementi Op. 36 No. 2), thì Chủ đề 2 ở phần Trình bày và ở phần Tái hiện lần lượt nằm ở hai giọng nào?",
+          "options": [
+            "Trình bày ở Đô trưởng (C); Tái hiện ở Rê trưởng (D).",
+            "Trình bày ở Rê trưởng (D — bậc V); Tái hiện quay về Sol trưởng (G — bậc I).",
+            "Cả hai phần đều ở giọng Mi thứ (Em).",
+            "Trình bày ở Sol trưởng (G); Tái hiện ở Rê trưởng (D)."
+          ],
+          "correctIndex": 1,
+          "explanation": "Theo quy luật Hình thức Sonata, Trình bày chuyển từ I (Sol trưởng) sang V (Rê trưởng), còn Tái hiện đưa cả hai chủ đề trở về giọng gốc I (Sol trưởng)."
+        },
+        {
+          "id": "M10_L04_S09",
+          "type": "timer_practice",
+          "text": "Thực hành Reverse Chunking cho Chương 3 Clementi Op. 36 No. 1 (Vivace 3/8) hoặc Chương 1 Op. 36 No. 2 (Sol trưởng): tập phần Tái hiện trước -> Phát triển -> Trình bày (HS rồi HT).",
+          "minutes": 15,
+          "bpmStart": 76,
+          "bpmTarget": 108,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Lưu ý các dấu F# và C# ở phần Trình bày không bị lặp nhầm sang phần Tái hiện."
+        },
+        {
+          "id": "M10_L04_S10",
+          "type": "reflect",
+          "prompt": "Giữa nhịp 3/8 nhanh vui tươi (Vivace) và chương chậm (Andante), bạn thấy cách xử lý cổ tay khác nhau ở điểm nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M10_L05",
+      "week": 10,
+      "title": "Clementi Op. 36 No. 3 (Spiritoso) — Chạy thang âm & Trill kết câu",
+      "goal": "Giải quyết các chuỗi chạy 16th-note, cú nhảy mở đầu bằng vòng cung cổ tay và nốt láy (trill) trên nền Alberti bass đều nhẹ.",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M10_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Hôm nay mình sẽ chinh phục một ứng viên sáng giá cho kỳ thi GATE_2: Clementi Sonatina Op. 36 No. 3 Chương 1 (Spiritoso — đầy khí thế, 64 ô nhịp, 4/4)!",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M10_L05_S02",
+          "type": "posture_check",
+          "text": "Vì bài này dài 64 ô nhịp với tay trái đệm Alberti bass liên tục, hãy kiểm tra kỹ 30 giây:",
+          "checks": [
+            "Tay trái luôn chạm sát mặt phím và xoay cẳng tay (Forearm Rotation) cực nhẹ ở mức âm lượng p.",
+            "Vai trái thả rơi thoải mái, tuyệt đối không gồng cứng khi tay phải chạy chuỗi 16th-note.",
+            "Cứ 10 phút tập tốc độ nghỉ 2 phút để tránh mỏi cơ cẳng tay."
+          ],
+          "illustration": "rest-break"
+        },
+        {
+          "id": "M10_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Clementi Op. 36 No. 3 có 3 thử thách lớn: (1) Các cú nhảy mở đầu cần vẽ vòng cung cổ tay mềm chứ không đập xuống phím; (2) Các chuỗi chạy 16th-note dài ở ô 52–60 cần chia nhóm 4 nốt có điểm thở siêu nhỏ ở đầu mỗi phách; (3) Nốt láy (trill) ở ô 25 và 62 chia nhịp đều khớp tay trái.",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M10_L05_S04",
+          "type": "listen_demo",
+          "text": "Nghe mẫu chạy 8 nốt Đô trưởng lên thẳng C6 với chất âm Jeu perlé sáng rõ, không dính phím nhé.",
+          "sequence": [
+            { "pitch": "C5", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F5", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G5", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "A5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "B5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "C6", "beats": 1.0, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 88
+        },
+        {
+          "id": "M10_L05_S05",
+          "type": "play_notes",
+          "text": "Hãy đánh chuỗi gam C5–C6 bằng tay phải với thế ngón chuẩn 1-2-3-1-2-3-4-5! Giữ đầu ngón chắc và hơi nghiêng thân người nhẹ sang phải để trục cổ tay thẳng hàng khi lên C6.",
+          "expected": ["C5", "D5", "E5", "F5", "G5", "A5", "B5", "C6"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 84,
+          "tolerance": "strict",
+          "hintOnFail": "Luồn ngón cái (1) thật êm từ E5 sang F5 rồi chạy 1-2-3-4-5 lên tới C6.",
+          "praise": "Rất đều và sáng! Không hề bị vấp ở điểm luồn ngón sang F5."
+        },
+        {
+          "id": "M10_L05_S06",
+          "type": "play_notes",
+          "text": "Chuyển sang tay trái tập bài 'Chạm ma' (Ghosting — chạm thật nhẹ êm như tiếng nước chảy): đánh mẫu Alberti Bass C3-G3-E3-G3-C3-G3-E3-G3 thật đều.",
+          "expected": ["C3", "G3", "E3", "G3", "C3", "G3", "E3", "G3"],
+          "hand": "L",
+          "fingers": [5, 1, 3, 1, 5, 1, 3, 1],
+          "bpm": 88,
+          "tolerance": "strict",
+          "hintOnFail": "Giữ tay trái sát mặt phím và lắc xoay nhẹ cẳng tay ở mức âm lượng p.",
+          "praise": "Tuyệt vời! Độ êm này sẽ giúp giai điệu Spiritoso của tay phải tỏa sáng hẳn lên."
+        },
+        {
+          "id": "M10_L05_S07",
+          "type": "rhythm_tap",
+          "text": "Vỗ nhịp 4/4 chắc chắn ở tốc độ 100 BPM — đây là nhịp độ nền để nối dần lên mục tiêu Spiritoso 108–120 BPM.",
+          "pattern": [1, 1, 1, 1, 1, 1, 1, 1],
+          "bpm": 100,
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M10_L05_S08",
+          "type": "quiz",
+          "question": "Khi tập ghép phần Chủ đề 2 của Clementi Op. 36 No. 3 (ô 12–27), làm cách nào để xử lý lỗi tay trái Alberti bass gõ quá ồn át mất tay phải?",
+          "options": [
+            "Tập đánh tay trái kiểu 'chạm ma' (ghosting — chạm hờ cực nhẹ bằng xoay cẳng tay) trong khi tay phải hát rõ nét (mf).",
+            "Đánh tay phải thật mạnh hết sức (ff) bằng cách đập cả vai xuống.",
+            "Đạp giữ pedal vang suốt 4 ô nhịp.",
+            "Bỏ bớt nốt ở giữa của mẫu Alberti bass."
+          ],
+          "correctIndex": 0,
+          "explanation": "Tập ghosting tay trái giúp não bộ và cơ bắp ghi nhớ mức chạm nhẹ tự động, tạo tỷ lệ vàng (~70% giai điệu / 30% đệm) của nhạc Cổ điển."
+        },
+        {
+          "id": "M10_L05_S09",
+          "type": "timer_practice",
+          "text": "Mổ xẻ Clementi Op. 36 No. 3 Chương 1 theo Reverse Chunking: Ô 42–64 (Tái hiện) -> Ô 28–41 (Phát triển) -> Ô 12–27 (Chủ đề 2) -> Ô 1–11 (Mở đầu).",
+          "minutes": 15,
+          "bpmStart": 72,
+          "bpmTarget": 116,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau mỗi 10 phút tập tốc độ/Alberti bass. Nếu vấp 2 lần ở tốc độ mới, lùi ngay -5 BPM."
+        },
+        {
+          "id": "M10_L05_S10",
+          "type": "reflect",
+          "prompt": "Ở đoạn chạy dài ô 52–60 của Op. 36 No. 3, mẹo chia nhóm 4 nốt có điểm thở nhỏ ở cổ tay đã giúp bạn giữ sức bền thế nào?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M10_L06",
+      "week": 14,
+      "title": "Kuhlau Op. 55, Czerny 26–30 & Tổng duyệt GATE_2",
+      "goal": "Mở rộng sức bền trên Kuhlau Sonatina Op. 55 (No. 1–2), hoàn thành Czerny Op. 849 Bài 26–30 và chạy tổng duyệt Clementi Op. 36 chuẩn GATE_2.",
+      "illustration": "stage-performance",
+      "steps": [
+        {
+          "id": "M10_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào bạn! Chặng cuối của M10 đã tới! Hôm nay chúng ta mở rộng sức bền qua Kuhlau Op. 55 (~80 ô nhịp), hoàn tất Czerny Op. 849 tới Bài 30 và tổng duyệt bản Clementi Op. 36 cho kỳ thi GATE_2.",
+          "illustration": "stage-performance"
+        },
+        {
+          "id": "M10_L06_S02",
+          "type": "posture_check",
+          "text": "Trước lượt tổng duyệt bài dài, kiểm tra lại Checklist 30 giây:",
+          "checks": [
+            "Phân bổ hơi thở đều đặn tại mọi dấu lặng và nốt trắng để vai không bị nhún lên về cuối bài.",
+            "Cổ tay mềm dẻo suốt 64–80 ô nhịp, không tích tụ lực căng dư.",
+            "Tâm trí nhớ rõ 3 cột mốc: Trình bày – Phát triển – Tái hiện."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M10_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong các chương dài 80 ô nhịp như Kuhlau Op. 55 No. 1, người chơi hay bị đuối sức ở đoạn Phát triển và Tái hiện. Bí quyết là tập Blocking Chords (chập khối hợp âm) cho các hợp âm rải để não nhớ khung hòa âm và tận dụng các điểm nghỉ tự nhiên để thả lỏng cổ tay.",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M10_L06_S04",
+          "type": "play_chord",
+          "text": "Thực hành Blocking Chords: bấm gọn hợp âm Đô trưởng (C - E - G) để neo cảm giác tay trước khi chạy rải.",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Bấm cùng lúc 3 phím trắng C, E và G.",
+          "praise": "Rất chắc!"
+        },
+        {
+          "id": "M10_L06_S05",
+          "type": "play_chord",
+          "text": "Chuyển tiếp sang hợp âm Fa trưởng (F - A - C) trong chuỗi Blocking để tai kiểm tra bước hạ át êm ái.",
+          "expectedPitchClasses": ["F", "A", "C"],
+          "hintOnFail": "Bấm cùng lúc F, A và C.",
+          "praise": "Chuẩn xác!"
+        },
+        {
+          "id": "M10_L06_S06",
+          "type": "listen_demo",
+          "text": "Nghe lại câu kết thúc gọn ghẽ chuẩn Cổ điển (E5-D5-C5-B4-C5) ở nhịp 4/4 108 BPM — giữ nốt kết vững vàng không vội vàng.",
+          "sequence": [
+            { "pitch": "E5", "beats": 0.5, "finger": 5, "hand": "R" },
+            { "pitch": "D5", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "C5", "beats": 2.0, "finger": 3, "hand": "R" }
+          ],
+          "bpm": 108
+        },
+        {
+          "id": "M10_L06_S07",
+          "type": "play_notes",
+          "text": "Đánh dứt khoát câu kết Jeu perlé này bằng tay phải (E5-D5-C5-B4-C5) ở tốc độ chắc nhịp nhé!",
+          "expected": ["E5", "D5", "C5", "B4", "C5"],
+          "hand": "R",
+          "fingers": [5, 4, 3, 2, 3],
+          "bpm": 104,
+          "tolerance": "strict",
+          "hintOnFail": "Đặt ngón 5 ở E5 đi xuống tới B4 rồi quay lại C5 giữ đủ 2 phách.",
+          "praise": "Rất gọn gàng và thanh lịch!"
+        },
+        {
+          "id": "M10_L06_S08",
+          "type": "quiz",
+          "question": "Yêu cầu chuẩn của phần M10 tại Cổng kiểm duyệt GATE_2 là gì?",
+          "options": [
+            "Chỉ cần chơi thuộc 8 ô nhịp đầu của một bài Czerny.",
+            "Trình diễn hoàn chỉnh 1 chương nhanh Clementi Sonatina Op. 36 đúng tốc độ chỉ định với <= 2 lỗi, tiếng đàn jeu perlé sáng đều, Alberti bass nhẹ nhàng và giải thích được 3 phần Hình thức Sonata.",
+            "Chơi thật nhanh vượt quá 150 BPM dù có sai 5–6 nốt.",
+            "Dùng pedal vang giữ suốt toàn bộ chương nhạc."
+          ],
+          "correctIndex": 1,
+          "explanation": "GATE_2 đòi hỏi trình diễn 1 chương Clementi Sonatina Op. 36 hoàn chỉnh đúng tốc độ (<= 2 lỗi), chất âm jeu perlé trong trẻo và hiểu rõ cấu trúc Trình bày – Phát triển – Tái hiện."
+        },
+        {
+          "id": "M10_L06_S09",
+          "type": "timer_practice",
+          "text": "Chạy tổng duyệt 1 mạch tác phẩm Clementi Op. 36 chọn thi GATE_2 (No. 1 Ch. 1 ở 96–108 BPM nhịp 2/2, hoặc No. 3 Ch. 1 ở 108–120 BPM nhịp 4/4) và tự thu âm nghe kiểm tra chất âm Jeu perlé.",
+          "minutes": 15,
+          "bpmStart": 88,
+          "bpmTarget": 116,
+          "reminder": "Áp dụng Luật 3x cho bất kỳ đoạn nối nào còn vấp. Nghỉ 2 phút sau mỗi 10 phút luyện tốc độ; trong lượt chạy tổng duyệt hãy chơi liền mạch không dừng."
+        },
+        {
+          "id": "M10_L06_S10",
+          "type": "reflect",
+          "prompt": "Nghe lại lượt chạy tổng duyệt Clementi Op. 36, bạn thấy sự tương phản giữa Chủ đề 1 và Chủ đề 2 đã rõ nét chưa và tỷ lệ âm lượng giữa hai tay đã cân đối chưa?"
+        }
+      ]
+    }
+  ]
+}

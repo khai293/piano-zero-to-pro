@@ -1,0 +1,538 @@
+{
+  "module_id": "M15",
+  "stage_id": "STAGE_3",
+  "branch": "CORE_70",
+  "title": "Hệ thống Ghi nhớ 4 Kênh & Phân tích Hòa âm",
+  "abrsm_equivalent": "Grade 6-7",
+  "estimated_weeks": 12,
+  "canonical_sources": [
+    {
+      "book_title": "Áp dụng trực tiếp lên toàn bộ tác phẩm đang tập của M13 và M14A/B",
+      "section": "Bach Three-Part Sinfonias (M13), Mozart K. 545/K. 331 & Chopin Op. 9 No. 2/Op. 28/B. 150 (M14A), hoặc Mark Levine Jazz Standards/II-V-I (M14B)"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 20,
+    "read": 15,
+    "theory": 15,
+    "ear": 10,
+    "rep": 40
+  },
+  "learning_outcomes": {
+    "tech": "Loại bỏ hoàn toàn sự phụ thuộc mù quáng vào 'trí nhớ cơ bắp đơn thuần' (muscle memory — ngón tay tự chạy theo thói quen rất dễ sụp đổ hoàn toàn chỉ sau 1 nốt vấp do hồi hộp trên sân khấu); giữ chuyển động cơ học ổn định cả khi tập tưởng tượng không chạm phím (mental away-from-piano practice).",
+    "read": "Đọc bản nhạc theo góc độ Kiến trúc vĩ mô: biến bản nhạc 3–5 trang thành một 'Bản đồ Đường phố' (Structural Map) với các cột mốc chuyển giọng, thay đổi hòa âm và các điểm lặp/biến thể rõ ràng.",
+    "theory": "Phân tích rành mạch toàn bộ cấu trúc hình thức (Form), tiến trình hòa âm (Roman numeral / Lead sheet analysis) và mọi điểm chuyển giọng (modulations) của các tác phẩm đang tập trong M13 và M14A/B để làm nền cho kênh ghi nhớ Phân tích.",
+    "ear": "Kích hoạt kênh Thính giác chủ động (Auditory Memory): có khả năng hát nhẩm trong đầu toàn bộ tác phẩm (cả giai điệu lẫn bass) từ đầu đến cuối khi rời xa cây đàn, nghe trước âm thanh trong đầu (audiation) nửa giây trước khi ngón tay chạm phím.",
+    "rep": "Thiết lập tối thiểu 4–6 'Điểm neo phục hồi' (Memory Anchors) cho MỖI tác phẩm thi GATE_3 (từ M13 và M14A/B); vượt qua bài kiểm tra 'Bắt đầu ngẫu nhiên từ bất kỳ Điểm neo nào' và trình diễn trọn vẹn không nhìn bản nhạc (hoặc Lead sheet tối giản) không bị gãy cấu trúc."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–3",
+      "theme": "Giải mã 4 Kênh Ghi nhớ & Bản đồ Phân tích Hòa âm (Analytical Channel)",
+      "focus_by_pillar": {
+        "TECH": "Tập bài kiểm tra 'Đánh chậm không quán tính' (Slow Anti-Muscle-Memory Test): đánh tác phẩm M13 và M14A/B ở 50% tốc độ bình thường — nếu tay bị quên nốt khi đánh chậm thì chứng tỏ bạn đang chỉ dựa vào trí nhớ cơ bắp nguy hiểm.",
+        "READ": "Lập Bản đồ Phân tích cho 1 tác phẩm dài (ví dụ Mozart K. 545 / Chopin Nocturne Op. 9 No. 2 / bài chuyển soạn Jazz M14B): đánh dấu rõ các phần A, B, Coda và tên giọng tại từng ô nhịp chuyển giọng.",
+        "THEORY": "Ghi chú công năng hòa âm (I, ii, IV, V7, vi, chuyển giọng bậc V/song song) ngay dưới mỗi ô nhịp trọng yếu của tác phẩm M13 và M14A/B.",
+        "EAR": "Tập nghe theo dõi đường hòa âm bass khi chỉ đọc bản nhạc bằng mắt (không chạm vào phím đàn).",
+        "REP": "Áp dụng Kênh Phân tích lên 2 tác phẩm đầu tiên của chương trình GATE_3."
+      },
+      "week_milestone": "Hoàn thành bản phân tích cấu trúc + điểm chuyển giọng chi tiết cho ít nhất 1 tác phẩm dài; phát hiện và vá sạch các chỗ phụ thuộc trí nhớ cơ bắp."
+    },
+    {
+      "week_range": "Tuần 4–6",
+      "theme": "Kênh Thính giác (Auditory) & Kênh Thị giác (Visual Photographic)",
+      "focus_by_pillar": {
+        "TECH": "Tập 'Chơi thầm không phát tiếng' (Silent Keyboard Practice — bấm hờ trên mặt phím không để búa gõ vào dây) trên các đoạn khó của M13/M14A/B để ép não bộ phải hình dung âm thanh và vị trí phím thay vì nghe theo thói quen.",
+        "READ": "Luyện Kênh Thị giác: nhìn bản nhạc 1 cụm 4 ô nhịp, nhắm mắt hình dung chính xác vị trí các nốt trên khuông nhạc lẫn hình dáng phím đen/trắng tương ứng trên bàn phím trước khi đánh.",
+        "THEORY": "So sánh sự khác biệt cực nhỏ giữa các lần quay lại chủ đề (ví dụ Chopin Nocturne Op. 9 No. 2: sự khác biệt giữa A lần 1, A lần 2, A lần 3; hoặc Mozart K. 545: Trình bày vs Tái hiện) để não không nhảy nhầm đoạn.",
+        "EAR": "Thực hành Audiation (nghe trong đầu): ngồi ở ghế sô-pha không có đàn, cầm bản nhạc nhẩm nghe toàn bộ tác phẩm bằng tai nội tâm.",
+        "REP": "Thuộc lòng trọn vẹn ở tốc độ chậm 60% phần giai điệu + hòa âm của tất cả các tác phẩm thi GATE_3."
+      },
+      "week_milestone": "Chơi trọn vẹn tác phẩm ở 60% tốc độ từ trí nhớ phân tích (không trượt theo quán tính ngón tay) và giải thích được mọi điểm giống/khác nhau giữa các đoạn lặp."
+    },
+    {
+      "week_range": "Tuần 7–9",
+      "theme": "Thiết lập Điểm Neo Phục hồi (Memory Anchors) & Bài test Nhảy cóc",
+      "focus_by_pillar": {
+        "TECH": "Đánh dấu 4–6 Điểm neo phục hồi (Memory Anchors: A1, A2, A3, A4...) tại đầu mỗi đoạn chuyển giọng hoặc đầu câu nhạc lớn trong mỗi tác phẩm M13 và M14A/B; tập bấm vào phím ngay lập tức tại bất kỳ Điểm neo nào được gọi tên ngẫu nhiên.",
+        "READ": "Kiểm tra trí nhớ thị giác: tự viết ra giấy tên hợp âm và nốt mở đầu của từng Điểm neo không cần mở sách.",
+        "THEORY": "Ghi nhớ lý do hòa âm tại mỗi Điểm neo (ví dụ: 'Điểm neo B2 tại ô 29 của Mozart K. 545 là Phát triển bắt đầu bằng hợp âm Sol thứ').",
+        "EAR": "Thực hành giả lập sự cố: tự cố tình bấm sai hoặc dừng đột ngột giữa ô 18, sau đó nhảy ngay tới Điểm neo tiếp theo (ô 25) mà vẫn giữ nguyên khung nhịp không dừng lại đánh lại từ đầu.",
+        "REP": "Chạy bài test 'Đánh từ Điểm neo ngẫu nhiên' (Random Anchor Drop Test) cho toàn bộ 3 tác phẩm chương trình GATE_3."
+      },
+      "week_milestone": "Vào thẳng được ngay từ mọi Điểm neo ngẫu nhiên trong vòng <= 2 giây cho cả 3 tác phẩm GATE_3."
+    },
+    {
+      "week_range": "Tuần 10–12",
+      "theme": "Tổng duyệt Hệ thống 4 Kênh & Sát hạch Cổng kiểm duyệt GATE_3 (15 Phút Liên tục)",
+      "focus_by_pillar": {
+        "TECH": "Tập trình diễn liên tục 15 phút trọn vẹn 3 tác phẩm (theo Nhánh A hoặc Nhánh B) trong một lần chạy duy nhất không dừng nghỉ, kiểm soát cổ tay mềm và hơi thở ổn định.",
+        "READ": "Ôn tập bản đồ cấu trúc viết tay/nói miệng để chuẩn bị phần thi phân tích tác phẩm dài của GATE_3.",
+        "THEORY": "Tự thuyết trình miệng trong 2 phút phân tích cấu trúc đoạn và các điểm chuyển giọng của ít nhất 1 tác phẩm dài trong chương trình thi.",
+        "EAR": "Thu âm & ghi hình buổi chạy thử 15 phút (Mock GATE_3) và tự chấm theo thang điểm 4 kênh + cơ học.",
+        "REP": "Hoàn tất mọi tinh chỉnh cuối cùng cho chương trình thi 15 phút và bài thuyết trình cấu trúc GATE_3."
+      },
+      "week_milestone": "Vượt qua kỳ thi thử 15 phút liên tục + bài thuyết trình cấu trúc chuyển giọng, đạt 100% chuẩn GATE_3."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Cơ học Chơi Chậm Chống Quán tính Cơ bắp (Slow Anti-Muscle-Memory Mechanics): Trí nhớ cơ bắp thuần túy chỉ hoạt động ở tốc độ quen thuộc. Khi bạn ép mình chơi một tác phẩm M13/M14 ở 50% tốc độ (ví dụ 52 BPM thay vì 104 BPM), bạn vẫn phải giữ nguyên biên độ xoay cẳng tay (Forearm Rotation) và thả Trọng lượng cánh tay (Arm Weight) chính xác như lúc đánh nhanh, tuyệt đối KHÔNG biến bài đánh chậm thành chuỗi động tác gõ cứng rời rạc. Điều này buộc kênh Phân tích và Thị giác phải chỉ huy từng ngón tay một cách có ý thức. 2) Cơ học Chơi Thầm Không Phát Tiếng (Silent Key Practice): Đặt đầu ngón tay chạm mặt phím và bấm phím chìm xuống thật nhẹ (hoặc gõ nhẹ trên mặt nắp đàn đóng lại) theo đúng biên độ Arm Weight và thế tay thực tế. Não bộ lúc này vẫn kích hoạt bản đồ vận động nhưng phải tự nghe âm thanh trong đầu (Audiation) — phương pháp cực mạnh giúp ghi nhớ tác phẩm sâu mà hoàn toàn bảo vệ gân cốt khỏi quá tải cơ học!",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Trong giai đoạn chạy tổng duyệt liên tục 15 phút cho GATE_3, tâm lý căng thẳng khi thuộc lòng dễ khiến người học nín thở, nhún vai và khóa cứng cổ tay ở những đoạn chuyển giọng khó. BẮT BUỘC duy trì nghỉ 2 phút sau mỗi 10–15 phút chạy liên tục và tận dụng các khoảng nghỉ ngắn giữa 3 tác phẩm để lắc nhẹ thả lỏng vai–tay.",
+    "posture_checklist": [
+      "Giữ hơi thở sâu đều đặn xuyên suốt 15 phút trình diễn; không nín thở ở các Điểm neo khó.",
+      "Khi chơi thầm hoặc đánh chậm 50% tốc độ, luôn kiểm tra vai thấp và cổ tay mềm dẻo.",
+      "Tâm trí bình tĩnh quan sát trước Điểm neo kế tiếp nửa ô nhịp (Mental look-ahead).",
+      "Nếu lỡ vấp nốt khi chạy chương trình, không gồng tay dừng lại sửa mà bình tĩnh đáp sang Điểm neo kế tiếp."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp tập tốc độ Czerny Op. 299, hoa mỹ hoặc đa tiết tấu.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả lỏng hoàn toàn hai vai; không nhún vai khi đánh các chuỗi trill, hợp âm rải nhanh của Czerny Op. 299 hoặc khi dồn trọng lượng vào một ngón để tách giọng (Voicing)."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Cẳng tay đóng vai trò trục xoay (Forearm Rotation) giải phóng áp lực cho các nốt hoa mỹ (trill/mordent) và dẫn chuyển động gộp cụm xung lực (Impulse Grouping)."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi theo vòng thở tự nhiên của mỗi cụm 4-8 nốt; tuyệt đối không khóa cứng cổ tay khi đánh trill dài hoặc bấm rootless voicings 4 nốt."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Đầu ngón chắc chắn nhưng phần khớp gốc bàn tay mềm dẻo; các ngón đệm trong Voicing thả lỏng hơn ngón giai điệu thay vì co quắp."
+        },
+        {
+          "body_part": "Cảnh báo Quá tải Tốc độ (Velocity Rest Rule)",
+          "check": "Nghỉ 2 phút sau mỗi 10 phút tập Czerny Op. 299, hoa mỹ hoặc Cramer-Bülow; dừng tập ngay lập tức nếu xuất hiện nóng rát, đau nhói hoặc tê bì cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Tại sao 'Trí nhớ Cơ bắp' đơn thuần là cái bẫy nguy hiểm nhất trên sân khấu?** Khi bạn đánh đi đánh lại một bản *Bach Sinfonia* (`M13`) hay *Chopin Nocturne* / *Jazz Standard* (`M14A/B`) hàng trăm lần, ngón tay tự động nhớ chuỗi phản xạ nối tiếp nhau (`nốt A kéo theo nốt B`). Nhưng dưới áp lực sân khấu hoặc thi `GATE_3`, chỉ cần một nốt bị trượt nhẹ hoặc tiếng ho từ khán giả làm đứt chuỗi phản xạ, bạn sẽ bị **'đứng hình toàn tập'** và không biết đánh tiếp từ đâu ngoài việc quay lại đầu bài! Để triệt tiêu rủi ro này, ta bắt buộc khóa chặt tác phẩm bằng **Hệ thống Ghi nhớ 4 Kênh (4-Channel Memory System)**:\n   - **Kênh 1 — Cơ bắp (*Kinesthetic*):** Cảm giác khoảng cách quãng, thế ngón và trọng lượng chuyển động của bàn tay trên phím đàn.\n   - **Kênh 2 — Thính giác (*Auditory*):** Khả năng **nghe trước âm thanh trong đầu (*Audiation*)** — hát được cả giai điệu lẫn sự chuyển màu hòa âm trước khi ngón tay chạm phím.\n   - **Kênh 3 — Thị giác (*Visual*):** Hình ảnh bản nhạc trên giấy (vị trí đầu trang/cuối trang, dấu hóa bất thường) kết hợp hình ảnh bàn tay đặt trên phím trắng/đen.\n   - **Kênh 4 — Phân tích Hòa âm & Cấu trúc (*Analytical / Harmonic*):** Hiểu rõ cấu trúc lớn (A–B–A, Sonata, hay vòng hợp âm `II–V–I` / chuyển giọng sang bậc `V` hay `vi`) để biết bản nhạc đang ở 'tầng nào, phòng nào'.\n2) **Điểm neo Phục hồi (*Memory Anchors* — 'Trạm cứu hộ' cách mỗi 4–8 ô nhịp):** Thay vì chỉ biết bắt đầu từ Ô nhịp 1, bạn đánh dấu **4–6 Điểm neo** tại các vị trí chuyển đoạn hoặc chuyển giọng rõ rệt trong các tác phẩm đang học ở `M13` và `M14A/B` (ví dụ: điểm vào Chủ đề mới ở Giọng Át của *Bach Sinfonia*, điểm quay lại phần A' của *Chopin Nocturne*, điểm vào đoạn B / Bridge của bài Jazz). Bạn phải đủ tự tin nhắm mắt bắt đầu chơi trơn tru từ **bất kỳ Điểm neo nào** ngay lập tức!",
+    "why_it_matters": "Cổng kiểm duyệt `GATE_3` yêu cầu trình diễn liên tục **15 phút** (3 tác phẩm cho Nhánh A hoặc 2 tác phẩm + 1 bài tự chuyển soạn/ứng tác cho Nhánh B) VÀ **phân tích cấu trúc + các điểm chuyển giọng của ít nhất 1 tác phẩm dài**. Hệ thống Ghi nhớ 4 Kênh và Điểm neo Phục hồi đảm bảo bạn không bao giờ bị gãy bài khi biểu diễn dài hơi, đồng thời giúp bạn hoàn thành bài thi phân tích hòa âm một cách thuyết phục.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Áp dụng trực tiếp lên tác phẩm `M13` và `M14A/B` của bạn):\n- Phút 1 (Rút gọn Xương sống Hòa âm — *Harmonic Skeleton Reduction*): Mở 8 ô nhịp của tác phẩm `M13` (*Bach Sinfonia*) hoặc `M14A/B` (*Chopin/Mozart* hoặc bài Jazz). Không đánh các nốt chạy rải nhỏ — chỉ bấm **khối hợp âm thô** của mỗi ô nhịp bằng hai tay (ví dụ: `Em -> Am -> B7 -> Em`), vừa bấm vừa đọc to tên hợp âm và bậc La Mã (`i -> iv -> V7 -> i`).\n- Phút 2 (Đánh đàn 'Không tiếng' — *Silent Key-Surface Visual + Kinesthetic Test*): Đặt tay lên mặt phím của đoạn 4 ô nhịp khó nhất nhưng **chỉ chạm chạm mặt phím không ấn kêu tiếng** (hoặc tắt tiếng đàn piano điện), vừa đi ngón vừa tưởng tượng trọn vẹn âm thanh trong đầu (*Audiation*). Nếu tay bị khựng ở ô nào -> chính là chỗ Kênh Phân tích chưa thuộc!\n- Phút 3 (Kiểm tra Điểm neo Phục hồi ngẫu nhiên — *Random Anchor Drop*): Viết số các Điểm neo (`Neo 1` ô 1, `Neo 2` ô 9, `Neo 3` ô 17, `Neo 4` ô 25...) ra giấy nhỏ, bốc thăm ngẫu nhiên 1 điểm. Dành 5 giây hình dung hòa âm và thế ngón của Điểm neo đó, rồi đánh thẳng vào bài không cần lấy đà từ đầu.\n- Phút 4 (Tập nối 'Gỡ lỗi trước Điểm neo 1 ô'): Đánh riêng 1 ô nhịp *trước* Điểm neo rồi nối mượt sang Điểm neo (đây là cách biến Điểm neo thành lưới an toàn thực chiến).\n- Phút 5 (Thuyết trình bằng miệng trong 60 giây): Đứng/ngồi trước đàn, bấm hợp âm chuyển giọng quan trọng nhất trong tác phẩm `M13`/`M14A/B` và nói to thành tiếng: 'Ở ô nhịp số..., bản nhạc chuyển từ giọng chính... sang giọng... qua hợp âm cầu nối...'.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Thính giác Nội tâm & Rút gọn Hòa âm): Audiation + Chơi Khối Hòa âm theo Metronome",
+        "instructions": "Chọn 16 ô nhịp từ tác phẩm `M13` (*Bach Sinfonia*) hoặc `M14A/B` đang luyện thi `GATE_3`:\n- **Bước 1 (Chơi Khối Hòa âm — *Harmonic Block Reduction*):** Bật metronome 60 BPM. Chơi 16 ô nhịp đó nhưng **nén toàn bộ các nốt rải/chạy ngón thành 1 hợp âm thẳng đứng mỗi ô nhịp** (hoặc mỗi nửa ô nhịp nếu hòa âm đổi nhanh). Mắt nhìn bản nhạc hoặc nhắm mắt, tai nghe rõ đường dây chuyển động hòa âm từ đầu đến cuối.\n- **Bước 2 (Nghe thầm trước khi đánh — *Silent Audiation*):** Tắt tay khỏi phím, để metronome chạy 4 ô nhịp đầu trong im lặng hoàn toàn — bạn phải nghe rõ từng nốt giai điệu và hòa âm vang lên trong đầu mình (nhịp chân cực nhẹ). Sang ô nhịp thứ 5, hạ tay xuống đàn **chơi tiếp ngay đúng nhịp vào ô 5** không được sai một phách!",
+        "self_check_answer": "Cách tự chấm: Kiểm tra Bước 2 bằng cách quay video hoặc đặt đồng hồ nhìn phách: nếu ngay tại ô nhịp 5 bạn vào trật nốt, trật hợp âm hoặc bị ngập ngừng mất nửa phách, chứng tỏ trí nhớ đang phụ thuộc vào đà quán tính của cơ bắp (Kênh 1) chứ Kênh 2 (Thính giác) và Kênh 4 (Phân tích) chưa nắm được đoạn đó. Đạt chuẩn khi bạn vào chính xác tuyệt đối tại 3 vị trí thử thách khác nhau (`Ô 5`, `Ô 9`, `Ô 13`)."
+      },
+      {
+        "drill_name": "Bài tập 2 (Tai nghe Chuyển giọng & Kết câu): Nhận diện Điểm Chuyển giọng (Modulation) và Cadence bằng tai",
+        "instructions": "Nghe trọn vẹn một bản thu âm (hoặc phần trình diễn của chính bạn) một tác phẩm dài từ `M14A` (ví dụ *Mozart K. 545*, *Chopin Nocturne Op. 9 No. 2*) hoặc `M14B` (một bản Jazz Standard có cầu chuyển giọng đoạn B) và thực hiện 4 nhiệm vụ phân tích bằng tai:\n1. Xác định các điểm **Kết tạm (Half Cadence — dừng ở bậc `V`)** vs **Kết trọn (Authentic Cadence — về bậc `I`)**: Giơ tay trái ở *Half Cadence* (tai nghe lơ lửng muốn nghe tiếp) và giơ tay phải ở *Authentic Cadence* (tai nghe khép lại vững vàng).\n2. Bắt đúng khoảnh khắc tác phẩm **Chuyển giọng (Modulation)** sang giọng mới (ví dụ từ Đô trưởng sang Sol trưởng, hoặc từ Mi giáng trưởng sang Đô thứ / Fa thứ): tai thường nghe thấy một **nốt dấu hóa lạ (như `F#` trong giọng C)** xuất hiện làm âm dẫn mở ra không gian mới.\n3. Gọi tên cấu trúc tổng thể của tác phẩm vừa nghe (`Binary A-B`, `Ternary A-B-A'`, `Sonata Form`, hay `A-A-B-A 32-bar form` của Jazz).\n4. Tự kiểm tra bằng cách dừng nhạc đột ngột ở giữa đoạn Phát triển/đoạn B và hát lại **nốt chủ âm của giọng hiện tại** (không phải giọng đầu bài!).",
+        "self_check_answer": "Đáp án & Tiêu chuẩn tự chấm:\n- Với *Mozart K. 545* Chương 1: Trình bày chuyển từ `C Major` sang `G Major` (nghe thấy `F#`); Phát triển đi qua `G minor -> D minor -> A minor -> C Major`; Tái hiện mở đầu ở `F Major` (đặc trưng riêng rất thú vị của K. 545!) rồi đưa Chủ đề 2 về `C Major`.\n- Với *Chopin Nocturne Op. 9 No. 2*: Cấu trúc biến thể `A - A' - B - A'' - B' - A''' - Coda` trong giọng `Eb Major`, có các đoạn chuyển màu sang `C minor` và `Bb Major` trước khi về `Eb`.\n- Với *Jazz Standard AABA*: 2 đoạn `A` ở giọng chính, đoạn `B (Bridge)` thường chuyển giọng lên quãng 4 hoặc bậc `III`/`VI` qua chuỗi `II-V-I` tạm thời trước khi quay về `A` cuối.\nĐạt chuẩn khi chỉ đúng >= 80% điểm kết câu và điểm chuyển giọng mà không cần mở tổng phổ."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M15 & chuẩn bị GATE_3): Kiểm định 4 Kênh & Phân tích Hòa âm",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra chuẩn bị bước vào `GATE_3`:\n1. Kể tên đầy đủ **4 Kênh Ghi nhớ** trong Hệ thống Ghi nhớ 4 Kênh.\n2. Tại sao chỉ học thuộc bằng **Kênh Cơ bắp (Muscle memory)** lại cực kỳ nguy hiểm trong buổi thi 15 phút của `GATE_3`?\n3. **Điểm neo Phục hồi (*Memory Anchor*)** là gì và nên đặt ở những vị trí nào trong bản nhạc?\n4. Mô tả cách luyện tập **'Chơi Khối Hòa âm' (*Harmonic Skeleton Reduction*)** trên một bản *Bach Sinfonia* hoặc *Chopin Prelude*.\n5. Khi thực hiện bài kiểm tra tắt tiếng đàn (*Silent Key-Surface Practice*), nếu tay bạn bỗng nhiên không nhớ phải đi đâu ở ô nhịp 14, điều đó chứng minh bạn đang yếu ở kênh nào?\n6. Phân biệt nhanh điểm khác nhau về cấu trúc **15 phút trình diễn của `GATE_3`** giữa **Nhánh A (Cổ điển)** và **Nhánh B (Hiện đại/Jazz)**.\n7. Yêu cầu **bắt buộc thứ hai** của `GATE_3` (ngoài 15 phút đánh đàn) liên quan trực tiếp đến `M15` là gì?\n8. Nếu bạn đang thi `GATE_3` thuộc Nhánh A với *Chopin Waltz in A Minor B. 150* (hình thức `A - B - A - C - A`), tại đoạn C giọng trưởng, bản nhạc chuyển từ La thứ sang giọng nào?\n9. Nếu bạn đang thi `GATE_3` thuộc Nhánh B với một bài `AABA` giọng Đô trưởng và đoạn B bắt đầu bằng `Em7 -> A7 -> Dm7 -> G7`, đoạn B đang đi qua hai chuỗi hòa âm tạm nào để quay về C?\n10. Kiểm chứng thực hành trực tiếp cho `GATE_3`: Chọn **1 tác phẩm dài nhất** trong chương trình thi của bạn (`M13` hoặc `M14A/B`), đặt **tối thiểu 4 Điểm neo Phục hồi**, đánh thử không nhìn bản nhạc nhảy ngẫu nhiên vào từng Điểm neo (mỗi điểm chơi 4–8 ô nhịp) và trình bày bằng lời (trong 2 phút) toàn bộ cấu trúc đoạn cùng các điểm chuyển giọng của tác phẩm đó.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 6, 7 và 10 là điều kiện sống còn của `GATE_3`):\n1. **(1) Cơ bắp (Kinesthetic), (2) Thính giác (Auditory), (3) Thị giác (Visual), (4) Phân tích Hòa âm & Cấu trúc (Analytical)**.\n2. Vì trí nhớ cơ bắp hoạt động như chuỗi domino một chiều; chỉ cần trật 1 mắt xích do hồi hộp, toàn bộ phần sau sụp đổ và người chơi không biết cách nhảy tiếp.\n3. Là các mốc 'trạm cứu hộ' đặt cách nhau 4–8 ô nhịp tại đầu đoạn nhạc mới, điểm chuyển giọng hoặc điểm vào Chủ đề để người chơi có thể khởi động lại ngay lập tức nếu lỡ vấp.\n4. Lược bỏ nốt chạy nhỏ, chỉ bấm các hợp âm cốt lõi của từng ô nhịp (hoặc nửa ô) kèm đọc tên hợp âm và bậc công năng.\n5. Yếu **Kênh Phân tích (Analytical)** và **Kênh Thính giác nội tâm (Auditory)** — trước đó bạn chỉ đang dựa vào phản xạ ngón tay.\n6. **Nhánh A (Cổ điển):** 3 tác phẩm thuộc 3 thời kỳ (**Baroque – Cổ điển – Lãng mạn**). **Nhánh B (Hiện đại/Jazz):** 2 tác phẩm chuẩn + **1 bài tự chuyển soạn hoặc ứng tác hoàn chỉnh**.\n7. **Phân tích bằng lời hoặc giấy toàn bộ cấu trúc đoạn và các điểm chuyển giọng** của ít nhất 1 tác phẩm dài trong chương trình thi.\n8. Chuyển sang **La trưởng (A Major — `3#`: `F#, C#, G#`, giọng cùng tên *Parallel Major*)** hoặc một đoạn chuyển qua Đô trưởng song song tùy phần — cụ thể đoạn giữa ngắn ở phần B có chuyển qua Đô trưởng (`C Major`) trước khi về La thứ!\n9. Chuyển qua **`II - V` của Rê thứ (`Em7b5/Em7 -> A7 -> Dm7`)** rồi **`II - V` về lại Đô trưởng (`Dm7 -> G7 -> C`)** (vòng chuyển bậc `III - VI - II - V`).\n10. Đạt câu 10 khi bạn tự khởi động được ngay từ 4/4 Điểm neo ngẫu nhiên mà không nhìn bản nhạc, và giải thích trôi chảy cấu trúc + các điểm chuyển giọng trong dưới 2 phút."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Hồ sơ 4 Kênh & Điểm Neo cho Tác phẩm Lõi M13 (Bach Three-Part Sinfonia BWV 787 / 797)",
+      "total_measures": 21,
+      "time_signature": "4/4 (BWV 787) hoặc 3/8 (BWV 797)",
+      "key_or_position": "Áp dụng 4 Kênh Ghi nhớ lên bản Bach Sinfonia chọn thi GATE_3",
+      "hs_before_ht_protocol": "Áp dụng 4 Kênh theo trình tự: (1) Phân tích các điểm vào Chủ đề ở 3 bè & các đoạn chuyển giọng; (2) Hát thuộc một bè bất kỳ trong đầu; (3) Ghi nhớ vị trí đặt tay tại 4 Điểm neo; (4) Chơi ở 50% tốc độ từ các Điểm neo ngẫu nhiên trước khi chạy đủ 100% tốc độ.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Điểm neo A4 (Phần Tái hiện cuối bài — ví dụ ô 15–21 BWV 787)",
+          "practice_order": 1,
+          "bpm_start": 36,
+          "bpm_target": 68,
+          "hs_before_ht": "Tập nhảy thẳng vào Điểm neo A4 không nhìn bản nhạc: gọi tên nốt đầu tiên của cả 3 bè (Soprano, Alto, Bass) và giọng tại ô 15 trước khi bấm phím.",
+          "common_traps_and_fixes": "Bẫy 1 (Đứng hình hoàn toàn khi đang đánh thuộc lòng bị trượt mất một nốt ở bè Alto giữa): Cách sửa: Thuộc lòng riêng khung hòa âm 2 bè ngoài (Soprano + Bass) tại mỗi Điểm neo để làm phao cứu sinh tự động tiếp tục ngay nếu bè giữa lỡ trượt."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Điểm neo A2 & A3 (Các điểm chuyển giọng Phát triển — ví dụ ô 7 & ô 11 BWV 787)",
+          "practice_order": 2,
+          "bpm_start": 36,
+          "bpm_target": 68,
+          "hs_before_ht": "Thực hành bài test Gọi số ngẫu nhiên: đặt sẵn tay vào ô 7 (Sol trưởng) rồi nhảy sang ô 11 (Rê/La thứ) chỉ dựa vào trí nhớ Phân tích & Thị giác. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Chơi nhầm đoạn này sang đoạn kia do các chuỗi mô phỏng sequence nghe na ná nhau): Cách sửa: Gắn nhãn bằng lời rõ ràng cho từng điểm neo (ví dụ: 'A2 = Sol trưởng, tay trái đảo ngược', 'A3 = La thứ, tay phải dẫn')."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Điểm neo A1 (Mở đầu & Ô 1–6)",
+          "practice_order": 3,
+          "bpm_start": 36,
+          "bpm_target": 68,
+          "hs_before_ht": "Thực hành Audiation 10 giây trước khi đặt tay lên đàn ở ô 1 (nghe trước giọng Đô trưởng và nhịp độ trong đầu), sau đó nối liền mạch tất cả các Điểm neo A1 -> A2 -> A3 -> A4.",
+          "common_traps_and_fixes": "Bẫy 3 (Vào bài quá nhanh do hồi hộp sân khấu): Cách sửa: Bắt buộc nghe nhẩm trọn vẹn 2 ô nhịp đầu tiên trong đầu theo đúng tốc độ chuẩn trước khi thả tay xuống phím."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Sụp đổ dây chuyền khi trượt 1 nốt ở nhạc phức điệu: khắc phục bằng xây dựng tối thiểu 4 Điểm neo phục hồi và nắm khung 2 bè ngoài.",
+        "Nhầm lẫn giữa các chuỗi mô phỏng giống nhau: khắc phục bằng đặt tên phân tích giọng cụ thể cho từng Điểm neo.",
+        "Chạy vội tốc độ do hồi hộp: khắc phục bằng kỹ thuật Audiation 2 ô nhịp trong đầu trước khi chạm phím."
+      ]
+    },
+    {
+      "piece_name": "Hồ sơ 4 Kênh & Điểm Neo cho Tác phẩm Nhánh M14A/M14B (Mozart K. 545 / Chopin Op. 9 No. 2 / Bài Jazz II–V–I)",
+      "total_measures": 73,
+      "time_signature": "4/4 (K. 545 / Jazz) hoặc 12/8 (Op. 9 No. 2)",
+      "key_or_position": "Áp dụng 4 Kênh lên tác phẩm dài chọn thi phân tích cấu trúc & chuyển giọng của GATE_3",
+      "hs_before_ht_protocol": "Dù thuộc Nhánh A (Cổ điển/Lãng mạn) hay Nhánh B (Modern/Jazz), học viên BẮT BUỘC phân tích toàn bộ sơ đồ cấu trúc đoạn, chuyển giọng và thiết lập tối thiểu 5 Điểm neo cho tác phẩm chính, sau đó tập chạy ngược từ Điểm neo cuối cùng về đầu ở 50% tốc độ rồi 100% tốc độ.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Điểm neo cuối (Tái hiện/Coda — ví dụ ô 42 & 58 K. 545, hoặc ô 25 Op. 9 No. 2, hoặc Outro Jazz)",
+          "practice_order": 1,
+          "bpm_start": 60,
+          "bpm_target": 116,
+          "hs_before_ht": "Thuộc lòng bằng Kênh Phân tích hòa âm lý do quay về giọng gốc ở đoạn kết (ví dụ: ở Mozart K. 545, nhớ bằng được bước chuyển từ Fa trưởng ô 42 về Đô trưởng ô 58; ở Jazz, nhớ Turnaround I-vi-ii-V).",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh lặp vòng vô tận giữa phần Trình bày và Tái hiện hoặc giữa các lần lặp của Chopin A-B-A): Cách sửa: Vẽ sơ đồ 'ngã ba đường' lên giấy để thấy rõ nút giao chuyển hướng ở đúng ô nhịp rẽ."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Điểm neo giữa (Phát triển / Phần B chuyển giọng — ví dụ ô 29 K. 545 hoặc Bridge Jazz)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 116,
+          "hs_before_ht": "Tập thuyết trình bằng lời các điểm chuyển giọng của đoạn giữa (ví dụ: chuyển từ giọng gốc sang bậc V, bậc vi hoặc II–V–I giọng mới) và đánh ngay từ Điểm neo đó mà không cần mở đầu. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bắt đầu sai hợp âm khi nhảy vào giữa đoạn Phát triển): Cách sửa: Ghi nhớ tên hợp âm/bậc hòa âm đầu tiên của Điểm neo bằng ký hiệu (ví dụ 'Gm7' hoặc 'V7/vi') kết hợp hình dáng bàn tay trên phím."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Điểm neo mở đầu (Chủ đề 1 & Chủ đề 2 — Phần Trình bày)",
+          "practice_order": 3,
+          "bpm_start": 60,
+          "bpm_target": 116,
+          "hs_before_ht": "Chạy toàn bộ 3 tác phẩm chương trình GATE_3 liên tục 15 phút từ trí nhớ (Nhánh B được phép dùng Lead sheet tối giản nếu ứng tác, nhưng các hợp âm chuẩn và cấu trúc phải thuộc bằng 4 kênh).",
+          "common_traps_and_fixes": "Bẫy 3 (Quên lời giải thích cấu trúc khi vừa chơi xong bài): Cách sửa: Tập nói to bản đồ chuyển giọng của tác phẩm trong 60 giây ngay sau mỗi lượt chạy thử toàn bài."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Nhảy nhầm vào ngã ba lặp lại (giữa Trình bày và Tái hiện, hoặc các biến tấu A-A-B-A): khắc phục bằng sơ đồ ngã ba đường và Điểm neo rẽ.",
+        "Chỉ thuộc tay mà không gọi tên được các đoạn chuyển giọng: khắc phục bằng ghi chú Roman numerals/tên giọng và thuyết trình miệng 60 giây.",
+        "Sụp đổ tâm lý sau 10 phút biểu diễn liên tục: khắc phục bằng chạy mô phỏng Mock 15 phút với nghỉ thở nhẹ giữa các bài."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Đọc lướt cấu trúc nhanh (Structural Sight-Reading) trên bản nhạc mới trình độ Grade 5–6",
+    "level_note": "Rèn kỹ năng nhìn một bản nhạc dài 2–3 trang mới hoàn toàn trong 60 giây và tóm tắt ngay cấu trúc A-B-A / Sonata cùng các điểm chuyển giọng trước khi chạm phím.",
+    "daily_protocol": "Mỗi ngày lấy 1 bản nhạc mới dài 16–24 ô nhịp: 45 giây đọc thầm phân tích giọng gốc, đoạn chuyển giọng và hợp âm kết (Audiation trong đầu). Sau đó đánh một mạch không dừng ở 68–76 BPM.",
+    "target_metrics": {
+      "bpm": "68-76 BPM",
+      "max_errors": "<= 2 lỗi/16 ô nhịp; gọi đúng giọng gốc & giọng chuyển",
+      "reading_speed_limit": "Phân tích cấu trúc tổng thể trong <= 45 giây"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-104",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện Kênh 1 (Trí nhớ Cơ bắp — Kinesthetic) kết hợp Kênh 2 (Thính giác — Auditory): đánh các câu chạy kỹ thuật hoặc rootless voicings của chương trình thi GATE_3 với tốc độ siêu chậm (50% tốc độ gốc) trong khi mắt nhắm hờ hoặc nhìn lên trần nhà để tai và bàn tay kiểm soát vị trí phím mà không phụ thuộc phản xạ nhìn xuống đàn, sau đó tăng dần ở 72-104 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Luyện Kênh 3 (Trí nhớ Thị giác — Visual) và Kênh 4 (Phân tích Hòa âm/Cấu trúc — Analytical): mở bản nhạc của tác phẩm M13 (Bach Sinfonia) và M14A/M14B (Mozart/Chopin hoặc Jazz), đọc thầm toàn bộ bản nhạc KHÔNG ĐÀN (Mental Practice) trong 10 phút, đánh dấu bằng bút đỏ 4-6 Điểm neo phục hồi (Memory Anchors) tại đầu các đoạn chuyển giọng."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Áp dụng Hệ thống Ghi nhớ 4 kênh & Điểm neo phục hồi (Memory Anchors) trực tiếp lên tác phẩm M13 và M14A/B theo Reverse Chunking: gấp bản nhạc lại, dùng bài tập 'Khởi động lạnh từ Điểm neo' — bốc thăm ngẫu nhiên Điểm neo cuối bài (Anchor 4 -> Anchor 3 -> Anchor 2 -> Anchor 1) và đánh HS trước rồi HT ngay lập tức tại điểm đó (đạt 3 lần đúng liên tiếp ở 72-96 BPM) mà không được lấy đà từ đầu bài."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành Kênh 4 (Phân tích Hòa âm): viết ra giấy hoặc đọc to thành lời sơ đồ toàn bộ chuyển giọng của ít nhất 1 tác phẩm dài trong chương trình GATE_3 (ví dụ: 'Từ ô 1 giọng chính I -> ô 13 chuyển sang bậc V -> ô 25 chuyển sang bậc vi thứ -> ô 40 quay về I'). Nghe đoạn tự đánh không nhìn bản nhạc để kiểm chứng Kênh Thính giác."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho tác phẩm M14A hoặc M14B: kiểm tra đánh thuộc lòng không bản nhạc; <= 1 lỗi nhỏ -> thăng Mốc Ngày 14; nếu quên tại >= 2 vị trí -> đặt lại Ngày 1 và củng cố lại Điểm neo ngay tại chỗ quên."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "76-108",
+            "task": "Luyện bài tập 'Chơi tay trái thuộc lòng – Hát bè tay phải' (và ngược lại) trên các đoạn khó của M13/M14A/M14B để tách rời sự phụ thuộc vào trí nhớ cơ bắp tự động hai tay cùng lúc ở 76-108 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc hình ảnh bản nhạc (Visual Score Study) cho tác phẩm dài nhất trong chương trình thi GATE_3 (10 phút không chạm đàn): hình dung rõ trong đầu trang giấy nào, dòng nào có dấu chuyển giọng hoặc đổi tiết tấu."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Kiểm tra độ bền trí nhớ bằng phương pháp 'Chơi trên nắp đàn đóng / Mặt bàn' (Ghost Playing) kết hợp Reverse Chunking trên tác phẩm M13 và M14A/B: tập gõ không phát ra tiếng từng cụm từ Điểm neo cuối ngược lên Điểm neo đầu (HS rồi HT) để chứng minh não bộ thực sự nhớ nốt và hợp âm chứ không dựa vào quán tính âm thanh của đàn, sau đó đánh lại trên phím thật ở 80-104 BPM (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Luyện kiểm tra chéo 4 kênh cho tác phẩm M14A/B: vừa đánh tác phẩm thuộc lòng ở tốc độ chậm 65% vừa nói to tên hợp âm hoặc công năng hòa âm (I, IV, V7, vi, hoặc II-V-I) ngay tại thời điểm bấm xuống."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại toàn bộ 4-6 Điểm neo phục hồi của tác phẩm M13 (Bach Sinfonia) từ Ngày 1: đánh ngẫu nhiên mỗi Điểm neo 4 ô nhịp hoàn hảo."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-112",
+            "task": "Tập chuyển đổi nhanh giữa các đoạn kỹ thuật khó (trill/chùm móc kép/rootless comping) bằng kỹ thuật thả lỏng vai tức thì ở 80-112 BPM theo Luật 3x (+5/-5 BPM) nhằm chống hiện tượng co cứng cơ bắp khi đánh thuộc lòng dưới áp lực."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "So sánh bản nhạc gốc với trí nhớ: mở bản nhạc ra và đánh chậm 60% tốc độ (mắt đọc từng nốt trên giấy) để dọn sạch các 'lỗi nhớ sai tích tụ' (memory drift — những nốt nhỏ hay sắc thái bị tự ý sửa sai sau nhiều ngày đánh thuộc)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hành 'Bài test Gián đoạn & Phục hồi' trên tác phẩm M13 và M14A/B: áp dụng Reverse Chunking tập các Điểm neo phục hồi (đặt chuông hẹn giờ ngẫu nhiên hoặc tự dừng đột ngột giữa ô nhịp và nhảy ngay sang Điểm neo kế tiếp), sửa bất kỳ Điểm neo nào bị ngập ngừng bằng HS rồi HT ở 84-108 BPM (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành thuyết trình thử bằng lời trong 3 phút phân tích cấu trúc toàn bài và các điểm chuyển giọng của 1 tác phẩm dài (đúng yêu cầu kiểm tra của GATE_3), kết hợp đánh minh họa đoạn chuyển giọng trên đàn."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho tác phẩm đã kiểm tra thuộc lòng từ Ngày 1-2 ở tốc độ biểu diễn chuẩn."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-112",
+            "task": "Khởi động các mẫu kỹ thuật trích trực tiếp từ 3 tác phẩm thi GATE_3 (như hợp âm rải, voicings, phức điệu 3 bè) ở tốc độ chuẩn 80-112 BPM theo Luật 3x (+5/-5 BPM), kiểm tra cổ tay mềm không khóa cứng."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu nhanh một đoạn nhạc mới 16 ô nhịp mức Grade 5 (duy trì phản xạ đọc nhạc không bị mai một trong tuần tập thuộc lòng) ở 76 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tổng dượt liên hoàn 15 phút không nhìn bản nhạc cho chương trình GATE_3 (Nhánh A: 3 tác phẩm Baroque – Cổ điển – Lãng mạn; hoặc Nhánh B: 2 tác phẩm chuẩn + 1 bài tự chuyển soạn/ứng tác). Sau lượt chạy 15 phút, dùng 10 phút còn lại áp dụng Reverse Chunking sửa ngay các Điểm neo bị chệch bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe lại bản thu âm lượt chạy thử 15 phút vừa rồi với bản nhạc mở trước mặt để ghi chú mọi sai lệch về tiết tấu, sắc thái, voicing hoặc pedal."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Kiểm tra lại từng Điểm neo phục hồi của cả 3 tác phẩm GATE_3 (mỗi Điểm neo đánh sạch 2 ô nhịp)."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-116",
+            "task": "Tập bài kiểm soát nhịp tim và hơi thở qua việc chơi chậm 70% tốc độ các đoạn cao trào đòi hỏi thể lực lớn ở 84-116 BPM theo Luật 3x (+5/-5 BPM), chủ động thở sâu trước khi bước vào đoạn khó."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lại một lần nữa bản đồ Hòa âm & Cấu trúc (Kênh 4) của tác phẩm dài trong GATE_3 để bảo đảm trình bày phân tích rõ ràng, mạch lạc không ấp úng."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập trung tinh chỉnh những chỗ chuyển tiếp giữa 3 tác phẩm trong chương trình 15 phút (ví dụ điều chỉnh lại chiều cao ghế/bàn đạp/tư thế hít thở trước khi vào bài mới). Dùng Reverse Chunking đánh bóng 2-3 Điểm neo nhạy cảm nhất bằng HS rồi HT ở tốc độ chuẩn (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Kiểm tra Kênh Thính giác: bật bản thu mẫu hoặc tự nghe thầm trong đầu (audiation) 8 ô đầu của cả 3 tác phẩm trước khi đặt tay lên đàn để xác lập đúng tốc độ chuẩn (inner pulse) mà không cần metronome."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho bộ Điểm neo của tác phẩm dài nhất trong GATE_3."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-116",
+            "task": "Khởi động nhẹ nhàng trước ngày tổng duyệt GATE_3: chỉ chạy các mẫu làm ấm ngón và thư giãn cổ tay (Xoay Cẳng tay + Trọng lượng Cánh tay) ở 84-116 BPM theo Luật 3x (+5/-5 BPM), không tập quá sức."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lướt lại bản nhạc lần cuối bằng mắt (Mental Practice) 3 tác phẩm thi GATE_3 để khóa chặt Kênh Thị giác và toàn bộ Điểm neo phục hồi."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy tổng duyệt hoàn chỉnh chương trình 15 phút GATE_3 (không nhìn bản nhạc, quay video một mạch) + 10 phút còn lại áp dụng Reverse Chunking rà nhẹ tốc độ chậm 70% vào những Điểm neo đã đánh dấu bằng HS trước rồi ghép HT nếu thấy chưa thật sự yên tâm."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tập nói lại hoàn chỉnh bài phân tích bằng lời (hoặc rà lại bản viết tay) toàn bộ cấu trúc đoạn và các điểm chuyển giọng của ít nhất 1 tác phẩm dài trong chương trình thi."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Kiểm tra lại góc quay và chất lượng âm thanh video tổng duyệt để đảm bảo các tiêu chí kỹ thuật và tư thế thả lỏng."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-112",
+            "task": "Khởi động vừa đủ làm ấm bàn tay (5 phút Trọng lượng Cánh tay/Xoay Cẳng tay + 5 phút đánh chậm từng Điểm neo mở đầu của 3 tác phẩm) ở 80-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Hít thở 30 giây, dùng 9 phút đọc thầm sơ đồ Điểm neo phục hồi của toàn chương trình để tâm trí tĩnh lặng trước khi thi GATE_3."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thi thử chính thức GATE_3 (One-take 15 phút biểu diễn liên tục không nhìn bản nhạc — Nhánh A: 3 tác phẩm Baroque/Cổ điển/Lãng mạn; hoặc Nhánh B: 2 tác phẩm chuẩn + 1 bài tự chuyển soạn/ứng tác) + 10 phút ghi chú rút kinh nghiệm hoặc dùng Reverse Chunking sửa lại Điểm neo nào bị lung lay bằng HS trước khi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hoàn thành phần thi Phân tích của GATE_3: trình bày bằng lời/giấy toàn bộ cấu trúc đoạn và các điểm chuyển giọng của ít nhất 1 tác phẩm dài trong chương trình thi (đạt chuẩn >= 80%)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Xem lại video thi GATE_3 và cập nhật toàn bộ 3 tác phẩm biểu diễn vào Repertoire Vault với chu kỳ Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập chậm 50% tốc độ không nhìn phím (Kênh Cơ bắp & Thính giác) các đoạn khó của M13/M14A/M14B.",
+        "READ": "5 phút: Đọc bản nhạc không đàn (Mental Practice) đánh dấu và rà soát Điểm neo phục hồi.",
+        "REP": "15 phút: Tập khởi động lạnh từ các Điểm neo theo Reverse Chunking (8 phút HS/Ghost Playing + 7 phút HT thuộc lòng).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 đọc to phân tích chuyển giọng khi chơi chậm; Ngày 2, 4, 6 nghe lại bản thu đối chiếu bản nhạc để sửa memory drift."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Làm ấm tay nhẹ nhàng trước khi chạy chương trình.",
+        "READ": "5 phút: Rà soát lại sơ đồ Điểm neo và bài phân tích cấu trúc.",
+        "REP": "10 phút: Chạy liên tục trích đoạn chương trình chính GATE_3 (thuộc lòng không bản nhạc).",
+        "THEORY_EAR": "5 phút: Trình bày phân tích cấu trúc đoạn và các điểm chuyển giọng của tác phẩm dài.",
+        "REVIEW": "5 phút: Đánh dấu Điểm neo còn yếu vào Repertoire Vault và kiểm tra video tư thế."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Chơi chậm 50% không nhìn phím (6 phút) + tách riêng tay trái thuộc lòng hát tay phải và ngược lại (7 phút) + 2 phút nghỉ thư giãn.",
+        "READ": "10 phút: Mental Practice toàn bộ tổng phổ và dọn sạch lỗi nhớ sai tích tụ (memory drift) trên bản nhạc.",
+        "REP": "40 phút: Luyện Điểm neo phục hồi theo Reverse Chunking & Ghost Playing (20 phút) + chạy liên hoàn trọn vẹn chương trình 15 phút GATE_3 kèm ghi chú chỉnh sửa (20 phút), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Viết sơ đồ chi tiết và thuyết trình thử bài phân tích cấu trúc + các điểm chuyển giọng của 1-2 tác phẩm dài.",
+        "REVIEW": "10 phút: Kiểm tra ngẫu nhiên tất cả Điểm neo của 3 tác phẩm trong Repertoire Vault theo Spaced Repetition."
+      }
+    }
+  },
+  "stage_3_execution_notes": {
+    "biomechanics_and_branching_guidance": [
+      "Giai đoạn 3 chia lộ trình 70% Lõi chung (M12, M13, M15) và 30% Phân nhánh chuyên sâu (chọn M14A Cổ điển hoặc M14B Hiện đại/Jazz; tài liệu cung cấp lịch tập đầy đủ cho cả hai nhánh).",
+      "Với Czerny Op. 299 (M12), tốc độ cao dễ gây quá tải gân cẳng tay: BẮT BUỘC dùng Impulse Grouping kết hợp Xoay Cẳng tay (Forearm Rotation) và Trọng lượng Cánh tay, nghỉ tối thiểu 2 phút sau mỗi 10 phút tập tốc độ.",
+      "Với Đa tiết tấu 3:2 và 4:3 (M13), luôn tập tách nhịp trên đùi/nắp đàn đóng theo khẩu lệnh tiết tấu trước khi đặt tay lên phím để tránh gồng cứng.",
+      "Với M14A (Voicing & Half-pedaling), luôn luyện đánh không pedal trước để tai kiểm soát 100% độ tách tầng giữa các ngón trong cùng bàn tay, sau đó mới đặt chân phải lên pedal.",
+      "Với M14B (Rootless Voicings II-V-I), giữ thế bấm tay trái nằm trọn ở quãng trung tâm ấm (từ E3 đến G4) để âm thanh không bị đục và chuyển giọng bằng dịch chuyển nửa cung tối thiểu.",
+      "Với M15 (Ghi nhớ 4 kênh), luôn luyện thói quen kiểm tra từng Điểm neo phục hồi (Memory Anchor) ngẫu nhiên chứ không chỉ đánh xuôi từ đầu bài."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm chuẩn GATE_2 (Bach Two-Part Invention, Clementi Sonatina Op. 36, bài đệm Pop Lead sheet) tiếp tục được ôn tại Mốc Ngày 14 và Ngày 30 trong Repertoire Vault trong khi các tác phẩm mới của M12-M15 đi vào lịch Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30."
+  },
+  "glossary_first_use_vietnamese": {
+    "Impulse Grouping (Chia cụm xung lực)": "Gộp 4–8 nốt chạy nhanh thành một chuyển động cánh tay và cổ tay duy nhất thay vì ra lực từng ngón riêng lẻ, giúp phá vỡ điểm nghẽn tốc độ.",
+    "Ornaments (Nốt hoa mỹ: Trill, Mordent, Turn, Grace Notes)": "Các nốt trang trí nhanh: Trill (láy rền luân phiên 2 nốt liền kề), Mordent (láy 3 nốt chớp nhoáng), Turn (lượn 4 nốt quanh nốt chính), Grace notes (nốt lướt nhỏ trước phách chính).",
+    "Three-Part Counterpoint (Phức điệu 3 bè)": "Tác phẩm có 3 đường giai điệu độc lập cùng lúc (Soprano – Alto – Bass), trong đó một bàn tay phải chia đôi đảm nhận đồng thời 2 bè.",
+    "Polyrhythm 3:2 & 4:3 (Đa tiết tấu)": "Hai tay chơi hai cách chia nhịp khác nhau trong cùng một khoảng thời gian: 3:2 (một tay 3 nốt đều khớp với tay kia 2 nốt đều) và 4:3 (4 nốt đều khớp với 3 nốt đều).",
+    "Voicing (Tách tầng âm thanh)": "Kỹ thuật kiểm soát Trọng lượng Cánh tay dồn vào một ngón cụ thể trong cùng bàn tay để giai điệu chính hát nổi bật lên trên nền đệm êm dịu.",
+    "Half-Pedaling (Nửa Pedal)": "Kỹ thuật nhấc mũi chân lên khoảng một nửa hành trình bàn đạp vang để làm tan bớt độ đục của âm trung/cao trong khi vẫn giữ âm bass trầm ấm.",
+    "Flutter Pedaling (Pedal rung)": "Kỹ thuật rung nhẹ bàn đạp vang liên tục rất nông trên những đoạn chạy giai điệu dài để giảm nhòe âm mà không làm khô tiếng đàn.",
+    "Extended Chords (Hợp âm mở rộng 7, 9, 11, 13)": "Hợp âm chồng thêm các bậc màu sắc phía trên bậc 5 (bậc 7, bậc 9, bậc 11, bậc 13) tạo âm sắc Jazz phong phú.",
+    "Rootless Voicings (Thế bấm bỏ nốt gốc kiểu Bill Evans)": "Xếp thế bấm hợp âm tay trái chỉ gồm các nốt màu sắc quan trọng (bậc 3, 5, 7, 9 hoặc 13) và bỏ nốt gốc (nhường nốt gốc cho bass hoặc tự hiểu ngầm), chia thành Form A (bậc 3 ở dưới cùng) và Form B (bậc 7 ở dưới cùng).",
+    "Swing Feel (Cảm nhịp Swing)": "Cách chơi 2 nốt móc đơn theo tỷ lệ lướt ba liên (dài-ngắn mềm mại) kết hợp nhấn nhẹ vào phách 2 và phách 4 thay vì đánh thẳng đều kiểu cổ điển.",
+    "4-Channel Memory System (Ghi nhớ 4 kênh)": "Kết hợp đồng thời 4 kênh ghi nhớ: Cơ bắp (Kinesthetic), Thính giác (Auditory), Thị giác (Visual) và Phân tích Hòa âm/Cấu trúc (Analytical-Harmonic).",
+    "Memory Anchors (Điểm neo phục hồi)": "Các vị trí đánh dấu cố định ở đầu đoạn hoặc điểm chuyển giọng trong tác phẩm cho phép người chơi bắt đầu đánh ngay lập tức từ điểm đó nếu lỡ quên bài trên sân khấu."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Hệ thống 4 Kênh & Random Anchor Test",
+      "threshold": "Chơi ngay lập tức từ bất kỳ Điểm neo nào (tối thiểu 4 Điểm neo/bài) ở cả 50% và 100% tốc độ cho các tác phẩm M13 và M14A/B."
+    },
+    {
+      "metric": "Bài test Chơi Chậm Anti-Muscle-Memory",
+      "threshold": "Chơi trọn vẹn tác phẩm chính từ đầu đến cuối ở 50% tốc độ mà không nhìn bản nhạc với <= 2 lỗi."
+    },
+    {
+      "metric": "Thuyết trình Phân tích Cấu trúc & Chuyển giọng",
+      "threshold": "Giải thích rành mạch bằng lời/giấy toàn bộ cấu trúc hình thức và các điểm chuyển giọng của ít nhất 1 tác phẩm dài (>= 3 phút) trong chương trình thi GATE_3."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 4 (đa tiết tấu 3:2/4:3 M13, Voicing & Nửa Pedal M14A, Rootless II-V-I kiểu Bill Evans M14B, 4-Channel Memory M15 và GATE_3 phân nhánh A/B)."
+  }
+}

@@ -1,0 +1,2 @@
+# False positive: localStorage key name ('piano_ai_tutor_api_key_v1'), not an actual API key
+web/src/ai/settings.ts:generic-api-key:42

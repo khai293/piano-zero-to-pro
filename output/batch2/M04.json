@@ -1,0 +1,620 @@
+{
+  "module_id": "M04",
+  "stage_id": "STAGE_1",
+  "title": "Kỹ thuật Luồn ngón cái & Hợp âm 3 nốt",
+  "abrsm_equivalent": "Grade 1-2",
+  "estimated_weeks": 6,
+  "canonical_sources": [
+    {
+      "book_title": "Edna-Mae Burnam – A Dozen a Day Book 1",
+      "section": "Toàn tập bài khởi động cơ học (Group I–V)"
+    },
+    {
+      "book_title": "Czerny Op. 599",
+      "section": "Bài 1-25"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 25,
+    "read": 20,
+    "theory": 15,
+    "ear": 15,
+    "rep": 25
+  },
+  "learning_outcomes": {
+    "tech": "Thực hiện mượt mà kỹ thuật luồn ngón cái (thumb-under — đưa ngón cái luồn dưới lòng bàn tay để chạy tiếp nốt mới mà không vặn xoắn cổ tay hay nhô khuỷu tay) khi chạy gam (scale — chuỗi bậc thang âm) 1 quãng tám ở 3 giọng Đô trưởng (C Major), Sol trưởng (G Major), Fa trưởng (F Major); bấm đồng thời và thả lỏng hợp âm 3 nốt (triad — 3 nốt xếp cách nhau từng quãng 3) ở thế gốc bằng Trọng lượng cánh tay.",
+    "read": "Đọc mượt các bản nhạc vượt ra ngoài thế 5 ngón trong phạm vi 1 quãng tám (Czerny Op. 599 Bài 1–25), nhận biết ngay lập tức mẫu hình hợp âm 3 nốt (ba nốt nằm cùng trên dòng kẻ hoặc cùng trong khe) và dấu hóa bất thường (accidentals — dấu thăng #, giáng b tạm thời).",
+    "theory": "Hiểu cấu tạo gam trưởng (Major scale) theo công thức cung – nửa cung (T-T-S-T-T-T-S) để tự tìm đúng phím cho Đô trưởng, Sol trưởng (1 dấu thăng Fa#), Fa trưởng (1 dấu giáng Sib); phân biệt chính xác cấu tạo hợp âm 3 nốt trưởng (Major triad — âm thanh tươi sáng) và hợp âm 3 nốt thứ (Minor triad — âm thanh trầm lắng) ở thế gốc (root position).",
+    "ear": "Nghe và phân biệt tức thì màu sắc tươi sáng của hợp âm 3 nốt trưởng với màu sắc trầm buồn của hợp âm 3 nốt thứ; nhận ra bằng tai khi chạy gam bị lệch cao độ (thiếu dấu Fa# ở Sol trưởng hoặc thiếu Sib ở Fa trưởng).",
+    "rep": "Chơi hoàn chỉnh tối thiểu 2 bài chọn lọc từ Czerny Op. 599 (Bài 19 và Bài 21) và chuỗi bài tập hợp âm/luồn ngón trong Edna-Mae Burnam – A Dozen a Day Book 1 ở tốc độ 76–84 BPM với <= 2 lỗi, cổ tay giữ phẳng ổn định."
+  },
+  "weekly_roadmap": [
+    {
+      "week": 1,
+      "theme": "Giải phóng Ngón cái & Nguyên lý Không Vặn Cổ tay",
+      "focus_by_pillar": {
+        "TECH": "Tập bài khởi động Edna-Mae Burnam – A Dozen a Day Book 1 (Group I) kết hợp bài chuẩn bị luồn ngón không tiếng gõ: đặt ngón 2–3 trên D–E, lướt nhẹ ngón 1 (ngón cái) sang phím F bằng chuyển động ngang của cánh tay kết hợp Xoay cẳng tay (Forearm Rotation), tuyệt đối không xoay vặn cổ tay sang một bên.",
+        "READ": "Đọc và đánh ngay trên bản nhạc Czerny Op. 599 Bài 1–10 (hai tay ở khóa Sol để làm quen đọc nhanh nhiều nốt nhảy quãng trong phạm vi mở rộng).",
+        "THEORY": "Tìm hiểu khái niệm Cung (Tone / Whole step — cách nhau 2 nửa cung) và Nửa cung (Semitone / Half step — hai phím sát cạnh nhau nhất trên đàn); xây dựng công thức gam Đô trưởng (C-D-E-F-G-A-B-C).",
+        "EAR": "Nghe 2 phím sát cạnh nhau (nửa cung) so với 2 phím cách 1 phím (1 cung) và hát lại bậc 1–3–5 của gam Đô trưởng.",
+        "REP": "Làm quen cấu trúc Czerny Op. 599 Bài 11–15 (giữ bàn tay yên tĩnh 5 ngón mở rộng nhẹ), tập tách tay HS từng cụm 4 ô nhịp ở 60–68 BPM."
+      },
+      "week_milestone": "Ngón cái di chuyển linh hoạt qua lại dưới ngón 3 ở tốc độ chậm 60 BPM mà cổ tay không nhấp nhô hay vặn lệch góc."
+    },
+    {
+      "week": 2,
+      "theme": "Chinh phục Gam Đô trưởng & Sol trưởng (1 Quãng tám — Tay riêng -> Hai tay)",
+      "focus_by_pillar": {
+        "TECH": "Chạy gam Đô trưởng (số ngón tay phải 1-2-3-1-2-3-4-5, tay trái 5-4-3-2-1-3-2-1) và Sol trưởng (có Fa# bằng ngón 4 tay phải / ngón 2 tay trái) 1 quãng tám; tập riêng từng tay ở 60 -> 72 BPM theo Luật 3x.",
+        "READ": "Đọc Czerny Op. 599 Bài 16–18 và nhận diện dấu thăng (#) ở đầu dòng khóa biểu giọng Sol trưởng.",
+        "THEORY": "Áp dụng công thức T-T-S-T-T-T-S bắt đầu từ nốt Sol để chứng minh lý do Sol trưởng bắt buộc có phím đen Fa#.",
+        "EAR": "Hát và nghe kiểm tra bậc thứ 7 (nốt dẫn — leading tone: Si lên Đô, Fa# lên Sol) để cảm nhận sức hút về nốt chủ.",
+        "REP": "Khởi công Czerny Op. 599 Bài 19 (16 ô nhịp — bài tập luồn ngón cái và vắt ngón 3 qua ngón cái trong phạm vi 1 quãng tám) bằng Reverse Chunking ở 56 -> 68 BPM."
+      },
+      "week_milestone": "Chạy đều gam Đô trưởng và Sol trưởng riêng từng tay ở 72 BPM; hoàn thành ghép chậm nửa sau Czerny Bài 19."
+    },
+    {
+      "week": 3,
+      "theme": "Gam Fa trưởng (Số ngón đặc biệt) & Hợp âm 3 nốt Trưởng thế gốc",
+      "focus_by_pillar": {
+        "TECH": "Chạy gam Fa trưởng (có 1 dấu giáng Sib): áp dụng số ngón chuẩn tay phải 1-2-3-4-1-2-3-4 (luồn ngón cái sau ngón 4 để tránh đưa ngón cái ngắn lên phím đen Sib), tay trái giữ chuẩn 5-4-3-2-1-3-2-1; tập thả Arm Weight bấm hợp âm 3 nốt trưởng C, G, F thế gốc đồng thanh đều 3 nốt.",
+        "READ": "Nhận diện hình khối hợp âm 3 nốt trên khuông nhạc (3 đầu nốt chồng thẳng hàng dọc trên 3 dòng kẻ hoặc 3 khe liên tiếp) trong A Dozen a Day Book 1 (Group II–III).",
+        "THEORY": "Phân tích công thức hợp âm 3 nốt trưởng thế gốc (gốc + quãng 3 trưởng [4 nửa cung] + quãng 3 thứ [3 nửa cung], ví dụ C-E-G, G-B-D, F-A-C).",
+        "EAR": "Nghe phân biệt hợp âm rải (3 nốt đánh nối tiếp) và hợp âm chập (3 nốt rơi cùng lúc); kiểm tra 3 nốt có vang đều nhau không.",
+        "REP": "Hoàn thiện Czerny Op. 599 Bài 19 đạt 76–80 BPM (Luật 3x) và ghép trọn bộ bài tập hợp âm 3 nốt trong A Dozen a Day."
+      },
+      "week_milestone": "Luồn ngón cái sau ngón 4 ở gam Fa trưởng không bị vấp phím đen Sib; bấm chập 3 nốt hợp âm trưởng vang đồng thời không rải tiếng."
+    },
+    {
+      "week": 4,
+      "theme": "Hợp âm 3 nốt Thứ & Chuyển đổi Trưởng – Thứ",
+      "focus_by_pillar": {
+        "TECH": "Tập chuyển đổi giữa hợp âm trưởng và hợp âm thứ (hạ nốt giữa xuống 1 nửa cung: ví dụ C-E-G thành C-Eb-G; A-C#-E thành A-C-E) bằng cú thả Arm Weight mềm mại, nhấc nhẹ cổ tay thở giữa các hợp âm để không gồng cẳng tay.",
+        "READ": "Đọc Czerny Op. 599 Bài 20–22, chú ý mẫu chạy thang âm kết hợp hợp âm rải đơn giản.",
+        "THEORY": "Nắm công thức hợp âm 3 nốt thứ thế gốc (gốc + quãng 3 thứ [3 nửa cung] + quãng 3 trưởng [4 nửa cung], ví dụ A-C-E, D-F-A, E-G-B).",
+        "EAR": "Bài luyện nghe mù 10 hợp âm ngẫu nhiên (trưởng hoặc thứ) và gọi tên đúng màu sắc (tươi sáng = trưởng, trầm lắng = thứ) đạt >= 8/10.",
+        "REP": "Khởi công Czerny Op. 599 Bài 21 (16 ô nhịp — chạy thang âm 1 quãng tám hai tay) bằng Reverse Chunking và tách tay HS trước HT ở 56 -> 68 BPM."
+      },
+      "week_milestone": "Phân biệt chuẩn >= 80% hợp âm trưởng/thứ bằng tai; đánh riêng từng tay Czerny Bài 21 mượt ở 72 BPM."
+    },
+    {
+      "week": 5,
+      "theme": "Ghép Hai tay 3 Gam Trưởng & Chuỗi Hợp âm Bậc I–IV–V",
+      "focus_by_pillar": {
+        "TECH": "Ghép song song 2 tay 1 quãng tám cho cả 3 gam (Đô, Sol, Fa trưởng) từ 60 BPM tăng dần lên 76 BPM theo Luật 3x; tập chuyển hợp âm I–IV–V–I ở Đô trưởng bằng chuyển động tối thiểu của cánh tay.",
+        "READ": "Hoàn thành đọc hiểu Czerny Op. 599 Bài 23–25 (làm quen nhịp kép 6/8 ở Bài 23–24 và nhịp 2/4 ở Bài 25).",
+        "THEORY": "Giới thiệu bậc I (Chủ âm — Tonic), bậc IV (Hạ át — Subdominant) và bậc V (Át — Dominant) trong giọng Đô trưởng (C - F - G).",
+        "EAR": "Nghe chuyển động hòa âm từ bậc V (căng thẳng cần giải quyết) quay về bậc I (ổn định, kết thúc).",
+        "REP": "Nối hoàn chỉnh toàn bài Czerny Op. 599 Bài 21 (2 tay) lên mốc 76–80 BPM và ôn lại các bài luyện ngón A Dozen a Day Group IV–V."
+      },
+      "week_milestone": "Chạy 2 tay 3 gam Đô, Sol, Fa trưởng ở 76 BPM mà ngón cái không làm giật cổ tay."
+    },
+    {
+      "week": 6,
+      "theme": "Củng cố Tốc độ 80 BPM & Kiểm tra Cuối Module M04",
+      "focus_by_pillar": {
+        "TECH": "Đưa cả 3 gam Đô, Sol, Fa trưởng (2 tay, 1 quãng tám) lên chuẩn 80 BPM đều tròn tiếng cùng bộ hợp âm 3 nốt trưởng/thứ thế gốc.",
+        "READ": "Thị tấu các đoạn mới 8 ô nhịp từ Czerny Bài 1–10 hoặc A Dozen a Day ở 68 BPM không dừng.",
+        "THEORY": "Tổng ôn nhận diện nhanh trên phím đàn toàn bộ 6 hợp âm thế gốc (C, G, F trưởng và Am, Dm, Em thứ).",
+        "EAR": "Nghe phân biệt chính xác cả hợp âm trưởng/thứ lẫn sai sót dấu hóa trong gam.",
+        "REP": "Hoàn thiện Czerny Op. 599 Bài 19 và Bài 21 đạt 80–84 BPM với <= 2 lỗi theo Luật 3 lần đúng liên tiếp."
+      },
+      "week_milestone": "Đạt toàn bộ ngưỡng M04: 3 gam trưởng 2 tay ở 80 BPM, hợp âm trưởng/thứ chính xác, Czerny Bài 19 & 21 đạt chuẩn."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Kỹ thuật Luồn ngón cái không vặn cổ tay (Thumb-under / Thumb-passing without wrist twisting): Sai lầm kinh điển nhất là giữ cánh tay đứng yên rồi bẻ vẹo cổ tay ra ngoài để nhét ngón cái xuống dưới ngón 3. Thay vào đó, hãy làm theo 3 bước: (a) Chuẩn bị sớm: Ngay khi ngón 2 bấm phím, ngón cái đã khẽ thả lỏng trượt nhẹ vào phía dưới lòng bàn tay (không chờ đến lúc ngón 3 mới giật mình luồn vào); (b) Dịch chuyển ngang cánh tay (Lateral Arm Shift): Cẳng tay và khuỷu tay tịnh tiến ngang song song mặt phím theo hướng đi của gam để đưa bàn tay tới vị trí mới; (c) Xoay cẳng tay (Forearm Rotation): Dùng một cú xoay cẳng tay cực nhẹ về phía ngón cái khi bấm phím mới, giữ cho trục giữa ngón giữa và cẳng tay luôn thẳng hàng — tuyệt đối KHÔNG vặn cổ tay hay nhô vồng cổ tay lên cao. 2) Kỹ thuật Bấm hợp âm 3 nốt (Triad Arm Weight Drop): Cả 3 ngón (1-3-5) tạo thành khung vòm vững chắc (bridge) nhưng không gồng cứng. Thả rơi trọng lượng cả cánh tay (Arm Weight) xuống đáy 3 phím cùng lúc, sau đó thả lỏng cổ tay ngay lập tức ở đáy phím.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Khi tập hợp âm 3 nốt (1-3-5) hoặc luồn ngón cái ở tốc độ tăng dần trong Czerny Op. 599 và A Dozen a Day, tuyệt đối KHÔNG ép các ngón 2 và 4 co quắp gồng lên trời khi bấm 1-3-5, và không vặn cổ tay khi luồn ngón cái (nguy cơ gây viêm bao gân cổ tay De Quervain hoặc hội chứng ống cổ tay). BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập trung gam/hợp âm và dừng ngay lập tức nếu thấy đau nhói ở gốc ngón cái, cổ tay hoặc tê bì cẳng tay.",
+    "posture_checklist": [
+      "Trục cổ tay – cẳng tay luôn thẳng khi nhìn từ trên xuống (tuyệt đối không vẹo cổ tay sang trái/phải lúc luồn ngón cái).",
+      "Khuỷu tay linh hoạt trôi nhẹ theo chiều ngang của đàn khi tay chạy lên/xuống 1 quãng tám.",
+      "Khi bấm hợp âm 3 nốt bằng ngón 1-3-5, hai ngón không đánh (2 và 4) thả lỏng tự nhiên không nhổng cao.",
+      "Vai giữ thấp hoàn toàn sau mỗi cú thả Arm Weight xuống hợp âm; cổ tay nhún nhẹ đàn hồi ngay khi phím chạm đáy."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và kiểm tra lại trước khi tập phần REP (Tác phẩm) hoặc chạy gam nhanh.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai tự nhiên, không nhún vai lên khi luồn ngón cái, khi đánh quãng nhảy hoặc khi đánh sắc thái mạnh (f/ff)."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay treo tự do hơi phía trước thân, cẳng tay song song mặt phím và sẵn sàng xoay nhẹ quanh trục (Forearm Rotation) trong các mẫu rải hoặc móc kép."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay thẳng hàng tự nhiên, mềm dẻo đàn hồi; tuyệt đối không vặn nghiêng cổ tay khi luồn ngón cái và không khóa cứng khi bấm hợp âm 3 nốt."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Ngón tay cong tự nhiên hình vòm, các đốt ngón đầu chịu lực tốt không sụp lõm; các ngón không dùng đến luôn thả lỏng trên mặt phím."
+        },
+        {
+          "body_part": "Nghỉ phục hồi & Dừng khẩn cấp (Rest & Strain Rule)",
+          "check": "Nghỉ 2 phút sau mỗi 10 phút tập kỹ thuật Burnam/Czerny hoặc chạy gam tốc độ; dừng tập ngay lập tức nếu thấy đau nhói, nóng rát hoặc tê bì ở cẳng tay và cổ tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Nửa cung (Half step / Semitone) và Một cung (Whole step / Tone)**: Trên đàn piano, **nửa cung** là khoảng cách ngắn nhất giữa hai phím nằm sát cạnh nhau không có phím nào xen giữa (ví dụ phím trắng E sang phím trắng F, hoặc phím trắng C sang phím đen C# ngay sát trên nó). **Một cung** bằng đúng hai bước nửa cung cộng lại (luôn bỏ qua 1 phím ở giữa, ví dụ C sang D bỏ qua C#, hoặc E sang F# bỏ qua F).\n2) **Dấu thăng (`#` — Sharp), Dấu giáng (`b` — Flat) và Hóa biểu (Key signature)**: Dấu thăng `#` nâng cao độ của nốt lên **nửa cung** về phía bên phải (ví dụ F# là phím đen ngay bên phải phím F). Dấu giáng `b` hạ cao độ của nốt xuống **nửa cung** về phía bên trái (ví dụ Bb là phím đen ngay bên trái phím B). Khi một bản nhạc dùng cố định một vài phím đen từ đầu đến cuối, người ta đặt các dấu `#` hoặc `b` ngay đầu dòng nhạc bên cạnh khóa nhạc, gọi là **Hóa biểu (Key signature)**.\n3) **Công thức Gam trưởng (Major scale — Âm giai trưởng)**: Gam trưởng giống như một 'cầu thang 8 bậc' có âm thanh sáng sủa, vui tươi và ổn định. Mọi gam trưởng dù bắt đầu từ nốt nào cũng tuân theo đúng một công thức khoảng cách cố định: **1 cung – 1 cung – 1/2 cung – 1 cung – 1 cung – 1 cung – 1/2 cung** (viết tắt quốc tế: `W - W - H - W - W - W - H`). Nhờ công thức này:\n   - **Đô trưởng (C Major)**: `C - D - E - F - G - A - B - C` (0 dấu thăng/giáng, toàn bộ là phím trắng).\n   - **Sol trưởng (G Major)**: `G - A - B - C - D - E - F# - G` (có 1 dấu thăng cố định là **F#** để giữ đúng khoảng cách 1 cung từ E lên F# và 1/2 cung từ F# lên G).\n   - **Fa trưởng (F Major)**: `F - G - A - Bb - C - D - E - F` (có 1 dấu giáng cố định là **Bb** để giữ đúng khoảng cách 1/2 cung từ A lên Bb).\n4) **Hợp âm 3 nốt (Triad) ở Thế gốc (Root position)**: Khi bấm 3 nốt chồng lên nhau bằng cách nhảy cách từng phím trong gam (bậc 1 – bậc 3 – bậc 5, gọi là 'người tuyết' trên khuông nhạc vì cả 3 nốt cùng nằm trên 3 dòng hoặc cùng nằm trong 3 khe liền kề), ta có **Hợp âm 3 nốt ở thế gốc** (nốt gốc làm tên hợp âm nằm ở dưới cùng):\n   - **Hợp âm Trưởng (Major triad)**: Khoảng cách từ nốt gốc lên nốt giữa là **4 nửa cung (Quãng 3 trưởng — Major 3rd)**, từ nốt giữa lên nốt trên cùng là **3 nửa cung (Quãng 3 thứ — Minor 3rd)**. Âm thanh sáng, vững, vui tươi (ví dụ C Major = `C - E - G`; G Major = `G - B - D`; F Major = `F - A - C`).\n   - **Hợp âm Thứ (Minor triad)**: Đảo ngược lại — từ nốt gốc lên nốt giữa chỉ có **3 nửa cung (Quãng 3 thứ)**, còn từ nốt giữa lên nốt trên là **4 nửa cung (Quãng 3 trưởng)**. Âm thanh trầm lắng, sâu sắc hoặc hơi buồn (ví dụ A minor = `A - C - E`; D minor = `D - F - A`; E minor = `E - G - B`; hoặc hạ nốt giữa của C Major xuống nửa cung thành C minor = `C - Eb - G`).",
+    "why_it_matters": "Ở Giai đoạn 0, tay bạn bị 'nhốt' trong phạm vi 5 phím cố định. Khi hiểu công thức gam trưởng và dấu hóa (`F#` ở Sol trưởng, `Bb` ở Fa trưởng), bạn biết trước chính xác phím nào cần bấm trước khi luồn ngón cái, giúp tay chuẩn bị sẵn vị trí mà không bị khựng hay vặn cổ tay. Đồng thời, khả năng nhận diện nhanh hợp âm 3 nốt trưởng/thứ giúp mắt đọc một cụm 3 nốt thành một khối duy nhất (thay vì đọc từng nốt rời rạc) khi tập các bài *Czerny Op. 599* và mọi bản nhạc đệm tay trái ở Giai đoạn 1 trở đi.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Áp dụng Trọng lượng cánh tay — tuyệt đối không vặn khuỷu tay hay gập cổ tay khi luồn ngón cái):\n- Phút 1 (Kiểm tra công thức W-W-H-W-W-W-H ở Đô trưởng): Chậm rãi ở 60 BPM, dùng tay phải chạy gam Đô trưởng 1 quãng tám (`C4-D4-E4-F4-G4-A4-B4-C5`, thế ngón `1-2-3-1-2-3-4-5`), vừa đánh vừa đọc to khoảng cách từng bước: '1 cung - 1 cung - NỬA cung (E-F) - 1 cung - 1 cung - 1 cung - NỬA cung (B-C)'. Chú ý cho ngón cái trượt nhẹ qua dưới lòng bàn tay hướng sang F4 ngay khi ngón 2 bấm D4, giữ cổ tay thẳng mềm mại.\n- Phút 2 (Chứng minh lý do xuất hiện F# và Bb): Chơi gam Sol trưởng tay phải (`G4-A4-B4-C5-D5-E5-F#5-G5`, thế ngón `1-2-3-1-2-3-4-5`). Thử cố tình bấm nhầm F trắng để tai nghe sự chênh lệch (bước 6-7 bị hụt thành nửa cung), sau đó bấm đúng **F#** để nghe âm hút mượt về G5. Chuyển sang gam Fa trưởng tay phải (`F4-G4-A4-Bb4-C5-D5-E5-F5`, chú ý thế ngón `1-2-3-4-1-2-3-4` để tránh dùng ngón út lên phím đen Bb4).\n- Phút 3 (Xây hợp âm 3 nốt Trưởng từ phím trắng): Dùng tay phải bấm đồng thời 3 nốt bằng ngón `1-3-5` theo trọng lượng cánh tay (như quả bóng mềm thả rơi xuống 3 phím cùng lúc, không gõ giật): `C-E-G` (C Major), `F-A-C` (F Major), `G-B-D` (G Major). Đảm bảo 3 nốt vang lên cùng một khoảnh khắc.\n- Phút 4 (Biến hóa Trưởng thành Thứ chỉ bằng 1 ngón giữa): Bấm `C-E-G` (giữ 2 phách) -> hạ riêng ngón 3 xuống nửa cung thành `C-Eb-G` (C minor, giữ 2 phách). Thực hành cặp tương phản tiếp theo: `G-B-D` -> `G-Bb-D` (G minor), `F-A-C` -> `F-Ab-C` (F minor). Dùng tay trái với ngón `5-3-1` ở quãng trầm (`C3-E3-G3` -> `C3-Eb3-G3`) để tai cảm nhận rõ màu âm dày ấm ở quãng trầm.\n- Phút 5 (Hợp âm rải 3 nốt kết nối *A Dozen a Day*): Đánh rải từng nốt `1-3-5-3-1` trên hợp âm C Major, D minor (`D-F-A`), E minor (`E-G-B`), F Major, G Major, A minor (`A-C-E`) bằng động tác xoay nhẹ cẳng tay (Forearm Rotation), giữ vai thả lỏng hoàn toàn.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu & Phân câu Gam): Đếm phách đều trong khi luồn ngón ở nhịp 4/4 và 3/4",
+        "instructions": "Bật metronome ở 66 BPM. Khi mới học luồn ngón cái, 90% người mới vô thức làm phách thứ 4 (lúc ngón cái chui vào phím F4) bị chậm lại hoặc giật mạnh to hơn các nốt khác. Hãy tập bài tách nhịp sau đây để sửa dứt điểm:\n- Phần A (Vỗ tay & đọc số ngón trước khi chạm đàn): Vỗ 8 tiếng đều đặn trong 2 ô nhịp 4/4, miệng đọc to theo thế ngón tay phải gam Đô trưởng đi lên rồi đi xuống: `1 - 2 - 3 - 1 | 2 - 3 - 4 - 5 | 4 - 3 - 2 - 1 | 3 - 2 - 1 - nghỉ` (lưu ý đọc đều tăm tắp, không khựng ở chỗ `3 -> 1`).\n- Phần B (Trên phím đàn — Gam Sol trưởng và Fa trưởng): Chơi 1 quãng tám đi lên bằng tay phải theo trường độ nốt đen ở 66 BPM, riêng nốt cao nhất kéo dài thành nốt trắng (2 phách) rồi đi xuống. Tai lắng nghe âm lượng tại điểm chuyển ngón (`B4 -> C5` ở Sol trưởng, `Bb4 -> C5` ở Fa trưởng) xem có bị 'giọng búa' nặng hơn các nốt kia không.",
+        "self_check_answer": "Cách tự chấm: Ghi âm lại một lượt chạy gam Đô, Sol, Fa trưởng đi lên và đi xuống cùng metronome 66 BPM. Khi nghe lại mà nhắm mắt: (1) Không nghe thấy bất kỳ khoảng hở hay sự chậm nhịp nào tại nốt thứ 4 (F4 ở Đô trưởng, C5 ở Sol/Fa trưởng); (2) Âm lượng của nốt ngón cái (ngón 1) sau khi luồn vào phải êm đều ngang bằng với nốt ngón 3 trước đó (nếu nốt ngón 1 kêu to chói bất thường tức là người tập đang vặn cổ tay hoặc đập ngón cái xuống phím). Đạt chuẩn khi cả 3 gam chạy mượt 3 lần liên tiếp ở 66–72 BPM."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm hợp âm): Phân biệt Hợp âm 3 nốt Trưởng (Major) và Thứ (Minor) gắn với giai điệu quen thuộc",
+        "instructions": "Bước 1 — Neo cảm xúc âm thanh bằng giai điệu:\n- **Hợp âm Trưởng (Major triad):** Nghe sáng, mở rộng, vững chãi như nắng ban mai. Gợi nhớ tiếng kèn chào mừng hoặc 3 nốt đầu của nhiều bài hát thiếu nhi tươi vui (ví dụ khi bạn rải `C - E - G` lên cao, âm thanh mang tính khẳng định, lạc quan).\n- **Hợp âm Thứ (Minor triad):** Nghe trầm tư, sâu lắng, hơi man mác buồn hoặc kịch tính (vì nốt giữa bị hạ thấp nửa cung nên khoảng cách dưới thu hẹp lại). Gợi nhớ không khí cổ tích bí ẩn hoặc đoạn mở đầu trầm lắng của các bản ballad buồn.\nBước 2 — Bài tập nghe đối chiếu 8 hợp âm (Nhờ bạn bấm, hoặc nhắm mắt bấm sẵn tay vào phím đàn trên các hợp âm ngẫu nhiên và tự nghe trước khi nhìn phím):\n1) `C - E - G` | 2) `A - C - E` | 3) `D - F - A` | 4) `G - B - D` | 5) `C - Eb - G` | 6) `F - A - C` | 7) `E - G - B` | 8) `D - F# - A`.\nVới mỗi hợp âm, hãy bấm cả 3 nốt cùng lúc, ngân 2 giây rồi hát nhỏ lại từng nốt từ dưới lên trên ('Đồ - Mì - Sól' cho Trưởng, 'Đồ - Mê - Sól' cho Thứ) và gọi tên 'Trưởng' hay 'Thứ'.",
+        "self_check_answer": "Đáp án chuẩn 8 hợp âm:\n1) `C - E - G`: Đô Trưởng (C Major — sáng, 4+3 nửa cung).\n2) `A - C - E`: La Thứ (A minor — trầm, 3+4 nửa cung).\n3) `D - F - A`: Rê Thứ (D minor — trầm, 3+4 nửa cung).\n4) `G - B - D`: Sol Trưởng (G Major — sáng, 4+3 nửa cung).\n5) `C - Eb - G`: Đô Thứ (C minor — trầm, 3+4 nửa cung).\n6) `F - A - C`: Fa Trưởng (F Major — sáng, 4+3 nửa cung).\n7) `E - G - B`: Mi Thứ (E minor — trầm, 3+4 nửa cung).\n8) `D - F# - A`: Rê Trưởng (D Major — sáng, 4+3 nửa cung).\nNgưỡng đạt: Nhận diện đúng >= 7/8 hợp âm (>= 87.5%). Mẹo tự sửa nếu nhầm: sau khi bấm 3 nốt cùng lúc, thử hát riêng nốt ở giữa (bậc 3) — nếu nốt giữa nghe 'vui và kéo lên sáng', đó là Trưởng; nếu nốt giữa nghe 'chùng xuống gần nốt gốc', đó là Thứ."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M04): Kiểm tra cấu tạo Gam trưởng, Hợp âm 3 nốt & Cảm âm",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau (không mở sách hoặc bảng công thức):\n1. Trong gam Sol trưởng (G Major), nốt nào bắt buộc phải đánh phím đen và vì sao?\n2. Trong gam Fa trưởng (F Major), nốt nào phải giáng xuống, và thế ngón tay phải 1 quãng tám đi lên là dãy số nào?\n3. Nốt thứ 4 của gam Đô trưởng (C4->C5) được đánh bằng ngón tay số mấy ở tay phải, và bằng ngón số mấy ở tay trái?\n4. Gọi tên 3 nốt cấu tạo nên hợp âm Fa trưởng (F Major) ở thế gốc.\n5. Để biến hợp âm Sol trưởng (`G - B - D`) thành hợp âm Sol thứ (G minor), cần thay đổi nốt nào và thay đổi như thế nào?\n6. Hợp âm gồm 3 nốt `A - C - E` là hợp âm Trưởng hay Thứ? Đếm số nửa cung từ A lên C để chứng minh.\n7. Nếu trên bản nhạc tay trái thấy 3 nốt xếp chồng thẳng đứng trên Khe 1 (`F3`), Khe 2 (`A3`), Khe 3 (`C4`), đó là hợp âm gì?\n8. Tại sao khi tập *Czerny Op. 599* có hợp âm 3 nốt tay trái ở thế gốc, ta không được khóa cứng cổ tay rồi lấy ngón đập xuống?\n9. Thực hành nghe trên đàn: Nhắm mắt, đánh `E4 - G4 - B4` rồi `E4 - G#4 - B4`. Hợp âm nào là Mi trưởng, hợp âm nào là Mi thứ?\n10. Thực hành kiểm chứng tốc độ trên đàn: Chạy tay phải và tay trái (tách riêng từng tay HS) 3 gam Đô, Sol, Fa trưởng 1 quãng tám ở 72 BPM đạt 3 lần đúng liên tiếp không vấp.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%):\n1. Nốt **F#** (Fa thăng). Vì theo công thức `W-W-H-W-W-W-H`, bậc 6 (E) lên bậc 7 phải cách 1 cung (E -> F#) và bậc 7 lên bậc 8 (G) phải cách 1/2 cung (F# -> G).\n2. Nốt **Bb** (Si giáng). Thế ngón tay phải gam Fa trưởng 1 quãng tám là `1 - 2 - 3 - 4 - 1 - 2 - 3 - 4` (ngón cái luồn sau ngón 4 để vào phím trắng C5, giúp ngón 4 bấm thoải mái phím đen Bb4).\n3. Tay phải: Nốt thứ 4 là F4, đánh bằng **ngón 1** (ngón cái luồn vào). Tay trái: Nốt thứ 4 là F3, đánh bằng **ngón 2** (vì tay trái đi lên 1 quãng tám dùng thế ngón `5 - 4 - 3 - 2 - 1 - 3 - 2 - 1`, tới bậc 6 A3 mới vắt ngón 3 qua ngón 1).\n4. `F - A - C`.\n5. Hạ nốt giữa **B xuống nửa cung thành Bb**, tạo thành `G - Bb - D`.\n6. **La Thứ (A minor)**. Từ A lên C có 3 nửa cung (`A -> A# -> B -> C`), đây là Quãng 3 thứ nên hợp âm mang tính Thứ.\n7. Hợp âm **Fa trưởng (F Major)** ở thế gốc (`F3 - A3 - C4`).\n8. Vì đập ngón từ cổ tay khóa cứng gây căng gân cẳng tay và tiếng bị chói; phải thả nhẹ **Trọng lượng cánh tay (Arm Weight)** qua 3 đầu ngón cong vững như kiềng 3 chân.\n9. `E4 - G4 - B4` là **Mi thứ (E minor)** (nghe trầm); `E4 - G#4 - B4` là **Mi trưởng (E Major)** (nghe sáng).\n10. Đạt câu 10 khi mỗi gam đánh đều tiếng, cổ tay thẳng mềm mại, đúng 3 lần liên tiếp ở 72 BPM với metronome."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Czerny Op. 599 — Bài 19 (Exercise No. 19 — Luồn ngón cái trong phạm vi 1 quãng tám Đô trưởng)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — mở rộng qua lại từ thế 5 ngón lên đủ 1 quãng tám (C4–C5 ở tay phải)",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) phần chạy nốt qua điểm luồn ngón cái (ngón 3 -> ngón 1 đi lên, ngón 1 -> ngón 3 đi xuống) và tập riêng tay trái (HS) phần giữ nhịp đệm đơn giản. Chỉ ghép hai tay (HT) khi mỗi tay đạt 3 lần đúng liên tiếp ở 72 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập ngược từ 4 ô nhịp kết 13–16 (Reverse Chunking): tập riêng HS kiểm soát cú vắt ngón 3 qua ngón 1 khi đi xuống về nốt Đô (C4) rồi ghép HT chậm.",
+          "common_traps_and_fixes": "Bẫy 1 (Đập mạnh ngón cái vào phím ở đoạn kết do không xoay cẳng tay): Cách sửa: Dùng Forearm Rotation nghiêng nhẹ sang phía ngón cái sao cho cạnh ngoài ngón cái chạm phím êm bằng trọng lượng tự nhiên, không giáng mạnh."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 9–12, chú ý điểm dịch chuyển vị trí tay qua lại liên tục mà vẫn giữ âm thanh legato mượt mà. Nối liền C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị đứt khoảng hở âm thanh giữa ngón 3 và ngón 1 khi vắt tay): Cách sửa: Tập giữ phím ở ngón 3 (tay phải) trong lúc di chuyển ngón 1 sang vị trí mới, dùng cánh tay tịnh tiến ngang mượt."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "5-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 5–8; kiểm tra trục cổ tay thẳng từ trên xuống khi luồn ngón cái đi lên. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Vặn xoắn cổ tay và nhấc cao khuỷu tay khi đưa ngón cái vào phím F4): Cách sửa: Đặt gương nhỏ hoặc nhìn thẳng từ trên xuống bàn tay, chỉ cho phép cẳng tay trượt ngang chứ không bẻ góc cổ tay."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-4",
+          "practice_order": 4,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm mở đầu 1–4, rồi nối toàn bài C4 -> C3 -> C2 -> C1 tăng dần +5 BPM theo Luật 3x tới 80 BPM.",
+          "common_traps_and_fixes": "Bẫy 4 (Đánh vội nhịp ở các ô đầu trước khi đến chỗ luồn ngón): Cách sửa: Bám sát tiếng máy đếm nhịp ở tốc độ khởi điểm 56 BPM, đếm to '1-2-3-4' giữ đều từng phách."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Vặn cổ tay và nhấc khuỷu tay khi luồn ngón cái: khắc phục bằng dịch chuyển ngang cánh tay (Lateral Shift) kết hợp Forearm Rotation.",
+        "Ngón cái đập nặng tiếng hơn các ngón khác (thumb accent): khắc phục bằng giữ cạnh ngoài ngón cái mềm mại khi chạm phím.",
+        "Đứt legato tại điểm nối ngón 3 và ngón 1: khắc phục bằng chuẩn bị vị trí ngón cái ngay khi ngón 2 đang đánh."
+      ]
+    },
+    {
+      "piece_name": "Czerny Op. 599 — Bài 21 (Exercise No. 21 — Chạy thang âm 1 quãng tám hai tay)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — kết hợp chuyển động thang âm 1 quãng tám qua lại hai tay",
+      "hs_before_ht_protocol": "BẮT BUỘC đánh riêng tay phải (HS) và tay trái (HS) thuộc lòng điểm luồn ngón (tay phải luồn sau ngón 3 khi lên, tay trái luồn sau ngón 3 khi xuống) đạt 3 lần đúng liên tiếp ở 76 BPM trước khi ghép hai tay (HT).",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 58,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập ngược từ cụm kết 13–16: chú ý cả hai tay cùng hạ cánh gọn gàng về chủ âm Đô trưởng ở ô 16.",
+          "common_traps_and_fixes": "Bẫy 1 (Ngón 4 và ngón 5 tay trái bị vấp hoặc đánh nhỏ tiếng ở chuỗi đi xuống kết bài): Cách sửa: Xoay nhẹ cẳng tay trái về phía ngoài (ngón 5) và thả Arm Weight đều cho ngón 4–5."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 58,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT cụm 9–12, nơi hai tay luồn ngón không cùng một thời điểm khi chạy song song. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Hai tay luồn ngón lệch thời điểm dẫn đến đánh rải nốt 'tạch-tạch' thay vì chập đồng thanh): Cách sửa: Tập biến tấu tiết tấu chậm (dài – ngắn, rồi ngắn – dài) khi tách tay và khi ghép 58 BPM để khóa điểm rơi đồng thời."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "5-8",
+          "practice_order": 3,
+          "bpm_start": 58,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT cụm 5–8; giữ nhịp chạy đều không tăng tốc bất ngờ giữa câu. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Gồng cứng vai khi chạy hết quãng tám lên tới nốt cao C5): Cách sửa: Để thân người hơi nghiêng nhẹ sang phải theo chiều tay di chuyển và thả thấp vai."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-4",
+          "practice_order": 4,
+          "bpm_start": 58,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT cụm 1–4, rồi nối trọn vẹn C4 -> C3 -> C2 -> C1 theo Luật 3x lên mức 80–84 BPM.",
+          "common_traps_and_fixes": "Bẫy 4 (Bấm thừa hoặc thiếu ngón ở điểm chuyển đầu ô 2): Cách sửa: Đọc to số ngón của riêng tay nghịch (thường là tay trái) khi ghép chậm."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Hai tay không rơi đồng thời khi chạy song song do điểm luồn ngón khác nhau: khắc phục bằng tập biến tấu tiết tấu chậm và tách HS.",
+        "Căng cứng gốc ngón cái khi vội luồn ngón: khắc phục bằng chuẩn bị ngón cái sớm dưới ngón 2.",
+        "Âm thanh ngón 4–5 tay trái mờ nhạt: khắc phục bằng Forearm Rotation hướng ngón út."
+      ]
+    },
+    {
+      "piece_name": "Edna-Mae Burnam – A Dozen a Day Book 1 (Chuỗi bài tập Hợp âm 3 nốt & Luồn ngón — Group I–III)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — hợp âm 3 nốt thế gốc C, F, G và chuyển tay 1 quãng tám",
+      "hs_before_ht_protocol": "Tập riêng từng tay thả Arm Weight bấm đủ 3 nốt hợp âm vang cùng 1 lúc ở 60 BPM, sau đó mới ghép hai tay đồng thời để kiểm tra 6 âm thanh rơi xuống cùng 1 tích tắc.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16 (Group III — Kết hợp hợp âm & chạy ngón)",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập ngược từ phần kết: chuyển mượt từ thế chạy ngón sang thế bấm chập hợp âm 3 nốt.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh rải hợp âm 3 nốt không đều do ngón 5 chậm hơn ngón 1): Cách sửa: Tạo sẵn khung vòm tay trên 3 phím trước khi thả Arm Weight, dồn ý thức nhẹ vào cạnh ngoài ngón 5."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12 (Group II — Đổi bậc hợp âm 3 nốt)",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập chuyển từ hợp âm C (C-E-G) sang F (F-A-C) và G (G-B-D) thế gốc bằng cách nhấc nhẹ cả khung tay di chuyển ngang song song mặt phím. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị sập đốt ngón đầu tiên hoặc vểnh ngón 2–4 khi bấm 1-3-5): Cách sửa: Giữ các đầu ngón 1-3-5 cong vững, thả lỏng hoàn toàn ngón 2 và 4 đặt hờ trên phím D và F."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "1-8 (Group I — Khởi động thả Arm Weight & Luồn ngón)",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập từng tay rồi ghép hai tay phần khởi động đi lên/xuống hợp âm rải, nối trọn chuỗi C3 -> C2 -> C1 đạt 76 BPM theo Luật 3x.",
+          "common_traps_and_fixes": "Bẫy 3 (Gồng cứng cổ tay sau khi bấm hợp âm): Cách sửa: Ngay sau tiếng vang của hợp âm, thả nhẹ cổ tay nhún xuống 1 cm rồi hồi về vị trí trung tính để xả hết lực căng."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Hợp âm 3 nốt bị đánh rải ('tạch-tạch-tạch') thay vì vang đồng thời: khắc phục bằng định hình sẵn vòm tay 1-3-5 trước khi thả Arm Weight.",
+        "Căng cứng cổ tay và vểnh ngón 2–4: khắc phục bằng thả lỏng ngón không đánh chạm hờ mặt phím và nhún xả cổ tay.",
+        "Nhìn tay quá lâu khi chuyển bậc hợp âm: khắc phục bằng cảm nhận khoảng cách dịch chuyển ngang của cánh tay."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Czerny Op. 599 (Bài 1–10 trích đoạn 8 ô nhịp) & Edna-Mae Burnam – A Dozen a Day Book 1 (các tiểu mục mới chưa tập)",
+    "level_note": "Mức Pre-Grade 1 / Grade 1 sớm: giữ trong thế 5 ngón mở rộng nhẹ, không có bước luồn ngón phức tạp để học viên tập trung đọc đúng nốt và nhịp.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới dài 8 ô nhịp. Dành 30 giây quét mắt tìm nốt cao nhất, thấp nhất, nhận diện mẫu hợp âm 3 nốt hoặc bước đi liền bậc. Bật metronome 66–72 BPM và đánh liền mạch 8 ô nhịp không dừng lại sửa lỗi.",
+    "target_metrics": {
+      "bpm": "66-72 BPM",
+      "max_errors": "<= 2 lỗi/8 ô nhịp",
+      "reading_speed_limit": "<= 1.8 giây/nốt"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "56-68",
+            "task": "Thực hiện Checklist tư thế 30 giây. Tập chuẩn bị luồn ngón cái (Thumb-under) trên bàn phím không vặn cổ tay: dùng tay phải (RH) đánh cụm C-D-E (ngón 1-2-3) rồi luồn nhẹ ngón cái xuống dưới lòng bàn tay để chạm phím F trong khi cả cánh tay trượt ngang nhẹ sang phải; đối với tay trái (LH) khi đi xuống từ G-F-E (ngón 1-2-3), vắt nhẹ ngón 3 sang phím D hoặc luồn ngón cái khi đi lên (5-4-3-2-1 rồi ngón 3 chạm A) với cổ tay giữ thẳng mềm mại. Kết hợp 2 bài khởi động ngắn trong Edna-Mae Burnam – A Dozen a Day Book 1 ở 56-68 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM). Nghỉ 2 phút nếu thấy căng ngón cái."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu chậm các mẫu 5 ngón mở rộng và hợp âm rải đơn giản trong Czerny Op. 599 (Bài 1-3) ở 56 BPM (mức dễ hơn bài chính). Tập thói quen mắt nhận diện số ngón chuyển vị trí trước khi tay di chuyển."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 599 (Bài 1-5). Áp dụng Reverse Chunking: chia mỗi bài thành cụm 4 ô nhịp, tập riêng cụm cuối bằng tay trái (HS) trước từ 56 lên 68 BPM (3 lần đúng liên tiếp), sau đó tập HS tay phải cụm cuối, nối lùi lên đầu bài rồi mới ghép hai tay (HT) ở 58-64 BPM với vai thả lỏng."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học cấu tạo âm giai Đô trưởng (C Major: Toàn-Toàn-Bán-Toàn-Toàn-Toàn-Bán) và cách ghép chồng quãng 3 để tạo hợp âm 3 nốt thế gốc (Root-position triad) Đô trưởng (C-E-G) và La thứ (A-C-E). Tự bấm xen kẽ hợp âm trưởng và thứ trên đàn để tai phân biệt màu âm sáng (trưởng) và trầm buồn (thứ)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho tiểu phẩm Giai đoạn 0 (Beyer Op. 101 Bài 40 và Bartók Mikrokosmos Vol. 1 Bài 20) trong Repertoire Vault ở 76 BPM: đạt <= 1 lỗi nhỏ -> thăng lên Mốc Ngày 30; vấp >= 2 vị trí -> quay lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "58-70",
+            "task": "Chạy hoàn chỉnh gam Đô trưởng (C Major) 1 quãng tám từng tay (RH 1-2-3-1-2-3-4-5; LH 5-4-3-2-1-3-2-1) kết hợp bài tập nhảy và hít thở trong Burnam – A Dozen a Day Book 1. Kiểm soát cổ tay luôn thẳng ngang bằng, không giật cổ tay tại điểm chuyển ngón 3-1 ở 58-70 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi cẳng tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Czerny Op. 599 (Bài 6-7) và đọc nhanh các ký hiệu hợp âm 3 nốt xếp chồng theo chiều dọc trên Khóa Sol và Khóa Fa ở 58 BPM, nhận diện hình dáng 3 nốt cùng nằm trên dòng hoặc cùng nằm trong khe."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 599 (Bài 6-10). Dùng Reverse Chunking: tách 4 ô nhịp cuối (Cụm 2) của Bài 8 và Bài 10, tập HS tay trái đệm hợp âm/nốt giữ thật nhẹ bằng Trọng lượng Cánh tay ở 58-70 BPM (3x đúng), tập HS tay phải có đoạn luồn ngón ở 58-70 BPM, rồi ghép HT ở 60-66 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tìm hiểu quy luật gam Sol trưởng (G Major — cần có nốt Fa# ở bậc 7 để giữ đúng cấu trúc nửa cung cuối âm giai) và bấm hợp âm 3 nốt Sol trưởng (G-B-D), Mi thứ (E-G-B). Tập nghe 4 hợp âm 3 nốt bất kỳ (trưởng hoặc thứ) và gọi đúng tính chất trưởng/thứ."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập lại Czerny Op. 599 (Bài 4-5) từ Ngày 1 ở 64 BPM, kiểm tra kỹ độ cong ngón tay và sự thư giãn của ngón cái khi bấm phím trắng."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "60-72",
+            "task": "Tập gam Sol trưởng (G Major) 1 quãng tám HS từng tay (giữ thế ngón 1-2-3-1-2-3-4-5 cho RH và 5-4-3-2-1-3-2-1 cho LH, bấm tự nhiên phím đen F# bằng ngón 4 tay phải / ngón 2 tay trái mà không đẩy cổ tay vào sâu quá mức) + bài Burnam – A Dozen a Day Book 1 ở 60-72 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Czerny Op. 599 (Bài 11-12) có dấu hóa F# của giọng Sol trưởng ở 58-60 BPM, mắt chú ý tìm ký hiệu dấu thăng đầu dòng (key signature) trước khi bắt đầu đánh."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 599 (Bài 11-14). Áp dụng Reverse Chunking: tập 4 ô cuối trước bằng HS từ 60 lên 72 BPM (đúng 3 lần liên tiếp mới +5 BPM), chú trọng Xoay Cẳng tay (Forearm Rotation) trong các mẫu đệm rải Alberti sơ khởi ở tay trái, sau đó ghép HT từ cuối lên đầu ở 60-68 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học quy luật gam Fa trưởng (F Major — cần hạ nốt Si xuống Si giáng Bb ở bậc 4) và xây dựng 3 hợp âm trưởng/thứ cơ bản từ âm giai C, G, F. Tập nghe giai điệu 5 nốt đầu của âm giai trưởng và hát/đánh lại đúng nốt chủ âm (Tonic)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Czerny Op. 599 (Bài 5 và Bài 10) ở 68 BPM: đánh trọn vẹn không dừng nhịp; nếu <= 1 lỗi nhỏ thì chuyển Mốc Ngày 7, nếu >= 2 chỗ vấp thì quay về Ngày 1 cắt cụm."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "62-74",
+            "task": "Tập gam Fa trưởng (F Major) 1 quãng tám HS từng tay — chú ý thế ngón đặc biệt của tay phải: 1-2-3-4-1-2-3-4 (ngón 4 bấm Bb rồi mới luồn ngón cái sang C để không phải vặn cổ tay!) và tay trái 5-4-3-2-1-3-2-1. Chạy kết hợp bài hợp âm 3 nốt trong Burnam – A Dozen a Day Book 1 ở 62-74 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy mỏi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Czerny Op. 599 (Bài 15-16) có dấu hóa Bb của giọng Fa trưởng và các hợp âm 3 nốt thế gốc ở tay trái tại 60 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 599 (Bài 15-18). Áp dụng Reverse Chunking: chia từng cụm 2-4 ô nhịp có chứa hợp âm 3 nốt bấm đồng thời. Tập HS tay trái thả toàn bộ Trọng lượng Cánh tay vào cả 3 đầu ngón cùng lúc để tiếng hợp âm vang đều không bị gãy ngón ở 60-72 BPM (3x đúng), rồi ghép HT với giai điệu tay phải từ 60 lên 70 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích tất cả các hợp âm 3 nốt thế gốc xuất hiện trên 7 bậc của giọng Đô trưởng (C, Dm, Em, F, G, Am, Bdim — giải thích Bdim là hợp âm giảm có 2 quãng 3 thứ chồng lên nhau). Nghe phân biệt bằng tai hợp âm trưởng, thứ và giảm khi bấm từ nốt C."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại gam Đô trưởng và Sol trưởng 2 tay song song ở 70 BPM (kiểm tra cổ tay mượt khi luồn ngón cái)."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-76",
+            "task": "Ghép hai tay (HT) chạy song song 1 quãng tám cả 3 gam Đô trưởng, Sol trưởng và Fa trưởng (riêng gam Fa trưởng chú ý tay phải luồn sau ngón 4 trong khi tay trái luồn sau ngón 1/ngón 3 theo chiều lên xuống). Tập với Metronome 64-76 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc thị tấu Czerny Op. 599 (Bài 19-20) ở 60-62 BPM, tập nhận diện nhanh hợp âm 3 nốt C, F, G ở Khóa Fa mà không cần đọc từng nốt từ dưới lên."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Czerny Op. 599 (Bài 19-22). Dùng Reverse Chunking: tập cụm 4 ô cuối trước bằng HS (62->74 BPM, 3x đúng), xử lý các câu chạy gam ngắn nối tiếp trong Bài 21-22 bằng cách thả lỏng vai và trượt ngang cánh tay, rồi ghép HT ở 62-72 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành chuyển đổi nhanh giữa hợp âm trưởng và hợp âm thứ bằng cách dịch chuyển ngón giữa (bậc 3) xuống nửa cung trên bàn phím (ví dụ C -> Cm, F -> Fm, G -> Gm). Tự kiểm tra tai nghe: đánh ngẫu nhiên 6 hợp âm thế gốc và xác định ngay Trưởng hay Thứ."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 7 cho Czerny Op. 599 (Bài 10) và Mốc Ngày 3 cho Bài 14 ở 70-72 BPM, bảo đảm hợp âm tay trái không bị ồn lấn át tay phải."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "66-78",
+            "task": "Luyện chuỗi 3 gam Đô, Sol, Fa trưởng 2 tay 1 quãng tám kết hợp bài bấm hợp âm 3 nốt nảy nhẹ cổ tay (C-F-G-C) trong Burnam – A Dozen a Day Book 1 từ 66 lên 78 BPM theo Luật 3x (+5/-5 BPM). Dừng nghỉ 2 phút nếu xuất hiện dấu hiệu mỏi ngón."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Czerny Op. 599 (Bài 23-24) và các mẫu hợp âm rải 3 nốt ở tốc độ 62 BPM, đọc trôi chảy không dừng mắt giữa ô nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Czerny Op. 599 (Bài 23-25). Áp dụng Reverse Chunking: chia Bài 25 thành 3 cụm 4 ô nhịp (Cụm 3 cuối -> Cụm 2 giữa -> Cụm 1 đầu), tập HS Cụm 3 ở 64-78 BPM (3x đúng), nối lùi Cụm 2+3 HS, rồi ghép HT cả bài ở 64-74 BPM giữ cổ tay mềm dẻo."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tổng ôn cấu trúc 3 gam Đô, Sol, Fa trưởng cùng bộ hợp âm 3 nốt bậc I-IV-V tương ứng trên phím đàn. Tập bài cảm âm nghe chuỗi 3 hợp âm I - IV - V - I và nhận diện khi nào giai điệu kết thúc trọn vẹn về bậc I (âm chủ)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn Mốc Ngày 30 cho tiểu phẩm Giai đoạn 0 (Bartók Bài 20) ở 78 BPM và rà lại đoạn khó nhất của Czerny Bài 18 ở 72 BPM."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-80",
+            "task": "Kiểm tra mục tiêu kỹ thuật cuối M04: chạy đều 2 tay 1 quãng tám cả 3 gam Đô, Sol, Fa trưởng ở 68-80 BPM theo Luật 3x (+5/-5 BPM), bảo đảm ngón cái luồn êm không giật cổ tay và âm lượng 8 nốt lên xuống đồng đều."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu thử 8 ô nhịp trích từ nhóm bài đầu của Czerny Op. 599 hoặc bài tương đương ở mức Grade 1 sơ khởi tại 62 BPM, giữ mạch nhịp liên tục dù có sai 1 nốt nhỏ."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra hoàn chỉnh Czerny Op. 599 (Bài 24 và Bài 25) ở 74-78 BPM (mục tiêu <= 2 lỗi). Nếu vấp ở ô nào, dừng đánh lại cả bài; lập tức dùng Reverse Chunking cắt cụm 2 ô bị vấp tập HS ở 64 BPM (3 lần đúng liên tiếp) rồi nối lại HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự test nhận diện bằng tai 8 hợp âm 3 nốt (Trưởng/Thứ bất kỳ trên phím trắng) + viết/đánh lại từ trí nhớ công thức 3 gam Đô, Sol, Fa trưởng đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang soi cổ tay khi luồn ngón cái ở gam Fa trưởng 76-80 BPM. Nạp Czerny Op. 599 (Bài 25) vào Repertoire Vault bắt đầu lịch Spaced Repetition Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy gam Đô/Sol/Fa trưởng 1 quãng tám HS rồi HT (60-76 BPM, Luật 3x) + 1 bài Burnam ngắn.",
+        "READ": "5 phút: Thị tấu 4-8 ô nhịp hợp âm 3 nốt và mẫu gam ngắn trong Czerny Op. 599 (Bài 1-25).",
+        "REP": "15 phút: Áp dụng Reverse Chunking cho 1 bài Czerny trọng tâm (8 phút HS từng tay chỉnh luồn ngón/hợp âm + 7 phút HT ở 60-74 BPM).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 bấm hợp âm 3 nốt trưởng/thứ thế gốc trên phím; Ngày 2, 4, 6 nghe phân biệt trưởng/thứ và bậc âm giai."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Chạy kiểm tra 3 gam trưởng C, G, F ở 72-80 BPM.",
+        "READ": "5 phút: Thị tấu 8 ô nhịp Czerny Op. 599 mới ở 62 BPM.",
+        "REP": "10 phút: Chạy trọn vẹn Czerny Op. 599 Bài 25 ở 74-78 BPM (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Tự test 6 hợp âm trưởng/thứ bằng tai.",
+        "REVIEW": "5 phút: Ôn bài Giai đoạn 0 trong Repertoire Vault (Mốc Ngày 14/30) và soi video cổ tay khi luồn ngón."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Tập đầy đủ bộ bài Burnam – A Dozen a Day Book 1 trong ngày và chạy đều cả 3 gam Đô, Sol, Fa trưởng (HS và HT) lên tới 80 BPM theo Luật 3x, kèm bắt buộc 2 phút nghỉ thả lỏng sau phút thứ 10.",
+        "READ": "10 phút: Thị tấu mở rộng 2-3 bài nhẹ hơn trong Czerny Op. 599 (Bài 1-25) ở 60-64 BPM để tăng phản xạ nhìn hợp âm 3 nốt.",
+        "REP": "40 phút: Mổ xẻ kỹ 3-4 bài Czerny Op. 599 liên tiếp bằng Reverse Chunking (20 phút HS chỉnh sạch độ đều ngón + 20 phút HT kết hợp kiểm soát Trọng lượng Cánh tay cho hợp âm), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Xây dựng và bấm tất cả hợp âm 3 nốt trên 7 bậc của cả 3 giọng Đô, Sol, Fa trưởng + luyện tai phân biệt Trưởng, Thứ và Giảm.",
+        "REVIEW": "10 phút: Vận hành Spaced Repetition cho kho bài M03 (5 phút) và các bài Czerny đầu tuần của M04 (5 phút) ở 72-78 BPM."
+      }
+    }
+  },
+  "stage_1_execution_notes": {
+    "biomechanics_upgrades_from_stage_0": [
+      "Trong Giai đoạn 1, người học bắt đầu di chuyển vượt ra ngoài phạm vi 5 ngón (chạy gam 1 quãng tám, đánh hợp âm 3 nốt và câu lướt 16th-note trong Arabesque). Mọi chuyển động đều phải giữ nguyên 2 nguyên tắc lõi: Trọng lượng Cánh tay (Arm Weight) và Xoay Cẳng tay (Forearm Rotation).",
+      "Khi tập luồn ngón cái (Thumb-under) ở M04 và M07, tuyệt đối không vặn xoắn cổ tay ra ngoài hoặc hất khuỷu tay lên cao; thay vào đó, dẫn cả cẳng tay trượt ngang mượt mà cùng hướng chạy gam.",
+      "Với các bài tập ngón trong Edna-Mae Burnam (A Dozen a Day Book 1) và Czerny Op. 599, bắt buộc nghỉ giải lao 2 phút sau mỗi 10 phút tập lặp lại để tránh căng gân cẳng tay.",
+      "Khi học đạp pedal trễ (Syncopated Pedaling) ở M06, giữ gót chân phải cố định trên sàn, chỉ dùng phần mũi bàn chân nâng lên hạ xuống nhẹ nhàng và dùng tai nghe độ sạch của âm thanh làm chuẩn."
+    ],
+    "spaced_repetition_transition": "Các tác phẩm Giai đoạn 0 (M03: Beyer Op. 101 Bài 38-40 và Bartók Mikrokosmos Vol. 1 Bài 18-20) tiếp tục nằm trong Repertoire Vault ở mốc Ngày 14 và Ngày 30, đồng thời các tác phẩm mới của M04-M07 được đưa vào chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30 ngay khi đạt chuẩn."
+  },
+  "glossary_first_use_vietnamese": {
+    "Thumb-under (Luồn ngón cái)": "Đưa ngón cái luồn nhẹ dưới lòng bàn tay để chuyển vị trí khi chạy gam mà không vặn cổ tay hay nhấc khuỷu tay; kết hợp dịch nhẹ cả cánh tay theo chiều ngang.",
+    "Triad / Root Position (Hợp âm 3 nốt thế gốc)": "Chồng 3 nốt cách nhau từng quãng 3 (ví dụ C-E-G), trong đó nốt gốc (Root) nằm ở vị trí thấp nhất.",
+    "Harmonic Minor Scale (Gam thứ hòa thanh)": "Âm giai thứ tự nhiên có bậc 7 được nâng lên nửa cung (ví dụ La thứ hòa thanh có nốt Sol#), tạo màu sắc căng và dẫn mạnh về nốt chủ.",
+    "Articulation (Kiểu chạm phím)": "Cách nhấn và nhả phím để tạo sắc thái âm thanh khác nhau: Legato (nối liền), Staccato (ngắt nảy gọn), Non-legato (tách nhẹ tự nhiên).",
+    "Damper Pedal / Syncopated Pedaling (Pedal vang / Đạp pedal trễ)": "Bàn đạp bên phải giúp dây đàn ngân vang; kỹ thuật đạp trễ là bấm phím xuống trước rồi mới nhấc và đạp lại pedal ngay sau đó để âm thanh hòa quyện sạch sẽ không bị nhòe.",
+    "Crescendo / Diminuendo": "Crescendo (cresc.) là tăng dần âm lượng từ nhỏ lên to bằng cách tăng dần Trọng lượng Cánh tay; Diminuendo (dim.) là giảm dần âm lượng từ to xuống nhỏ.",
+    "pp - ff (Pianissimo đến Fortissimo)": "Các mức âm lượng chuẩn: pp (cực nhẹ), p (nhẹ), mp (nhẹ vừa), mf (to vừa), f (vang mạnh), ff (cực vang mạnh dùng toàn bộ Trọng lượng Cánh tay, không đập cứng cổ tay).",
+    "Interval (Quãng)": "Khoảng cách cao độ giữa hai nốt nhạc (quãng 2, quãng 3, quãng 4, quãng 5), giúp mắt đọc nhạc theo cụm hình khối thay vì đếm từng nốt lẻ.",
+    "Melodic Contour (Đường nét giai điệu)": "Hình dáng chuyển động đi lên, đi xuống hay lượn sóng của một câu nhạc trên khuông nhạc.",
+    "Binary Form (Hình thức 2 đoạn A-B)": "Cấu trúc gồm 2 phần A và B (mỗi phần thường có dấu nhắc lại) rất phổ biến trong các vũ khúc Baroque như Minuet và Musette."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "3 Gam trưởng 1 quãng tám",
+      "threshold": "Chạy song song 2 tay 1 quãng tám các giọng Đô, Sol, Fa trưởng ở 80 BPM với <= 1 lỗi, luồn ngón cái mềm mại không vặn cổ tay."
+    },
+    {
+      "metric": "Hợp âm 3 nốt thế gốc",
+      "threshold": "Bấm chập chuẩn 6 hợp âm thế gốc (C, G, F trưởng; Am, Dm, Em thứ) bằng Arm Weight không rải tiếng, đạt >= 80% bài kiểm tra nghe phân biệt trưởng/thứ."
+    },
+    {
+      "metric": "Tác phẩm Czerny Op. 599",
+      "threshold": "Chơi trọn vẹn Czerny Op. 599 Bài 19 và Bài 21 ở 76-84 BPM với <= 2 lỗi."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 2 (luồn ngón cái M04, pedal trễ M06, mổ xẻ sâu BWV Anh. 114 & Arabesque Op. 100 No. 2)."
+  }
+}

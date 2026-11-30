@@ -1,0 +1,693 @@
+{
+  "module_id": "M04",
+  "lesson_version": 1,
+  "tutor_intro": "Chào mừng bạn lên Giai đoạn 1 (M04)! Từ hôm nay đôi tay bạn sẽ thoát khỏi 'chiếc hộp 5 phím' để vươn ra đủ 1 quãng tám bằng kỹ thuật Luồn ngón cái mềm mại không vặn cổ tay, đồng thời làm chủ các Hợp âm 3 nốt Trưởng – Thứ đầu tiên cùng Czerny Op. 599 và A Dozen a Day Book 1!",
+  "estimated_minutes": 115,
+  "lessons": [
+    {
+      "lesson_id": "M04_L01",
+      "week": 1,
+      "title": "Giải phóng Ngón cái (Thumb-under) & Công thức Cung – Nửa cung",
+      "goal": "Thực hiện luồn ngón cái dưới ngón 3 bằng dịch chuyển ngang cánh tay (không vặn cổ tay) và hiểu quy luật Cung / Nửa cung.",
+      "illustration": "thumb-under",
+      "steps": [
+        {
+          "id": "M04_L01_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chào mừng bạn đến Giai đoạn 1! Ở Tuần 1 của M04, mình sẽ hướng dẫn bạn kỹ thuật mở rộng bàn tay quan trọng nhất của piano: Luồn ngón cái (Thumb-under) sao cho mượt như nước mà cổ tay vẫn thẳng băng tự nhiên.",
+          "illustration": "stage-1"
+        },
+        {
+          "id": "M04_L01_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây chống viêm gân cổ tay khi tập luồn ngón cái:",
+          "checks": [
+            "Nhìn từ trên xuống: trục giữa ngón giữa và cẳng tay thẳng hàng, tuyệt đối không vẹo cổ tay.",
+            "Khuỷu tay linh hoạt trôi nhẹ sang ngang theo hướng chạy của bàn tay.",
+            "Vai hạ thấp hoàn toàn, ngón cái chạm phím bằng cạnh bên ngoài đốt đầu tiên.",
+            "Bắt buộc nghỉ 2 phút sau mỗi 10 phút tập trung gam hoặc A Dozen a Day."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M04_L01_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bí quyết 3 bước Luồn ngón cái không vặn cổ tay: (1) Chuẩn bị sớm — ngay khi ngón 2 bấm D4, ngón cái đã thả lỏng khẽ lướt vào dưới lòng bàn tay; (2) Dịch chuyển ngang cánh tay (Lateral Arm Shift) — cả cẳng tay và khuỷu tay trượt ngang song song mặt phím theo hướng đi; (3) Xoay cẳng tay cực nhẹ về phía ngón cái khi bấm phím F4.",
+          "illustration": "thumb-under"
+        },
+        {
+          "id": "M04_L01_S04",
+          "type": "show_keys",
+          "text": "Quan sát 4 nốt đầu của bài tập luồn ngón cái tay phải: C4 (1) -> D4 (2) -> E4 (3) -> luồn ngón cái vào F4 (1).",
+          "keys": ["C4", "D4", "E4", "F4"],
+          "fingers": [1, 2, 3, 1],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M04_L01_S05",
+          "type": "play_notes",
+          "text": "Mình cùng thử với tay phải thật chậm: C4(1) - D4(2) - E4(3) - F4(1) - E4(3) - D4(2) - C4(1). Chú ý ngón cái rơi êm xuống F4, tuyệt đối không đập 'bụp' nhé!",
+          "expected": ["C4", "D4", "E4", "F4", "E4", "D4", "C4"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 3, 2, 1],
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Đi lên C4-D4-E4 (1-2-3), luồn ngón cái vào F4 (1), rồi vắt nhẹ ngón 3 qua ngón cái về E4-D4-C4.",
+          "praise": "Rất êm! Tiếng ngón cái ở F4 đều ngang bằng với các ngón kia, không bị giật cổ tay."
+        },
+        {
+          "id": "M04_L01_S06",
+          "type": "say",
+          "mood": "explain",
+          "text": "Để xây dựng mọi Gam trưởng (Major scale), bạn chỉ cần nhớ hai viên gạch: Nửa cung (Semitone / Half step — hai phím sát cạnh nhau nhất, như E sang F hoặc C sang C#) và Một cung (Tone / Whole step — bằng 2 nửa cung, luôn bỏ qua 1 phím ở giữa, như C sang D). Công thức chung của Gam trưởng là: 1 - 1 - 1/2 - 1 - 1 - 1 - 1/2 (W-W-H-W-W-W-H).",
+          "illustration": "keyboard-landmarks"
+        },
+        {
+          "id": "M04_L01_S07",
+          "type": "listen_demo",
+          "text": "Lắng nghe sự khác biệt giữa Nửa cung (E4 -> F4, sát nhau có sức hút mạnh) và Một cung (C4 -> D4, thoáng rộng hơn).",
+          "sequence": [
+            { "pitch": "E4", "beats": 1, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 2, "finger": 4, "hand": "R" },
+            { "pitch": "C4", "beats": 1, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 2, "finger": 2, "hand": "R" }
+          ],
+          "bpm": 64
+        },
+        {
+          "id": "M04_L01_S08",
+          "type": "play_notes",
+          "text": "Kiểm tra thực hành với hai tay (tay trái B3–C4, tay phải E4–F4, C4–D4, E4–F#4): thử bước nửa cung từ B3 lên C4 và từ E4 lên F4, sau đó thử bước một cung từ C4 lên D4 và E4 lên F#4 nhé!",
+          "expected": ["B3", "C4", "E4", "F4", "C4", "D4", "E4", "F#4"],
+          "hand": "both",
+          "bpm": 60,
+          "tolerance": "strict",
+          "hintOnFail": "Hai cặp đầu là nửa cung (B3->C4, E4->F4); hai cặp sau là một cung (C4->D4, E4->F#4).",
+          "praise": "Chuẩn xác! Bạn đã nhìn thấy phím đen F#4 xuất hiện tự nhiên từ quy tắc 1 cung rồi đấy."
+        },
+        {
+          "id": "M04_L01_S09",
+          "type": "quiz",
+          "question": "Tại sao khi luồn ngón cái từ E4 sang F4 ở tay phải, người chơi hay bị mỏi và đau gốc ngón cái?",
+          "options": [
+            "Vì chuẩn bị ngón cái quá sớm khi ngón 2 đang bấm",
+            "Vì giữ cánh tay đứng im rồi cố vặn lệch cổ tay và nhấc cao khuỷu tay",
+            "Vì dùng dịch chuyển ngang cánh tay (Lateral Arm Shift)",
+            "Vì bấm bằng cạnh ngoài đầu ngón cái"
+          ],
+          "correctIndex": 1,
+          "explanation": "Giữ cánh tay đứng im rồi vặn xoắn cổ tay để nhét ngón cái vào gây chèn ép bao gân cổ tay (nguy cơ viêm gân De Quervain). Hãy để cả cẳng tay trượt ngang theo hướng đi."
+        },
+        {
+          "id": "M04_L01_S10",
+          "type": "timer_practice",
+          "text": "Tập bài khởi động Group I trong Edna-Mae Burnam – A Dozen a Day Book 1 (chỉ theo số bài trong sách) và Czerny Op. 599 Bài 1–15 theo từng cụm 4 ô HS trước HT.",
+          "minutes": 18,
+          "bpmStart": 56,
+          "bpmTarget": 68,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau 10 phút tập để bảo vệ gân ngón cái."
+        },
+        {
+          "id": "M04_L01_S11",
+          "type": "reflect",
+          "prompt": "Khi nhìn từ trên xuống lúc luồn ngón cái, trục cổ tay của bạn có giữ thẳng được chưa? Âm thanh nốt F4 (ngón 1) có bị to chát hơn nốt E4 (ngón 3) không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M04_L02",
+      "week": 2,
+      "title": "Chinh phục Gam Đô trưởng & Sol trưởng (1 Quãng tám)",
+      "goal": "Chạy mượt 1 quãng tám gam Đô trưởng (C Major) và Sol trưởng (G Major — có F#) từng tay riêng với số ngón chuẩn và khởi công Czerny Bài 19.",
+      "illustration": "thumb-under",
+      "steps": [
+        {
+          "id": "M04_L02_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Sang Tuần 2 rồi! Hôm nay mình sẽ chính thức ghép hai đoạn 3 ngón + 5 ngón thành một đường chạy Gam (Scale) trọn vẹn 1 quãng tám cho giọng Đô trưởng và Sol trưởng, kết hợp bài kinh điển Czerny Op. 599 Bài 19!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M04_L02_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra nhanh tư thế trước khi chạy gam 1 quãng tám:",
+          "checks": [
+            "Trục cổ tay thẳng khi nhìn từ trên xuống, không vẹo sang phải khi lên cao.",
+            "Đẩy tay tiến vào sâu nhẹ (~1 cm) khi chuẩn bị bấm phím đen F# trong Sol trưởng.",
+            "Vai giữ thấp hoàn toàn, nghỉ 2 phút sau mỗi 10 phút chạy gam."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M04_L02_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Công thức số ngón chuẩn cho Đô trưởng (C Major) và Sol trưởng (G Major) 1 quãng tám: Tay phải đi lên dùng 1-2-3-1-2-3-4-5 (luồn ngón cái sau ngón 3); Tay trái đi lên dùng 5-4-3-2-1-3-2-1 (vắt ngón 3 qua ngón cái sau bậc 5). Ở Sol trưởng, theo công thức W-W-H-W-W-W-H bắt đầu từ G, bậc 7 bắt buộc phải là phím đen F#!",
+          "illustration": "finger-hands"
+        },
+        {
+          "id": "M04_L02_S04",
+          "type": "show_keys",
+          "text": "Quan sát gam Đô trưởng (C Major) 1 quãng tám tay phải: C4-D4-E4-F4-G4-A4-B4-C5.",
+          "keys": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5"],
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M04_L02_S05",
+          "type": "play_notes",
+          "text": "Chơi gam Đô trưởng 1 quãng tám tay phải đi lên từ C4 tới C5 (ngón 1-2-3-1-2-3-4-5). Nhớ chuẩn bị ngón cái sớm ngay khi ngón 2 chạm D4 nhé!",
+          "expected": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Đủ 8 phím trắng từ C4 đến C5: 3 phím đầu (1-2-3) rồi luồn ngón 1 vào F4 cho 5 phím còn lại (1-2-3-4-5).",
+          "praise": "Chạy gam Đô trưởng 1 quãng tám tròn tiếng quá!"
+        },
+        {
+          "id": "M04_L02_S06",
+          "type": "show_staff",
+          "text": "Xem gam Sol trưởng (G Major) trên Khóa Sol — chú ý bậc 7 là F#5 (nốt dẫn kéo hút về G5):",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "G4", "duration": "q", "finger": 1 },
+            { "pitch": "A4", "duration": "q", "finger": 2 },
+            { "pitch": "B4", "duration": "q", "finger": 3 },
+            { "pitch": "C5", "duration": "q", "finger": 1 },
+            { "pitch": "D5", "duration": "q", "finger": 2 },
+            { "pitch": "E5", "duration": "q", "finger": 3 },
+            { "pitch": "F#5", "duration": "q", "finger": 4 },
+            { "pitch": "G5", "duration": "h", "finger": 5 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M04_L02_S07",
+          "type": "play_notes",
+          "text": "Đến lượt bạn chơi gam Sol trưởng 1 quãng tám tay phải (G4-A4-B4-C5-D5-E5-F#5-G5). Nhớ bấm phím đen F#5 bằng ngón 4 thật nhẹ nhàng nhé!",
+          "expected": ["G4", "A4", "B4", "C5", "D5", "E5", "F#5", "G5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 1, 2, 3, 4, 5],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Bắt đầu G4 (1) - A4 (2) - B4 (3), luồn ngón 1 vào C5 - D5 (2) - E5 (3) - F#5 (4) - G5 (5).",
+          "praise": "Chuẩn xác! Tiếng F#5 hút về G5 nghe sáng bừng lên đúng không?"
+        },
+        {
+          "id": "M04_L02_S08",
+          "type": "play_notes",
+          "text": "Thử tay trái chạy gam Sol trưởng 1 quãng tám đi lên ở quãng 2–3: G2-A2-B2-C3-D3-E3-F#3-G3 (ngón 5-4-3-2-1-3-2-1).",
+          "expected": ["G2", "A2", "B2", "C3", "D3", "E3", "F#3", "G3"],
+          "hand": "L",
+          "fingers": [5, 4, 3, 2, 1, 3, 2, 1],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "Từ G2 (5) lên D3 (1), rồi vắt ngón 3 sang E3 -> ngón 2 bấm phím đen F#3 -> ngón 1 về G3.",
+          "praise": "Tuyệt! Tay trái vắt ngón 3 qua D3 lên E3 rất mượt mà."
+        },
+        {
+          "id": "M04_L02_S09",
+          "type": "quiz",
+          "question": "Theo công thức Gam trưởng (W-W-H-W-W-W-H), tại sao gam Sol trưởng bắt buộc phải dùng phím đen F# thay vì F trắng?",
+          "options": [
+            "Để ngón út bấm dễ hơn",
+            "Để giữ khoảng cách từ bậc 6 (E) lên bậc 7 (F#) là 1 cung và từ bậc 7 (F#) lên bậc 8 (G) là 1/2 cung",
+            "Vì mọi gam trưởng đều phải có ít nhất 1 phím đen ở bậc 4",
+            "Để biến gam Sol trưởng thành gam thứ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Từ E lên F trắng chỉ là 1/2 cung. Nâng F lên F# giúp E->F# thành 1 cung (W) và F#->G thành 1/2 cung (H), khớp tuyệt đối công thức gam trưởng."
+        },
+        {
+          "id": "M04_L02_S10",
+          "type": "timer_practice",
+          "text": "Chạy HS từng tay gam C Major & G Major (60 -> 72 BPM) và khởi công Czerny Op. 599 Bài 19 (Reverse Chunking từ cụm kết 13–16 ngược lên 1–4).",
+          "minutes": 20,
+          "bpmStart": 56,
+          "bpmTarget": 72,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Đặt tay vào sâu nhẹ khi chạm F# và nghỉ 2 phút sau mỗi 10 phút tập."
+        },
+        {
+          "id": "M04_L02_S11",
+          "type": "reflect",
+          "prompt": "Giữa tay phải và tay trái khi chạy gam Sol trưởng 1 quãng tám, bên nào bạn thấy điểm chuyển ngón mượt hơn? Khi chạy Czerny Bài 19 từ cụm kết ô 13–16, bạn đã tránh được tiếng đập nặng ở ngón cái chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M04_L03",
+      "week": 3,
+      "title": "Gam Fa trưởng (Số ngón đặc biệt) & Hợp âm 3 nốt Trưởng",
+      "goal": "Làm chủ thế ngón 1-2-3-4-1-2-3-4 của gam Fa trưởng (có Bb) và bấm đồng thanh 3 nốt Hợp âm Trưởng thế gốc (C, F, G) bằng Arm Weight.",
+      "illustration": "arm-weight",
+      "steps": [
+        {
+          "id": "M04_L03_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Sang Tuần 3 rồi! Hôm nay có một ngoại lệ cực hay cần nhớ ở tay phải gam Fa trưởng (F Major), và mình sẽ học cách thả Trọng lượng Cánh tay để bấm 3 phím cùng lúc tạo nên Hợp âm 3 nốt Trưởng (Major Triad) vang rền nhé!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M04_L03_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi tập gam Fa trưởng và hợp âm 3 nốt:",
+          "checks": [
+            "Khi bấm hợp âm 3 nốt (1-3-5), thả lỏng hoàn toàn ngón 2 và ngón 4 đặt hờ trên phím, không co quắp hay vểnh lên trời.",
+            "Cổ tay nhún nhẹ đàn hồi xả lực ngay sau khi hợp âm chạm đáy phím.",
+            "Không vặn cổ tay khi luồn ngón cái sau ngón 4 ở gam Fa trưởng."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M04_L03_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Tại sao gam Fa trưởng (F-G-A-Bb-C-D-E-F) dùng thế ngón tay phải 1-2-3-4-1-2-3-4? Vì bậc 4 là phím đen Bb! Nếu bạn luồn ngón cái sau ngón 3 như cũ thì ngón cái (ngón ngắn nhất) sẽ bị bắt phải bấm lên phím đen Bb rất vướng cổ tay. Dùng ngón 4 bấm Bb rồi mới luồn ngón cái sang C5 giúp tay thoải mái hơn hẳn!",
+          "illustration": "thumb-under"
+        },
+        {
+          "id": "M04_L03_S04",
+          "type": "show_keys",
+          "text": "Quan sát gam Fa trưởng (F Major) tay phải: F4(1)-G4(2)-A4(3)-Bb4(4) -> luồn ngón cái vào C5(1)-D5(2)-E5(3)-F5(4).",
+          "keys": ["F4", "G4", "A4", "Bb4", "C5", "D5", "E5", "F5"],
+          "fingers": [1, 2, 3, 4, 1, 2, 3, 4],
+          "hand": "R",
+          "playDemo": true
+        },
+        {
+          "id": "M04_L03_S05",
+          "type": "play_notes",
+          "text": "Chơi gam Fa trưởng 1 quãng tám tay phải đi lên từ F4 lên F5 bằng thế ngón đặc biệt 1-2-3-4-1-2-3-4 (chú ý phím đen Bb4 ở ngón 4!).",
+          "expected": ["F4", "G4", "A4", "Bb4", "C5", "D5", "E5", "F5"],
+          "hand": "R",
+          "fingers": [1, 2, 3, 4, 1, 2, 3, 4],
+          "bpm": 62,
+          "tolerance": "strict",
+          "hintOnFail": "F4(1)-G4(2)-A4(3)-Bb4(4), rồi luồn ngón 1 vào C5(1)-D5(2)-E5(3)-F5(4).",
+          "praise": "Quá mượt! Ngón 4 chạm phím đen Bb4 tự nhiên mà không bị vặn cổ tay chút nào."
+        },
+        {
+          "id": "M04_L03_S06",
+          "type": "say",
+          "mood": "explain",
+          "text": "Bây giờ sang Hợp âm 3 nốt (Triad) ở Thế gốc (Root position — nốt chủ làm tên hợp âm nằm dưới cùng). Công thức Hợp âm Trưởng: Nốt gốc + 4 nửa cung (Quãng 3 trưởng) + 3 nửa cung (Quãng 3 thứ). Ví dụ: C Major = C-E-G, F Major = F-A-C, G Major = G-B-D. Hãy định hình sẵn khung vòm 1-3-5 rồi thả rơi Arm Weight cho cả 3 phím kêu ĐỒNG THỜI (không rải 'tạch-tạch-tạch').",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M04_L03_S07",
+          "type": "play_chord",
+          "text": "Thử bấm chập đồng thanh Hợp âm Đô trưởng (C Major: C - E - G) bằng ngón 1-3-5 tay phải!",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Tìm C (Đô), bỏ qua D bấm E (Mi), bỏ qua F bấm G (Sol) cùng lúc.",
+          "praise": "Vang sáng và đồng đều lắm! Cả 3 nốt rơi xuống trong cùng một tích tắc."
+        },
+        {
+          "id": "M04_L03_S08",
+          "type": "play_chord",
+          "text": "Nhấc nhẹ cả khung tay trượt ngang sang Hợp âm Fa trưởng (F Major: F - A - C) và thả Arm Weight xuống nhé!",
+          "expectedPitchClasses": ["F", "A", "C"],
+          "hintOnFail": "Nốt gốc F (bên trái cụm 3 phím đen), cách 1 phím trắng bấm A, cách 1 phím trắng bấm C.",
+          "praise": "Rất chắc! Ngón 2 và ngón 4 vẫn thả lỏng hoàn toàn đúng không?"
+        },
+        {
+          "id": "M04_L03_S09",
+          "type": "play_chord",
+          "text": "Tiếp tục trượt sang Hợp âm Sol trưởng (G Major: G - B - D) bằng ngón 1-3-5 (hoặc tay trái 5-3-1)!",
+          "expectedPitchClasses": ["G", "B", "D"],
+          "hintOnFail": "Gốc G, nhảy cách phím lên B và lên D.",
+          "praise": "Tuyệt vời! Bạn đã nắm gọn bộ ba hợp âm trưởng nền tảng nhất của âm nhạc rồi."
+        },
+        {
+          "id": "M04_L03_S10",
+          "type": "quiz",
+          "question": "Thế ngón chuẩn của tay phải khi chạy gam Fa trưởng (F Major) 1 quãng tám đi lên là dãy nào?",
+          "options": [
+            "1 - 2 - 3 - 1 - 2 - 3 - 4 - 5",
+            "1 - 2 - 3 - 4 - 1 - 2 - 3 - 4",
+            "5 - 4 - 3 - 2 - 1 - 3 - 2 - 1",
+            "1 - 2 - 1 - 2 - 3 - 4 - 5 - 1"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tay phải gam Fa trưởng dùng 1-2-3-4-1-2-3-4 để ngón 4 bấm phím đen Bb4 và ngón cái luồn gọn sang phím trắng C5."
+        },
+        {
+          "id": "M04_L03_S11",
+          "type": "timer_practice",
+          "text": "Chạy gam F Major HS (60->72 BPM), tập hợp âm C–F–G trong Burnam A Dozen a Day Book 1 (Group II–III — tham chiếu sách) và đưa Czerny Bài 19 lên 76–80 BPM.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 80,
+          "reminder": "Nghỉ 2 phút sau mỗi 10 phút tập gam/hợp âm để tránh mỏi cổ tay. Luật 3x: đúng 3 lần liên tiếp mới +5 BPM."
+        },
+        {
+          "id": "M04_L03_S12",
+          "type": "reflect",
+          "prompt": "Khi bấm chập hợp âm 3 nốt (1-3-5), ngón 5 có bị chậm hơn ngón 1 làm tiếng hợp âm bị rải nhẹ không? Thế ngón 1-2-3-4-1-2-3-4 ở gam Fa trưởng đã quen tay bạn chưa?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M04_L04",
+      "week": 4,
+      "title": "Hợp âm 3 nốt Thứ & Chuyển đổi Trưởng – Thứ",
+      "goal": "Phân biệt bằng tai và bấm chính xác Hợp âm 3 nốt Thứ thế gốc (Am, Dm, Em, Cm) bằng cách hạ nốt giữa xuống nửa cung; khởi công Czerny Bài 21.",
+      "illustration": "listening-ear",
+      "steps": [
+        {
+          "id": "M04_L04_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 4 rồi! Tuần trước bạn đã bấm rất chắc hợp âm Trưởng tươi sáng. Hôm nay chỉ cần nhích đúng NGÓN GIỮA xuống nửa cung thôi, bạn sẽ mở ra cả thế giới trầm lắng sâu sắc của Hợp âm Thứ (Minor Triad)!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M04_L04_S02",
+          "type": "posture_check",
+          "text": "Kiểm tra tư thế trước khi chuyển hợp âm trưởng – thứ và khởi công Czerny Bài 21:",
+          "checks": [
+            "Thả lỏng hoàn toàn ngón 2 và ngón 4 khi bấm thế hợp âm 1-3-5.",
+            "Cổ tay nhún nhẹ xả lực giữa mỗi lần chuyển hợp âm.",
+            "Vai hạ thấp, không rụt cổ khi tập chạy thang âm 2 tay trong Czerny Bài 21."
+          ],
+          "illustration": "hand-shape-ball"
+        },
+        {
+          "id": "M04_L04_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Hợp âm 3 nốt Thứ thế gốc (Minor triad) đảo ngược cấu trúc của hợp âm Trưởng: Nốt gốc + 3 nửa cung (Quãng 3 thứ) + 4 nửa cung (Quãng 3 trưởng). Trên phím trắng có sẵn 3 hợp âm thứ tự nhiên rất hay dùng là La thứ (Am: A-C-E), Rê thứ (Dm: D-F-A) và Mi thứ (Em: E-G-B). Ngoài ra, hạ nốt giữa của C Major (C-E-G) xuống nửa cung ta được Đô thứ (Cm: C-Eb-G)!",
+          "illustration": "listening-ear"
+        },
+        {
+          "id": "M04_L04_S04",
+          "type": "listen_demo",
+          "text": "Lắng nghe sự thay đổi màu âm tức thì khi chuyển từ C Major (C-E-G sáng vui) sang C minor (C-Eb-G trầm lắng).",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1.5, "finger": 5, "hand": "R" },
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "Eb4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "G4", "beats": 1.5, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 64
+        },
+        {
+          "id": "M04_L04_S05",
+          "type": "play_chord",
+          "text": "Bấm chập Hợp âm La thứ (A minor: A - C - E) — hoàn toàn trên phím trắng bằng ngón 1-3-5 (hoặc 5-3-1 tay trái)!",
+          "expectedPitchClasses": ["A", "C", "E"],
+          "hintOnFail": "Bắt đầu ở A (kẹp giữa phím đen 2–3 của cụm 3 phím đen), nhảy cách 1 phím trắng lên C và E.",
+          "praise": "Âm thanh trầm ấm rất rõ nét! Đó chính là hợp âm La thứ."
+        },
+        {
+          "id": "M04_L04_S06",
+          "type": "play_chord",
+          "text": "Tiếp tục bấm Hợp âm Rê thứ (D minor: D - F - A) — cũng hoàn toàn trên phím trắng!",
+          "expectedPitchClasses": ["D", "F", "A"],
+          "hintOnFail": "Gốc D (giữa cụm 2 phím đen), nhảy cách lên F và A.",
+          "praise": "Rất gọn! Ngón 1-3-5 giữ vòm bàn tay đẹp lắm."
+        },
+        {
+          "id": "M04_L04_S07",
+          "type": "play_chord",
+          "text": "Bây giờ thử biến Đô trưởng (C-E-G) thành Đô thứ (C minor: C - Eb - G) bằng cách đưa ngón 3 xuống phím đen Eb nhé!",
+          "expectedPitchClasses": ["C", "Eb", "G"],
+          "hintOnFail": "Giữ nguyên C và G, hạ nốt giữa E xuống nửa cung thành phím đen Eb (bên phải cụm 2 phím đen).",
+          "praise": "Chuẩn xác! Chỉ dịch 1 ngón giữa nửa cung là cả màu sắc hợp âm đổi khác hoàn toàn."
+        },
+        {
+          "id": "M04_L04_S08",
+          "type": "quiz",
+          "question": "Làm sao biến hợp âm Sol trưởng (G - B - D) thành hợp âm Sol thứ (G minor)?",
+          "options": [
+            "Tăng nốt D lên thành D#",
+            "Hạ nốt giữa B xuống nửa cung thành Bb (tạo thành G - Bb - D)",
+            "Hạ nốt gốc G xuống F#",
+            "Bấm thêm nốt C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hạ bậc 3 (nốt giữa) của hợp âm Trưởng xuống 1 nửa cung sẽ biến nó thành hợp âm Thứ cùng tên: G-B-D thành G-Bb-D."
+        },
+        {
+          "id": "M04_L04_S09",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong Czerny Op. 599 Bài 21 (chạy thang âm 1 quãng tám hai tay), hai tay luồn ngón ở những thời điểm khác nhau khi chạy song song nên dễ bị đánh lệch 'tạch-tạch'. Bí quyết là tập riêng HS thật thuộc và dùng biến tấu Dài–Ngắn ở tốc độ chậm 58 BPM trước!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M04_L04_S10",
+          "type": "timer_practice",
+          "text": "Luyện chuyển xen kẽ 6 hợp âm (C, F, G, Am, Dm, Em) và khởi công Czerny Op. 599 Bài 21 theo Reverse Chunking (ô 13–16 -> 9–12 -> 5–8 -> 1–4) HS trước HT.",
+          "minutes": 20,
+          "bpmStart": 58,
+          "bpmTarget": 72,
+          "reminder": "Áp dụng Luật 3x (+5/-5 BPM). Luôn đặt ngón cái sẵn dưới ngón 2 khi chạy thang âm và nghỉ 2 phút mỗi 10 phút."
+        },
+        {
+          "id": "M04_L04_S11",
+          "type": "reflect",
+          "prompt": "Bạn có nhận ra ngay bằng tai màu sắc khác biệt giữa Trưởng (C-E-G) và Thứ (C-Eb-G / A-C-E) khi nhắm mắt nghe không? Đoạn thang âm 2 tay trong Czerny Bài 21 có bị lệch lúc luồn ngón không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M04_L05",
+      "week": 5,
+      "title": "Ghép Hai tay 3 Gam Trưởng & Chuỗi Hợp âm Bậc I–IV–V–I",
+      "goal": "Chạy song song 2 tay 1 quãng tám cả 3 gam Đô, Sol, Fa trưởng ở 76 BPM và kết nối chuỗi hòa âm I–IV–V–I (C - F - G - C).",
+      "illustration": "metronome-practice",
+      "steps": [
+        {
+          "id": "M04_L05_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Tuần 5 rồi! Hôm nay mình sẽ chính thức ghép hai tay chạy song song 3 gam Đô, Sol, Fa trưởng và tìm hiểu 'xương sống' hòa âm của hàng triệu bài hát: chuỗi bậc I - IV - V - I!",
+          "illustration": "tutor-avatar"
+        },
+        {
+          "id": "M04_L05_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây trước khi ghép hai tay chạy gam 76 BPM:",
+          "checks": [
+            "Thân người hơi nghiêng nhẹ theo hướng di chuyển của tay, hai vai giữ thấp.",
+            "Cả hai khuỷu tay trượt ngang song song, không vặn xoắn cổ tay khi hai tay luồn ngón khác thời điểm.",
+            "Nghỉ 2 phút nếu thấy mỏi gân ngón cái hoặc cẳng tay."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M04_L05_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Trong mỗi giọng trưởng, 3 hợp âm trụ cột nhất đứng ở bậc 1 (I — Chủ âm Tonic, cảm giác 'về nhà'), bậc 4 (IV — Hạ át Subdominant, cảm giác 'mở ra đi xa') và bậc 5 (V — Át Dominant, tạo sức căng muốn quay về nhà). Ở Đô trưởng, I = C (C-E-G), IV = F (F-A-C), V = G (G-B-D).",
+          "illustration": "arm-weight"
+        },
+        {
+          "id": "M04_L05_S04",
+          "type": "show_staff",
+          "text": "Quan sát điểm luồn ngón của hai tay khi chạy song song Đô trưởng trên Khuông nhạc kép: Tay phải luồn ngón cái vào F4 (nốt thứ 4), còn Tay trái vắt ngón 3 sang A3 (nốt thứ 6).",
+          "clef": "treble",
+          "notes": [
+            { "pitch": "C4", "duration": "q", "finger": 1 },
+            { "pitch": "D4", "duration": "q", "finger": 2 },
+            { "pitch": "E4", "duration": "q", "finger": 3 },
+            { "pitch": "F4", "duration": "q", "finger": 1 },
+            { "pitch": "G4", "duration": "q", "finger": 2 },
+            { "pitch": "A4", "duration": "q", "finger": 3 },
+            { "pitch": "B4", "duration": "q", "finger": 4 },
+            { "pitch": "C5", "duration": "h", "finger": 5 }
+          ],
+          "timeSignature": "4/4"
+        },
+        {
+          "id": "M04_L05_S05",
+          "type": "play_notes",
+          "text": "Luyện cặp hợp âm rải chuyển động tối thiểu trong gam Đô: chơi rải nốt C3-E3-G3 rồi F3-A3-C4 bằng tay trái để làm nền hòa âm I -> IV thật chắc.",
+          "expected": ["C3", "E3", "G3", "F3", "A3", "C4"],
+          "hand": "L",
+          "fingers": [5, 3, 1, 5, 3, 1],
+          "bpm": 64,
+          "tolerance": "strict",
+          "hintOnFail": "Tay trái rải C3-E3-G3 (5-3-1), rồi nhấc nhẹ cả khung tay sang F3-A3-C4 (5-3-1).",
+          "praise": "Âm trầm vang ấm và đều tay lắm!"
+        },
+        {
+          "id": "M04_L05_S06",
+          "type": "play_chord",
+          "text": "Chuyển sang Bậc V (Át — G Major: G - B - D) tạo lực hút đòi quay về chủ âm nhé!",
+          "expectedPitchClasses": ["G", "B", "D"],
+          "hintOnFail": "Hợp âm Sol trưởng gồm G - B - D.",
+          "praise": "Đúng rồi! Tai bạn có nghe thấy hợp âm G này như đang 'mở cửa' muốn quay về Đô không?"
+        },
+        {
+          "id": "M04_L05_S07",
+          "type": "play_chord",
+          "text": "Và giải quyết êm đẹp về Bậc I (Chủ âm — C Major: C - E - G) để kết thúc câu hòa âm I–IV–V–I!",
+          "expectedPitchClasses": ["C", "E", "G"],
+          "hintOnFail": "Hợp âm Đô trưởng gồm C - E - G.",
+          "praise": "Hoàn hảo! Cảm giác 'về nhà' rất trọn vẹn."
+        },
+        {
+          "id": "M04_L05_S08",
+          "type": "rhythm_tap",
+          "text": "Trong Czerny Bài 23–24 xuất hiện nhịp 6/8 (đếm đều 6 nốt móc đơn chia làm 2 nhóm 3: '1-2-3 | 4-5-6' với trọng âm nhẹ ở 1 và 4). Cùng vỗ tay thử ở 66 BPM nhé!",
+          "pattern": [1, 1, 1, 1, 1, 1],
+          "bpm": 66,
+          "timeSignature": "6/8"
+        },
+        {
+          "id": "M04_L05_S09",
+          "type": "quiz",
+          "question": "Khi chạy gam Sol trưởng 2 tay song song đi lên 1 quãng tám, điểm khác biệt về số ngón giữa tay phải và tay trái là gì?",
+          "options": [
+            "Cả hai tay đều luồn ngón tại nốt C",
+            "Tay phải luồn ngón cái vào nốt thứ 4 (C), còn tay trái vắt ngón 3 qua ngón cái vào nốt thứ 6 (E)",
+            "Tay phải dùng thế ngón 1-2-3-4-1-2-3-4",
+            "Tay trái dùng ngón 1 cho phím đen F#"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tay phải dùng 1-2-3-1-2-3-4-5 (chuyển ở bậc 4 là C), còn tay trái dùng 5-4-3-2-1-3-2-1 (chuyển ở bậc 6 là E)."
+        },
+        {
+          "id": "M04_L05_S10",
+          "type": "timer_practice",
+          "text": "Ghép song song 2 tay 3 gam Đô, Sol, Fa trưởng 1 quãng tám (60 -> 76 BPM) và hoàn thiện nối trọn vẹn Czerny Op. 599 Bài 21 (76–80 BPM) cùng Burnam A Dozen a Day Group IV–V.",
+          "minutes": 20,
+          "bpmStart": 60,
+          "bpmTarget": 76,
+          "reminder": "Nếu hai tay rơi lệch tại điểm luồn ngón, tách HS hoặc tập biến tấu tiết tấu chậm. Luật 3x (+5/-5 BPM) và nghỉ 2 phút sau 10 phút."
+        },
+        {
+          "id": "M04_L05_S11",
+          "type": "reflect",
+          "prompt": "Khi ghép hai tay chạy 3 gam (C, G, F Major), gam nào hai tay hay bị rơi lệch nhau nhất tại điểm luồn ngón? Khi chơi I–IV–V–I, bạn có cảm nhận được sức căng của bậc V đòi quay về bậc I không?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "M04_L06",
+      "week": 6,
+      "title": "Củng cố Tốc độ 80 BPM & Tổng duyệt Cuối M04",
+      "goal": "Đưa 3 gam trưởng 2 tay lên chuẩn 80 BPM, nhận diện nhanh 6 hợp âm thế gốc (C, G, F, Am, Dm, Em) và hoàn thành Czerny Bài 19 & 21 (80–84 BPM).",
+      "illustration": "celebrate",
+      "steps": [
+        {
+          "id": "M04_L06_S01",
+          "type": "say",
+          "mood": "welcome",
+          "text": "Chúc mừng bạn đến buổi tổng duyệt Tuần 6 của M04! Hôm nay mình sẽ kiểm tra lại cả 3 gam Đô, Sol, Fa trưởng ở 80 BPM, nhận diện nhanh 6 hợp âm Trưởng–Thứ và đánh bóng Czerny Op. 599 Bài 19 & 21 nhé!",
+          "illustration": "celebrate"
+        },
+        {
+          "id": "M04_L06_S02",
+          "type": "posture_check",
+          "text": "Checklist 30 giây kiểm tra cơ học trước khi tăng tốc độ lên 80–84 BPM:",
+          "checks": [
+            "Vai hạ thấp tự nhiên, không nhún lên ở nốt đỉnh cao nhất của gam.",
+            "Cổ tay thẳng hàng cẳng tay, không vặn cổ tay khi luồn ngón cái.",
+            "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập tốc độ."
+          ],
+          "illustration": "posture-side"
+        },
+        {
+          "id": "M04_L06_S03",
+          "type": "say",
+          "mood": "explain",
+          "text": "Mẹo để chạy gam 2 tay ở 80 BPM thật đều tròn tiếng: không đánh ngón cái mạnh hơn các ngón khác (tránh 'thumb accent'), và hãy để mắt đi trước 1–2 nốt ở tay trái (tay nghịch) khi ghép.",
+          "illustration": "metronome-practice"
+        },
+        {
+          "id": "M04_L06_S04",
+          "type": "play_notes",
+          "text": "Chạy nhanh kiểm tra gam Sol trưởng tay phải đi xuống từ G5 về G4 (chú ý vắt ngón 3 qua ngón cái vào B4): G5-F#5-E5-D5-C5-B4-A4-G4.",
+          "expected": ["G5", "F#5", "E5", "D5", "C5", "B4", "A4", "G4"],
+          "hand": "R",
+          "fingers": [5, 4, 3, 2, 1, 3, 2, 1],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "Đi xuống G5(5)-F#5(4)-E5(3)-D5(2)-C5(1), rồi vắt ngón 3 qua ngón cái bấm B4(3)-A4(2)-G4(1).",
+          "praise": "Rất mượt! Cú vắt ngón 3 từ C5 sang B4 không hề khựng chút nào."
+        },
+        {
+          "id": "M04_L06_S05",
+          "type": "play_notes",
+          "text": "Tiếp theo kiểm tra gam Fa trưởng tay phải đi xuống (nhớ phím đen Bb4 bằng ngón 4!): F5-E5-D5-C5-Bb4-A4-G4-F4.",
+          "expected": ["F5", "E5", "D5", "C5", "Bb4", "A4", "G4", "F4"],
+          "hand": "R",
+          "fingers": [4, 3, 2, 1, 4, 3, 2, 1],
+          "bpm": 76,
+          "tolerance": "strict",
+          "hintOnFail": "F5(4)-E5(3)-D5(2)-C5(1), vắt ngón 4 sang Bb4(4)-A4(3)-G4(2)-F4(1).",
+          "praise": "Quá chuẩn! Bạn đã nhớ ngay thế ngón 4 cho Bb4 lúc đi xuống."
+        },
+        {
+          "id": "M04_L06_S06",
+          "type": "play_chord",
+          "text": "Kiểm tra nhanh hợp âm thứ trên phím trắng: bấm Hợp âm Mi thứ (E minor: E - G - B)!",
+          "expectedPitchClasses": ["E", "G", "B"],
+          "hintOnFail": "Gốc E, nhảy cách phím trắng lên G và B.",
+          "praise": "Chính xác! Em vừa gọn vừa ấm."
+        },
+        {
+          "id": "M04_L06_S07",
+          "type": "listen_demo",
+          "text": "Nghe lại nét câu chạy thang âm đặc trưng theo phong cách Czerny Op. 599 ở 80 BPM để lấy đúng độ đều ngón trước khi vào bài.",
+          "sequence": [
+            { "pitch": "C4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "D4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "E4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "F4", "beats": 0.5, "finger": 1, "hand": "R" },
+            { "pitch": "G4", "beats": 0.5, "finger": 2, "hand": "R" },
+            { "pitch": "A4", "beats": 0.5, "finger": 3, "hand": "R" },
+            { "pitch": "B4", "beats": 0.5, "finger": 4, "hand": "R" },
+            { "pitch": "C5", "beats": 1.5, "finger": 5, "hand": "R" }
+          ],
+          "bpm": 80
+        },
+        {
+          "id": "M04_L06_S08",
+          "type": "quiz",
+          "question": "Nếu trên khuông Khóa Fa thấy 3 nốt xếp chồng thẳng hàng dọc trên Khe 1 (F3), Khe 2 (A3) và Khe 3 (C4), đó là hợp âm gì?",
+          "options": [
+            "Hợp âm Đô trưởng (C Major)",
+            "Hợp âm Fa trưởng (F Major) thế gốc",
+            "Hợp âm La thứ (A minor)",
+            "Hợp âm Rê thứ (D minor)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ba nốt xếp chồng trên Khe 1-2-3 của Khóa Fa là F3 - A3 - C4, tức là hợp âm Fa trưởng (F Major) ở thế gốc."
+        },
+        {
+          "id": "M04_L06_S09",
+          "type": "say",
+          "mood": "celebrate",
+          "text": "Khi hoàn thành Czerny Bài 19 và Bài 21 ở 80–84 BPM với <= 2 lỗi, nhớ đưa chúng vào Kho Bảo trì (Spaced Repetition Vault) và tiếp tục ôn đều các tiểu phẩm Giai đoạn 0 nhé!",
+          "illustration": "reverse-chunking"
+        },
+        {
+          "id": "M04_L06_S10",
+          "type": "timer_practice",
+          "text": "Tổng duyệt 3 gam (C, G, F Major) 2 tay 1 quãng tám ở 80 BPM + 6 hợp âm (C, G, F, Am, Dm, Em) + Czerny Op. 599 Bài 19 & 21 ở 80–84 BPM (<= 2 lỗi).",
+          "minutes": 20,
+          "bpmStart": 72,
+          "bpmTarget": 84,
+          "reminder": "Áp dụng Luật 3x: đạt 3 lần đúng liên tiếp mới tăng +5 BPM. Nghỉ 2 phút sau mỗi 10 phút tập tốc độ."
+        },
+        {
+          "id": "M04_L06_S11",
+          "type": "reflect",
+          "prompt": "Bạn đã đạt ngưỡng 80 BPM cho cả 3 gam Đô, Sol, Fa trưởng 2 tay chưa? Ở Czerny Bài 19 và 21, điểm chuyển ngón nào khiến bạn tự hào nhất vì đã khắc phục được so với tuần đầu?"
+        }
+      ]
+    }
+  ]
+}

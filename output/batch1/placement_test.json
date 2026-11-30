@@ -1,0 +1,365 @@
+{
+  "test_suite_id": "DIAGNOSTIC_PLACEMENT_TEST",
+  "title": "Bài Kiểm tra Xếp lớp Đầu vào (Diagnostic Placement Test)",
+  "estimated_duration_minutes": 15,
+  "purpose": "Phân luồng học viên mới vào đúng giai đoạn (GĐ 0 đến GĐ 4) trong vòng 15 phút tự kiểm tra tại nhà, tránh học quá dễ gây nhàm chán hoặc học vượt cấp gây chấn thương tay.",
+  "equipment_required": [
+    "Đàn Piano điện 88 phím có độ nặng búa (Weighted Hammer Action — phím có lực cản giống đàn cơ) hoặc Piano cơ.",
+    "Máy đếm nhịp (Metronome — có thể dùng app miễn phí trên điện thoại hoặc máy tích hợp trên đàn).",
+    "Đồng hồ bấm giờ (Stopwatch trên điện thoại) để đo thời gian đọc nốt.",
+    "Tháo bỏ toàn bộ nhãn dán tên nốt trên phím đàn (nếu có) để đo chính xác phản xạ đọc nhạc thực tế."
+  ],
+  "general_instructions_for_beginners": "Hãy thực hiện lần lượt từ Test 1 đến Test 5 theo đúng thứ tự. Nếu bạn hoàn toàn chưa từng học piano hoặc chưa biết đọc bản nhạc, hãy đọc kỹ hướng dẫn Test 1; nếu vượt qua ngưỡng của một bài đo mới bước sang bài kế tiếp. Ngay khi gặp bài đo không đạt ngưỡng, bạn dừng lại và nhận mã học phần (Module) xuất phát tương ứng.",
+  "tests": [
+    {
+      "test_id": "TEST_1",
+      "title": "Test 1: Đọc nhạc (Note Reading)",
+      "pillar_tested": "READ",
+      "estimated_minutes": 3,
+      "task_description": "Nhận diện và bấm đúng 20 nốt ngẫu nhiên trên cả khóa Sol (Treble clef — ký hiệu cho vùng nốt cao, thường do tay phải chơi) và khóa Fa (Bass clef — ký hiệu cho vùng nốt trầm, thường do tay trái chơi).",
+      "beginner_instructions": [
+        "Bước 1: Ngồi ngay ngắn trước phần giữa đàn (gần cụm 2 phím đen trung tâm chứa nốt Đô giữa — Middle C).",
+        "Bước 2: Mở bộ 20 nốt ngẫu nhiên (10 nốt trên khóa Sol, 10 nốt trên khóa Fa) do hệ thống/tài liệu kiểm tra cung cấp.",
+        "Bước 3: Bấm nút Bắt đầu trên đồng hồ bấm giờ. Nhìn từng nốt, đọc thầm tên nốt và bấm đúng phím tương ứng ở đúng quãng tám (octave — cao độ chính xác trên đàn, không bấm nhầm lên cao hay xuống thấp 1 cụm phím).",
+        "Bước 4: Dừng đồng hồ ngay sau nốt thứ 20. Lấy tổng số giây chia cho 20 để ra tốc độ trung bình (giây/nốt) và đếm tổng số nốt bấm sai (hoặc nhầm quãng tám)."
+      ],
+      "scoring_thresholds": {
+        "pass_to_next": "Sai <= 3 nốt VÀ tốc độ trung bình <= 2 giây/nốt",
+        "fail_condition": "Sai > 3 nốt HOẶC tốc độ trung bình > 3 giây/nốt (Lưu ý: nếu sai <= 3 nốt nhưng tốc độ nằm trong khoảng > 2 đến <= 3 giây/nốt, phản xạ đọc nốt vẫn chưa đủ mượt để vào GĐ 1, khuyến nghị bắt đầu từ GĐ 0 để củng cố bản đồ 2 khóa nhạc)."
+      },
+      "routing_rules": {
+        "on_fail": {
+          "target_stage": "STAGE_0",
+          "target_module": "M01",
+          "reason": "Cần xây dựng lại phản xạ nhận diện bàn phím, tư thế thả lỏng và bản đồ đọc nhạc 2 khóa quanh Đô giữa từ đầu."
+        },
+        "on_pass": {
+          "next_test": "TEST_2",
+          "condition": "Đạt <= 3 lỗi và tốc độ <= 2 giây/nốt."
+        }
+      },
+      "test_1_detail": {
+        "canonical_rule_reference": "01_PIANO_MASTER_SPEC.md — Phần 3 (Test 1: Đọc nhạc)",
+        "staff_and_clef_primer": [
+          "Chuẩn bị đàn piano (hoặc bàn phím 88 phím đã bật nguồn, âm lượng vừa phải) và đồng hồ bấm giờ trên điện thoại.",
+          "Quy ước gọi tên nốt quốc tế kèm số quãng tám (Scientific Pitch Notation): C4 là nốt Đô giữa (Middle C) nằm ngay gần logo hãng đàn ở chính giữa bàn phím. Đi sang phải mỗi nhóm 7 phím trắng sẽ tăng số quãng tám (C4 -> C5); đi sang trái sẽ giảm số quãng tám (C4 -> C3 -> C2).",
+          "Quy ước đọc khuông nhạc (Staff): Khuông nhạc có 5 dòng kẻ ngang đếm từ DƯỚI lên TRÊN (Dòng 1 ở dưới cùng, Dòng 5 ở trên cùng) và 4 khe nằm giữa các dòng (Khe 1 giữa dòng 1 và 2; Khe 4 giữa dòng 4 và 5). Khi nốt vượt ra ngoài 5 dòng chính, ta dùng dòng kẻ phụ (Ledger line).",
+          "Khóa Sol (Treble Clef): Thường dùng cho tay phải (vùng âm trung và cao), tâm vòng xoắn của khóa Sol ôm lấy Dòng 2 là nốt G4 (Sol 4).",
+          "Khóa Fa (Bass Clef): Thường dùng cho tay trái (vùng âm trầm), hai dấu chấm của khóa Fa kẹp lấy Dòng 4 là nốt F3 (Fa 3).",
+          "Cách thực hiện bài test: Nhìn lần lượt từ Câu 1 đến Câu 20 trong danh sách vị trí khuông nhạc bên dưới (KHÔNG xem phần đáp án trước). Bấm đồng hồ bắt đầu, đọc to tên nốt và bấm đúng phím đàn tương ứng. Ghi lại tổng thời gian hoàn thành và số câu bấm sai."
+        ],
+        "scoring_and_routing_detail": {
+          "total_items": 20,
+          "target_speed_for_pass": "<= 2 giây/nốt (tổng thời gian hoàn thành 20 nốt <= 40 giây)",
+          "fail_threshold": "Sai > 3 nốt (tức đúng < 17/20 nốt) HOẶC tốc độ trung bình > 3 giây/nốt (tổng thời gian > 60 giây)",
+          "borderline_guidance": "Nếu đúng >= 17/20 nốt và tốc độ từ 2.1 đến 3.0 giây/nốt: học viên đã biết sơ qua ký hiệu nhưng phản xạ đọc chưa tự động hóa, khuyến nghị vào M02 để củng cố bản đồ 2 khóa nhạc và luyện phản xạ đạt <= 2 giây/nốt trước khi lên Giai đoạn 1.",
+          "route_if_fail": "Vào thẳng Giai đoạn 0 (bắt đầu từ M01 — Tư thế, Bàn phím & Nhịp phách căn bản).",
+          "route_if_pass": "Đạt <= 2 giây/nốt và sai <= 3 nốt -> Chuyển sang làm Test 2 (Độc lập 2 tay)."
+        },
+        "items_and_answer_key": [
+          {
+            "item_number": 1,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Dòng kẻ phụ thứ 1 ở DƯỚI khuông nhạc",
+            "expected_note_name_vi": "Đô giữa",
+            "scientific_pitch": "C4",
+            "keyboard_locator_vietnamese": "Phím trắng nằm ngay bên trái cụm 2 phím đen ở chính giữa đàn (Middle C)."
+          },
+          {
+            "item_number": 2,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Dòng 4 (dòng nằm giữa hai dấu chấm của khóa Fa)",
+            "expected_note_name_vi": "Fa",
+            "scientific_pitch": "F3",
+            "keyboard_locator_vietnamese": "Phím trắng nằm ngay bên trái cụm 3 phím đen gần nhất phía bên trái của Đô giữa (C4)."
+          },
+          {
+            "item_number": 3,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Dòng 2 (tâm vòng xoắn của khóa Sol)",
+            "expected_note_name_vi": "Sol",
+            "scientific_pitch": "G4",
+            "keyboard_locator_vietnamese": "Đếm lên 4 phím trắng từ Đô giữa (C4 -> D4 -> E4 -> F4 -> G4)."
+          },
+          {
+            "item_number": 4,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Khe 2 (khoảng trống giữa Dòng 2 và Dòng 3)",
+            "expected_note_name_vi": "Đô",
+            "scientific_pitch": "C3",
+            "keyboard_locator_vietnamese": "Phím Đô nằm thấp hơn Đô giữa (C4) đúng 1 quãng tám (ngay bên trái cụm 2 phím đen kế tiếp về phía tay trái)."
+          },
+          {
+            "item_number": 5,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Dòng 1 (dòng dưới cùng của khuông nhạc)",
+            "expected_note_name_vi": "Mi",
+            "scientific_pitch": "E4",
+            "keyboard_locator_vietnamese": "Phím trắng nằm ngay bên phải cụm 2 phím đen ở quãng trung (cách Đô giữa 2 phím trắng lên trên)."
+          },
+          {
+            "item_number": 6,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Dòng kẻ phụ thứ 1 ở TRÊN khuông nhạc",
+            "expected_note_name_vi": "Đô giữa",
+            "scientific_pitch": "C4",
+            "keyboard_locator_vietnamese": "Chính là phím Đô giữa (Middle C), cùng cao độ với Câu 1 nhưng viết trên khuông khóa Fa dành cho tay trái."
+          },
+          {
+            "item_number": 7,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Khe 1 (khoảng trống giữa Dòng 1 và Dòng 2)",
+            "expected_note_name_vi": "Fa",
+            "scientific_pitch": "F4",
+            "keyboard_locator_vietnamese": "Phím trắng nằm ngay bên trái cụm 3 phím đen ở ngay phía trên Đô giữa (C4)."
+          },
+          {
+            "item_number": 8,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Dòng 1 (dòng dưới cùng của khuông nhạc)",
+            "expected_note_name_vi": "Sol",
+            "scientific_pitch": "G2",
+            "keyboard_locator_vietnamese": "Nằm dưới C3 ba phím trắng (F2 ở bên trái cụm 3 phím đen trầm, G2 là phím trắng kế tiếp bên phải F2)."
+          },
+          {
+            "item_number": 9,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Khe 3 (khoảng trống giữa Dòng 3 và Dòng 4)",
+            "expected_note_name_vi": "Đô",
+            "scientific_pitch": "C5",
+            "keyboard_locator_vietnamese": "Phím Đô nằm cao hơn Đô giữa (C4) đúng 1 quãng tám về phía tay phải."
+          },
+          {
+            "item_number": 10,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Khe 3 (khoảng trống giữa Dòng 3 và Dòng 4)",
+            "expected_note_name_vi": "Mi",
+            "scientific_pitch": "E3",
+            "keyboard_locator_vietnamese": "Phím trắng nằm ngay bên phải cụm 2 phím đen của quãng Đô 3 (C3 -> D3 -> E3)."
+          },
+          {
+            "item_number": 11,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Dòng 3 (dòng chính giữa khuông nhạc)",
+            "expected_note_name_vi": "Si",
+            "scientific_pitch": "B4",
+            "keyboard_locator_vietnamese": "Phím trắng nằm ngay bên phải cụm 3 phím đen (ngay dưới phím C5 một bước)."
+          },
+          {
+            "item_number": 12,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Dòng 3 (dòng chính giữa khuông nhạc)",
+            "expected_note_name_vi": "Rê",
+            "scientific_pitch": "D3",
+            "keyboard_locator_vietnamese": "Phím trắng kẹp chính giữa cụm 2 phím đen ở quãng Đô 3 (ngay bên phải C3)."
+          },
+          {
+            "item_number": 13,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Khe 2 (khoảng trống giữa Dòng 2 và Dòng 3)",
+            "expected_note_name_vi": "La",
+            "scientific_pitch": "A4",
+            "keyboard_locator_vietnamese": "Phím trắng nằm giữa phím đen thứ 2 và thứ 3 của cụm 3 phím đen (cao hơn G4 một phím trắng)."
+          },
+          {
+            "item_number": 14,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Dòng 5 (dòng trên cùng của khuông nhạc)",
+            "expected_note_name_vi": "La",
+            "scientific_pitch": "A3",
+            "keyboard_locator_vietnamese": "Phím trắng cao hơn F3 hai phím trắng (nằm giữa phím đen thứ 2 và thứ 3 trong cụm 3 phím đen ngay dưới C4)."
+          },
+          {
+            "item_number": 15,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Khe dưới Dòng 1 (chạm sát dưới Dòng 1, không có gạch phụ)",
+            "expected_note_name_vi": "Rê",
+            "scientific_pitch": "D4",
+            "keyboard_locator_vietnamese": "Phím trắng kẹp giữa cụm 2 phím đen ngay cạnh Đô giữa (cao hơn C4 một phím trắng)."
+          },
+          {
+            "item_number": 16,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Khe 1 (khoảng trống giữa Dòng 1 và Dòng 2)",
+            "expected_note_name_vi": "La",
+            "scientific_pitch": "A2",
+            "keyboard_locator_vietnamese": "Nằm giữa phím đen thứ 2 và thứ 3 của cụm 3 phím đen thuộc quãng trầm bên trái C3."
+          },
+          {
+            "item_number": 17,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Dòng 4 (dòng thứ tư từ dưới lên)",
+            "expected_note_name_vi": "Rê",
+            "scientific_pitch": "D5",
+            "keyboard_locator_vietnamese": "Phím trắng kẹp chính giữa cụm 2 phím đen ở quãng Đô 5 (cao hơn C5 một phím trắng)."
+          },
+          {
+            "item_number": 18,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Dòng 2 (dòng thứ hai từ dưới lên)",
+            "expected_note_name_vi": "Si",
+            "scientific_pitch": "B2",
+            "keyboard_locator_vietnamese": "Phím trắng nằm ngay bên phải cụm 3 phím đen ở quãng trầm (sát bên trái phím C3)."
+          },
+          {
+            "item_number": 19,
+            "clef": "Treble Clef (Khóa Sol)",
+            "prompt_staff_position": "Khóa Sol — Khe 4 (khoảng trống giữa Dòng 4 và Dòng 5)",
+            "expected_note_name_vi": "Mi",
+            "scientific_pitch": "E5",
+            "keyboard_locator_vietnamese": "Phím trắng nằm ngay bên phải cụm 2 phím đen của quãng Đô 5 (C5 -> D5 -> E5)."
+          },
+          {
+            "item_number": 20,
+            "clef": "Bass Clef (Khóa Fa)",
+            "prompt_staff_position": "Khóa Fa — Khe 4 (khoảng trống giữa Dòng 4 và Dòng 5)",
+            "expected_note_name_vi": "Sol",
+            "scientific_pitch": "G3",
+            "keyboard_locator_vietnamese": "Phím trắng ngay bên phải nốt mốc F3 (nằm giữa phím đen thứ 1 và thứ 2 của cụm 3 phím đen dưới C4)."
+          }
+        ]
+      }
+    },
+    {
+      "test_id": "TEST_2",
+      "title": "Test 2: Độc lập 2 tay (Two-Hand Independence)",
+      "pillar_tested": "TECH & REP",
+      "estimated_minutes": 3,
+      "task_description": "Chơi 1 đoạn nhạc dài 16 ô nhịp (measures — mỗi ô nhịp là một khung thời gian cố định chia bởi vạch nhịp dọc) với tay trái đệm đều đặn còn tay phải chơi giai điệu có thay đổi tiết tấu, đánh cùng máy đếm nhịp (metronome) ở tốc độ 76 BPM (beats per minute — 76 nhịp gõ trong 1 phút).",
+      "beginner_instructions": [
+        "Bước 1: Chỉnh máy đếm nhịp về mức 76 BPM, nhịp 4/4 (nghe tiếng tíc-tắc đều đặn).",
+        "Bước 2: Dành 30 giây nhìn lướt bản nhạc 16 ô nhịp (tay trái giữ mẫu đệm đều ở mức nốt trắng hoặc nốt đen, tay phải có chuyển động tiết tấu khác với tay trái).",
+        "Bước 3: Đếm nhẩm 1 ô nhịp trống ('1 - 2 - 3 - 4') rồi bắt đầu chơi liền mạch cả 2 tay từ ô nhịp 1 đến ô nhịp 16.",
+        "Bước 4: Tự quan sát hoặc quay video lại: kiểm tra xem tay trái có bị khựng lại, dừng theo hoặc đánh giống tiết tấu tay phải mỗi khi tay phải đổi nhịp hay không."
+      ],
+      "scoring_thresholds": {
+        "pass_to_next": "Hai tay phối hợp mượt, tay trái giữ đều khung nhịp 76 BPM liên tục suốt 16 ô nhịp mà không bị hút theo tiết tấu tay phải.",
+        "fail_condition": "Tay trái bị khựng lại theo tay phải, đánh hụt nhịp hoặc lệch khỏi tiếng gõ máy đếm nhịp."
+      },
+      "routing_rules": {
+        "on_fail": {
+          "target_stage": "STAGE_1",
+          "target_module": "M04",
+          "reason": "Đã đọc nốt cơ bản nhưng não bộ chưa tách bạch được hai tay; cần vào GĐ 1 (bắt đầu từ M04) để rèn kỹ thuật luồn ngón, hợp âm 3 nốt và tách độc lập 2 tay."
+        },
+        "on_pass": {
+          "next_test": "TEST_3",
+          "condition": "Mượt mà, giữ đúng khung nhịp 76 BPM suốt 16 ô nhịp."
+        }
+      }
+    },
+    {
+      "test_id": "TEST_3",
+      "title": "Test 3: Kỹ thuật Gam (Scale Technique)",
+      "pillar_tested": "TECH",
+      "estimated_minutes": 3,
+      "task_description": "Chạy gam (scale — chuỗi các nốt đi lên và đi xuống theo bậc thang âm) song song 2 tay, độ dài 2 quãng tám (octaves) ở 3 giọng bất kỳ: Sol trưởng (G Major), Rê trưởng (D Major) và Si giáng trưởng (Bb Major) tại tốc độ 96 BPM.",
+      "beginner_instructions": [
+        "Bước 1: Bật máy đếm nhịp ở 96 BPM (chọn chạy 2 nốt hoặc 4 nốt mỗi phách theo chuẩn thang âm cơ bản, đều nhịp ổn định).",
+        "Bước 2: Đặt hai tay vào vị trí xuất phát của giọng Sol trưởng (có 1 dấu thăng Fa#), chạy lên 2 quãng tám rồi quay xuống liền mạch.",
+        "Bước 3: Tiếp theo, đặt hai tay vào giọng Rê trưởng (có 2 dấu thăng Fa#, Do#) để chạy lên 2 quãng tám và quay xuống liên mạch ở 96 BPM; sau đó chuyển sang giọng Si giáng trưởng (có 2 dấu giáng Sib, Mib) chạy lên 2 quãng tám và quay xuống liền mạch ở 96 BPM.",
+        "Bước 4: Tự kiểm tra dấu hóa (accidentals/key signature — các phím đen cần bấm đúng quy định của giọng), độ đều âm lượng và chuyển động cổ tay khi luồn ngón cái."
+      ],
+      "scoring_thresholds": {
+        "pass_to_next": "Chạy tròn tiếng, đều nhịp ở 96 BPM trên cả 3 giọng, đúng dấu hóa, luồn ngón cái mềm mại không nhô cổ tay.",
+        "fail_condition": "Bấm sai dấu hóa của giọng HOẶC ngón cái giật cục, cổ tay nhấp nhô/gồng cứng mỗi khi luồn ngón qua ngón 3 hoặc ngón 4."
+      },
+      "routing_rules": {
+        "on_fail": {
+          "target_stage": "STAGE_2",
+          "target_module": "M08",
+          "reason": "Cần hệ thống hóa 12 giọng theo Vòng bậc 5 (Circle of Fifths) và sửa cơ học xoay cẳng tay khi chạy gam/hợp âm rải tại GĐ 2 (M08)."
+        },
+        "on_pass": {
+          "next_test": "TEST_4",
+          "condition": "Tròn tiếng, đều nhịp và đúng hoàn toàn dấu hóa ở cả 3 giọng tại 96 BPM."
+        }
+      }
+    },
+    {
+      "test_id": "TEST_4",
+      "title": "Test 4: Thị tấu (Sight-Reading)",
+      "pillar_tested": "READ & EAR",
+      "estimated_minutes": 3,
+      "task_description": "Đọc lướt 30 giây một bản nhạc hoàn toàn mới chưa từng tập ở trình độ Grade 3 (tương đương trung cấp sơ khởi), sau đó đánh liền 8 ô nhịp không dừng.",
+      "beginner_instructions": [
+        "Bước 1: Chọn một đoạn nhạc 8 ô nhịp hoàn toàn mới trình độ Grade 3 (chưa từng nghe hoặc tập trước đây).",
+        "Bước 2: Bấm đồng hồ 30 giây. Trong 30 giây này KHÔNG được chạm tay vào phím đàn — chỉ dùng mắt quét số chỉ nhịp (time signature), hóa biểu (dấu hóa đầu dòng), thế tay và các bước nhảy quãng lớn.",
+        "Bước 3: Hết 30 giây, đặt tay lên đàn, chọn tốc độ chậm vừa phải phù hợp với bản nhạc và đánh liền mạch 8 ô nhịp từ đầu đến cuối.",
+        "Bước 4: Tuyệt đối tuân thủ nguyên tắc thị tấu: nếu lỡ bấm nhầm 1 nốt, bỏ qua và đi tiếp theo nhịp, đếm số lần bạn bị khựng/dừng hẳn lại để dò nốt."
+      ],
+      "scoring_thresholds": {
+        "pass_to_next": "Giữ nguyên khung nhịp đều đặn suốt 8 ô nhịp (dù có thể sai 1–2 nốt nhỏ không làm gãy nhịp), số lần dừng dò nốt <= 2 lần (lý tưởng là 0 lần).",
+        "fail_condition": "Phải dừng lại dò nốt > 2 lần hoặc vỡ khung nhịp liên tục."
+      },
+      "routing_rules": {
+        "on_fail": {
+          "target_stage": "STAGE_2",
+          "target_module": "M08",
+          "reason": "Khả năng đọc mẫu hình quãng và giữ xung nhịp khi đọc bài mới còn yếu; cần củng cố nền trung cấp sơ khởi từ GĐ 2 (M08)."
+        },
+        "on_pass": {
+          "next_test": "TEST_5",
+          "condition": "Giữ nguyên khung nhịp xuyên suốt 8 ô nhịp với tối đa 1–2 sai sót nốt nhỏ."
+        }
+      }
+    },
+    {
+      "test_id": "TEST_5",
+      "title": "Test 5: Phân tích & Biểu diễn (Analysis & Performance)",
+      "pillar_tested": "THEORY & REP",
+      "estimated_minutes": 3,
+      "task_description": "Chơi trọn vẹn 1 tác phẩm Cổ điển hoặc Lãng mạn dài > 3 phút (từ mức Sonata trung cấp trở lên) và gọi tên được các đoạn chuyển giọng (modulation — quá trình bản nhạc chuyển từ giọng gốc sang một giọng mới trong thân bài).",
+      "beginner_instructions": [
+        "Bước 1: Chọn 1 tác phẩm thuộc giai đoạn Cổ điển hoặc Lãng mạn có độ dài trình diễn trên 3 phút (từ mức Sonata trung cấp trở lên) mà bạn đang chơi hoàn chỉnh.",
+        "Bước 2: Chơi trọn vẹn tác phẩm (có thể nhìn bản nhạc hoặc thuộc lòng), chú ý kiểm soát sắc thái to–nhỏ (dynamics — độ tương phản âm lượng) và phân câu rõ ràng.",
+        "Bước 3: Ngay sau khi chơi xong, mở bản nhạc và chỉ tay vào các đoạn chính: giọng gốc là gì, ở đoạn giữa tác phẩm đã chuyển sang giọng nào (ví dụ chuyển sang giọng át bậc V hoặc giọng song song) và quay lại giọng gốc ở đâu."
+      ],
+      "scoring_thresholds": {
+        "route_stage_4": "Chủ động sắc thái biểu cảm, giữ cấu trúc mạch lạc và giải thích đúng cấu trúc hình thức cùng các điểm chuyển giọng chính.",
+        "route_stage_3": "Chỉ đánh thuộc lòng bằng trí nhớ tay (muscle memory — ngón tay tự chạy theo thói quen), không giải thích được hòa âm hay các đoạn chuyển giọng."
+      },
+      "routing_rules": {
+        "on_muscle_memory_only": {
+          "target_stage": "STAGE_3",
+          "target_module": "M12",
+          "reason": "Kỹ thuật ngón đã tốt nhưng thiếu nền tảng phân tích hòa âm và hệ thống ghi nhớ 4 kênh; cần vào GĐ 3 (bắt đầu từ M12) để xây cấu trúc và chiều sâu âm nhạc."
+        },
+        "on_full_mastery": {
+          "target_stage": "STAGE_4",
+          "target_module": "M16",
+          "reason": "Đạt đủ năng lực kỹ thuật, đọc hiểu hòa âm và biểu cảm để bước vào GĐ 4 (M16 — Kỹ thuật Siêu việt & Nghệ thuật Biểu diễn)."
+        }
+      }
+    }
+  ],
+  "purpose_plain_vietnamese": "Bộ câu hỏi tự kiểm tra nhanh (trong khoảng 5–7 phút đầu của bài kiểm tra 15 phút) giúp người mới xác định chính xác mình nên bắt đầu từ M01 (Giai đoạn 0) hay đủ nền tảng để bước tiếp sang Test 2 (Giai đoạn 1 trở lên).",
+  "rhythm_and_ear_sanity_checks": [
+    {
+      "check_id": "SANITY_CHECK_1_PULSE",
+      "title": "Kiểm tra cảm giác mạch nhịp đều (Steady Pulse Check — 76 BPM)",
+      "purpose": "Xác nhận học viên có thể giữ nhịp ổn định với máy đếm nhịp (Metronome) trước khi vào Test 2 hoặc để đánh giá mức độ bắt nhịp khi vào M01.",
+      "prompt": "Bật metronome (ứng dụng đếm nhịp trên điện thoại) ở tốc độ 76 BPM (76 tiếng gõ trong 1 phút), chọn nhịp 4/4 (tiếng đầu tiên kêu cao hơn làm phách 1). Nghe 1 ô nhịp (1-2-3-4) rồi vỗ tay đều 16 phách liên tiếp (4 ô nhịp) cùng tiếng gõ, miệng đếm to: 'MỘT - hai - ba - bốn | MỘT - hai - ba - bốn'. Sau đó giữ nguyên tốc độ vỗ tay nhưng tắt tiếng metronome trong 2 ô nhịp (8 phách), rồi bật lại tiếng hoặc nhìn đồng hồ để kiểm tra xem mình có bị chạy nhanh hay chậm lại không.",
+      "self_check_answer_and_routing": "Đạt khi tiếng vỗ tay khớp khít tiếng gõ (không nghe thành tiếng đôi 'cạch-bộp') và sau 8 phách tắt tiếng không bị lệch quá nửa phách. Nếu bị chạy nhanh dần hoặc hụt phách -> cần tập kỹ các bài đếm phách của M01 trước khi tăng tốc."
+    },
+    {
+      "check_id": "SANITY_CHECK_2_PITCH_DIRECTION",
+      "title": "Kiểm tra khả năng phân biệt cao độ (Đi lên / Đi xuống / Đứng yên)",
+      "purpose": "Xác nhận tai nghe phân biệt được hướng chuyển động của âm thanh trên bàn phím.",
+      "prompt": "Nhờ một người bạn bấm ngẫu nhiên (hoặc tự quay mặt đi và nhờ ứng dụng/bạn bấm) 6 cặp nốt chậm rãi trên đàn piano trong vùng giữa (từ C4 đến G4): (a) C4 -> E4; (b) G4 -> D4; (c) E4 -> E4; (d) D4 -> G4; (e) F4 -> C4; (f) C4 -> G4. Người nghe không nhìn phím đàn và nói to hướng âm thanh: 'Đi lên' (âm sau cao/thanh hơn), 'Đi xuống' (âm sau thấp/trầm hơn), hay 'Giữ nguyên' (hai âm giống hệt nhau).",
+      "self_check_answer_and_routing": "Đáp án chuẩn: (a) Đi lên; (b) Đi xuống; (c) Giữ nguyên; (d) Đi lên; (e) Đi xuống; (f) Đi lên. Đạt >= 5/6 câu là bình thường. Nếu nhầm lẫn giữa đi lên và đi xuống (>= 2 câu sai), người học hoàn toàn không có vấn đề về năng khiếu mà chỉ chưa quen gọi tên cao độ — sẽ được sửa dứt điểm ngay ở bài tập cảm âm 1 và 2 của M01."
+    },
+    {
+      "check_id": "SANITY_CHECK_3_RHYTHM_SPLIT",
+      "title": "Kiểm tra tiền đề tách nhịp 2 tay (Preparation for Test 2)",
+      "purpose": "Kiểm tra nhanh khả năng giữ hai lớp tiết tấu khác nhau ở hai tay (chỉ làm nếu đã vượt qua Test 1).",
+      "prompt": "Đặt hai tay lên đùi. Tay trái vỗ đều đặn từng phách: 1 - 2 - 3 - 4 (như bước đi đều). Tay phải chỉ vỗ vào phách 1 và phách 3 (nốt trắng - Half note, mỗi lần vỗ giữ nguyên 2 phách) trong 4 ô nhịp ở 76 BPM. Sau đó đổi lại: tay trái giữ đều 1-2-3-4, tay phải vỗ hai cái đều nhau trong mỗi phách 1 và 2 ('1-và 2-và 3 4').",
+      "self_check_answer_and_routing": "Nếu tay trái bị khựng lại hoặc vô thức vỗ theo nhịp tay phải -> dừng kiểm tra nâng cao và xếp vào Giai đoạn 1 (M04–M05) hoặc Giai đoạn 0 (M03) tùy kết quả Test 1. Nếu giữ mượt cả 4 ô nhịp -> sẵn sàng bước vào Test 2 trên đàn piano."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm: đủ 5 bài kiểm tra phân luồng (M01/M04/M08/M12/M16), bộ 20 nốt Test 1 kèm đáp án scientific pitch chính xác và 3 bài sanity check cho người mới."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "gate_id": "GATE_0",
+  "stage_id": "STAGE_0",
+  "title": "Cổng kiểm duyệt Giai đoạn 0 (GATE_0 — Pre-Grade 1 Mastery Gate)",
+  "passing_rule": "Học viên BẮT BUỘC đạt ĐỦ 3/3 tiêu chí định lượng dưới đây trước khi mở khóa sang Giai đoạn 1 (M04). Nếu trượt bất kỳ tiêu chí nào, quay lại ôn đúng lỗ hổng ở M02 hoặc M03 trong 3–5 ngày rồi kiểm tra lại.",
+  "criteria": [
+    {
+      "criterion_id": "GATE_0_C1",
+      "name": "Trình diễn 2 tiểu phẩm 2 tay cùng Metronome",
+      "requirement": "Chơi trọn vẹn 2 tiểu phẩm 2 tay (đề xuất: Beyer Op. 101 Bài 21 và Bartók Mikrokosmos Vol. 1 Bài 17 — Contrary Motion) cùng máy đếm nhịp (metronome) ở tốc độ 72–80 BPM.",
+      "quantitative_threshold": "Tốc độ: 72-80 BPM | Sai sót tối đa: <= 2 lỗi nhỏ (không gãy khung nhịp) | Thể hiện phân biệt được chạm phím legato và staccato."
+    },
+    {
+      "criterion_id": "GATE_0_C2",
+      "name": "Phản xạ Đọc nhạc 2 Khóa (20 nốt ngẫu nhiên)",
+      "requirement": "Đọc và bấm đúng 20 nốt ngẫu nhiên trên cả khóa Sol (Treble clef) và khóa Fa (Bass clef) không dán nhãn phím đàn.",
+      "quantitative_threshold": "Số lượng: 20 nốt | Tốc độ trung bình: <= 2 giây/nốt (tổng thời gian <= 40 giây) | Số lỗi tối đa: <= 3 lỗi (khớp ngưỡng vượt Test 1 của Diagnostic Placement Test)."
+    },
+    {
+      "criterion_id": "GATE_0_C3",
+      "name": "Kiểm chứng Video Cơ học Góc ngang 30 giây",
+      "requirement": "Đặt điện thoại ngang tầm phím đàn ở góc nhìn nghiêng 90 độ, quay lại 30 giây khi đang chơi 1 trong 2 tiểu phẩm thi.",
+      "quantitative_threshold": "Thời lượng video: >= 30 giây | 0 lần nhún vai | Cẳng tay song song mặt phím | Cổ tay thẳng mềm mại, không gãy gập hoặc khóa cứng | Ngón tay cong tự nhiên."
+    }
+  ],
+  "self_check_rubric": [
+    {
+      "check_item": "1. Tác phẩm số 1 (Beyer Op. 101 Bài 21) đạt 72–80 BPM với <= 2 lỗi và tách bạch tay phải legato / tay trái nhẹ đều.",
+      "pass_condition": "PASS nếu đánh một mạch không dừng lại dò nốt, đúng nhịp metronome.",
+      "remediation_if_fail": "Quay lại M03, tập tách tay HS từng cụm 4 ô nhịp theo Reverse Chunking từ 60 BPM lên lại 76 BPM theo Luật 3x."
+    },
+    {
+      "check_item": "2. Tác phẩm số 2 (Bartók Mikrokosmos Vol. 1 Bài 17) đạt 72–80 BPM với <= 2 lỗi, hai tay đối xứng chuẩn.",
+      "pass_condition": "PASS nếu hai tay rơi đồng thời, rõ hơi thở câu slur.",
+      "remediation_if_fail": "Quay lại M03, ôn lại bài tập chuyển động ngược chiều chậm ở 56–60 BPM và kiểm tra Xoay cẳng tay."
+    },
+    {
+      "check_item": "3. Bài test 20 nốt ngẫu nhiên trên khóa Sol và khóa Fa đạt <= 2 giây/nốt (<= 40 giây tổng) và sai <= 3 nốt.",
+      "pass_condition": "PASS nếu tốc độ <= 2 giây/nốt và chính xác >= 17/20 nốt.",
+      "remediation_if_fail": "Quay lại M02, dành 10 phút/ngày luyện đọc nốt neo (Đô giữa, Sol4, Fa3) kết hợp thẻ đọc nốt không nhìn tay."
+    },
+    {
+      "check_item": "4. Video góc ngang 30 giây xác nhận vai hạ thấp thư giãn, cổ tay thẳng mềm, không gõ đập ngón.",
+      "pass_condition": "PASS nếu đạt đủ 4/4 điểm trong checklist tư thế cơ học.",
+      "remediation_if_fail": "Quay lại M01, điều chỉnh lại chiều cao ghế và tập thả Trọng lượng cánh tay (Arm Weight) chậm trong 3 ngày."
+    },
+    {
+      "check_item": "5. Nhạc lý & Cảm âm nền tảng Stage 0 (nhịp 4/4, 3/4, 2/4; nốt tròn, trắng, đen, móc đơn và dấu lặng; nghe phân biệt legato/staccato).",
+      "pass_condition": "PASS nếu tự chấm đúng >= 80% các bài kiểm tra lý thuyết và cảm âm cuối M03.",
+      "remediation_if_fail": "Ôn lại phần ABRSM Discovering Music Theory Grade 1 và vỗ tay đếm nhịp theo metronome ở M03."
+    }
+  ],
+  "practice_readiness_summary": [
+    {
+      "criterion": "Trình diễn tác phẩm 2 tay",
+      "requirement": "Chơi trọn vẹn 2 tiểu phẩm 2 tay (từ nguồn Beyer Op. 101 Bài 21-40 và Bartók Mikrokosmos Vol. 1 Bài 11-20) cùng Metronome ở 72-80 BPM với <= 2 lỗi."
+    },
+    {
+      "criterion": "Tốc độ đọc nốt 2 khóa",
+      "requirement": "Đọc và bấm đúng 20 nốt ngẫu nhiên trên cả Khóa Sol và Khóa Fa với tốc độ <= 2 giây/nốt."
+    },
+    {
+      "criterion": "Kiểm chứng cơ học bằng video",
+      "requirement": "Quay video góc ngang 30 giây khi đang chơi đàn chứng minh vai không nhún lên, cẳng tay song song mặt phím và cổ tay thẳng mềm mại."
+    }
+  ],
+  "spaced_repetition_vault_rules": {
+    "sequence": "Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30",
+    "promote_rule": "Đánh trọn vẹn 1 lần từ đầu đến cuối với <= 1 lỗi nhỏ -> chuyển sang mốc kế tiếp.",
+    "reset_rule": "Vấp nhịp hoặc quên bài tại >= 2 vị trí -> lập tức quay lại Ngày 1 và chỉ tập lại đúng cụm bị vấp bằng Reverse Chunking và HS."
+  },
+  "anti_injury_posture_checklist_30s": {
+    "duration_seconds": 30,
+    "frequency": "Thực hiện trước mỗi buổi tập và kiểm tra lại mỗi khi chuyển sang phần REP (Tác phẩm).",
+    "items": [
+      {
+        "body_part": "Vai (Shoulders)",
+        "check": "Hít sâu rồi thở ra để hai vai rơi xuống tự nhiên; kiểm tra vai không bị nhún lên về phía tai khi chuẩn bị đánh đoạn khó."
+      },
+      {
+        "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+        "check": "Khuỷu tay mở tự nhiên hơi chếch phía trước thân người (không ép sát sườn, không dang ngang quá rộng); cẳng tay song song với mặt phím đàn."
+      },
+      {
+        "body_part": "Cổ tay (Wrists)",
+        "check": "Cổ tay ngang bằng với mu bàn tay và cẳng tay, mềm dẻo có thể nhún nhẹ theo nhịp thở; không gãy gập sâu xuống dưới mặt phím hoặc bẻ cong cứng lên trên."
+      },
+      {
+        "body_part": "Ngón tay (Curved Fingers)",
+        "check": "Năm ngón tay cong tự nhiên như đang ôm nhẹ một quả bóng tennis nhỏ; phần thịt gần đầu ngón tiếp xúc chắc chắn trên phím, các đốt ngón đầu không bị sụp lõm vào trong."
+      },
+      {
+        "body_part": "Quy tắc nghỉ phục hồi (Rest & Strain Rule)",
+        "check": "Áp dụng Trọng lượng Cánh tay (Arm Weight) thay vì gõ mạnh bằng ngón; nghỉ tối thiểu 2 phút sau mỗi 10 phút tập trung kỹ thuật và dừng tập ngay lập tức nếu thấy căng mỏi, đau nhói hoặc tê bì ở vai, cổ tay, cẳng tay."
+      }
+    ]
+  },
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí cho Cổng kiểm duyệt Giai đoạn 0 (GATE_0)."
+  }
+}

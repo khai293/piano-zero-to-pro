@@ -1,0 +1,611 @@
+{
+  "module_id": "M03",
+  "stage_id": "STAGE_0",
+  "title": "Kết nối 2 tay & Hai kiểu chạm phím gốc",
+  "abrsm_equivalent": "Pre-Grade 1",
+  "estimated_weeks": 3,
+  "canonical_sources": [
+    {
+      "book_title": "Beyer Op. 101",
+      "section": "Bài 21-40"
+    },
+    {
+      "book_title": "Bartók Mikrokosmos Vol. 1",
+      "section": "Bài 11-20"
+    },
+    {
+      "book_title": "ABRSM Discovering Music Theory Grade 1",
+      "section": "Nền tảng trường độ, nốt móc đơn, dấu lặng và nhịp 4/4, 3/4, 2/4"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 30,
+    "read": 25,
+    "theory": 15,
+    "ear": 15,
+    "rep": 15
+  },
+  "learning_outcomes": {
+    "tech": "Làm chủ hai kiểu chạm phím gốc: nối liền tiếng (legato — âm thanh nối mượt sang nốt sau không đứt quãng) bằng chuyển giao Trọng lượng cánh tay, và ngắt nảy gọn (staccato — tiếng ngắn, gọn, nảy) bằng động tác bật thả cổ tay nhẹ nhàng kết hợp Xoay cẳng tay; phối hợp 2 tay chơi song song (parallel motion) và ngược chiều (contrary motion) mượt mà.",
+    "read": "Đọc và bấm đúng 20 nốt ngẫu nhiên trên cả khóa Sol và khóa Fa đạt ngưỡng Gate 0 (<= 2 giây/nốt); đọc trôi chảy các mẫu tiết tấu có nốt móc đơn (eighth note — 1/2 phách) và dấu lặng (rest — ký hiệu khoảng im lặng tương ứng với trường độ của từng loại nốt).",
+    "theory": "Nắm chắc hệ thống trường độ Grade 1 theo ABRSM Discovering Music Theory Grade 1 (nốt tròn, trắng, đen, móc đơn và các dấu lặng tương ứng), phân biệt ký hiệu vòng cung nối câu/nối liền tiếng (slur — đánh legato trong cả cụm) với dây cung nối cộng trường độ (tie), và ký hiệu dấu chấm ngắt tiếng (staccato dot).",
+    "ear": "Nghe phân biệt rõ ràng sắc thái legato (mượt như hát nối hơi) với staccato (nảy gọn như giọt nước); vỗ tay và đếm chính xác tiết tấu có móc đơn ('1-và 2-và 3-và 4-và') cùng dấu lặng đen/trắng ở 72–80 BPM.",
+    "rep": "Chơi hoàn chỉnh tối thiểu 2 tiểu phẩm 2 tay từ Beyer Op. 101 (Bài 21 hoặc chọn lọc Bài 21–40) và Bartók Mikrokosmos Vol. 1 (Bài 11 Parallel Motion và Bài 17 Contrary Motion) cùng metronome ở 72–80 BPM với <= 2 lỗi, đạt trọn vẹn Cổng kiểm duyệt GATE_0."
+  },
+  "weekly_roadmap": [
+    {
+      "week": 1,
+      "theme": "Hai Kiểu Chạm phím Gốc (Legato & Staccato) & Nốt Móc đơn",
+      "focus_by_pillar": {
+        "TECH": "Tập tách riêng từng tay kỹ thuật legato (chuyển trọng lượng cánh tay như bước đi bộ từ ngón này sang ngón kia không nhấc chân sớm) và kỹ thuật staccato (chạm và nảy nhẹ từ cổ tay mềm, không gẩy hay vẩy ngón cứng) trên thế 5 ngón.",
+        "READ": "Nhận diện ký hiệu vòng cung legato (slur), dấu chấm staccato (nằm ngay trên/dưới đầu nốt, phân biệt với dấu chấm dôi nằm bên phải nốt) và cặp nốt móc đơn (eighth notes) trong Beyer Op. 101 Bài 21–28.",
+        "THEORY": "Học trọn bảng trường độ và dấu lặng tương ứng (tròn, trắng, đen, móc đơn) theo ABRSM Discovering Music Theory Grade 1; phân biệt rõ slur (luyến câu) với tie (nối trường độ).",
+        "EAR": "Nghe mẫu âm thanh và gọi tên ngay đoạn đó đang chơi legato hay staccato; vỗ tay đếm '1-và 2-và 3-và 4-và' đều nhịp với máy đếm nhịp 68 BPM.",
+        "REP": "Khởi công Beyer Op. 101 Bài 21 (16 ô nhịp — tay phải giai điệu nốt trắng/đen ngân mượt legato, tay trái đệm rải đơn giản) bằng phương pháp Reverse Chunking và HS trước HT ở 56 -> 72 BPM."
+      },
+      "week_milestone": "Phân biệt rõ cảm giác tay khi chơi legato và staccato; hoàn thành ghép chậm Beyer Bài 21 ở 68–72 BPM."
+    },
+    {
+      "week": 2,
+      "theme": "Phối hợp 2 Tay Song song & Ngược chiều (Bartók Bài 11–17)",
+      "focus_by_pillar": {
+        "TECH": "Kết hợp Xoay cẳng tay (Forearm Rotation) khi hai tay chạy cùng chiều (Bartók Bài 11 Parallel Motion) và đối xứng ngược chiều (Bartók Bài 17 Contrary Motion); giữ tốc độ đều ở 68–76 BPM.",
+        "READ": "Luyện tốc độ phản xạ 20 nốt ngẫu nhiên trên cả khóa Sol và khóa Fa nhắm mốc <= 2.2 giây/nốt; đọc các mẫu móc đơn nối đuôi trong Beyer Bài 29–35.",
+        "THEORY": "Phân tích chuyển động song song (parallel motion) và chuyển động ngược chiều (contrary motion); nhận diện dấu lặng đen (1 phách), dấu lặng trắng (2 phách — nằm trên dòng 3) và dấu lặng tròn (4 phách — treo dưới dòng 4).",
+        "EAR": "Nghe hai đường giai điệu đồng thời xem chúng đang đi cùng chiều hay đi ngược chiều (mở rộng ra hai phía hoặc khép vào nhau).",
+        "REP": "Mổ xẻ và hoàn thiện Bartók Mikrokosmos Vol. 1 Bài 11 ('Parallel Motion' — 16 ô nhịp) và Bài 17 ('Contrary Motion (1)' — 16 ô nhịp), tập cả phiên bản legato chuẩn và bài tập bổ trợ chạm phím staccato ở 60 -> 76 BPM."
+      },
+      "week_milestone": "Đánh trôi chảy Bartók Bài 11 và Bài 17 ở 72–76 BPM; đọc đúng ký hiệu dấu lặng trắng/tròn không nhầm lẫn."
+    },
+    {
+      "week": 3,
+      "theme": "Tổng hợp Kỹ năng Stage 0 & Ôn thi Cổng kiểm duyệt GATE_0",
+      "focus_by_pillar": {
+        "TECH": "Củng cố Beyer Bài 36–40 và Bartók Bài 18–20; tập kiểm soát thả lỏng suốt 30 giây liên tục trước ống kính camera góc ngang (vai không nhún, cổ tay thẳng mềm mại).",
+        "READ": "Luyện bấm 20 nốt ngẫu nhiên 2 khóa đạt chắc chắn <= 2 giây/nốt (đạt chuẩn vượt Test 1 của Placement Test và yêu cầu GATE_0).",
+        "THEORY": "Làm bài tổng ôn nhận diện ký hiệu nhịp 4/4, 3/4, 2/4, trường độ từ nốt tròn đến móc đơn và 4 loại dấu lặng từ ABRSM Discovering Music Theory Grade 1.",
+        "EAR": "Kiểm tra tổng hợp nghe phân biệt legato/staccato, vỗ tay tiết tấu hỗn hợp đen–trắng–móc đơn–dấu lặng ở 76–80 BPM.",
+        "REP": "Chạy nước rút 2 tác phẩm thi GATE_0 (Beyer Op. 101 Bài 21 và Bartók Mikrokosmos Vol. 1 Bài 17 — Contrary Motion) đạt chuẩn 72–80 BPM với <= 2 lỗi cùng Luật 3 lần đúng liên tiếp."
+      },
+      "week_milestone": "Vượt qua toàn bộ 3 tiêu chí của GATE_0: chơi 2 tiểu phẩm 2 tay ở 72–80 BPM (<= 2 lỗi), đọc 20 nốt <= 2 giây/nốt, và quay video tư thế 30 giây đạt chuẩn."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Kỹ thuật Legato (Nối liền tiếng): Hãy hình dung động tác đi bộ của hai bàn chân. Ngón 1 đang giữ trọng lượng cánh tay (Arm Weight) trên phím; ngay khoảnh khắc ngón 2 nhận trọng lượng cánh tay rơi xuống phím tiếp theo (kết hợp xoay nhẹ cẳng tay — Forearm Rotation sang ngón 2), ngón 1 mới nhấc thả lỏng ra. Hai phím có sự gối đầu cực nhỏ trong 1 tích tắc để âm thanh nối liền không có khoảng hở, nhưng tuyệt đối không đè hai phím cùng lúc thành hợp âm dính. 2) Kỹ thuật Staccato (Ngắt nảy gọn): Chạm phím bằng đầu ngón tay chắc chắn nhờ cú rơi Arm Weight thật gọn và nảy nhẹ lên ngay như chạm vào mặt bếp ấm, để cổ tay đàn hồi tự nhiên theo chiều đi lên. Cấm tuyệt đối hành động giật giật từng ngón tay đơn lẻ hay gồng cứng cổ tay để gõ staccato.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Khi chuyển sang tập staccato hoặc ghép hai tay ở Beyer Op. 101 Bài 21–40 và Bartók Bài 11–20, cổ tay rất dễ bị khóa cứng do cố ngắt âm thật nhanh. BẮT BUỘC nghỉ 2 phút sau mỗi 10 phút tập trung và dừng tập ngay lập tức nếu cảm thấy đau nhói ở cổ tay, căng gân mu bàn tay hoặc tê bì cẳng tay.",
+    "posture_checklist": [
+      "Cẳng tay song song mặt phím trắng; cổ tay luôn mềm dẻo có thể nhún nhẹ sau mỗi câu nhạc legato.",
+      "Vai hạ thấp hoàn toàn trong suốt 30 giây quay video kiểm tra, không nhún vai khi đánh các nốt staccato.",
+      "Ngón tay cong tự nhiên, không bị gãy lõm khớp đầu ngón khi nảy staccato.",
+      "Khi chơi hai tay ngược chiều (Contrary Motion), giữ trục khuỷu tay cân đối hai bên thân người, không vặn vẹo lưng hay nghiêng vai."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện trước mỗi buổi tập và kiểm tra lại mỗi khi chuyển sang phần REP (Tác phẩm).",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Hít sâu rồi thở ra để hai vai rơi xuống tự nhiên; kiểm tra vai không bị nhún lên về phía tai khi chuẩn bị đánh đoạn khó."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay mở tự nhiên hơi chếch phía trước thân người (không ép sát sườn, không dang ngang quá rộng); cẳng tay song song với mặt phím đàn."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay ngang bằng với mu bàn tay và cẳng tay, mềm dẻo có thể nhún nhẹ theo nhịp thở; không gãy gập sâu xuống dưới mặt phím hoặc bẻ cong cứng lên trên."
+        },
+        {
+          "body_part": "Ngón tay (Curved Fingers)",
+          "check": "Năm ngón tay cong tự nhiên như đang ôm nhẹ một quả bóng tennis nhỏ; phần thịt gần đầu ngón tiếp xúc chắc chắn trên phím, các đốt ngón đầu không bị sụp lõm vào trong."
+        },
+        {
+          "body_part": "Quy tắc nghỉ phục hồi (Rest & Strain Rule)",
+          "check": "Áp dụng Trọng lượng Cánh tay (Arm Weight) thay vì gõ mạnh bằng ngón; nghỉ tối thiểu 2 phút sau mỗi 10 phút tập trung kỹ thuật và dừng tập ngay lập tức nếu thấy căng mỏi, đau nhói hoặc tê bì ở vai, cổ tay, cẳng tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Hai kiểu chạm phím gốc (Touch / Articulation — cách phát âm của tiếng đàn)**:\n   - **Legato (Chơi liền tiếng mượt mà)**: Âm thanh các nốt nối đuôi nhau không có khe hở im lặng ở giữa, giống như khi bạn đi bộ bình thường — bàn chân sau chạm đất đúng khoảnh khắc bàn chân trước nhấc lên. Trên bản nhạc, *legato* được đánh dấu bằng một đường cong gọi là **dấu luyến câu (Slur)** ôm qua nhiều nốt khác tên nhau.\n   - **Staccato (Chơi ngắt nảy gọn)**: Mỗi nốt kêu lên ngắn, gọn và nảy như giọt nước bắn trên chảo nóng hoặc quả bóng chạm sàn nảy lên ngay. Trên bản nhạc, *staccato* được ký hiệu bằng một **dấu chấm tròn nhỏ nằm ngay trên hoặc dưới đầu nốt nhạc** (chú ý: khác hoàn toàn với chấm nằm *bên phải* đầu nốt dùng để kéo dài trường độ!). Khi chơi *staccato* chuẩn cơ học, ta dùng chuyển động bật nhẹ từ cổ tay/cánh tay và đầu ngón tay bám phím, tuyệt đối không đánh gõ cứng.\n2) **Hai hướng phối hợp hai tay (Hand Coordination Patterns)**:\n   - **Chuyển động song song (Parallel motion)**: Hai tay đi cùng một hướng trên bàn phím (cùng đi lên sang phải hoặc cùng đi xuống sang trái, thường thấy ở các bài luyện ngón *Beyer Op. 101*).\n   - **Chuyển động ngược chiều (Contrary motion)**: Hai tay đi ngược hướng nhau giống hệt hình ảnh phản chiếu qua gương (ví dụ tay phải đi lên từ C4 lên G4 trong khi tay trái đi xuống từ C4 xuống F3 hoặc từ G3 xuống C3 — rất đặc trưng trong *Bartók Mikrokosmos Vol. 1*). Vì hai bàn tay con người vốn đối xứng tự nhiên, chuyển động ngược chiều giúp não bộ làm quen phối hợp hai tay dễ dàng hơn.\n3) **Trường độ nâng cao của GĐ 0 — Nốt móc đơn & Dấu lặng (Eighth notes & Rests — chuẩn ABRSM Grade 1 cơ bản)**:\n   - **Nốt móc đơn (Eighth note)**: Chỉ dài bằng **1/2 phách** (tức 2 nốt móc đơn ghép lại bằng 1 nốt đen). Khi đếm nhịp, ta chèn chữ **'và'** vào chính giữa hai phách: `1 - và - 2 - và - 3 - và - 4 - và`.\n   - **Dấu lặng (Rest)**: Khoảng im lặng bắt buộc có độ dài chính xác như hình nốt tương ứng — im lặng là một phần của âm nhạc chứ không phải lúc ngừng đếm nhịp! Gồm 4 dấu lặng cơ bản: **Lặng tròn (Whole rest — 4 phách, treo DƯỚI dòng 4)**, **Lặng trắng (Half rest — 2 phách, nằm TRÊN dòng 3 như chiếc mũ)**, **Lặng đen (Quarter rest — 1 phách, hình tia sét đứng)**, và **Lặng móc đơn (Eighth rest — 1/2 phách, hình dấu móc nhỏ)**.\n4) **Đọc quãng cơ bản trên khuông (Intervals 2nd to 5th)**: Nhờ việc thuộc các bước nhảy dòng-khe, người học đọc ngay được **Quãng 4 (4th — dòng sang khe cách xa hơn, như C lên F)** và **Quãng 5 (5th — dòng bỏ qua 1 dòng rồi tới dòng tiếp theo, như C lên G)**.",
+    "why_it_matters": "Biết bấm đúng nốt và đúng nhịp mới chỉ là 'đọc chữ không sai chính tả'; *legato* và *staccato* chính là 'ngữ điệu nói chuyện' giúp tiếng đàn có cảm xúc liền mạch hoặc tinh nghịch sống động. Đồng thời, nếu không hiểu dấu lặng và nốt móc đơn, người chơi thường có tật xấu là 'cắt bớt khoảng lặng để vào nốt tiếp theo sớm hơn' hoặc rối nhịp khi gặp chuỗi nốt nhanh gấp đôi nốt đen. Nắm vững hai hướng song song/ngược chiều và 4 dấu lặng ở M03 sẽ hoàn thiện trọn vẹn hành trang Giai đoạn 0 để bước qua Cổng `GATE_0` sang Giai đoạn 1.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Áp dụng Luật Trọng lượng Cánh tay — không gồng cổ tay khi đánh staccato hoặc ghép 2 tay):\n- Phút 1 (Cảm nhận Legato 'chuyển trọng lượng'): Đặt tay phải vào thế 5 ngón C4-D4-E4-F4-G4. Đánh cực chậm (60 BPM) chuỗi C4-D4-E4-F4-G4-F4-E4-D4-C4 theo nguyên tắc 'bập bênh': chỉ nhấc ngón 1 lên ĐÚNG LÚC ngón 2 chạm đáy phím D4. Tai lắng nghe để không có khoảng trống im lặng và cũng không bị hai nốt kêu chồng lên nhau bị nhòe.\n- Phút 2 (Cảm nhận Staccato 'bật đàn hồi'): Trên cùng thế 5 ngón tay phải đó, đánh lại chuỗi C4-D4-E4-F4-G4 với *staccato*: đầu ngón chạm sẵn mặt phím (không giơ tay từ trên cao đập xuống), thả nhẹ trọng lượng rồi cổ tay đàn hồi nhấc lên ngay như chạm vào bề mặt nóng nhẹ. Nghe tiếng đàn gọn, tròn, không chói tai.\n- Phút 3 (Hai tay Chuyển động ngược chiều — Contrary motion): Đặt hai ngón cái cạnh nhau hoặc tay trái ở C3-G3 và tay phải ở C4-G4. Thực tập ngược chiều gương: Tay phải đi lên C4-D4-E4-F4-G4 (ngón 1-2-3-4-5) CÙNG LÚC tay trái đi xuống G3-F3-E3-D3-C3 (ngón 1-2-3-4-5) ở tốc độ 60 BPM. Sau đó đổi chiều quay về.\n- Phút 4 (Hai tay Chuyển động song song — Parallel motion & Khoảng lặng): Đặt tay trái C3-G3 (ngón 5-1), tay phải C4-G4 (ngón 1-5). Chơi song song đi lên 1 ô nhịp 4/4 toàn nốt đen (C-D-E-F), sang ô nhịp 2 bấm nốt G ở phách 1, rồi **nhấc cả hai tay đặt nhẹ lên đùi hoặc thả lỏng trên phím để thực hiện dấu lặng đen ở phách 2, dấu lặng trắng ở phách 3–4** (miệng vẫn đếm '1 - nghỉ - nghỉ - nghỉ').\n- Phút 5 (Nốt móc đơn 1-và 2-và): Ở tốc độ chậm 60 BPM, chơi song song hai tay C->D->E->F->G theo mẫu tiết tấu: Phách 1 (nốt đen C), Phách 2 (hai nốt móc đơn D-E đọc '2-và'), Phách 3 (nốt đen F), Phách 4 (nốt đen G).",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tiết tấu): Vỗ tay chia đôi phách (Nốt móc đơn) và im lặng đúng độ dài (Dấu lặng)",
+        "instructions": "Bật metronome ở 66 BPM (chỉ gõ 1 tiếng cho mỗi phách chính). Khi thực hiện, với **nốt móc đơn** phải vỗ đều 2 lần trong 1 tiếng gõ ('1 - và'); với **dấu lặng** tuyệt đối không vỗ tay, mở nhẹ hai lòng bàn tay ra hai bên như ký hiệu 'suỵt' và vẫn đọc thầm số phách để không bị trôi nhịp.\nThực hiện 4 ô nhịp 4/4 liên tiếp (lặp lại 3 lần không dừng):\n- Ô 1: [Đen] [Đen] [2 Móc đơn] [Đen] -> Đếm: '1 | 2 | 3 - và | 4'\n- Ô 2: [2 Móc đơn] [Đen] [Lặng đen] [Đen] -> Đếm: '1 - và | 2 | (suỵt 3) | 4'\n- Ô 3: [Trắng] [Lặng đen] [2 Móc đơn] -> Đếm: '1 - 2 | (suỵt 3) | 4 - và'\n- Ô 4: [Đen] [Lặng đen] [Lặng trắng] -> Đếm: '1 | (suỵt 2) | (suỵt 3 - 4)'.",
+        "self_check_answer": "Cách tự chấm: Tự ghi âm lại 1 lượt (tổng cộng 16 phách, kéo dài khoảng 14.5 giây ở 66 BPM). Nghe lại và đối chiếu:\n- Ô 1: Nghe đúng 5 tiếng vỗ tay (tiếng thứ 3 và 4 nhanh đều gấp đôi các tiếng khác, chia đều khoảng giữa tiếng gõ 3 và 4).\n- Ô 2: Nghe đúng 4 tiếng vỗ tay (vỗ nhanh 1-và, vỗ 2, im lặng hoàn toàn ở tiếng gõ 3, vỗ 4).\n- Ô 3: Nghe đúng 3 tiếng vỗ tay (vỗ 1 và giữ qua 2, im lặng hoàn toàn ở tiếng gõ 3, vỗ đều 4-và).\n- Ô 4: Nghe đúng duy nhất 1 tiếng vỗ tay ở phách 1, sau đó 3 tiếng gõ (2, 3, 4) đều im lặng hoàn toàn trước khi quay lại phách 1 của lượt lặp tiếp theo.\nNgưỡng đạt: Giữ chuẩn cả 4 ô nhịp liền mạch qua 2 lượt lặp không bị vỗ nhầm vào dấu lặng."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm nghệ thuật & Quãng): Phân biệt Legato vs. Staccato và Quãng 2, 3, 4, 5 qua giai điệu",
+        "instructions": "Phần A — Nghe phân biệt kiểu chạm phím (*Legato* vs. *Staccato*): Tự đánh hoặc nhờ người bạn đánh 4 câu ngắn trích từ thế 5 ngón (ví dụ 4 nốt đầu bài *Ode to Joy*: E4-E4-F4-G4 hoặc 4 nốt đầu bài *Kìa con bướm vàng*: C4-D4-E4-C4) theo 4 biến thể khác nhau mà bạn không nhìn tay:\n- Biến thể 1: Cả 4 nốt nối mượt không ngắt quãng.\n- Biến thể 2: Cả 4 nốt đánh gọn nảy tách rời nhau.\n- Biến thể 3: 2 nốt đầu nối liền nhau, 2 nốt sau ngắt gọn.\n- Biến thể 4: 3 nốt đầu ngắt gọn, nốt cuối giữ dài ngân vang.\nPhần B — Nhận diện 4 quãng nền tảng trên thế 5 ngón xuất phát từ C4 (gắn với giai điệu quen thuộc để tai nhớ vĩnh viễn):\n- Quãng 2 (C4 -> D4): Hai nốt đầu 'Kìa con...' (đi liền bậc).\n- Quãng 3 (C4 -> E4): Hai nốt cuối câu 'Oh when the SAINTS go...' hoặc hợp âm rải đầu.\n- Quãng 4 (C4 -> F4): Hai nốt đầu bài 'Chúc mừng sinh nhật' ('Happy BIRTH-day' nếu tính bước nhảy từ nốt thấp lên nốt bậc 4, hoặc nhạc hiệu 'Here Comes the Bride' — 'Tèn tén ten ten').\n- Quãng 5 (C4 -> G4): Hai nốt đầu bài 'Twinkle Twinkle Little Star' ('Twin-kle, twin-kle...': C4-C4 lên G4-G4).\nNhờ bạn bấm (hoặc nhắm mắt tự thử ngẫu nhiên từ C4) 6 cặp: (1) C4->G4; (2) C4->E4; (3) C4->F4; (4) C4->D4; (5) C4->F4; (6) C4->G4 và đọc tên quãng.",
+        "self_check_answer": "Đáp án chuẩn:\n- Phần A: (1) Toàn bộ Legato; (2) Toàn bộ Staccato; (3) Legato 2 nốt đầu + Staccato 2 nốt sau; (4) Staccato 3 nốt đầu + Nốt dài (giữ đủ phách) ở nốt thứ 4.\n- Phần B: (1) Quãng 5 (giống 'Twinkle Twinkle'); (2) Quãng 3; (3) Quãng 4 (giống 'Here Comes the Bride'); (4) Quãng 2; (5) Quãng 4; (6) Quãng 5.\nMẹo phân biệt Quãng 4 và Quãng 5: Quãng 4 nghe như có lực hút muốn đi tiếp lên hoặc bước xuống (hồi hộp nhẹ), còn Quãng 5 nghe rỗng, vững chãi và vang mở như tiếng chuông đồng hồ. Ngưỡng đạt: Đúng >= 8/10 tổng số câu (Phần A + Phần B)."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tổng hợp chuẩn bị GATE_0): Kiểm tra Nhạc lý, Chuyển động 2 tay & Đọc nốt tốc độ <= 2 giây/nốt",
+        "instructions": "Bài tự kiểm tra 10 câu kết thúc Giai đoạn 0 (giới hạn làm trong 5 phút, không mở tài liệu xem lại):\n1. Nốt móc đơn bằng bao nhiêu phần của một nốt đen, và trong nhịp 4/4 có tối đa bao nhiêu nốt móc đơn?\n2. Dấu lặng trắng (2 phách) và dấu lặng tròn (4 phách) nhìn giống hình chữ nhật nhỏ — làm sao phân biệt hai dấu này trên khuông nhạc?\n3. Dấu chấm tròn nhỏ nằm NGAY DƯỚI đầu nốt nhạc là ký hiệu gì, và khác gì với dấu chấm nằm BÊN PHẢI đầu nốt nhạc?\n4. Khi tay phải chơi C4->D4->E4 cùng lúc tay trái chơi G3->F3->E3, đây là chuyển động song song hay ngược chiều?\n5. Đọc trên khuông Khóa Sol từ Dòng 1 (E4) lên thẳng Dòng 3 (B4) bỏ qua Dòng 2 là quãng mấy?\n6. Đọc và bấm nhanh trong <= 2 giây trên đàn: Khóa Fa — Dòng 4.\n7. Đọc và bấm nhanh trong <= 2 giây trên đàn: Khóa Sol — Dòng 2.\n8. Đọc và bấm nhanh trong <= 2 giây trên đàn: Khóa Sol — Khe 1.\n9. Đọc và bấm nhanh trong <= 2 giây trên đàn: Khóa Fa — Khe 2.\n10. Nghe/Thực hành nhanh: Chơi 1 ô nhịp 4/4 bằng tay phải trên phím C4-D4-E4-F4 với yêu cầu: Phách 1 (nốt đen C4 - legato sang D4), Phách 2 (nốt đen D4 - nhấc gọn trước khi sang phách 3), Phách 3 (hai nốt móc đơn staccato E4-F4), Phách 4 (dấu lặng đen).",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 6–9 bắt buộc đúng hết với tốc độ <= 2 giây/nốt để chuẩn bị cho GATE_0):\n1. Nốt móc đơn dài 1/2 phách; trong nhịp 4/4 có tối đa 8 nốt móc đơn (8 x 0.5 = 4 phách).\n2. Dấu lặng trắng (2 phách) nằm NGỒI TRÊN Dòng 3 (giống cái mũ ngửa vành); dấu lặng tròn (4 phách) TREO DƯỚI Dòng 4 (nặng hơn nên tụt xuống dưới đường kẻ).\n3. Dấu chấm nằm ngay trên/dưới đầu nốt là ký hiệu **Staccato** (chơi ngắt nảy gọn). Dấu chấm nằm bên phải đầu nốt là **chấm dôi (Dot)** làm tăng thêm một nửa độ dài của chính nốt đó.\n4. Chuyển động **ngược chiều (Contrary motion)**: tay phải đi lên cao dần (C->D->E), tay trái đi xuống trầm dần (G->F->E).\n5. **Quãng 5 (5th)** (E4 -> F4 -> G4 -> A4 -> B4, gồm 5 bậc tính cả hai đầu).\n6. Phím F3 (nốt mốc khóa Fa — ngay bên trái cụm 3 phím đen dưới C4).\n7. Phím G4 (nốt mốc khóa Sol — đếm lên 4 phím trắng từ C4).\n8. Phím F4 (ngay trên E4 — bên trái cụm 3 phím đen ở quãng trung).\n9. Phím C3 (Đô 3 — thấp hơn Đô giữa 1 quãng tám).\n10. Kiểm tra tự ghi âm ở 66 BPM: C4 nối mượt không hở sang D4; D4 nhấc bình thường; E4 và F4 kêu nhanh đều ('3-và') và nảy gọn tách biệt rõ ràng; đến phách 4 im lặng hoàn toàn không còn âm thanh nào vang lên."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "Beyer Op. 101 — Bài 21 (Exercise No. 21)",
+      "total_measures": 16,
+      "time_signature": "4/4 (Moderato)",
+      "key_or_position": "Đô trưởng (C Major) — tay phải giữ giai điệu nốt trắng/đen mượt legato, tay trái đệm mẫu tách nốt liên tục trong thế 5 ngón",
+      "hs_before_ht_protocol": "BẮT BUỘC tập riêng tay trái (HS — mẫu đệm liên tiếp nối mượt legato bằng Forearm Rotation) và tập riêng tay phải (HS — ngân đủ phách nốt trắng và hát theo giai điệu). Chỉ ghép HT khi mỗi tay đạt 3 lần đúng liên tiếp ở 72 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập ngược từ 4 ô nhịp cuối 13–16: tập tay trái riêng ở 56 BPM dùng Forearm Rotation lắc nhẹ giữa các nốt đệm; tập tay phải riêng ngân đủ nốt trắng/tròn kết bài; sau đó ghép HT chậm.",
+          "common_traps_and_fixes": "Bẫy 1 (Tay trái đệm quá to lấn át giai điệu tay phải ở đoạn kết): Cách sửa: Chơi tay trái sát mặt phím với Arm Weight nhẹ (âm lượng nhỏ — piano), trong khi tay phải thả Arm Weight sâu và chắc hơn (âm lượng vừa — mezzo forte)."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 9–12 (chú ý dấu nhắc lại của phần hai nếu có trong ấn bản chuẩn); giữ chuyển động xoay cẳng tay trái đều như con lắc đồng hồ. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Tay phải tự động đánh nhấp nhổm theo nhịp nốt đen của tay trái làm đứt tiếng legato giai điệu): Cách sửa: Tập tay phải riêng hát liền hơi câu 9–12, khi ghép HT giữ đầu ngón tay phải dính nhẹ trên phím suốt trường độ nốt trắng trong lúc tay trái đánh 2 nốt."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "5-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 5–8; chú ý chuyển bậc hòa âm nhẹ ở tay trái tại ô 6–7 và kết câu nửa bài ở ô 8. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Gồng cổ tay trái khi lặp lại mẫu đệm liên tiếp 8 ô nhịp): Cách sửa: Cứ mỗi đầu ô nhịp (phách 1), thả nhẹ cổ tay mềm xuống một chút như động tác thở của bàn tay để giải phóng toàn bộ lực dư."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-4",
+          "practice_order": 4,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm mở đầu 1–4, ghép trọn vẹn C4 -> C3 -> C2 -> C1 từ 60 BPM tăng từng nấc +5 BPM theo Luật 3x đến mục tiêu 72–76 BPM.",
+          "common_traps_and_fixes": "Bẫy 4 (Bấm hụt nốt chuyển tay phải ở ô 3 khi tay trái đang đổi bậc dưới): Cách sửa: Mắt nhìn cố định vào ô nhịp sắp tới, đặt sẵn cả 2 tay trong vị trí 5 ngón trước khi vào ô 1."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Tay phải bị tay trái kéo nhấc lên sớm làm mất legato ở nốt trắng: khắc phục bằng tập riêng tay phải giữ dính hơi thở câu nhạc, ghép chậm 56 BPM.",
+        "Tay trái đệm quá ồn át giai điệu tay phải: khắc phục bằng phân biệt độ sâu thả Arm Weight (tay phải sâu hơn, tay trái nhẹ trên mặt phím).",
+        "Mỏi cổ tay trái do lặp mẫu đệm nhiều ô nhịp: khắc phục bằng xoay cẳng tay (Forearm Rotation) và thả mềm cổ tay mỗi phách 1."
+      ]
+    },
+    {
+      "piece_name": "Bartók Mikrokosmos Vol. 1 — Bài 11 (Parallel Motion — Chuyển động song song)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Thang âm Sol Mixolydian (hình dáng 5 phím trắng bắt đầu từ G ở tay trái và B ở tay phải theo thế song song quãng 10/quãng 3)",
+      "hs_before_ht_protocol": "BẮT BUỘC tập riêng tay phải (HS) và tay trái (HS) trước vì hai tay đứng trên hai bậc phím khác nhau (không cùng nốt như các bài unison trước). Khi từng tay đạt 3 lần đúng liên tiếp ở 72 BPM mới ghép hai tay (HT) từng cụm 4 ô nhịp.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập ngược từ cụm 13–16: kiểm tra kỹ âm kết hai tay ở ô 16 ngân đủ phách và buông đồng thời bằng động tác nhấc nhẹ cổ tay.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh nhầm nốt vì quen thế Đô giữa, quên rằng hai tay đang lệch nhau quãng 3/quãng 10): Cách sửa: Xác định rõ nốt xuất phát của ngón 1/5 mỗi tay trước khi đặt tay lên đàn."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 9–12; luyện chạy legato mượt mà giữa các ngón không bị trượt nhịp, kết hợp đọc hiểu dấu lặng ngắt câu. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Hai tay đánh không đồng đều — tay phải đi trước tay trái vài mili-giây): Cách sửa: Tập bỏ qua ngón nhanh, chỉ đánh phách 1 và phách 3 mỗi ô nhịp để tai nghe tiếng 'chập' thành 1 âm duy nhất."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "5-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 5–8; chú ý giữ nhịp đều khi bước đi đổi hướng lên xuống song song. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Bị gồng ngón 4 và ngón 5 khi phải bước lên xuống liên tục song song với ngón 1–2 tay kia): Cách sửa: Dùng Forearm Rotation nhẹ cho cả hai tay theo nhịp bước đi."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-4",
+          "practice_order": 4,
+          "bpm_start": 56,
+          "bpm_target": 76,
+          "hs_before_ht": "Tập HS -> HT cụm 1–4, sau đó ghép toàn bài C4 -> C3 -> C2 -> C1 đạt 76 BPM theo Luật 3x (và tập thêm 1 lượt chạm phím staccato ở 64 BPM để kiểm tra độ gọn của đầu ngón).",
+          "common_traps_and_fixes": "Bẫy 4 (Bấm dính hai nốt liền nhau khi chuyển ngón 2-3): Cách sửa: Áp dụng kỹ thuật đi bộ legato — chỉ buông nốt trước đúng khoảnh khắc nốt sau chạm đáy phím."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Hai tay rơi phím không đồng thời (bị rải tiếng 'tạch-tạch'): khắc phục bằng nghe kỹ tiếng chập đồng thanh ở từng phách chậm 56 BPM.",
+        "Nhầm nốt do hai tay không cùng vị trí Đô trưởng quen thuộc: khắc phục bằng đặt tay đúng mốc G/B và tập riêng HS.",
+        "Căng cơ khi ngón yếu tay này đánh cùng ngón khỏe tay kia: khắc phục bằng Forearm Rotation và giữ cổ tay mềm."
+      ]
+    },
+    {
+      "piece_name": "Bartók Mikrokosmos Vol. 1 — Bài 17 (Contrary Motion (1) — Chuyển động ngược chiều)",
+      "total_measures": 16,
+      "time_signature": "4/4",
+      "key_or_position": "Đô trưởng (C Major) — hai tay soi gương ngược chiều hoàn toàn",
+      "hs_before_ht_protocol": "Tập riêng tay phải (HS) và tay trái (HS) thuộc hướng đi ngược nhau trước; ghép HT từng cụm 4 ô nhịp từ cuối bài lên đầu bài ở 56 BPM, áp dụng Luật 3x tăng dần đến 76–80 BPM.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "13-16",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập ngược từ cụm kết 13–16: cảm nhận hai tay khép dần hoặc mở dần đối xứng hoàn hảo về nốt kết; giữ nốt cuối đủ trường độ và nhấc tay thư giãn.",
+          "common_traps_and_fixes": "Bẫy 1 (Đột ngột đánh cùng chiều ở ô cuối do thói quen nhìn tay phải): Cách sửa: Tập trung nhìn trục đối xứng giữa hai bàn tay (ví dụ cùng bấm ngón 3 rồi cùng ra ngón 4 hoặc cùng vào ngón 2)."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "9-12",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 9–12, chú ý tách rõ các hơi thở câu nhạc (slur — luyến liền cụm) và điểm ngắt hơi giữa các câu. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Không tách được hơi thở giữa cuối cụm này và đầu cụm sau khiến cả bài dính thành một dải âm): Cách sửa: Nhấc nhẹ cổ tay thở lên ở cuối vòng cung slur như ca sĩ lấy hơi rồi thả Arm Weight xuống nốt đầu câu mới."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "5-8",
+          "practice_order": 3,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 5–8; luyện cả cảm giác legato mượt và bài tập kiểm tra staccato nảy gọn (64 BPM) để phân biệt rõ 2 kiểu chạm phím gốc. Nối C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Gồng cứng cổ tay khi đánh hai tay ngược chiều ra ngón 5): Cách sửa: Xoay nhẹ hai cẳng tay đối xứng ra ngoài như mở hai cánh cửa cùng lúc (Forearm Rotation)."
+        },
+        {
+          "chunk_id": "C4",
+          "measures": "1-4",
+          "practice_order": 4,
+          "bpm_start": 56,
+          "bpm_target": 80,
+          "hs_before_ht": "Tập HS -> HT cụm 1–4, ghép trọn vẹn C4 -> C3 -> C2 -> C1 đạt 76–80 BPM theo Luật 3 lần đúng liên tiếp.",
+          "common_traps_and_fixes": "Bẫy 4 (Đánh vội nhịp khi hai tay đi ngược chiều dễ trơn tay): Cách sửa: Bám sát tiếng gõ metronome từng phách một, không tự ý tăng tốc trước khi đạt đủ 3 lần đúng liên tiếp."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đánh nhầm thành chuyển động cùng chiều giữa chừng: khắc phục bằng ý thức đối xứng số ngón hai tay.",
+        "Không phân tách được hơi thở giữa các câu slur: khắc phục bằng động tác nhấc nhẹ cổ tay lấy hơi cuối mỗi slur.",
+        "Khóa cứng cổ tay khi hai tay mở ra ngón út: khắc phục bằng Forearm Rotation đối xứng ra phía ngoài."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Beyer Op. 101 (các bài đơn giản trong Bài 11–20 chưa tập kỹ) & Bartók Mikrokosmos Vol. 1 (các đoạn ngắn trong Bài 1–10)",
+    "level_note": "Mức dễ hơn trọng tâm M03 từ 1–2 bước: bài 8 ô nhịp chỉ dùng nốt đen, trắng, tròn trong thế 5 ngón, 2 tay đồng âm hoặc luân phiên đơn giản.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 8 ô nhịp: 30 giây nhìn lướt (nhận diện số chỉ nhịp 4/4 hay 3/4, khóa Sol/Fa, ký hiệu legato/staccato, dấu lặng). Sau đó bật metronome 64–68 BPM và đánh liền mạch 8 ô nhịp không dừng lại dò nốt.",
+    "target_metrics": {
+      "bpm": "64-68 BPM",
+      "max_errors": "<= 2 lỗi/8 ô nhịp",
+      "reading_speed_limit": "<= 2 giây/nốt"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-76",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện kỹ thuật nối liền tiếng Legato ('đi bộ trên phím': chuyển Trọng lượng Cánh tay từ ngón này sang ngón kế tiếp để nốt trước tắt đúng khoảnh khắc nốt sau vang lên, không đè dính hai nốt cùng lúc) trên mẫu 5 ngón từng tay từ 64 lên 76 BPM theo Luật 3x (+5/-5 BPM). Nghỉ 2 phút nếu thấy căng vai."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc các câu nhạc có đường vòng cung dấu luyến (Slur / Phrasing — báo hiệu chơi liền tiếng Legato trọn câu rồi nhấc nhẹ cổ tay ở cuối đường cong) trong Beyer Op. 101 (Bài 21-24) và Bartók Mikrokosmos Vol. 1 (Bài 11-12) ở 60 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Beyer Op. 101 (Bài 21-23) và Bartók Mikrokosmos Vol. 1 (Bài 11 — Parallel Motion: hai tay chuyển động song song). Áp dụng Reverse Chunking: chia Cụm 2 (4 ô cuối) và Cụm 1 (4 ô đầu), tập HS từng tay Cụm 2 mượt Legato ở 64-76 BPM (3 lần đúng liên tiếp), nối HS Cụm 1, rồi mới ghép HT hai tay ở 64-72 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học quy luật nốt tròn, nốt trắng, nốt đen và nốt móc đơn (Eighth note — dài 1/2 phách đen, 2 nốt móc đơn nối đuôi bằng 1 phách, đếm là '1-và-2-và') theo ABRSM Discovering Music Theory Grade 1. Tập nghe và phân biệt hai câu nhạc chơi Legato (mượt nối liền) với Staccato (ngắt nảy gọn)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition (Mốc Ngày 3) cho Beyer Bài 20 và Bartók Bài 10 từ M02 trong Repertoire Vault ở 74 BPM: đánh 1 lượt hoàn chỉnh, <= 1 lỗi nhỏ thì nâng lên Mốc Ngày 7; >= 2 chỗ vấp thì đặt lại Ngày 1 sửa cụm vấp."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "64-76",
+            "task": "Luyện kỹ thuật ngắt nảy gọn Staccato bằng cổ tay mềm (chạm phím nhanh gọn rồi thả lỏng cổ tay nảy nhẹ lên như chạm vào mặt bếp ấm, tuyệt đối không đập từ trên cao hay gồng cứng cẳng tay) trên 5 ngón từng tay từ 64 lên 76 BPM theo Luật 3x (+5/-5 BPM). Dừng nghỉ 2 phút nếu cảm thấy mỏi cổ tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu các đoạn nhạc có dấu chấm Staccato xen kẽ dấu luyến Legato trong Beyer Op. 101 (Bài 25-26) và Bartók Mikrokosmos Vol. 1 (Bài 12 — Reflection: hai tay đi ngược chiều đối xứng) ở tốc độ 60 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Beyer Op. 101 (Bài 24-27) và Bartók Mikrokosmos Vol. 1 (Bài 12 — Reflection). Dùng Reverse Chunking: tập HS cụm 4 ô cuối ở 64-76 BPM, xử lý riêng 2 ô có hai tay đổi hướng ngược chiều ở tốc độ chậm 58-72 BPM đạt 3 lần đúng liên tiếp trước khi ghép HT toàn bài."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành ABRSM Discovering Music Theory Grade 1 về toàn bộ hệ thống dấu lặng (lặng tròn, lặng trắng, lặng đen, lặng móc đơn) và kiểm tra tổng số phách trong ô nhịp 2/4, 3/4, 4/4. Vỗ tay phân biệt phách đen đều và cặp nốt móc đơn '1-và-2-và' cùng Metronome 68 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại Bartók Mikrokosmos Vol. 1 (Bài 11 — Parallel Motion) ở 74 BPM, kiểm tra sự đồng đều âm lượng và độ nối liền Legato giữa hai tay."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "66-78",
+            "task": "Luyện phối hợp hai kiểu chạm phím khác nhau trên hai tay ở mức sơ khởi: tay phải đánh chuỗi 5 ngón Legato mượt mà trong khi tay trái đánh Staccato nhẹ phím Đô ở phách 1 và phách 3, sau đó đổi ngược vai trò hai tay. Tập từ 66 lên 78 BPM theo Luật 3 lần đúng liên tiếp (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc các mẫu tiết tấu có cặp nốt móc đơn trong Beyer Op. 101 (Bài 28-30) và Bartók Mikrokosmos Vol. 1 (Bài 13-14) ở 62 BPM; đếm miệng rõ '1-và-2-và-3-và-4-và' trước khi đặt tay lên đàn."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Beyer Op. 101 (Bài 28-30 — tay phải chạy giai điệu trên nền đệm nốt dài tay trái) và Bartók Mikrokosmos Vol. 1 (Bài 13-14). Áp dụng Reverse Chunking: tập HS cụm chứa nốt móc đơn ở cuối bài đạt 62-76 BPM (Luật 3x), sau đó ghép HT giữ tay đệm nhẹ hơn tay giai điệu ở 64-74 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thực hành đọc nốt trên Khóa Sol và Khóa Fa (bao gồm dòng kẻ phụ đầu tiên quanh Middle C) theo ABRSM Discovering Music Theory Grade 1. Tập bài nghe 1 câu giai điệu 4 nốt trong phạm vi 5 ngón C-D-E-F-G rồi đánh lại đúng cao độ trên đàn không nhìn bản nhạc."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn Spaced Repetition Mốc Ngày 7 cho tiểu phẩm M02 (Beyer Bài 20 / Bartók Bài 10) ở 76 BPM và đánh lại Bartók Bài 12 ở 72 BPM."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-80",
+            "task": "Tập chạy 5 ngón có nốt móc đơn (2 nốt trong 1 phách) kết hợp Xoay Cẳng tay (Forearm Rotation) và động tác cổ tay 'xuống-lên' mềm dẻo trên từng cặp 2 nốt. Tập HS từng tay rồi hai tay song song từ 68 lên 80 BPM theo Luật 3x (+5/-5 BPM); nghỉ 2 phút nếu thấy mỏi cẳng tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Beyer Op. 101 (Bài 31-32) và Bartók Mikrokosmos Vol. 1 (Bài 15-16 — mở rộng đặt cụm 5 ngón ở các vị trí khác nhau) ở 62 BPM, mắt luôn đọc trước nốt kế tiếp mà không cúi nhìn tay."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Tập Beyer Op. 101 (Bài 31-34) và Bartók Mikrokosmos Vol. 1 (Bài 15-16). Chú trọng chỗ chuyển đổi từ câu Legato dài sang nốt Staccato ngắt gọn ở cuối câu: dùng Reverse Chunking tách 4 ô cuối tập HS từ 64 lên 78 BPM (3x đúng), rồi ghép HT từ 66 lên 76 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Học các ký hiệu sắc thái cơ bản (p, mp, mf, f) và nhận biết dấu thăng (# — dịch lên nửa cung sang phím liền kề bên phải), dấu giáng (b — dịch xuống nửa cung sang phím liền kề bên trái) và dấu bình theo ABRSM Discovering Music Theory Grade 1. Nghe phân biệt sự thay đổi màu âm khi nâng hoặc hạ nửa cung một nốt trong cụm 5 ngón."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Mốc Ngày 3 cho Beyer Bài 28-30 và Bartók Bài 13-14 ở 74 BPM, sửa ngay những ô nhịp có nốt móc đơn bị đánh gấp hoặc lệch phách."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "70-80",
+            "task": "Luyện chuyển đổi tức thì giữa 2 ô nhịp Legato và 2 ô nhịp Staccato ngay trong khung tốc độ chuẩn bị cho cổng GATE_0 (70-80 BPM) theo Luật 3 lần đúng liên tiếp (+5/-5 BPM). Giữ đầu ngón cong chắc, cổ tay đàn hồi và nghỉ 2 phút nếu thấy căng cơ."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Luyện bài kiểm tra đọc nhanh 20 nốt ngẫu nhiên trên cả Khóa Sol và Khóa Fa có bấm giờ (mục tiêu <= 2.0 giây/nốt đúng tiêu chuẩn GATE_0), sau đó thị tấu nhanh Beyer Op. 101 (Bài 35-36) ở 64 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Beyer Op. 101 (Bài 35-38) và Bartók Mikrokosmos Vol. 1 (Bài 17-18). Chọn sẵn 2 tiểu phẩm 2 tay tiêu biểu dự thi GATE_0 (ví dụ Beyer Bài 38 và Bartók Bài 18): dùng Reverse Chunking rà kỹ cụm cuối và đoạn chuyển tiếp bằng HS từ 66 lên 80 BPM (3x đúng), rồi ghép HT ở 70-78 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tổng ôn ABRSM Discovering Music Theory Grade 1 (trường độ tròn/trắng/đen/móc đơn, dấu lặng, số chỉ nhịp 2/4-3/4-4/4, đọc nốt 2 khóa). Tập vỗ tay tiết tấu tổng hợp có cả móc đơn và dấu lặng đen ở 72 BPM kèm nghe nhận diện Legato/Staccato."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn lại Beyer Bài 33-34 và Bartók Bài 15-16 ở 76 BPM, kiểm tra động tác nhấc nhẹ cổ tay khi kết thúc mỗi dấu luyến cuối câu."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-80",
+            "task": "Khởi động chuẩn tốc độ GATE_0 (72-80 BPM): tập tổ hợp Legato/Staccato trên cụm 5 ngón kết hợp chuyển động song song và ngược chiều hai tay đạt 3 lần đúng liên tiếp ở 72-80 BPM với vai thả lỏng hoàn toàn."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu Beyer Op. 101 (Bài 39) và Bartók Mikrokosmos Vol. 1 (Bài 19) ở 66 BPM, kết hợp thực hành bấm giờ bài test 20 nốt ngẫu nhiên trên 2 khóa (kiểm tra đạt <= 2 giây/nốt)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Hoàn thiện Beyer Op. 101 (Bài 38-40) và Bartók Mikrokosmos Vol. 1 (Bài 19-20). Dùng Reverse Chunking dọn sạch mọi lỗi vấp ở cụm cuối và cụm giữa của 2 tiểu phẩm dự thi GATE_0 bằng HS từ 72 lên 80 BPM (Luật 3x), rồi ghép HT chạy hoàn chỉnh ở 76-80 BPM (mục tiêu <= 2 lỗi)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Làm bài tự kiểm tra tổng hợp Nhạc lý & Cảm âm cuối Giai đoạn 0 (10 câu hỏi theo ABRSM Discovering Music Theory Grade 1 + 3 bài nghe tiết tấu, Legato/Staccato và quãng 2-5), đối chiếu đáp án đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Thực hành Spaced Repetition Mốc Ngày 14 cho tiểu phẩm M01 và Mốc Ngày 7 cho tiểu phẩm M02 trong Repertoire Vault ở 76 BPM để bảo toàn vốn bài cũ trước kỳ thi GATE_0."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-80",
+            "task": "Khởi động nhẹ trước khi thi thử GATE_0: thả Trọng lượng Cánh tay, Xoay Cẳng tay trên cụm 5 ngón Legato và Staccato ở 72-80 BPM theo Luật 3x (+5/-5 BPM), chỉ cần đúng 3 lần liên tiếp gọn gàng, không tập dồn dập gây mỏi tay trước khi thi."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thực hiện bài thi thử GATE_0 phần Đọc nhạc: nhận diện và bấm đúng 20 nốt ngẫu nhiên trên cả Khóa Sol và Khóa Fa với tốc độ <= 2 giây/nốt (tổng thời gian tối đa 40 giây cho 20 nốt) + thị tấu 8 ô nhịp mới mức Pre-Grade 1 ở 68 BPM."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Thực hiện bài thi thử chính thức GATE_0 phần Tác phẩm: thu âm/quay video đánh trọn vẹn 2 tiểu phẩm 2 tay (ví dụ Beyer Op. 101 Bài 40 và Bartók Mikrokosmos Vol. 1 Bài 20) cùng Metronome ở 72-80 BPM với tối đa <= 2 lỗi. Nếu vượt quá 2 lỗi, dừng chạy cả bài và dùng Reverse Chunking tập HS sửa đúng cụm bị lỗi ở 66 BPM rồi ghép HT lại."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Rà soát lại các câu Nhạc lý hoặc Cảm âm còn yếu từ Ngày 6 (nếu có) và thực hành nghe rồi đánh lại ngay một câu giai điệu ngắn 4 nốt ở vị trí Đô trưởng tại 72 BPM."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Xem lại video góc ngang 30 giây vừa quay trong khi thi GATE_0: kiểm chứng vai không nhún lên, cẳng tay song song, cổ tay thẳng mềm mại, ngón tay cong tự nhiên. Nếu đạt cả 3 tiêu chí GATE_0, đưa 2 tiểu phẩm M03 vào Repertoire Vault theo lịch Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ ngày chẵn/lẻ); REVIEW 5 phút gộp vào ngày cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập một trong hai kỹ năng Legato hoặc Staccato (hoặc phối hợp hai tay khác chạm phím) từ 64 lên 80 BPM theo Luật 3x.",
+        "READ": "5 phút: Đọc nhanh 10-20 nốt ngẫu nhiên trên 2 khóa (<= 2 giây/nốt) hoặc thị tấu 4 ô nhịp từ Beyer Bài 21-40.",
+        "REP": "15 phút: Tập trung 1 cụm 4 ô nhịp theo Reverse Chunking cho Beyer (21-40) hoặc Bartók (11-20): 8 phút HS từng tay + 7 phút ghép HT ở 64-78 BPM.",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 làm bài tập ABRSM Discovering Music Theory Grade 1 (móc đơn, dấu lặng); Ngày 2, 4, 6 nghe phân biệt Legato/Staccato và đánh lại giai điệu 4 nốt."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động Legato/Staccato ở 72-80 BPM.",
+        "READ": "5 phút: Thi thử tốc độ đọc 20 nốt 2 khóa (<= 2 giây/nốt).",
+        "REP": "10 phút: Chạy kiểm tra 2 tiểu phẩm GATE_0 ở 72-80 BPM (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Nghe vỗ tay tiết tấu nốt móc đơn ở 72 BPM.",
+        "REVIEW": "5 phút: Ôn bài cũ M01/M02 và xem lại video 30 giây góc ngang tự chấm tư thế cho GATE_0."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Tập đủ cả 3 nội dung (Legato chuyển trọng lượng, Staccato cổ tay mềm, hai tay khác chạm phím + móc đơn Xoay Cẳng tay) từ 64 lên 80 BPM theo Luật 3x, kèm 2 phút nghỉ thả lỏng sau phút thứ 10.",
+        "READ": "10 phút: Thị tấu song song Beyer Op. 101 (Bài 21-40) và Bartók Mikrokosmos Vol. 1 (Bài 11-20) kết hợp bấm giờ test 20 nốt ngẫu nhiên 2 khóa đạt <= 2 giây/nốt.",
+        "REP": "40 phút: Mổ xẻ chi tiết cả bài Beyer và bài Bartók trong ngày theo Reverse Chunking (20 phút HS từng tay chỉnh sạch Legato/Staccato và nốt móc đơn + 20 phút HT đạt 72-80 BPM), có 2 phút nghỉ giữa giờ.",
+        "THEORY_EAR": "15 phút: Hoàn thành bài tập thực hành ABRSM Discovering Music Theory Grade 1 trên phím (10 phút) + tập 3 bài cảm âm nghe phân biệt Legato/Staccato, vỗ tay móc đơn và hát/đánh lại giai điệu (5 phút).",
+        "REVIEW": "10 phút: Vận hành đầy đủ Spaced Repetition cho cả kho bài M01 (Mốc Ngày 14), M02 (Mốc Ngày 7) và các bài đầu tuần M03, kèm tự kiểm tra góc quay video 30 giây cho GATE_0."
+      }
+    }
+  },
+  "beginner_execution_notes": {
+    "target_learner": "Người trưởng thành tự học tại nhà, chưa từng chạm vào phím đàn piano trước đây.",
+    "setup_before_day_1": [
+      "Đặt đàn Piano điện 88 phím có độ nặng búa (Weighted Hammer Action — phím nặng gần giống đàn cơ) hoặc đàn Piano cơ ở nơi thoáng, đủ ánh sáng.",
+      "Chỉnh chiều cao ghế sao cho khi ngồi thẳng lưng và đặt ngón tay lên phím trắng, khuỷu tay ngang bằng hoặc cao hơn mặt phím một chút, cẳng tay song song với mặt đất.",
+      "Ngồi ở nửa trước của ghế (không tựa lưng ngả ra sau), hai bàn chân đặt vững trên sàn để giữ thăng bằng cho thân trên.",
+      "Cài sẵn một ứng dụng Metronome (máy đếm nhịp) miễn phí trên điện thoại và bật chế độ nhấn phách 1 to hơn các phách còn lại (ví dụ nhịp 4/4: Tíc - tặc - tặc - tặc)."
+    ],
+    "how_to_use_daily_plan": [
+      "Luôn dành 30 giây đầu mỗi buổi để rà soát Checklist chống chấn thương trước khi bấm nốt đầu tiên.",
+      "Không bao giờ tập quá 10 phút liên tục cho cùng một động tác lặp lại mà không dừng thả lỏng; nếu thấy mỏi vai, căng mu bàn tay hoặc tê bì, nghỉ ngay 2 phút.",
+      "Khi tập phần REP (Tác phẩm), luôn chia cụm 2–4 ô nhịp theo Reverse Chunking và tập riêng từng tay (HS) trước khi ghép hai tay (HT).",
+      "Mỗi lần tăng tốc độ trên Metronome phải tuân thủ Luật 3 lần đúng liên tiếp (+5 BPM nếu đúng cả 3 lần, -5 BPM ngay nếu vấp 2 lần liên tiếp ở mức mới).",
+      "Nếu bận rộn chỉ có 30 phút/ngày, dùng đúng khung plan_30_min_adaptation; nếu có 90 phút/ngày, dùng đúng khung plan_90_min_adaptation."
+    ]
+  },
+  "glossary_first_use_vietnamese": {
+    "Pre-Grade 1": "Trình độ tiền cấp 1, dành cho người hoàn toàn chưa từng chạm phím đàn.",
+    "BPM (Beats Per Minute)": "Số phách trong một phút; ví dụ 60 BPM tương đương mỗi giây có 1 tiếng gõ đều.",
+    "Metronome": "Máy đếm nhịp (cơ học hoặc ứng dụng điện thoại) phát tiếng gõ đều đặn để giữ tốc độ chuẩn.",
+    "Arm Weight (Trọng lượng Cánh tay)": "Dùng sức nặng tự nhiên của cả cánh tay thả xuống phím đàn, ngón tay cong tự nhiên làm trụ đỡ thay vì gõ mạnh bằng sức ngón.",
+    "Forearm Rotation (Xoay Cẳng tay Taubman)": "Xoay nhẹ cẳng tay quanh trục khuỷu tay như động tác vặn nắm đấm cửa khi di chuyển giữa các ngón, tuyệt đối không khóa cứng cổ tay.",
+    "Hands Separate (HS)": "Tập riêng từng tay: tập thuần thục tay phải hoặc tay trái riêng lẻ trước khi ghép hai tay.",
+    "Hands Together (HT)": "Ghép hai tay chơi cùng lúc sau khi từng tay đã đạt chuẩn về nốt, nhịp và thế ngón.",
+    "Reverse Chunking (Chia nhỏ & Tập ngược)": "Chia tác phẩm thành từng cụm 2–4 ô nhịp và tập từ đoạn khó nhất hoặc cụm cuối bài lùi dần lên đầu bài thay vì đánh từ đầu đến cuối.",
+    "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)": "Chỉ tăng +5 BPM khi đánh đúng hoàn toàn nốt, nhịp, số ngón và thả lỏng 3 lần liên tiếp; nếu ở tốc độ mới vấp 2 lần liên tiếp thì lùi ngay -5 BPM.",
+    "Spaced Repetition (Ôn tập ngắt quãng)": "Ôn lại bài đã qua kiểm duyệt theo chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30; đạt <= 1 lỗi nhỏ thì thăng hạng mốc kế tiếp, vấp >= 2 vị trí thì đặt lại Ngày 1.",
+    "Repertoire Vault (Kho Bảo trì)": "Danh sách các tác phẩm đã đạt chuẩn được đưa vào lịch ôn tập ngắt quãng để không bị quên.",
+    "Middle C (Đô giữa)": "Phím trắng nằm ngay bên trái cụm 2 phím đen ở vùng trung tâm bàn phím đàn 88 phím (ký hiệu C4).",
+    "Treble Clef (Khóa Sol)": "Khóa nhạc thường dùng cho tay phải, xác định nốt Sol (G4) nằm trên dòng kẻ thứ 2 từ dưới lên.",
+    "Bass Clef (Khóa Fa)": "Khóa nhạc thường dùng cho tay trái, xác định nốt Fa (F3) nằm trên dòng kẻ thứ 4 từ dưới lên.",
+    "Legato (Nối liền tiếng)": "Kỹ thuật chuyển trọng lượng cánh tay từ ngón này sang ngón kế tiếp sao cho nốt trước tắt đúng lúc nốt sau vang lên, âm thanh mượt liền mạch.",
+    "Staccato (Ngắt nảy gọn)": "Kỹ thuật chạm phím nhanh gọn rồi thả lỏng cổ tay nảy nhẹ lên, tạo khoảng ngắt rõ ràng giữa các nốt.",
+    "Forte (f) / Piano (p)": "Forte (f) là đánh vang mạnh bằng trọng lượng cánh tay thả xuống; Piano (p) là đánh nhẹ êm bằng cách kiểm soát tốc độ hạ tay chậm lại."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn tác phẩm 2 tay",
+      "threshold": "Chơi trọn vẹn 2 tiểu phẩm 2 tay (Beyer Op. 101 Bài 21 và Bartók Mikrokosmos Vol. 1 Bài 17) cùng metronome ở 72-80 BPM với <= 2 lỗi, thể hiện rõ legato và staccato."
+    },
+    {
+      "metric": "Đọc nốt 2 khóa chuẩn GATE_0",
+      "threshold": "Đọc và bấm đúng 20 nốt ngẫu nhiên trên cả khóa Sol và khóa Fa với tốc độ <= 2 giây/nốt (và <= 3 lỗi)."
+    },
+    {
+      "metric": "Kiểm chứng tư thế qua video",
+      "threshold": "Quay video góc ngang 30 giây: vai hoàn toàn không nhún lên, cẳng tay song song mặt phím, cổ tay thẳng mềm mại."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và cơ học Giai đoạn 0."
+  }
+}

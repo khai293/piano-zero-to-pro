@@ -1,0 +1,578 @@
+{
+  "module_id": "M17",
+  "stage_id": "STAGE_4",
+  "title": "Bậc thầy Phức điệu & Cấu trúc Sonata Quy mô lớn",
+  "abrsm_equivalent": "Grade 8 - Diploma",
+  "estimated_weeks": 24,
+  "canonical_sources": [
+    {
+      "book_title": "J.S. Bach – The Well-Tempered Clavier (WTC Book I & II)",
+      "section": "Chọn lọc Prelude & Fugue (ví dụ WTC Book I: C Minor BWV 847, D Major BWV 850 hoặc F Minor BWV 857)"
+    },
+    {
+      "book_title": "Beethoven Piano Sonatas",
+      "section": "Op. 13 (Pathétique), Op. 27 No. 2 (Moonlight), hoặc Op. 31 No. 2 (Tempest)"
+    }
+  ],
+  "pillar_weights": {
+    "tech": 20,
+    "read": 10,
+    "theory": 10,
+    "ear": 10,
+    "rep": 50
+  },
+  "learning_outcomes": {
+    "tech": "Quản lý sức bền thể lực (physical endurance management) xuyên suốt các tác phẩm dài 15–20 phút (trọn bộ 3 chương một bản Beethoven Sonata quy mô lớn mà không bị kiệt sức tay trái ở các đoạn tremolo/Alberti bass tốc độ cao); kiểm soát kỹ thuật phức điệu 3–4 bè trong Bach WTC Fugue.",
+    "read": "Đọc thông thạo bản tổng phổ phức tạp 3–4 bè của Bach WTC (đọc cùng lúc sự giao thoa bè trên 2 khuông nhạc và khóa biểu nhiều dấu hóa) và bản phổ dài 15–25 trang của Beethoven Sonata (các ký hiệu tốc độ chuyển đổi liên tục như Grave – Allegro di molto e con brio, hay Presto agitato).",
+    "theory": "Phân tích toàn diện cấu trúc Tẩu pháp Bach (Fugue: Subject, Real/Tonal Answer, Countersubject, Episodes, Stretto — các bè vào chồng dồn dập lên nhau, Pedal Point) và cấu trúc Sonata Quy mô lớn liên chương của Beethoven (tạo đường dây kiến trúc thống nhất xuyên suốt cả 3 chương kéo dài 15–20 phút).",
+    "ear": "Luyện khả năng 'nghe kiến trúc tầm xa' (long-range architectural listening): phân bổ mức cao trào hợp lý (không đánh bung hết 100% sức ở đoạn Trình bày mà giữ đỉnh cao nhất cho Development/Coda hay Chương 3); nhận biết bằng tai mọi lần Chủ đề Fugue trở lại ở cả 4 bè.",
+    "rep": "Trình diễn hoàn chỉnh từ trí nhớ (theo hệ thống 4 Kênh M15) tối thiểu 1 cặp Prelude & Fugue từ Bach WTC Book I/II VÀ trọn vẹn 3 chương của 1 bản Beethoven Piano Sonata (Op. 13 Pathétique, Op. 27 No. 2 Moonlight, hoặc Op. 31 No. 2 Tempest) đạt chuẩn biểu diễn GATE_4 với <= 2 lỗi nhỏ và 0 lần vỡ cấu trúc."
+  },
+  "weekly_roadmap": [
+    {
+      "week_range": "Tuần 1–6",
+      "theme": "Bậc thầy Tẩu pháp 3–4 Bè: Bach WTC Prelude & Fugue (Book I/II)",
+      "focus_by_pillar": {
+        "TECH": "Tập Prelude (kiểm soát chất âm chạy đều sáng hoặc hát cantabile không mỏi tay) và áp dụng quy trình 'Tập Từng Bè + Tập Cặp Bè' cho Fugue 3–4 bè (ví dụ C Minor BWV 847 hoặc D Major BWV 850): kiểm soát bè giữa bằng đổi ngón âm thầm và Arm Weight phân tầng để nổi rõ Subject mỗi khi xuất hiện.",
+        "READ": "Khoanh màu trên bản nhạc WTC Fugue toàn bộ Subject (Chủ đề), Answer (Câu trả lời ở bậc V), Countersubject (Đối đề), Stretto và Pedal point cuối bài.",
+        "THEORY": "Phân tích đầy đủ cấu trúc 3 phần của Fugue: Phần Trình bày (Exposition — đủ 3–4 bè vào lần lượt), Phần Giữa (Episodes chuyển giọng) và Phần Đỉnh cao (Stretto & Pedal point về chủ âm).",
+        "EAR": "Nghe và hát riêng từng đường bè (đặc biệt bè Tenor và Alto giữa) trong khi đàn đánh tất cả các bè còn lại.",
+        "REP": "Mổ xẻ và hoàn thiện trọn vẹn 1 cặp Prelude & Fugue từ Bach WTC Book I/II theo Reverse Chunking (từ Stretto/Pedal point kết bài ngược về Exposition) đạt tốc độ chuẩn với <= 2 lỗi."
+      },
+      "week_milestone": "Hoàn thành trọn bộ 1 cặp Prelude & Fugue Bach WTC từ trí nhớ 4 Kênh, phân tách rõ mọi lần Subject xuất hiện ở cả 3–4 bè."
+    },
+    {
+      "week_range": "Tuần 7–12",
+      "theme": "Beethoven Sonata — Chương 1 (Kiến trúc Kịch tính & Quản lý Sức bền Tremolo/Arpeggio)",
+      "focus_by_pillar": {
+        "TECH": "Giải quyết bài toán sức bền thể lực ở Chương 1 Beethoven Sonata (ví dụ: Tremolo quãng 8 tay trái kéo dài trong Op. 13 Pathétique Chương 1 — 311 ô nhịp; hoặc chuỗi chạy kịch tính trong Op. 31 No. 2 Tempest): dùng Taubman Forearm Rotation tốc độ cao kết hợp điểm thả lỏng vi mô mỗi 2 ô nhịp (micro-releases) và giữ biên độ rung nhỏ sát mặt phím để tay trái không bị đông cứng sau 3 phút.",
+        "READ": "Đọc bản đồ cấu trúc dài 10–12 trang của Chương 1 Beethoven Sonata (Grave 1–10 -> Allegro 11–133 -> Development 134–194 -> Recapitulation 195–295 -> Coda 296–311 ở Op. 13).",
+        "THEORY": "Phân tích đường dây kiến trúc tầm xa của Beethoven: cách đoạn mở đầu chậm (Grave) quay lại bất ngờ trước Development và trước Coda để thống nhất toàn bộ kịch tính.",
+        "EAR": "Lập biểu đồ mức âm lượng (Dynamic Pacing Chart) từ 1 đến 10 cho suốt Chương 1, tránh tiêu tốn hết mức 10 ở đoạn đầu khiến phần Development/Coda bị hụt hơi.",
+        "REP": "Mổ xẻ Chương 1 Beethoven Sonata chọn tập (Op. 13, Op. 27 No. 2 hoặc Op. 31 No. 2) theo Reverse Chunking từ Coda/Recapitulation ngược về phần đầu, thiết lập 6–8 Điểm neo phục hồi."
+      },
+      "week_milestone": "Chơi hoàn chỉnh Chương 1 Beethoven Sonata từ trí nhớ với sức bền tay trái ổn định đến nốt cuối cùng."
+    },
+    {
+      "week_range": "Tuần 13–18",
+      "theme": "Beethoven Sonata — Chương 2 (Cantabile Sâu lắng) & Chương 3 (Presto/Rondo Sức bền Đỉnh cao)",
+      "focus_by_pillar": {
+        "TECH": "Ở Chương 2 (ví dụ Adagio cantabile Op. 13 — 73 ô nhịp, hoặc Allegretto Op. 27 No. 2 — 68 ô): luyện Voicing 3 tầng (giai điệu soprano hát sâu, đệm giữa pp cực đều, bass trầm ấm) và Half-pedaling tinh tế. Ở Chương 3 (ví dụ Presto agitato Op. 27 No. 2 Moonlight — 161 ô nhịp, hoặc Rondo Op. 13 — ~207 ô nhịp): áp dụng Impulse Grouping cho các chuỗi hợp âm rải vút lên bùng nổ và quản lý nhịp thở xả cơ ở các nốt nghỉ/chuyển câu.",
+        "READ": "Đọc mượt các chương nhanh tốc độ Presto và sự thay đổi không khí đột ngột giữa các chương.",
+        "THEORY": "Phân tích cấu trúc Chương 2 (Rondo/Ternary) và Chương 3 (Sonata-Allegro / Sonata-Rondo) để hiểu sợi dây liên kết chủ đề xuyên suốt 3 chương (cyclic unity — ví dụ chủ đề 3 nốt đi lên từ Chương 1 Moonlight nở hoa thành cơn bão ở Chương 3).",
+        "EAR": "Nghe phân biệt chất âm trữ tình chiều sâu của Beethoven (âm thanh dày ấm mang tính giao hưởng) với chất âm trong trẻo của Mozart và bay bổng của Chopin.",
+        "REP": "Hoàn thiện Chương 2 và mổ xẻ toàn bộ Chương 3 theo Reverse Chunking đạt tốc độ chuẩn với <= 2 lỗi."
+      },
+      "week_milestone": "Hoàn thành riêng lẻ từng chương (Chương 1, 2, 3) của bản Beethoven Sonata đã chọn."
+    },
+    {
+      "week_range": "Tuần 19–24",
+      "theme": "Chạy Liên hoàn Trọn bộ 3 Chương (15–20 Phút) & Quản lý Đường dây Kiến trúc",
+      "focus_by_pillar": {
+        "TECH": "Tập bài test Sức bền Đỉnh cao (Endurance Run-through): chơi liền mạch cả 3 chương Beethoven Sonata (15–20 phút) trong một lần chạy duy nhất; tận dụng 5–8 giây chuyển tiếp giữa các chương để hạ vai, thả lỏng hai cánh tay xuôi xuống và điều chỉnh nhịp tim.",
+        "READ": "Ôn tập bản đồ Điểm neo phục hồi cho cả Bach WTC và trọn bộ 3 chương Beethoven Sonata.",
+        "THEORY": "Chuẩn bị bài phân tích kiến trúc tổng thể 15–20 phút của Beethoven Sonata (từ Exposition Chương 1 tới Coda Chương 3).",
+        "EAR": "Thu âm lần chạy trọn bộ 20 phút và nghe lại với tâm thế nhà phê bình: kiểm tra xem đến phút thứ 18 tay còn giữ được độ sắc nét và năng lượng hay bị tụt phong độ vì mệt.",
+        "REP": "Tổng duyệt cặp tác phẩm đỉnh cao M17 (Bach WTC Prelude & Fugue + Trọn bộ 3 chương Beethoven Sonata) chuẩn bị cho chương trình độc tấu 30–40 phút của GATE_4."
+      },
+      "week_milestone": "Chạy trọn vẹn không dừng 15–20 phút bản Beethoven Sonata + Bach WTC từ trí nhớ với sức bền ổn định và đường dây kiến trúc thống nhất."
+    }
+  ],
+  "biomechanics_protocol": {
+    "laws_applied": [
+      "Arm Weight (Luật Trọng lượng Cánh tay)",
+      "Forearm Rotation (Luật Xoay Cẳng tay — Trường phái Taubman)",
+      "Reverse Chunking (Luật Chia nhỏ & Tập ngược)",
+      "Metronome 3x Rule (Luật 3 lần đúng liên tiếp)"
+    ],
+    "mechanics_guide_vietnamese": "1) Quản lý Sức bền Thể lực (Physical Endurance Management) cho Tác phẩm 15–20 Phút: Tại sao nhiều người chơi Chương 1 Beethoven Pathétique hoặc Chương 3 Moonlight bị 'chết cứng cẳng tay' ở phút thứ 3? Vì họ dùng lực căng cơ liên tục mà không biết chèn các 'điểm xả cơ vi mô' (micro-releases). Quy tắc vàng: (a) Trong chuỗi tremolo quãng tám tay trái Pathétique Chương 1, dùng Forearm Rotation rung cực nhỏ quanh trục giữa bàn tay, không nhấc cao ngón và sau mỗi 2 ô nhịp (đúng lúc đổi hợp âm) hãy thả mềm cổ tay trong 1 phần mười giây; (b) Trong các chuỗi arpeggio Presto agitato của Moonlight Chương 3, áp dụng Impulse Grouping của M12 — coi 8–12 nốt rải chỉ là 1 cú vẩy xoay cẳng tay kết thúc ở hợp âm nhấn đỉnh bằng Arm Weight rồi lập tức buông xả lực ngay sau tiếng vang; (c) Tận dụng mọi khoảng dừng chuyển tiếp giữa các chương (5–10 giây) để buông thõng hai tay xuôi cạnh ghế, hít thở sâu phục hồi oxy cho cơ bắp. 2) Cơ học Phức điệu 3–4 Bè Bach WTC: Áp dụng kỹ thuật đổi ngón âm thầm (silent finger substitution) và chia sẻ bè giữa giữa hai tay (hand redistribution — chuyển 1–2 nốt bè Alto từ tay này sang tay kia nếu hợp lý) để tránh hoàn toàn việc phải kéo giãn ngón quá tầm.",
+    "safety_warning": "Cảnh báo an toàn bắt buộc: Tremolo quãng tám kéo dài (Beethoven Op. 13 Mvt 1) và chuỗi chạy Presto agitato cường độ mạnh (Op. 27 No. 2 Mvt 3 / Op. 31 No. 2) là nguyên nhân phổ biến gây quá tải gân cẳng tay nếu tập dồn dập. BẮT BUỘC chia nhỏ luyện tập từng đoạn 2–4 phút, nghỉ 2 phút sau mỗi 10 phút tập đoạn căng thẳng và dừng ngay lập tức nếu thấy nóng rát hay tê bì cẳng tay.",
+    "posture_checklist": [
+      "Chủ động chèn 'micro-releases' (thả mềm cổ tay 0.1 giây) tại mọi điểm đổi hòa âm hoặc đầu câu trong đoạn tremolo/arpeggio dài.",
+      "Khi chơi liên tục 15–20 phút, giữ lưng thẳng linh hoạt (nghiêng nhẹ theo chiều tay lên/xuống) và hai vai tuyệt đối không nhún lên ở cao trào ff.",
+      "Giữa 3 chương của Sonata, hạ tay nghỉ thư giãn nhẹ trên đùi 5–8 giây để điều hòa nhịp thở và thả lỏng gân cơ.",
+      "Trong Bach WTC Fugue, dùng đổi ngón âm thầm để giữ đường bè legato mà không vặn cổ tay."
+    ],
+    "anti_injury_posture_checklist_30s": {
+      "duration_seconds": 30,
+      "frequency": "Thực hiện đầu mỗi buổi tập và trước mỗi hiệp quãng tám, quãng 3 đôi, Beethoven tremolo hoặc chạy recital one-take.",
+      "items": [
+        {
+          "body_part": "Vai (Shoulders)",
+          "check": "Thả rơi hai vai hoàn toàn; kiểm tra vai không bị kéo lên tai khi đánh quãng tám nhanh, nhảy xa hoặc trong các đoạn cao trào ff của Beethoven/Chopin."
+        },
+        {
+          "body_part": "Khuỷu tay & Cẳng tay (Elbows & Forearms)",
+          "check": "Khuỷu tay mở linh hoạt dẫn bàn tay bay thấp theo đường vòng cung khi nhảy quãng rộng; cẳng tay xoay nhẹ quanh trục (Forearm Rotation) trong quãng 3/6 đôi và arpeggio rộng của Chopin."
+        },
+        {
+          "body_part": "Cổ tay (Wrists)",
+          "check": "Cổ tay đàn hồi như lò xo mềm trong quãng tám cổ tay (Wrist Octaves); buông thả áp lực tức thì sau mỗi nốt chạm đáy phím, tuyệt đối không khóa cứng."
+        },
+        {
+          "body_part": "Ngón tay & Lòng bàn tay (Fingers & Arch)",
+          "check": "Khi đánh quãng tám hoặc bước giãn rộng, thu hẹp nhanh vòm bàn tay ngay khi nhấc phím để giải phóng cơ liên cốt; các ngón trong Chopin Op. 25 No. 1/2 giữ độ cong tự nhiên."
+        },
+        {
+          "body_part": "Cảnh báo Chống Chấn thương 10 phút (M16-M18 Safety Rule)",
+          "check": "Nghỉ bắt buộc 2 phút sau mỗi 10 phút tập quãng tám, quãng 3 đôi, Czerny Op. 740 hoặc Cortot; dừng tập ngay lập tức nếu thấy nóng rát, đau nhói hoặc tê bì cẳng tay/cổ tay."
+        }
+      ]
+    }
+  },
+  "theory_and_ear": {
+    "concept_plain_vietnamese": "1) **Giải phẫu một bản Tẩu pháp (*Fugue* — *J.S. Bach WTC Book I & II*)**: Nếu *Invention* (`M09`) là cuộc trò chuyện 2 người và *Sinfonia* (`M13`) là 3 người, thì một bản **Fugue** trong *The Well-Tempered Clavier* (3, 4 hoặc 5 bè) là một tòa kiến trúc phức điệu đồ sộ gồm 5 thành phần cốt lõi:\n   - **Chủ đề (*Subject*):** Câu nhạc mở đầu vang lên đơn độc ở 1 bè, mang cá tính nhịp điệu và giai điệu không thể trộn lẫn.\n   - **Đáp đề (*Answer*):** Bè thứ hai cất lên Chủ đề ở **giọng Át (bậc V)** trong khi bè thứ nhất chuyển sang hát **Đối đề (*Countersubject*)**. Có 2 kiểu Đáp đề: *Real Answer* (dịch y nguyên mọi quãng lên bậc V) và *Tonal Answer* (điều chỉnh nhẹ 1–2 nốt đầu để giữ vững sự hòa quyện hòa âm giữa chủ âm `I` và át âm `V`).\n   - **Đoạn Chuyển (*Episode*):** Những đoạn cầu nối không chứa trọn vẹn Chủ đề mà lấy mảnh vụn motif đi qua **chuỗi mô phỏng (*Sequences*)** để chuyển sang giọng mới.\n   - **Chồng sát (*Stretto*):** Kỹ thuật cao trào cuối Fugue — bè sau lao vào hát Chủ đề **trước khi bè trước kịp hát xong**, tạo cảm giác dồn dập kịch tính.\n2) **Kiến trúc Hòa âm Sonata Quy mô lớn của *Beethoven* (*Op. 13 Pathétique*, *Op. 27 No. 2 Moonlight*, *Op. 31 No. 2 Tempest* — dài 15–20 phút)**: Khác với *Clementi Sonatina* ngắn gọn ở `M10`, một bản Sonata của Beethoven kéo dài qua 3 chương (15–20 phút) và sử dụng các công cụ hòa âm mạnh mẽ để giữ dây căng xuyên suốt:\n   - **Hợp âm Bảy Giảm (*Diminished 7th — `dim7`*) & Chuyển giọng xa:** Beethoven dùng hợp âm `dim7` (xếp toàn quãng 3 thứ chồng lên nhau, đối xứng như ngã tư giao lộ có thể rẽ sang 4 giọng bất kỳ!) để tạo cú bẻ lái kịch tính trong phần Phát triển hoặc mở đầu *Pathétique (Grave)*.\n   - **Mở rộng *Coda* thành 'Hồi Phát triển thứ hai':** Trong các bản *Beethoven Sonata*, đoạn kết *Coda* không còn ngắn vài ô nhịp mà bùng nổ trở lại như một màn tổng kết kịch tính.\n3) **Chiến lược Quản lý Sức bền Cơ thể theo Kiến trúc Tác phẩm (*Physical Endurance Mapping*):** Trên bản đồ 15–20 phút của Sonata, bạn phải khoanh vùng rõ đâu là **Vùng Đỉnh Cao trào** (dùng toàn bộ *Arm Weight*, vẫn thả lỏng vai) và đâu là **Vùng Thở Phục hồi** (các đoạn trữ tình Chương 2 hoặc đoạn nối êm dịu để xả sạch căng cơ trước Chương 3 tốc độ cao).",
+    "why_it_matters": "Ở trình độ Diploma (`M17` & `GATE_4`), thất bại phổ biến nhất không phải là sai nốt ở trang 1, mà là **kiệt sức cẳng tay và mất đường dây kiến trúc ở phút thứ 12** của một bản *Beethoven Sonata* hay bị rối bè giữa chừng một bản *Fugue 4 bè*. Đọc hiểu cấu trúc *Subject/Answer/Episode/Stretto* và bản đồ *Điểm căng – Điểm thở* của Sonata giúp bạn phân phối năng lượng thông minh như vận động viên chạy marathon âm nhạc.",
+    "keyboard_drill_5min": "Bài tập 5 phút trên phím đàn (Đánh dấu Trục Fugue + Bản đồ Căng-Thở Beethoven Sonata):\n- Phút 1 (Bắt lối vào *Subject/Answer* của 1 bản *WTC Fugue*): Chơi riêng Phần Trình bày (*Exposition*) của bản *Fugue* bạn đang học (chỉ các bè lần lượt cất Chủ đề và Đáp đề) bằng cách **chỉ đánh đúng đường Chủ đề/Đáp đề dù nó nhảy sang bè nào**, bỏ qua các nốt đệm khác để tai ghi khắc hình dáng câu chủ đề qua cả 3–4 tầng cao độ.\n- Phút 2 (Tập *Countersubject* đối chiếu): Chơi riêng Chủ đề bằng một tay và Đối đề bằng tay kia ở 56 BPM; nếu trong một bản 4 bè có hai bè cùng nằm ở tay phải, tập giữ nốt dài bằng ngón 4–5 trong khi ngón 1–2 hát tiếp dòng dưới.\n- Phút 3 (Nghe lực căng của *Hợp âm Bảy giảm `dim7`* kiểu Beethoven): Bấm nốt trầm `C2` ở tay trái, tay phải bấm hợp âm `F#-A-C-Eb` (`dim7` dẫn căng trong *Pathétique Grave*), giữ 4 phách nghe sự rùng mình kịch tính trước khi giải tỏa sang `G` hoặc `Cm`.\n- Phút 4 (Diễn tập 'Điểm Thở Phục hồi' giữa hai cao trào): Chơi 4 ô nhịp cao trào `ff` của *Beethoven Sonata* (ví dụ cuối phần Phát triển Chương 1 hoặc đoạn *Presto agitato* của *Moonlight* Chương 3), lập tức chuyển sang 4 ô nhịp êm nhẹ `p` của Chủ đề phụ hoặc Chương 2, chủ động rũ nhẹ hai vai và thở ra dài để xả sạch mệt mỏi ngay khi đang đánh.\n- Phút 5 (Khớp nối Chuyển chương không bị tụt mạch tâm lý): Tập 10 giây kết thúc Chương 1 (`Attacca` hoặc nghỉ ngắn đúng 3 nhịp thở sâu) rồi đặt tay vào hợp âm đầu tiên của Chương 2 để duy trì sợi chỉ liên kết suốt cả 3 chương.",
+    "ear_training_drills": [
+      {
+        "drill_name": "Bài tập 1 (Tai nghe Phức điệu 3–4 bè WTC): Theo dõi Chủ đề, Đáp đề & Chồng sát (Stretto)",
+        "instructions": "Mở bản thu âm (hoặc tự thu từng bè riêng lẻ để nghe chồng) bản *Prelude & Fugue* bạn chọn trong *J.S. Bach – The Well-Tempered Clavier (Book I hoặc II)*:\n- **Lượt nghe 1 (Đếm tổng số lần xuất hiện của Chủ đề):** Nhắm mắt cầm giấy gạch một vạch mỗi lần tai bạn nghe thấy **Chủ đề (*Subject*) hoặc Đáp đề (*Answer*)** cất lên (kể cả ở bè *Bass* sâu nhất hay bè *Alto/Tenor* bị kẹp ở giữa).\n- **Lượt nghe 2 (Phân biệt *Exposition*, *Episode* và *Stretto*):** Ghi lại bằng lời (hoặc vỗ nhẹ 1 cái lên đùi) đúng khoảnh khắc bản nhạc bước vào *Episode* (chủ đề tạm vắng mặt, thay bằng chuỗi mô phỏng chuyển giọng) và khoảnh khắc *Stretto* (hai bè chồng Chủ đề đè lên nhau trước khi kết bài).\n- **Thực hành Hát-Đánh trên đàn:** Chọn 4 ô nhịp bất kỳ của đoạn giữa Fugue (nơi có 3 bè cùng chạy), đánh 2 bè trên đàn và **hát to bè còn lại** ở tốc độ chậm 50 BPM.",
+        "self_check_answer": "Cách tự chấm: Đối chiếu số vạch bạn đếm được ở Lượt nghe 1 với bản phân tích tổng phổ (ví dụ trong *WTC Book I Fugue in C Major BWV 846* 4 bè có tới 24 lần Chủ đề xuất hiện dày đặc các đoạn *Stretto*; *Fugue in C Minor BWV 847* 3 bè có 8 lần rõ rệt xen kẽ các *Episode* rất mạch lạc). Đạt chuẩn khi phát hiện đúng >= 85% số lần Chủ đề xuất hiện ở các bè giữa/trầm và phân biệt rõ đoạn *Episode* với *Stretto*."
+      },
+      {
+        "drill_name": "Bài tập 2 (Cảm âm Hòa âm Beethoven quy mô lớn): Nhận diện Hợp âm `dim7`, Kết Lừa (`V -> VI`) và Bố cục 3 Chương",
+        "instructions": "Thực hiện 6 bài kiểm tra nghe trên đàn và trên bản thu âm một bản *Beethoven Sonata* (*Op. 13 Pathétique*, *Op. 27 No. 2 Moonlight*, hoặc *Op. 31 No. 2 Tempest*):\n1. Đánh hợp âm `G7` (`G-B-D-F`) -> giải tỏa về `C minor` (`C-Eb-G`) so với giải tỏa bất ngờ sang `Ab Major` (`Ab-C-Eb` — **Kết Lừa / Deceptive Cadence `V -> VI`**). Mô tả cảm giác bất ngờ ở tai.\n2. Đánh hợp âm `B-D-F-Ab` (`dim7`) trên nền trầm `C2`: lắng nghe sức căng không có gốc ổn định và thử giải tỏa nó sang `C minor`, rồi giữ nguyên 4 phím đó chỉ nhích 1 nốt xuống nửa cung để rẽ sang 1 giọng hoàn toàn xa.\n3. Nghe phần **Chuyển tiếp giữa Chương 1, Chương 2 và Chương 3** của tác phẩm Beethoven bạn chọn: nhận xét sự tương phản về **Tốc độ (Tempo)**, **Giọng điệu (Key)** và **Mật độ âm thanh** giữa 3 chương.\n4. Trong bản ghi âm tự đánh trọn vẹn Chương 1 (khoảng 6–8 phút), tự chấm xem đến 2 phút cuối (*Recapitulation + Coda*) tiếng đàn của bạn có bị **đuối lực hoặc vội nhịp** do mỏi tay hay không.",
+        "self_check_answer": "Đáp án chuẩn:\n1. **`V -> VI` (Kết Lừa / Deceptive Cadence)** đánh lừa tai người nghe đang chờ kết thúc tối hẳn về `i` (`Cm`), bất ngờ mở ra một vùng ánh sáng/bi kịch mới (`Ab Major`) để kéo dài thêm câu chuyện của Beethoven.\n2. Hợp âm **`dim7`** tạo cấu trúc đối xứng toàn quãng 3 thứ nên đóng vai trò 'cửa xoay thần kỳ' giúp Beethoven chuyển sang giọng cực xa chỉ trong 1 ô nhịp.\n3. Ví dụ với *Pathétique Op. 13*: Chương 1 (`C minor`, kịch tính *Grave – Allegro*), Chương 2 (`Ab Major`, *Adagio cantabile* hát sâu lắng phục hồi), Chương 3 (`C minor`, *Rondo Allegro* linh hoạt chạy nước rút). Với *Moonlight Op. 27 No. 2*: Chương 1 (`C# minor`, *Adagio sostenuto* ma mị), Chương 2 (`Db Major`, *Allegretto* nhẹ nhàng), Chương 3 (`C# minor`, *Presto agitato* bùng nổ tốc độ).\n4. Đạt chuẩn kiểm tra sức bền khi tốc độ và độ tròn tiếng của *Coda* giữ nguyên phẩm chất vững chãi ngang bằng với phần *Exposition* lúc mới vào bài."
+      },
+      {
+        "drill_name": "Bài tập 3 (Bài test tự kiểm tra cuối M17): Tẩu pháp WTC & Kiến trúc Beethoven Sonata",
+        "instructions": "Hoàn thành 10 câu tự kiểm tra sau:\n1. Phân biệt rõ **Real Answer** và **Tonal Answer** trong Phần Trình bày (*Exposition*) của một bản *Bach Fugue*.\n2. **Stretto** trong *Bach Fugue* là hiện tượng gì, và thường được Bach đặt ở giai đoạn nào của tác phẩm?\n3. Vai trò của đoạn **Episode** giữa các lần xuất hiện Chủ đề trong một bản Fugue là gì?\n4. Trong một bản *Fugue 4 bè* (*Soprano, Alto, Tenor, Bass*), tại sao không nên chơi bằng cách 'nhìn nốt nào đánh nốt đó theo chiều dọc' mà phải tập riêng từng bè theo chiều ngang?\n5. Trong *Beethoven Sonata*, **Hợp âm Bảy giảm (`dim7`)** thường được sử dụng ở đâu và tạo hiệu ứng tâm lý gì?\n6. Nếu bạn chọn *Beethoven Op. 13 (Pathétique)*, *Op. 27 No. 2 (Moonlight)* hoặc *Op. 31 No. 2 (Tempest)*, hãy nêu tên chính xác giọng gốc của cả 3 chương trong bản Sonata bạn chọn.\n7. Trong *Beethoven Sonata*, đoạn **Coda** có vai trò khác gì so với đoạn kết ngắn 2–4 ô nhịp ở *Clementi Sonatina*?\n8. Nêu 2 nguyên tắc **quản lý sức bền thể lực** để chơi liền mạch tác phẩm 15–20 phút mà không bị cứng cẳng tay trước đoạn cao trào cuối.\n9. Nếu lỡ bị sẩy tay mất 1 nốt ở bè *Tenor* trong một bản *Fugue 4 bè* khi đang biểu diễn, chiến lược xử lý tốt nhất để không làm sập cả tòa nhà phức điệu là gì?\n10. Kiểm chứng thực hành: Chơi trọn vẹn 1 bản *Prelude & Fugue (WTC)* hoặc 1 chương dài *Beethoven Sonata* từ trí nhớ (hoặc kiểm chứng 10 phút liền mạch), dùng ký hiệu bút màu chỉ ra được trên bản nhạc ít nhất 3 'Vùng thở phục hồi' và toàn bộ các điểm *Subject/Stretto*.",
+        "self_check_answer": "Đáp án chi tiết & Cách tự chấm (Ngưỡng đạt >= 8/10 câu, tức >= 80%; riêng câu 1, 2, 6, 8, 10 là cốt lõi của `M17`):\n1. *Real Answer* dịch chuyển chính xác mọi quãng của Chủ đề sang giọng Át (bậc V); *Tonal Answer* chỉnh đổi nhẹ 1–2 quãng đầu (thường là nhảy bậc 5 xuống bậc 1 thay vì 5 lên 2) để khớp khung hòa âm Chủ–Át.\n2. *Stretto* là khi bè mới cất lên Chủ đề **chồng gối lên trước khi bè trước kịp kết thúc Chủ đề**; thường đặt ở gần cuối bản Fugue để đẩy kịch tính lên đỉnh điểm.\n3. Làm cầu nối chuyển giọng thông qua chuỗi mô phỏng (*Sequences*) và tạo khoảng 'thở' làm nổi bật lần trở lại tiếp theo của Chủ đề.\n4. Vì theo chiều dọc hai tay có quá nhiều nốt kẹp vào ngón 1–2; tập theo chiều ngang giúp tai nghe rõ đường dây giai điệu liên tục của từng bè dù bè đó chuyển từ tay này sang tay kia.\n5. Thường dùng trong phần Mở đầu chậm (*Grave*), Cầu nối hoặc Phát triển để tạo độ căng kịch tính cao độ và làm cầu xoay chuyển giọng xa nhanh chóng.\n6. *Op. 13 Pathétique*: C minor – Ab Major – C minor; *Op. 27 No. 2 Moonlight*: C# minor – Db Major (cùng âm với C# Major) – C# minor; *Op. 31 No. 2 Tempest*: D minor – Bb Major – D minor.\n7. *Coda* của Beethoven thường rất dài và đóng vai trò như một **phần Phát triển thứ hai**, tổng kết lại các motif chính và đẩy cao trào kịch tính trước khi khép lại.\n8. (a) Lập bản đồ phân phối lực (tận dụng các đoạn `p`/trữ tình để rũ thả lỏng vai và thở sâu); (b) Sử dụng **Arm Weight** và **Forearm Rotation** thay cho sức gồng ngón tay ở các đoạn *tremolo/arpeggio* tốc độ cao.\n9. Giữ vững **bè Cao (*Soprano*) và bè Trầm (*Bass*)** cùng khung nhịp đều, tuyệt đối không dừng lại sửa nốt giữa (nhờ đã tập trước theo Hệ thống 4 Kênh `M15`).\n10. Đạt câu 10 khi chơi liền mạch giữ vững chất lượng âm thanh từ đầu đến cuối, xác định chính xác từng điểm *Subject/Stretto* và các vùng nghỉ thả lỏng cơ thể."
+      }
+    ]
+  },
+  "repertoire_breakdown": [
+    {
+      "piece_name": "J.S. Bach – The Well-Tempered Clavier Book I: Prelude & Fugue in C Minor BWV 847 (hoặc D Major BWV 850)",
+      "total_measures": 69,
+      "time_signature": "4/4 (Prelude: 38 ô; Fugue 3 bè: 31 ô)",
+      "key_or_position": "Đô thứ (C Minor — 3 dấu giáng Sib, Mib, Lab) — Prelude chạy chuỗi tốc độ đều + Fugue 3 bè chặt chẽ",
+      "hs_before_ht_protocol": "Đối với Prelude: tập Blocking từng hợp âm 38 ô nhịp, tập biến tấu tiết tấu bằng Taubman Forearm Rotation trước khi chạy Presto; Đối với Fugue: BẮT BUỘC tập Từng bè riêng -> Cặp bè (S+B, S+A, A+B) -> Hát 1 bè đánh 2 bè kia -> Ghép đủ 3 bè theo Reverse Chunking từ Stretto/Pedal point kết bài ngược về Exposition.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Fugue ô 20-31 (Stretto, Pedal Point & Kết thúc Đô trưởng Picardy Third)",
+          "practice_order": 1,
+          "bpm_start": 56,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập ngược từ đoạn kết Fugue: ở ô 27–31 tay phải chạy chủ đề trên nền nốt trầm Đô giữ suốt bằng Pedal Point; kiểm soát độ ngân trầm hùng và kết thúc bằng hợp âm Đô trưởng (Picardy third) sáng rực.",
+          "common_traps_and_fixes": "Bẫy 1 (Đánh hụt hoặc đứt nốt trầm Pedal Point ở cuối bài khi tay phải và bè giữa chuyển động nhanh): Cách sửa: Giữ nốt bass Đô bằng ngón 5 thả Arm Weight ổn định (hoặc giữ hỗ trợ nhẹ bằng chân pedal ở ô cuối nếu đàn cơ không bắt kịp tay nhỏ) và tập riêng cặp Soprano + Bass."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Fugue ô 1-19 (Exposition 3 bè & Episodes chuyển giọng)",
+          "practice_order": 2,
+          "bpm_start": 56,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập Cặp bè -> 3 bè cho Exposition (Alto -> Soprano -> Bass) và các đoạn Episode đối xứng ở ô 9–19; làm nổi bật Subject mỗi lần xuất hiện ở bất kỳ bè nào. Nối C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 2 (Bè Soprano và Alto bị lẫn vào nhau ở ô 11–16 khi nằm sát nhau trên khóa Sol): Cách sửa: Sử dụng độ chạm phím khác biệt (Subject bấm sâu legato nổi rõ; Countersubject bấm gọn tách nhẹ hơn 30% âm lượng)."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Prelude BWV 847 ô 1-38 (Chuỗi chạy 16th-note đều & Cadenza Presto)",
+          "practice_order": 3,
+          "bpm_start": 76,
+          "bpm_target": 120,
+          "hs_before_ht": "Tập Blocking từng ô nhịp để thuộc khung hòa âm 38 ô; áp dụng Forearm Rotation lắc đều cho mẫu 16th-note liên tiếp ở ô 1–27 rồi tập bứt tốc độ cho đoạn Presto (ô 28–33) và Adagio kết về Đô trưởng.",
+          "common_traps_and_fixes": "Bẫy 3 (Căng cứng hai cẳng tay ở đoạn chạy Presto cuối Prelude ô 28–33): Cách sửa: Chuyển từ cảm giác gõ từng nốt sang chạy Impulse Grouping 4–8 nốt có điểm thở cổ tay và nghỉ 2 phút sau mỗi 10 phút."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Mất sức và cứng cẳng tay ở 27 ô chạy liên tục + Presto của Prelude BWV 847: khắc phục bằng Forearm Rotation và Blocking Chords.",
+        "Chìm mất Subject của Fugue khi nó nằm ở bè giữa Alto: khắc phục bằng tập cặp bè và tách lực chạm phím đối lập.",
+        "Rối trí nhớ ở các Episode na ná nhau trong Fugue: khắc phục bằng hệ thống 4 Điểm neo M15."
+      ]
+    },
+    {
+      "piece_name": "Beethoven Piano Sonata No. 8 in C Minor Op. 13 ('Pathétique') — Trọn bộ 3 Chương (18–20 Phút)",
+      "total_measures": 591,
+      "time_signature": "Chương 1: 4/4 (Grave) & 2/2 (Allegro, 311 ô); Chương 2: 2/4 (Adagio cantabile, 73 ô); Chương 3: 2/2 (Rondo Allegro, ~207 ô)",
+      "key_or_position": "Đô thứ (C Minor) — Chương 2 tại La giáng trưởng (Ab Major)",
+      "hs_before_ht_protocol": "Luyện tập theo từng chương bằng Reverse Chunking (Coda -> Recapitulation -> Development -> Exposition) và HS trước HT (đặc biệt tách riêng tay trái tremolo quãng 8 Chương 1 và Voicing 3 tầng tay phải Chương 2). Sau khi thuộc từng chương, thực hành ghép nối Endurance Run-through cả 3 chương liên tiếp để kiểm soát sức bền.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Chương 3 — Rondo: Allegro (~207 ô nhịp, Đô thứ)",
+          "practice_order": 1,
+          "bpm_start": 72,
+          "bpm_target": 104,
+          "hs_before_ht": "Tập ngược từ Chương 3 (để giữ năng lượng sắc bén cho đoạn kết toàn Sonata): chia nhỏ Coda bùng nổ cuối cùng -> các Episode B/C -> Chủ đề Rondo A (với nét nhạc chuyển động thanh lịch nhưng ẩn chứa kịch tính); kiểm soát độ gọn của các chùm chạy tam liên và hợp âm nhấn sfz.",
+          "common_traps_and_fixes": "Bẫy 1 (Hụt hơi và đánh trượt ở đoạn Coda kịch tính cuối Chương 3 sau khi đã chơi gần 15 phút): Cách sửa: Tập riêng Chương 3 ở cuối buổi tập (khi tay đã hơi mệt có kiểm soát) để làm quen cảm giác phân phối lực; thả lỏng cổ tay ở mọi dấu lặng ngắn giữa câu Rondo."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Chương 2 — Adagio cantabile (73 ô nhịp, Ab Major)",
+          "practice_order": 2,
+          "bpm_start": 44,
+          "bpm_target": 56,
+          "hs_before_ht": "Tập HS -> HT Chương 2: tách riêng Voicing 3 tầng trong tay phải (nốt hát soprano ở ngón 4–5 vang như đàn cello/violin; các nốt đệm móc kép ngón 1–2 cực kỳ êm pp) và tay trái bass trầm ấm; dùng Half-pedaling sạch tuyệt đối ở các câu chuyển sang Ab thứ / E trưởng (ô 37–50). Nối Chương 2 -> Chương 3.",
+          "common_traps_and_fixes": "Bẫy 2 (Bị gõ nặng lớp đệm móc kép ngón 1–2 tay phải làm vỡ mất đường hát Adagio thanh cao): Cách sửa: Tập tay phải HS chơi giai điệu trên thật vang (mf) và lớp đệm dưới chỉ chạm phím ma (ghosting) trong 3 lượt trước khi ghép."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Chương 1 — Grave (1–10) & Allegro di molto e con brio (11–311, C Minor)",
+          "practice_order": 3,
+          "bpm_start": 88,
+          "bpm_target": 132,
+          "hs_before_ht": "Tập từ Coda (296–311) & Recapitulation (195–295) ngược về Exposition (11–133) và Grave (1–10): tập riêng tay trái HS chuỗi tremolo quãng 8 bằng Forearm Rotation tốc độ cao kèm micro-releases mỗi 2 ô nhịp; phân bổ Dynamic Pacing Chart để không đốt hết sức ở Exposition. Ghép toàn bộ 3 chương C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Đông cứng cẳng tay trái vì tremolo quãng 8 kéo dài ở Allegro Chương 1 và đánh vội đoạn Grave mở đầu mất uy nghiêm): Cách sửa: Ở Grave (1–10), đếm chia nhỏ đến tận nốt 32nd/64th để các chùm lướt không bị vội; ở tremolo tay trái Allegro, giữ biên độ lắc cổ tay thật nhỏ sát phím và xả lực tại mỗi điểm đổi hòa âm."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Đông cứng cẳng tay trái do tremolo quãng 8 kéo dài ở Chương 1: khắc phục bằng Forearm Rotation biên độ nhỏ + micro-releases mỗi 2 ô.",
+        "Chìm mất đường hát Adagio Chương 2 dưới lớp đệm móc kép cùng tay: khắc phục bằng Voicing lệch trục Arm Weight.",
+        "Đuối sức về cuối Chương 3 khi chạy liên hoàn 20 phút: khắc phục bằng phân bổ Dynamic Pacing Chart và nghỉ thả tay 5–8 giây giữa các chương."
+      ]
+    },
+    {
+      "piece_name": "Beethoven Piano Sonata No. 14 in C# Minor Op. 27 No. 2 ('Moonlight' — Lựa chọn Thay thế cho Op. 13/Op. 31 No. 2)",
+      "total_measures": 298,
+      "time_signature": "Chương 1: 2/2 (69 ô); Chương 2: 3/4 (68 ô); Chương 3: 4/4 (Presto agitato, 161 ô)",
+      "key_or_position": "Đô thăng thứ (C# Minor — 4 dấu thăng: Fa#, Do#, Sol#, Rê#) — Chương 2 tại Db Major (5b)",
+      "hs_before_ht_protocol": "Tập ngược từ Chương 3 Presto agitato (cơn bão kỹ thuật nặng nhất bài) trước, rồi Chương 2 Allegretto duyên dáng, cuối cùng Chương 1 Adagio sostenuto (luyện Voicing 3 tầng + Half-pedaling mờ ảo). Dùng Impulse Grouping cho các đợt sóng arpeggio Presto Chương 3.",
+      "chunks": [
+        {
+          "chunk_id": "C1",
+          "measures": "Chương 3 — Presto agitato (161 ô nhịp, C# Minor)",
+          "practice_order": 1,
+          "bpm_start": 92,
+          "bpm_target": 152,
+          "hs_before_ht": "Tập ngược Coda (153–161) -> Recapitulation (103–152) -> Development (66–102) -> Exposition (1–65): đánh chuỗi arpeggio tay phải đi lên như một cú vút xoay cẳng tay duy nhất ném Arm Weight vào 2 hợp âm nhấn sfz trên đỉnh; tập riêng tay trái Alberti bass tốc độ cao bằng Forearm Rotation cực nhẹ không gồng.",
+          "common_traps_and_fixes": "Bẫy 1 (Mỏi cứng cả hai tay ở chuỗi arpeggio liên tục 161 ô nhịp hoặc đánh trượt 2 hợp âm đỉnh sfz): Cách sửa: Tập từng sóng arpeggio bằng Impulse Grouping (lướt nhẹ như gió lên tới 2 hợp âm đỉnh -> xả cổ tay lập tức sau sfz); nghỉ 2 phút sau mỗi 10 phút."
+        },
+        {
+          "chunk_id": "C2",
+          "measures": "Chương 2 — Allegretto (68 ô nhịp, Db Major)",
+          "practice_order": 2,
+          "bpm_start": 60,
+          "bpm_target": 84,
+          "hs_before_ht": "Tập HS -> HT Chương 2: giữ chất nhẹ nhàng duyên dáng giữa hai cơn trầm lắng Chương 1 và bão tố Chương 3 (tuyệt đối không đánh nặng như hành khúc). Nối Chương 2 -> Chương 3.",
+          "common_traps_and_fixes": "Bẫy 2 (Đổi từ 4 dấu thăng C# minor sang 5 dấu giáng Db major bị rối đọc nốt hoặc làm đục pedal ở phần Trio): Cách sửa: Nhắc bản thân Db major chính là giọng trưởng cùng tên (đẳng âm) của C# minor và cắt gọn pedal trong các nét staccato."
+        },
+        {
+          "chunk_id": "C3",
+          "measures": "Chương 1 — Adagio sostenuto (69 ô nhịp, C# Minor)",
+          "practice_order": 3,
+          "bpm_start": 44,
+          "bpm_target": 54,
+          "hs_before_ht": "Tập HS -> HT Chương 1: tay phải phải thực hiện Voicing tinh tế (ngón 4–5 hát nốt giai điệu chấm dôi vang sâu trong khi ngón 1–2–3 rải liên ba pp đều như sương khói), kết hợp Half-pedaling hoặc đổi pedal thật tinh khi hòa âm trượt nhẹ để tôn trọn bầu không khí huyền bí. Ghép toàn bộ C3 -> C2 -> C1.",
+          "common_traps_and_fixes": "Bẫy 3 (Chơi Chương 1 quá chậm lê thê hoặc để chuỗi liên ba ngón 1–2–3 tay phải lấn át nốt giai điệu): Cách sửa: Cảm nhận nhịp 2/2 (2 phách chậm vừa phải mỗi ô, KHÔNG đếm 4 phách quá rời rạc) và giữ liên ba ngón giữa ở mức pp."
+        }
+      ],
+      "piece_level_traps_summary": [
+        "Chương 1 bị lê thê hoặc nhòe âm giai điệu: khắc phục bằng nhịp 2/2 trôi chảy, Voicing ngón 4–5 và Half-pedaling.",
+        "Chơi Chương 3 mất hết sức lực sau 50 ô nhịp đầu: khắc phục bằng Impulse Grouping và xả cơ sau từng cú sfz.",
+        "Không tạo được bước chuyển tâm lý từ Chương 1 sang Chương 2 và Chương 3: khắc phục bằng hít thở và nghe trước tốc độ Chương mới (Audiation) 5 giây trước khi vào."
+      ]
+    }
+  ],
+  "sight_reading_material": {
+    "source": "Tài liệu đọc mới trình độ Grade 7–8 (trích đoạn Bach Fugue 3 bè đơn giản & chương chậm/vừa Sonata Cổ điển)",
+    "level_note": "Mức Grade 7–8 (dễ hơn 1–2 cấp so với tác phẩm biểu diễn M17) giúp duy trì tốc độ đọc tổng phổ dày nhiều bè.",
+    "daily_protocol": "Mỗi ngày đọc 1 đoạn mới 12–16 ô nhịp: 30 giây rà tìm đường đi của bè bass và giọng chính trong kết cấu phức điệu hoặc Sonata. Chơi liền mạch ở 64–72 BPM không dừng.",
+    "target_metrics": {
+      "bpm": "64-72 BPM",
+      "max_errors": "<= 2 lỗi/16 ô nhịp",
+      "reading_speed_limit": "Giữ nguyên mạch 3–4 bè hoặc cấu trúc Sonata không dừng"
+    }
+  },
+  "daily_practice_schedule": {
+    "plan_60_min": [
+      {
+        "day": 1,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "72-104",
+            "task": "Thực hiện Checklist tư thế 30 giây. Luyện kỹ thuật QUẢN LÝ SỨC BỀN THỂ LỰC (Endurance Pacing) cho Beethoven Sonata: tập chạy tremolo quãng tám tay trái (Pathétique Chương 1) hoặc hợp âm rải nhanh liên hoàn (Moonlight Chương 3 / Tempest Chương 1-3) bằng Xoay Cẳng tay (Forearm Rotation) cực nhẹ kết hợp 'điểm thở vai' (micro-release — buông lỏng cơ trong 0.2 giây tại mỗi đầu ô nhịp) ở 72-104 BPM theo Luật 3x (+5/-5 BPM). Nghỉ bắt buộc 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc lướt bản tổng phổ Bach WTC (Book I hoặc II — chọn lọc 1 cặp Prelude & Fugue 3-4 bè) ở 56 BPM: dùng bút màu đánh dấu toàn bộ Chủ đề (Subject), Đáp đề (Answer) và Đối đề (Countersubject) xuyên suốt bản Fugue."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Bach WTC (Prelude & Fugue đã chọn) bằng quy trình phức điệu 3-4 bè và Reverse Chunking: tập cụm Stretto/Coda cuối bản Fugue trước. Bước 1 (HS): tập riêng từng bè Soprano, Alto, Tenor, Bass để tai thuộc giai điệu từng bè; Bước 2: ghép từng cặp bè (tập riêng tay nào phải giữ 2 bè cùng lúc bằng Voicing); Bước 3 (HT): ghép toàn bộ 3-4 bè ở 56-72 BPM (Luật 3x)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích kiến trúc bản Fugue Bach WTC: đoạn Trình bày (Exposition — lần lượt các bè vào Chủ đề và Đáp đề theo quãng 5), các đoạn Nối (Episodes), và đoạn Chồng bè (Stretto). Nghe bản tự đánh 4 ô của Fugue để kiểm chứng xem Chủ đề có nổi rõ mỗi khi xuất hiện ở bè Bass hay bè giữa (Alto/Tenor) không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Chopin Etudes (M16) trong Repertoire Vault ở tốc độ chuẩn: <= 1 lỗi nhỏ -> thăng Mốc Ngày 14; >= 2 vấp -> quay lại Ngày 1 sửa cụm."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "68-100",
+            "task": "Tập bài phân phối sức bền cho tay phải/tay trái trong Beethoven Sonata (Op. 13 Pathétique / Op. 27 No. 2 Moonlight / Op. 31 No. 2 Tempest): luyện các hợp âm Sforzando (sfz — nhấn mạnh kịch tính) bằng Trọng lượng Cánh tay thả rơi rồi lập tức thả lỏng hoàn toàn tay trên phím (zero post-impact tension) ở 68-100 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc bản nhạc Chương 1 của Beethoven Piano Sonata đã chọn (ví dụ Op. 13 Pathétique Grave & Allegro, Op. 27 No. 2 Moonlight Adagio, hoặc Op. 31 No. 2 Tempest Largo & Allegro) ở 62 BPM, vẽ sơ đồ đường dây kiến trúc Sonata-Allegro (Trình bày – Phát triển – Tái hiện – Coda)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Chương 1 Beethoven Piano Sonata bằng Reverse Chunking (tập phần Coda kết chương và Tái hiện trước -> Phát triển -> Trình bày): tập HS tay trái các đoạn đệm kéo dài hàng chục ô nhịp (như tremolo quãng tám Pathétique hoặc rải triplet Moonlight) bằng Xoay Cẳng tay cực tiết kiệm sức ở 72-104 BPM (3x đúng), tập HS tay phải nhấn mạnh đường dây kiến trúc lớn thay vì sa đà từng nốt lẻ, rồi ghép HT ở 72-96 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Phân tích kiến trúc hòa âm quy mô lớn của Chương 1 Beethoven Sonata (sự tương phản giọng Chính và giọng Thứ/Trưởng phụ, cách dùng hợp âm giảm Diminished 7th tạo kịch tính trước khi sang phần Allegro). Nghe kiểm tra xem các hợp âm kịch tính của Beethoven có bị đánh chát do gồng cứng cổ tay không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập bản Bach WTC Prelude & Fugue từ Ngày 1 (tập trung vào đoạn Stretto cuối Fugue) ở 68 BPM."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "54-76",
+            "task": "Luyện kỹ thuật tách tầng giọng hát trong các chương Chậm (Adagio / Allegretto) của Beethoven Sonata (ví dụ tay phải hát bè trên trong khi ngón 1-2 cùng tay rải đều bè đệm giữa ở Moonlight Chương 1 hoặc Pathétique Chương 2) bằng kiểm soát Trọng lượng Cánh tay ở 54-76 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu chậm Chương 2 và đọc sơ đồ tổng thể Chương 3 (Finale) của Beethoven Sonata đã chọn ở 64 BPM, đánh dấu các Điểm neo cấu trúc và các 'trạm nghỉ cơ học' (nơi bàn tay được thả lỏng hoàn toàn giữa 2 cơn sóng kỹ thuật)."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Mổ xẻ Chương 2 và Chương 3 (Finale) của Beethoven Sonata đã chọn. Áp dụng Reverse Chunking từ phần Coda bùng nổ của Chương 3 lùi về các Chủ đề chính: tập HS những đoạn chạy tốc độ cao hoặc hợp âm rải nhanh (như Presto agitato Moonlight Chương 3 hoặc Allegretto Tempest Chương 3) ở 76-108 BPM (3x đúng) với chiến lược thả lỏng vai tại mỗi điểm nghỉ câu, rồi ghép HT ở 76-100 BPM."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hiểu mối liên kết đường dây kiến trúc xuyên suốt cả 3 chương của một bản Beethoven Sonata (tại sao Chương 2 trầm lắng là cầu nối tâm lý giữa Chương 1 kịch tính và Chương 3 quyết liệt). Thực hành nghe và hát theo chủ đề Chương 2 trong khi tay trái đánh nền hòa âm."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 3 cho Chương 1 Beethoven Sonata và đoạn trình bày Bach WTC Fugue."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-116",
+            "task": "Luyện sức bền tốc độ cho Beethoven Chương 3 & Bach WTC Prelude nhanh: chạy nối tiếp 16-24 ô nhịp mẫu rải hoặc móc kép liên tục ở 80-116 BPM theo Luật 3x (+5/-5 BPM), tập cảm giác 'lướt nhẹ không đè sâu xuống đáy gỗ phím' để bảo toàn thể lực cho toàn tác phẩm 15-20 phút. Nghỉ bắt buộc 2 phút sau block kỹ thuật."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu trực tiếp 16 ô nhịp phức điệu 3 bè (trích từ Bach WTC một bản khác ở mức Grade 6-7) ở 60 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Rèn kỹ năng quản lý sức bền cho Bach WTC (đánh liên tục cả Prelude nối sang Fugue không nghỉ quá 3 giây) và ghép nối Chương 1 -> Chương 2 của Beethoven Sonata. Áp dụng Reverse Chunking sửa những chỗ hay bị đuối lực hoặc lệch nhịp ở cuối Chương 1/cuối Fugue bằng HS rồi HT ở tốc độ chuẩn (3x đúng)."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Thu âm đoạn Bach WTC Fugue đang tập và kiểm tra bằng tai xem khi có 3-4 bè xuất hiện cùng lúc ở đoạn cao trào, tay người chơi có giữ được giọng Chủ đề nổi rõ và độ sạch không dùng pedal không."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Ôn tập Chương 2 & Chương 3 Beethoven Sonata (tập trung các điểm chuyển đoạn) ở tốc độ 85%."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-120",
+            "task": "Thực hành bài tập chuyển đổi trạng thái cơ bắp tức thời (từ bùng nổ ff sang thì thầm pp trong 1 phách — Subito piano đặc trưng của Beethoven) tại 84-120 BPM theo Luật 3x (+5/-5 BPM), giữ cổ tay mềm và kiểm soát lực phanh của cánh tay."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Đọc rà lại toàn bộ bản nhạc Beethoven Sonata (tất cả 3 chương) ở chế độ Mental Practice, đánh dấu rõ các điểm đỉnh cảm xúc (Climax) để không dốc hết sức vào những cao trào phụ quá sớm."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy thử một mạch dài (Endurance Run 15-20 phút) toàn bộ 3 chương Beethoven Piano Sonata để kiểm tra sức bền thể lực và đường dây cấu trúc lớn (hoặc Bach Prelude & Fugue + Chương 1+3 Sonata), dùng 5-10 phút còn lại áp dụng Reverse Chunking sửa ngay những đoạn thấy mỏi tay bằng HS trước rồi ghép HT và bổ sung điểm thở vai."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Nghe lại bản thu cuộc chạy thử 15-20 phút (nghe lướt các điểm chuyển chương và cao trào) để tự đánh giá xem câu nhạc có giữ được kiến trúc thống nhất từ đầu đến cuối hay bị rã rời ở Chương 3 do mệt."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 7 cho Bach WTC Prelude & Fugue ở tốc độ biểu diễn chuẩn."
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "84-120",
+            "task": "Khởi động các điểm 'trạm thở' kỹ thuật trong Beethoven Sonata (tremolo/arpeggio nhanh) và chuỗi 3-4 bè Bach WTC ở 84-120 BPM theo Luật 3x (+5/-5 BPM), tuyệt đối giữ vai rơi xuống nhẹ nhàng."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thị tấu 16 ô nhịp từ một chương Sonata Cổ điển (mức Grade 6-7) ở 72 BPM để giữ sắc bén khả năng đọc nhanh."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Đánh bóng trọn bộ Bach WTC Prelude & Fugue và các điểm nối giữa 3 chương Beethoven Sonata. Dùng Reverse Chunking củng cố chắc chắn Điểm neo phục hồi ở mọi điểm chuyển giọng trong phần Phát triển và Tái hiện bằng HS rồi HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Hoàn thiện sơ đồ phân tích kiến trúc bằng lời cho toàn bộ bản Beethoven Sonata 3 chương và Bach Fugue (Chủ đề, Đáp đề, Đối đề, các lần chuyển giọng chính)."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Áp dụng Spaced Repetition Mốc Ngày 14 cho Chopin Etudes (M16) và rà soát độ dẻo cổ tay."
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "total_minutes": 60,
+        "blocks": [
+          {
+            "pillar": "TECH",
+            "minutes": 10,
+            "bpm_range": "80-112",
+            "task": "Khởi động nhẹ nhàng làm ấm bàn tay bằng Xoay Cẳng tay và kiểm tra độ thả lỏng vai trước giờ chạy kiểm tra dài ở 80-112 BPM theo Luật 3x (+5/-5 BPM)."
+          },
+          {
+            "pillar": "READ",
+            "minutes": 10,
+            "task": "Thi thử thị tấu 16 ô nhịp phức điệu 3 bè hoặc chương Sonata mức Grade 6-7 ở 66 BPM không dừng nhịp."
+          },
+          {
+            "pillar": "REP",
+            "minutes": 25,
+            "task": "Chạy kiểm tra hoàn chỉnh Bach WTC Prelude & Fugue (<= 2 lỗi nhỏ, 3-4 bè tách bạch) và trọn vẹn Beethoven Piano Sonata (3 chương, duy trì sức bền và đường dây kiến trúc từ đầu đến cuối). Nếu có đoạn nào bị đuối sức hoặc vấp, áp dụng Reverse Chunking sửa HS rồi ghép HT."
+          },
+          {
+            "pillar": "THEORY_EAR",
+            "minutes": 10,
+            "task": "Tự test tổng kết M17: (1) Chỉ ra chính xác mọi lần Subject/Answer/Countersubject trong bản Bach Fugue; (2) Giải thích cấu trúc Sonata-Allegro và cách phân phối đỉnh cao trào của bản Beethoven Sonata đạt >= 80%."
+          },
+          {
+            "pillar": "REVIEW",
+            "minutes": 5,
+            "task": "Quay video 30 giây góc ngang đoạn cao trào thể lực nặng nhất của Beethoven Sonata (kiểm chứng không nhún vai, không khóa cổ tay). Đưa Bach WTC Prelude & Fugue và Beethoven Piano Sonata vào Repertoire Vault theo lịch Ngày 1 -> 3 -> 7 -> 14 -> 30."
+          }
+        ]
+      }
+    ],
+    "plan_30_min_adaptation": {
+      "total_minutes": 30,
+      "structure_per_part_5A": "TECH 5 phút + READ 5 phút + REP 15 phút + THEORY_EAR 5 phút (xen kẽ chẵn/lẻ); REVIEW 5 phút gộp vào cuối tuần (Ngày 7).",
+      "weekday_allocation_days_1_to_6": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Tập bài tiết kiệm sức bền (tremolo/rải nhanh Xoay Cẳng tay có micro-release) ở 76-112 BPM.",
+        "READ": "5 phút: Đọc đánh dấu Chủ đề/Đáp đề Bach WTC hoặc đọc sơ đồ Sonata-Allegro.",
+        "REP": "15 phút: Tập trung 1 đoạn trọng tâm của Bach WTC Fugue hoặc 1 phần của Beethoven Sonata theo Reverse Chunking (8 phút HS + 7 phút HT).",
+        "THEORY_EAR": "5 phút (xen kẽ chẵn/lẻ): Ngày 1, 3, 5 phân tích Fugue/Sonata; Ngày 2, 4, 6 nghe lại bản thu kiểm tra độ nổi bè Chủ đề và điểm thở vai."
+      },
+      "weekend_allocation_day_7": {
+        "total_minutes": 30,
+        "TECH": "5 phút: Khởi động bài sức bền & Xoay Cẳng tay.",
+        "READ": "5 phút: Thị tấu 12 ô phức điệu hoặc Sonata mức Grade 6-7.",
+        "REP": "10 phút: Chạy kiểm tra Bach WTC Prelude & Fugue hoặc 1 chương hoàn chỉnh Beethoven Sonata (<= 2 lỗi).",
+        "THEORY_EAR": "5 phút: Trình bày nhanh phân tích cấu trúc Fugue/Sonata.",
+        "REVIEW": "5 phút: Ôn Chopin Etudes (M16) và xem video tư thế lúc đánh cao trào."
+      }
+    },
+    "plan_90_min_adaptation": {
+      "total_minutes": 90,
+      "structure_per_part_5A": "TECH 15 phút + READ 10 phút + REP 40 phút + THEORY_EAR 15 phút + REVIEW 10 phút.",
+      "detailed_allocation": {
+        "TECH": "15 phút: Tập sức bền tremolo/arpeggio bằng Xoay Cẳng tay (6 phút) + bài tập chuyển động Subito piano và tách bè tay giữ 2 bè (7 phút) + 2 phút nghỉ thả lỏng.",
+        "READ": "10 phút: Thị tấu phức điệu 3 bè (Bach WTC) và đọc lướt kiến trúc 3 chương Sonata.",
+        "REP": "40 phút: Tập sâu Bach WTC Prelude & Fugue (15 phút HS/HT từng cặp bè) + 25 phút tập và chạy nối liền 3 chương Beethoven Sonata (15-20 phút endurance pacing), nghỉ 2 phút giữa giờ.",
+        "THEORY_EAR": "15 phút: Phân tích trọn vẹn cấu trúc Fugue (Subject/Answer/Stretto) và Beethoven Sonata-Allegro + nghe lại bản thu dài để đánh giá sức bền cấu trúc.",
+        "REVIEW": "10 phút: Vận hành Spaced Repetition cho Chopin Etudes M16 (5 phút) và các chương đầu của M17 (5 phút)."
+      }
+    }
+  },
+  "stage_4_execution_notes": {
+    "anti_injury_and_endurance_guidance": [
+      "M16 (Quãng tám, quãng 3/6 đôi, Czerny Op. 740, Cortot, Chopin Etudes) là vùng có nguy cơ quá tải cơ học cao nhất: BẮT BUỘC thả lỏng hoàn toàn cổ tay ngay sau mỗi lần chạm phím (release), áp dụng Xoay Cẳng tay (Forearm Rotation) và nghỉ tối thiểu 2 phút sau mỗi 10 phút tập trung kỹ thuật. Dừng ngay lập tức nếu xuất hiện đau nhói hoặc tê bì.",
+      "Với các bàn tay kích thước vừa/nhỏ khi tập quãng tám hoặc hợp âm rộng trong M16-M18, luôn chọn vị trí gần mép ngoài phím trắng và tuyệt đối không giữ căng ngón 1-5 ở trạng thái kéo giãn khi chưa đến lúc bấm.",
+      "M17 (Bach WTC & Beethoven Sonatas 15-20 phút) đòi hỏi chiến lược tiết kiệm sức (Endurance Pacing): tập theo chuỗi 3 chương liền mạch nhưng cài sẵn các điểm 'thở vai' (micro-release) ở mọi dấu lặng hoặc hợp âm kết câu.",
+      "M18 (Debussy & Chopin Ballade/Scherzo) kết hợp chân trái (Una corda) và chân phải (Damper pedal half/flutter) phải giữ gót hai chân đặt chắc trên sàn để thân trên không bị mất thăng bằng.",
+      "M19 (Mock Recital) rèn phản xạ phục hồi bằng Memory Anchors dưới áp lực nhịp tim cao (ví dụ chạy cầu thang hoặc nhảy nhẹ 30 giây trước khi ngồi vào đàn mô phỏng adrenaline sân khấu)."
+    ],
+    "spaced_repetition_vault_flow": "Các tác phẩm đã chuẩn bị từ Stage 3 (GATE_3) duy trì ở Mốc Ngày 30 trong Repertoire Vault, trong khi các Etude, Fugue, chương Sonata và tác phẩm Lãng mạn/Ấn tượng của M16-M19 bước vào chu kỳ Ngày 1 -> Ngày 3 -> Ngày 7 -> Ngày 14 -> Ngày 30 để hướng tới buổi độc tấu 30-40 phút ở GATE_4."
+  },
+  "glossary_first_use_vietnamese": {
+    "Wrist Octaves (Quãng tám cổ tay dẻo)": "Kỹ thuật đánh chuỗi quãng tám liên tiếp bằng sự đàn hồi mềm mại của cổ tay kết hợp Trọng lượng Cánh tay thả rơi theo nhóm 2-4 quãng tám, tuyệt đối không khóa cứng cổ tay hay căng banh ngón 1-5.",
+    "Double Thirds / Sixths (Quãng 3 đôi / Quãng 6 đôi liền tiếng)": "Kỹ thuật đánh hai nốt song song cùng một bàn tay nối liền tiếng (legato) bằng chuyển giao Trọng lượng Cánh tay và Xoay Cẳng tay thay vì dùng lực ép từng cặp ngón.",
+    "Wide Leaps (Bước nhảy khoảng cách rộng)": "Kỹ thuật di chuyển bàn tay qua quãng rộng trên bàn phím theo quỹ đạo vòng cung thấp sát mặt phím, mắt nhìn trước điểm hạ cánh trước khi tay rời phím cũ.",
+    "Fugue (Tẩu pháp)": "Hình thức phức điệu đỉnh cao trong Bach WTC gồm Chủ đề (Subject), Đáp đề (Answer) và Đối đề (Countersubject) đan xen qua 3 đến 4 bè độc lập.",
+    "Endurance Pacing (Quản lý sức bền thể lực)": "Kỹ thuật phân phối năng lượng cơ bắp và tận dụng các khoảnh khắc thả lỏng vi mô (micro-rests) tại điểm ngắt câu để chơi trọn vẹn tác phẩm dài 15–20 phút mà không kiệt sức.",
+    "Rubato (Nhịp tự do tinh tế)": "Kỹ thuật co giãn thời gian biểu cảm (vay và trả nhịp) trên giai điệu trong khi khung mạch chung (macro-pulse) bên dưới vẫn giữ vững không bị vỡ cấu trúc.",
+    "Una Corda (Pedal trái)": "Bàn đạp ngoài cùng bên trái làm dịch nhẹ bộ búa (hoặc làm mềm âm thanh trên piano điện), tạo màu âm mờ ảo, mỏng nhẹ như sương khói trong nhạc Debussy và Chopin.",
+    "Mock Recital Protocol (Quy trình Mô phỏng Biểu diễn)": "Kịch bản diễn tập giả lập áp lực sân khấu thật (đi ra chào, kiểm soát nhịp tim/adrenaline, quay one-take 30-40 phút không được dừng lại sửa lỗi).",
+    "One-take (Ghi hình một mạch)": "Thu hình liên tục từ phút đầu đến phút cuối buổi độc tấu 30-40 phút không cắt ghép, không đánh lại nếu lỡ vấp nhỏ."
+  },
+  "mastery_gate_criteria": [
+    {
+      "metric": "Trình diễn Bach WTC Prelude & Fugue",
+      "threshold": "Chơi hoàn chỉnh từ trí nhớ 1 cặp Prelude & Fugue (WTC Book I hoặc II) đúng tốc độ, <= 2 lỗi, phân tách rõ 3–4 bè."
+    },
+    {
+      "metric": "Trình diễn Trọn bộ Beethoven Sonata (3 Chương)",
+      "threshold": "Chơi liền mạch từ trí nhớ trọn vẹn 3 chương của 1 bản Beethoven Sonata (Op. 13, Op. 27 No. 2 hoặc Op. 31 No. 2) kéo dài 15–20 phút với <= 2 lỗi nhỏ và 0 lần gãy cấu trúc hay kiệt sức tay."
+    },
+    {
+      "metric": "Quản lý Đường dây Kiến trúc & Thể lực",
+      "threshold": "Thuyết trình được bản đồ kiến trúc liên chương + điểm điều chỉnh sức bền (Dynamic Pacing & Micro-releases) xuyên suốt tác phẩm."
+    }
+  ],
+  "qa_audit": {
+    "status": "APPROVED",
+    "score": "10/10",
+    "notes": "Đã kiểm định đạt 10/10 tiêu chí sư phạm và trọng tâm Batch 5 (quãng 8 cổ tay & quãng đôi an toàn M16; sức bền Beethoven Sonata & WTC Fugue M17; una corda & rubato M18; kịch bản Mock Recital & bảng chấm thu âm M19)."
+  }
+}
